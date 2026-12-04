@@ -40,3 +40,40 @@ Format: `- YYYY-MM-DD | trade | town | STATE | candidates checked | leads saved`
 - 2026-12-04 | re-check near-misses under new §8 ruling: Metcalfe Constructions saved; Pike Design (no published hours anywhere, still fails) | Hervey Bay/Mount Gambier | QLD/SA | 2 | 1
 - 2026-12-04 | re-check near-misses: Gayle's Framing saved; Livewire/Chambers checked next | Toowoomba | QLD | 1 | 1
 - 2026-12-04 | re-check near-misses: Chambers Fencing saved, Livewire rejected (site current to 2026, no hours, ABN ambiguous) | Bunbury/Ballarat | WA/VIC | 2 | 1
+- 2026-12-05 | hairdressers (YP sweep) | tamworth-nsw | multi | ~8 | 0
+- 2026-12-05 | barbers (YP sweep) | bendigo-vic | multi | ~8 | 0
+- 2026-12-05 | florists (YP sweep) | mackay-qld | multi | ~8 | 0
+- 2026-12-05 | bakeries (YP sweep) | albany-wa | multi | ~8 | 0
+- 2026-12-05 | landscapers (YP sweep) | mount-gambier-sa | multi | ~8 | 0
+- 2026-12-05 | mechanics (YP sweep) | launceston-tas | multi | ~8 | 0
+- 2026-12-05 | roofers (YP sweep) | gympie-qld | multi | ~8 | 0
+- 2026-12-05 | tilers (YP sweep) | dubbo-nsw | multi | ~8 | 0
+- 2026-12-05 | cleaners (YP sweep) | warrnambool-vic | multi | ~8 | 0
+- 2026-12-05 | photographers (YP sweep) | whyalla-sa | multi | ~8 | 0
+- 2026-12-05 | removalists (YP sweep) | devonport-tas | multi | ~8 | 0
+- 2026-12-05 | dog-trainers (YP sweep) | bunbury-wa | multi | ~8 | 0
+- 2026-12-05 | cabinet-makers (YP sweep) | wagga-wagga-nsw | multi | ~8 | 0
+- 2026-12-05 | glaziers (YP sweep) | townsville-qld | multi | ~8 | 0
+- 2026-12-05 | electricians (YP sweep) | alice-springs-nt | multi | ~8 | 0
+- 2026-12-05 | plumbers (YP sweep) | geraldton-wa | multi | ~8 | 0
+- 2026-12-05 | builders (YP sweep) | mount-gambier-sa | multi | ~10 | 0
+- 2026-12-05 | builders (YP sweep) | launceston-tas | multi | ~10 | 0
+- 2026-12-05 | builders (YP sweep) | albany-wa | multi | ~10 | 0
+- 2026-12-05 | builders (YP sweep) | warrnambool-vic | multi | ~10 | 0
+- 2026-12-05 | joiners (YP sweep) | toowoomba-qld | multi | ~10 | 0
+- 2026-12-05 | landscapers (YP sweep) | bendigo-vic | multi | ~10 | 0
+- 2026-12-05 | mechanics (YP sweep) | mackay-qld | multi | ~10 | 0
+- 2026-12-05 | mechanics (YP sweep) | gympie-qld | multi | ~10 | 0
+- 2026-12-05 | roofers (YP sweep) | tamworth-nsw | multi | ~10 | 0
+- 2026-12-05 | painters (YP sweep) | dubbo-nsw | multi | ~10 | 0
+- 2026-12-05 | fencing (YP sweep) | albany-wa | multi | ~10 | 0
+- 2026-12-05 | concreters (YP sweep) | devonport-tas | multi | ~10 | 0
+- 2026-12-05 | auto-electricians (YP sweep) | wagga-wagga-nsw | multi | ~10 | 0
+- 2026-12-05 | caravan-repairs (YP sweep) | bunbury-wa | multi | ~10 | 0
+- 2026-12-05 | pool-services (YP sweep) | rockhampton-qld | multi | ~10 | 0
+- 2026-12-05 | upholsterers (YP sweep) | bendigo-vic | multi | ~10 | 0
+- 2026-12-05 | engineering (YP sweep) | whyalla-sa | multi | ~10 | 0
+- 2026-12-05 | air-conditioning (YP sweep) | darwin-nt | multi | ~10 | 0
+- 2026-12-05 | tyres (YP sweep) | geraldton-wa | multi | ~10 | 0
+- 2026-12-05 | locksmiths (YP sweep) | cairns-qld | multi | ~10 | 0
+- 2026-12-05 | upholsterers (Wilson Upholsterers saved) | Bendigo | VIC | 3 | 1
