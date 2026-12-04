@@ -19,3 +19,5 @@ $299 + $29/month — a small family trade business with no web person; hosting p
 - Testimonials are copied word for word from their own testimonials page; the home page uses their shortened versions as they appear on their current site.
 - The "Spiders (including redbacks)" wording combines their pest list with their home page mention of redback spiders.
 - Team cards use initials, not photos (no team portraits on their site); a team photo would be a nice addition.
+
+preview: https://charm-city-carpet-care-bundaberg-preview.netlify.app
