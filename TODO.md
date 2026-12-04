@@ -3,7 +3,7 @@
 Tick a box (`[x]`) when done; agents read this file. Newest items at the top.
 Agents add items here and also send a `[Studio to-do]` draft to robert@wattlewebstudio.com.
 
-**Today's safe sending number (2026-12-04): 0 new emails — warm-up not started (no pitch sent yet); 1 real draft waiting (Charm City Carpet Care), 0 sent today. Once the first pitch is sent: 5–10 a day for weeks 1–2.**
+**Today's safe sending number (2026-12-04): 0 new emails — warm-up not started (no pitch sent yet); 2 real drafts waiting (Charm City Carpet Care, IGM Constructions), 0 sent today. Once the first pitch is sent: 5–10 a day for weeks 1–2.**
 
 **Sites per day:** (filled in after the first few days of runs)
 
