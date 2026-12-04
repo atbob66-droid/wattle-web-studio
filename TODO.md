@@ -8,9 +8,9 @@ Agents add items here and also send a `[Studio to-do]` draft to robert@wattleweb
 **Sites per day:** (filled in after the first few days of runs)
 
 ## Open
-- [ ] Set the Gmail sender name to **Robert | Wattle Web Studio**: Gmail (computer browser) → Settings (gear) → See all settings → Accounts → "Send mail as" → edit info → Name. Drafts use whatever name is set there.
 
 ## Done
+- [x] Gmail sender name set to Robert | Wattle Web Studio (2026-12-04).
 - [x] Test runs passed (Wren, Juno, Ola); HTML links confirmed clean; routines switched on (2026-12-04).
 - [x] Cloud environment `wattle-web-studio`: Network access Full, NETLIFY_TOKEN set (2026-12-04, confirmed by the first live preview).
 - [x] Gmail attached to the Ola routine, signed in as robert@wattlewebstudio.com (2026-12-04).
