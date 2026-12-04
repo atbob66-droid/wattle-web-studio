@@ -133,7 +133,16 @@ No cap per run (Robert decides how many to send). For each:
    Vary the wording naturally between businesses; keep every element. Never
    say we're local or Australian-based. Never call their site broken unless
    `lead.md` shows it genuinely is.
-6. `create_draft` to the published address only. Save `leads/<slug>/email.md`:
+6. `create_draft` to the published address only. **Always pass both
+   `htmlBody` and `body`** (this applies to every draft you make: pitches,
+   follow-ups, replies, launch emails, to-dos). The Gmail connector rewrites
+   links into google.com redirect addresses; in a plain-text-only draft that
+   long address becomes the visible text, which looks spammy. In `htmlBody`, write
+   simple `<p>` paragraphs (and `<ul><li>` for the improvements) and every link
+   as `<a href="https://...">https://...</a>` (the signature's website as
+   `<a href="https://wattlewebstudio.com">wattlewebstudio.com</a>`), so the
+   visible text stays the clean address. `body` is the same email as plain text.
+   Plain styling only: `<div style="font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.5;color:#222">`. Save `leads/<slug>/email.md`:
    ```markdown
    - status: drafted
    - to: <address>
