@@ -25,15 +25,22 @@ Do the steps below in this order — opt-outs and records first, new pitches las
 
 ## 1. Sent-folder sync (what Robert has actually sent)
 
-For every lead with `email.md` whose status is `drafted` or
-`follow-up drafted`:
+For every lead with `email.md` whose status is `drafted`,
+`scheduled by Robert` or `follow-up drafted`:
 - Search `in:sent to:<their email>` (and the subject). If Robert has sent it:
   record the sent date and Gmail message/thread id in `email.md`, set status
   `sent` / `followed up`, add or update the row in `contacted.csv`
   (`date,business,email,lead_folder,status` — `pitched` / `followed up`).
-- If the draft no longer exists (`list_drafts` / `get_draft`) and nothing was
-  sent, Robert deleted it: set status `draft deleted by Robert` and never
-  re-draft that business unless TODO.md says so.
+- Robert often **schedules** sends in Gmail. A scheduled email is neither a
+  draft nor sent: find it with `search_threads` query `in:scheduled`. If it's
+  there, set status `scheduled by Robert` (and treat it like drafted: keep
+  checking each run until it appears in `in:sent`, then record it as sent).
+  Count scheduled emails in the warm-up numbers for the day they're
+  scheduled to go out, not as drafts waiting.
+- Only if the draft no longer exists (`list_drafts`), it isn't in
+  `in:scheduled`, and nothing was sent, did Robert delete it: set status
+  `draft deleted by Robert` and never re-draft that business unless TODO.md
+  says so.
 
 Update `sending-log.md`: the date of the **first pitch Robert sent** (once,
 never changed), and a line per day with how many pitches/follow-ups were sent

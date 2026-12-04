@@ -1,4 +1,4 @@
-- status: draft deleted by Robert
+- status: scheduled by Robert (in Gmail Scheduled folder, 2026-12-05)
 - to: admin@charmcity.com.au
 - drafted: 2026-12-04
 - draft id: r-3631384612840473405
