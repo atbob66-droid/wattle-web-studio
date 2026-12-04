@@ -1,1 +1,2 @@
 # wren log: one line per run, newest at the bottom
+2026-12-04 20:52 (Sydney) | TEST RUN: searches: 2 | leads saved: 0 | waiting for Juno: 0 | note: no 'main' branch exists (worked on claude/determined-bohr-g2ce5f); site fetches returned stubs/503 so nothing could be verified; carleton/rj-galleries rebuilds not confirmed | next: retry with working fetch access
