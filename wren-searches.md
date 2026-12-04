@@ -21,3 +21,12 @@ Format: `- YYYY-MM-DD | trade | town | STATE | candidates checked | leads saved`
 - 2026-12-04 | bike shops (Noel Von Bibra Cycles follow-up) | Devonport | TAS | 1 | 0
 - 2026-12-04 | electricians (Ozzy's follow-up) | Whyalla | SA | 1 | 0
 - 2026-12-04 | concreters | Queanbeyan | NSW | 0 | 0
+- 2026-12-04 | butchers | Bendigo | VIC | 3 | 0
+- 2026-12-04 | signwriters | Bunbury | WA | 3 | 0
+- 2026-12-04 | mechanics | Port Augusta | SA | 2 | 0
+- 2026-12-04 | plumbers | Broken Hill | NSW | 2 | 0
+- 2026-12-04 | cabinetmakers | Mildura | VIC | 1 | 0
+- 2026-12-04 | mechanics (Bairnsdale/Horsham/Orange/Kingaroy/Katherine/Esperance/Murray Bridge/Ulverstone directory sweep) | various | multi | 100 | 0
+- 2026-12-04 | building designers (Pike Design: passes site/email, only 1 dated trading proof) | Mount Gambier | SA | 1 | 0
+- 2026-12-04 | painters (Weier: thin text-only content, ABN ambiguous) | Gatton | QLD | 1 | 0
+- 2026-12-04 | pest control (Natraspray: 23-agency network, skipped) | Bundaberg | QLD | 2 | 0
