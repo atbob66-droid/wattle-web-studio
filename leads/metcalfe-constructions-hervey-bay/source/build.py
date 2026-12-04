@@ -73,7 +73,7 @@ TITLE_FIX = {"Riverside Christain College": "Riverside Christian College", "Golf
 RES_SUBURB = {"beachfront": "Urangan", "burrum_heads": "Burrum Heads", "golf_cresent": "Craignish", "herbert_street": "Urangan",
               "hughes_road": "Wondunna", "mary_river": "Maryborough", "polehouse": "Dundowran", "senorita_parade": "Urangan",
               "tortworth_court": "Dundowran"}
-TEXT_FIX = [("through out", "throughout"), ("compliment the", "complement the"), ("summarized", "summarised"),
+TEXT_FIX = [("Designed by Metcalfe construction this", "Designed by Metcalfe Constructions, this"), ("This building is cladding with", "This building is clad in"), ("through out", "throughout"), ("compliment the", "complement the"), ("summarized", "summarised"),
             ("Christain", "Christian"), ("Cresent", "Crescent"), ("m2", "m²"), (" .. ", "… "), ("  ", " ")]
 SHOW_FACTS = ["Project", "Client", "Location", "Architect", "Design", "Design and Construct", "Engineer", "Engineers", "Landscaping", "Completed"]
 FULL_FIX = {"riversidelib": "Riverside Christian College: Science & Library Buildings",
@@ -272,8 +272,7 @@ TESTIMONIALS = [
 def build_index():
     mosaic = [("beachfront-1.jpg", "Beach Front Residence on the Esplanade, Urangan"),
               ("riverside-1.jpg", "Riverside Christian College multipurpose hall, Maryborough"),
-              ("urraween-1.jpg", "Urraween Medical Centre, Hervey Bay"),
-              ("mary_river-1.jpg", "Mary River Residence, Maryborough")]
+              ("urraween-1.jpg", "Urraween Medical Centre, Hervey Bay")]
     tiles = "".join(f'<figure class="m{i}">{img("images/projects/" + f, a, lazy=False)}</figure>' for i, (f, a) in enumerate(mosaic))
     sectors = "".join(f"""<a class="sector" href="projects.html#{k}">
       <span class="sector-ic">{I[ic]}</span>
@@ -347,7 +346,7 @@ def build_index():
 <section class="section">
   <div class="wrap split">
     <div class="split-media">
-      {img("images/team/metcalfe-family.jpg", "Peter Metcalfe with his sons Ben, Brad and Wade")}
+      {img("images/team/metcalfe-family.jpg", "Peter Metcalfe with his sons Ben, Brad and Wade", cls="native")}
     </div>
     <div>
       <p class="eyebrow">Who we are</p>
@@ -422,7 +421,7 @@ def build_about():
     </div>
     <div class="split-media">
       {img("images/metcalfe-constructions-sign.jpg", "Metcalfe Constructions sign at our Pialba office")}
-      {img("images/team/metcalfe-family.jpg", "Peter Metcalfe with his sons Ben, Brad and Wade")}
+      {img("images/team/metcalfe-family.jpg", "Peter Metcalfe with his sons Ben, Brad and Wade", cls="native")}
     </div>
   </div>
 </section>

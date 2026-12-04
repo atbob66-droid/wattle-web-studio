@@ -129,6 +129,7 @@ a.sector:hover { border-color: var(--maroon); box-shadow: var(--shadow); transfo
 .split-media img { width: 100%; border-radius: var(--radius); box-shadow: var(--shadow); }
 .pull { margin: 1.4em 0; padding: 4px 0 4px 20px; border-left: 4px solid var(--maroon); font-family: var(--head); font-size: 1.3rem; font-weight: 600; color: var(--ink); line-height: 1.35; }
 .badge-line img { width: 150px; }
+.split-media img.native { max-width: 380px; justify-self: center; }
 
 /* quotes */
 .quotes { display: grid; gap: 18px; margin-bottom: 28px; }
@@ -271,6 +272,7 @@ a.sector:hover { border-color: var(--maroon); box-shadow: var(--shadow); transfo
   .topbar { display: block; }
   .pgrid, .sectors, .svcs, .values { grid-template-columns: repeat(3, 1fr); }
   .gallery { grid-template-columns: repeat(4, 1fr); }
+  .g-wide { grid-column: span 2; grid-row: span 2; }
   .trust-in { grid-template-columns: repeat(4, 1fr); }
   .hero-in { grid-template-columns: 1.05fr 1fr; align-items: center; padding: 72px 0; gap: 48px; }
   .split { grid-template-columns: 1fr 1fr; gap: 56px; }
