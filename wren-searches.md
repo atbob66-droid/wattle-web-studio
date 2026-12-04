@@ -34,3 +34,4 @@ Format: `- YYYY-MM-DD | trade | town | STATE | candidates checked | leads saved`
 - 2026-12-04 | pest/carpet/aircon/garden/butcher/welding directory sweep (Twin City Mowing, Finesto: no email) | various | multi | 180 | 0
 - 2026-12-04 | builders (Metcalfe Constructions: only ABN + undated hours) | Hervey Bay | QLD | 1 | 0
 - 2026-12-04 | builders (IGM Constructions saved) | Bunbury | WA | 3 | 1
+- 2026-12-04 | plumbers/electricians/painters directory sweep via YP /find/ (Toowoomba, Ballarat, Tamworth, Launceston, Orange, Bendigo, Wagga, Port Lincoln; Livewire Ballarat, JRW Electrical Orange, Cudgegong, Sam McConnell Port Lincoln checked: Duda rebuilds or only 1 dated proof) | various | multi | ~70 | 0
