@@ -38,3 +38,4 @@ Format: `- YYYY-MM-DD | trade | town | STATE | candidates checked | leads saved`
 - 2026-12-04 | plumbers/electricians/painters TrueLocal-listing sweep (Bundaberg, Mackay, Toowoomba; Dyer Plumbing Cleveland: Weebly, email on site, Active ABN only, thin content; G James Electrical Mackay, Nature Coast Plumbing Moruya: modern WP) | various | QLD/NSW | ~45 | 0
 - 2026-12-04 | 15-trade x 16-town TrueLocal listing sweep (partial, ~190 sites triaged; most no-viewport hits were dead/blocked domains) | various | multi | ~190 | 0
 - 2026-12-04 | re-check near-misses under new §8 ruling: Metcalfe Constructions saved; Pike Design (no published hours anywhere, still fails) | Hervey Bay/Mount Gambier | QLD/SA | 2 | 1
+- 2026-12-04 | re-check near-misses: Gayle's Framing saved; Livewire/Chambers checked next | Toowoomba | QLD | 1 | 1
