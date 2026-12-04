@@ -77,3 +77,4 @@ Format: `- YYYY-MM-DD | trade | town | STATE | candidates checked | leads saved`
 - 2026-12-05 | tyres (YP sweep) | geraldton-wa | multi | ~10 | 0
 - 2026-12-05 | locksmiths (YP sweep) | cairns-qld | multi | ~10 | 0
 - 2026-12-05 | upholsterers (Wilson Upholsterers saved) | Bendigo | VIC | 3 | 1
+- 2026-12-05 | mechanics/plumbers near-misses (Gold City Steering Gympie: mobile-friendly, fast, only copyright 2017; Hanson Plumbing Geraldton: one-page Flash site, too thin; Ace Industries Devonport: stock photos, no trading proof) | various | QLD/WA/TAS | 3 | 0
