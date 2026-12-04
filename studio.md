@@ -201,12 +201,13 @@ not online yet; `preview:` but no `email.md` = waiting for Ola; and so on.
 
 ## 11. Every run
 
-1. `git pull --rebase` first (other agents may have pushed).
+1. All work lives on the **`main`** branch. Start with `git checkout main && git pull --rebase origin main`
+   (other agents may have pushed). Never create other branches; Robert has authorised pushing to `main`.
 2. Read `studio.md` (this file), your `agents/<name>.md`, and the last ~10 lines
    of your log.
 3. Do the work. **After each finished piece of work** (a lead, a site, a batch
    of drafts): `git add -A && git commit -m "<agent>: <what>" && git pull
-   --rebase && git push`. If the push is rejected, pull --rebase again and
+   --rebase origin main && git push origin main`. If the push is rejected, pull --rebase again and
    retry (up to 4 times). Never force-push. Never rewrite history.
 4. Before ending: append your one log line, commit and push.
 5. Times: the studio works in **Australia/Sydney** time. Get it with
