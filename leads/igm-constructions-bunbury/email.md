@@ -1,9 +1,9 @@
-- status: scheduled by Robert (in Gmail Scheduled folder, 2026-12-05)
+- status: sent
 - to: igmconst@bigpond.com
 - drafted: 2026-12-04
 - draft id: r-843065241674889879
 - subject: We built IGM Constructions a new website (free to look at)
-- sent: (filled in when Robert sends it)
+- sent: 2026-12-05 08:00 Sydney (thread id 1a24124828208f81)
 - follow-up: (date drafted / sent)
 
 Hi Rob and Laura,
