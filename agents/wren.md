@@ -33,9 +33,27 @@ Repeat until **15 leads are waiting** or you've done **20 searches this run**:
 2. **Record the search immediately** in `wren-searches.md` as
    `- YYYY-MM-DD | <trade> | <town> | <STATE> | <n candidates> | <n leads saved>`
    (update the counts when done with it).
-3. **Search** the web (WebSearch, e.g. `"<trade>" <town> <state>`), look at
-   the results' own websites. Ignore directory listings as sources of email
-   addresses (they can help you *find* businesses, never for contact details).
+3. **Search** for candidates, and check **at least 6–10 businesses per
+   search**, not just the top 2–3. Top search results are mostly businesses
+   with modern, SEO'd sites, so dig deeper:
+   - Use directories to *list* businesses (never as a source of email):
+     `curl -sL -A "Mozilla/5.0" "https://www.yellowpages.com.au/search/listings?clue=<trade>&locationClue=<town>+<STATE>"`,
+     truelocal.com.au, hipages, localsearch.com.au, the town's chamber of
+     commerce/business directory page. Collect each listing's own website.
+   - WebSearch variations that surface older sites: `<trade> <town>
+     "copyright 2015"` (also 2012–2019), `<trade> <town> "best viewed"`,
+     `<trade> <town> site:.com.au -facebook -yellowpages`, `<trade> <town>
+     family owned since`, `<town> <trade> "contact us" "email"`.
+   - Quickly triage each candidate's homepage (curl + grep for viewport meta,
+     copyright year, `http://` only, table layouts, old jQuery/Flash,
+     Weebly/old Wix "wsite" markers). Only spend time on the ones that look
+     dated or messy; drop modern Squarespace/Duda/new-Wix/Elementor sites
+     immediately.
+   - If curl gets a bot-check page, try
+     `node scripts/screenshot-url.mjs <url> /tmp/wren-shot` (a real browser)
+     before giving up.
+   Ignore directory listings as sources of email addresses (they help you
+   *find* businesses, never for contact details).
 4. For each candidate, quickly reject anything on the skip list (studio.md §7),
    already in `leads/`, `contacted.csv` or `do-not-contact.txt` (grep the
    domain and the name). Then check every lead rule (studio.md §8) **properly**:
