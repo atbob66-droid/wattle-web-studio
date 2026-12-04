@@ -43,7 +43,7 @@ I = {
 }
 
 NAV = [("index.html", "Home"), ("fencing.html", "Fencing"), ("colorbond-fencing.html", "Colorbond"),
-       ("hardifence.html", "Hardifence & timber"), ("storm-damage.html", "Storm damage"),
+       ("hardifence.html", "Hardifence"), ("storm-damage.html", "Storm damage"),
        ("faq.html", "FAQ"), ("about.html", "About"), ("contact.html", "Contact")]
 
 def head(page, title, desc, og_image="images/colorbond-fence-limestone-base.jpg", extra=""):
@@ -82,7 +82,7 @@ def header(page):
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><span class="bars" aria-hidden="true"></span><span class="menu-label">Menu</span></button>
     <nav id="site-nav" class="site-nav" aria-label="Main">
       <ul>{items}</ul>
-      <a class="btn btn-primary nav-call" href="tel:{PHONE_TEL}">{I['phone']} Call Robin {PHONE}</a>
+      <a class="btn btn-primary nav-call" href="tel:{PHONE_TEL}">{I['phone']} {PHONE}</a>
     </nav>
   </div>
 </header>
@@ -209,8 +209,8 @@ def build_index():
       </div>
     </div>
     <div class="hero-pics">
-      <figure class="hp1">{img("images/colorbond-fence-limestone-base.jpg", "Charcoal Colorbond fence on a limestone base", lazy=False)}</figure>
-      <figure class="hp2">{img("images/tubular-metal-fence-heritage-home.jpg", "Tubular metal fence in front of a heritage home", lazy=False)}</figure>
+      <figure class="hp1">{img("images/tubular-metal-fence-heritage-home.jpg", "Tubular metal fence in front of a heritage home", lazy=False)}</figure>
+      <figure class="hp2">{img("images/colorbond-fence-limestone-base.jpg", "Charcoal Colorbond fence on a limestone base", lazy=False)}</figure>
       <figure class="hp3">{img("images/stained-timber-fence.jpg", "Stained timber fence", lazy=False)}</figure>
     </div>
   </div>
