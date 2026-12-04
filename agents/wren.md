@@ -55,6 +55,25 @@ Repeat until **15 leads are waiting** or you've done **20 searches this run**:
    - Trading evidence with dates: Google/Facebook reviews in the last 6 months,
      social posts in the last 3 months, current hours, ABN status on
      abr.business.gov.au (`https://abr.business.gov.au/Search/ResultsActive?SearchText=<name>`).
+     **Where dated trading evidence usually turns up** (Google Maps and
+     Facebook pages often won't load with curl, so try these):
+     - ABN: first look for an ABN printed on their own site (footer, contact,
+       terms page), then `curl -sL "https://abr.business.gov.au/ABN/View?abn=<ABN>"`
+       for its status. When searching ABN Lookup by name, match on the
+       postcode/state and the trading name; if it's still ambiguous, it
+       doesn't count.
+     - Review sites with dated reviews that curl can open: hipages.com.au,
+       oneflare.com.au, productreview.com.au, yellowpages.com.au,
+       truelocal.com.au, wordofmouth.com.au, yelp.com.au, houzz.com.au.
+     - WebSearch result snippets that show dates for their Facebook/Instagram
+       posts or Google reviews (e.g. search `"<business name>" <town> facebook`
+       or `"<business name>" reviews`). Record the snippet, its date and URL.
+     - Dated content on their own site: a news/blog post, "closed over
+       Christmas 2026" or public-holiday hours notice, a 2026 price list or
+       promotion, an events calendar.
+     - Recent local news or council/market listings naming them.
+     Spend no more than ~5 minutes per candidate; if two dated items can't be
+     found, reject it and move on (that's normal, many candidates fail).
    - Enough real content (text, photos, services) for a full site.
 5. If it passes everything, **write `leads/<slug>/lead.md`** (template below),
    then immediately:
