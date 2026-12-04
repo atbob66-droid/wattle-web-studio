@@ -1,4 +1,4 @@
-**Today's safe sending number (2026-12-04): 0 new emails — warm-up not started (first send = 5-10/day), 1 draft waiting (Metcalfe), 0 sent today.**
+**Today's safe sending number (2026-12-04): 0 new emails — warm-up not started (first send = 5-10/day); 2 drafts waiting (Metcalfe, Chambers), 2 scheduled by Robert (Charm City, IGM), 0 sent yet.**
 # TODO — things only Robert can do
 
 Tick a box (`[x]`) when done; agents read this file. Newest items at the top.
