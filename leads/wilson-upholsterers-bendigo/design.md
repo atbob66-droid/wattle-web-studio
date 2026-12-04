@@ -20,3 +20,5 @@ $299 + $29/month: a one-person trade with no web person in-house; we handle the 
 - Address: their site says "225 Breen Street, Bendigo 3550"; directories list Golden Square VIC 3555. I used their own wording.
 - One gallery photo (image_2.jpg) is missing on their server, so 12 of their photos are used (plus their roadside sign, which is left out). The red chaise in their banner wasn't used because it looks like a cut-out/stock-style image.
 - ABN 19 274 758 757 is in the footer because it appears on their Yellow Pages listing (it isn't on their own site). Remove it if you'd rather not.
+
+preview: https://wilson-upholsterers-bendigo-preview.netlify.app
