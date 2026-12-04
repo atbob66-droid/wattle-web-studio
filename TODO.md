@@ -8,7 +8,7 @@ Agents add items here and also send a `[Studio to-do]` draft to robert@wattleweb
 **Sites per day:** (filled in after the first few days of runs)
 
 ## Open
-- [ ] Set the Gmail sender name to **Robert | Wattle Web Studio**: Gmail (computer browser) → Settings (gear) → See all settings → Accounts → "Send mail as" → edit info → Name. Drafts use whatever name is set there.
+- [x] Set the Gmail sender name to **Robert | Wattle Web Studio**: Gmail (computer browser) → Settings (gear) → See all settings → Accounts → "Send mail as" → edit info → Name. Drafts use whatever name is set there.
 
 ## Done
 - [x] Test runs passed (Wren, Juno, Ola); HTML links confirmed clean; routines switched on (2026-12-04).
