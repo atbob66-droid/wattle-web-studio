@@ -153,6 +153,9 @@ the account, the deploy script reuses it and replaces its contents.
 2. **Still trading** — at least **2 dated** pieces of evidence: reviews in the
    last 6 months, social posts in the last 3 months, current hours, or an
    Active ABN on abr.business.gov.au. Write down the dates.
+   **Robert's ruling (2026-12-04):** an Active ABN plus opening hours currently
+   published on Google, Yellow Pages/TrueLocal or their own site is enough
+   (two pieces). Record where the hours appear and the date you checked them.
 3. **Allowed to email** — a published email address on the business's own
    website (record the exact page URL). No contact-form-only sites, no
    "no unsolicited email" statements.
