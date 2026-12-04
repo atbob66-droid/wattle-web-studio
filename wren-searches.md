@@ -33,3 +33,4 @@ Format: `- YYYY-MM-DD | trade | town | STATE | candidates checked | leads saved`
 - 2026-12-04 | tyres/cleaners/removalists/photographers/concreters/tilers directory sweep | various regional | multi | 178 | 0
 - 2026-12-04 | pest/carpet/aircon/garden/butcher/welding directory sweep (Twin City Mowing, Finesto: no email) | various | multi | 180 | 0
 - 2026-12-04 | builders (Metcalfe Constructions: only ABN + undated hours) | Hervey Bay | QLD | 1 | 0
+- 2026-12-04 | builders (IGM Constructions saved) | Bunbury | WA | 3 | 1
