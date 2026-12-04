@@ -29,4 +29,7 @@ Format: `- YYYY-MM-DD | trade | town | STATE | candidates checked | leads saved`
 - 2026-12-04 | mechanics (Bairnsdale/Horsham/Orange/Kingaroy/Katherine/Esperance/Murray Bridge/Ulverstone directory sweep) | various | multi | 100 | 0
 - 2026-12-04 | building designers (Pike Design: passes site/email, only 1 dated trading proof) | Mount Gambier | SA | 1 | 0
 - 2026-12-04 | painters (Weier: thin text-only content, ABN ambiguous) | Gatton | QLD | 1 | 0
-- 2026-12-04 | pest control (Natraspray: 23-agency network, skipped) | Bundaberg | QLD | 2 | 0
+- 2026-12-04 | pest control (Natraspray skipped; Charm City saved) | Bundaberg | QLD | 2 | 1
+- 2026-12-04 | tyres/cleaners/removalists/photographers/concreters/tilers directory sweep | various regional | multi | 178 | 0
+- 2026-12-04 | pest/carpet/aircon/garden/butcher/welding directory sweep (Twin City Mowing, Finesto: no email) | various | multi | 180 | 0
+- 2026-12-04 | builders (Metcalfe Constructions: only ABN + undated hours) | Hervey Bay | QLD | 1 | 0
