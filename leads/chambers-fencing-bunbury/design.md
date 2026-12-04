@@ -21,4 +21,6 @@ $299 + $29/month — a one-man-band tradie (Robin) whose site hasn't been touche
 - Address "223 Picton Highway, Bunbury WA" is from their contact page (directories differ, as Wren noted). No ABN shown because their site doesn't publish one.
 - Reviews from Emily Manifis and Joan Last-Kelly are copied from their own Colorbond page (lightly tidied punctuation).
 - Their old site had download links (temporary fencing brochure, Dividing Fences Act, WA Health asbestos guidance, pool rules, Colorbond colour chart) hosted on their domain; these aren't copied (the files would disappear when the site is replaced). The topics are mentioned in plain text; the links can be added back if he sends the files.
-- The "History of Colorbond" page (general Colorbond trivia, not about the business) was folded into the Colorbond page's key points rather than rebuilt.
+- The "History of Colorbond" page (general Colorbond trivia, not about the business) was left out; the useful Colorbond facts (warranty, bushfire testing, colours) are on the new Colorbond page.
+
+preview: https://chambers-fencing-bunbury-preview.netlify.app
