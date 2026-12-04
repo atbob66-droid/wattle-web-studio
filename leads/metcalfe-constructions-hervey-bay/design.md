@@ -23,3 +23,5 @@ $299 + $29/month — a busy multi-sector builder that clearly hasn't had time to
 - The standard inclusions list on their site has 2011-era brands and dollar allowances, so the new site lists only the "preliminaries" and says "ask us for the current list".
 - Community sponsorships were dated 2015 on their site; shown without years. The Tender Login isn't copied; the contact page says tenderers should call or email.
 - Office hours are 5am–5pm Mon–Fri exactly as published (early, but builders' hours).
+
+preview: https://metcalfe-constructions-hervey-bay-preview.netlify.app
