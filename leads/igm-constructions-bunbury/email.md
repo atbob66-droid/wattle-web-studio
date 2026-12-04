@@ -1,4 +1,4 @@
-- status: drafted
+- status: draft deleted by Robert
 - to: igmconst@bigpond.com
 - drafted: 2026-12-04
 - draft id: r-843065241674889879

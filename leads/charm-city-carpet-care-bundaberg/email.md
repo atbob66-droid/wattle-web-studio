@@ -1,4 +1,4 @@
-- status: drafted
+- status: draft deleted by Robert
 - to: admin@charmcity.com.au
 - drafted: 2026-12-04
 - draft id: r-3631384612840473405
