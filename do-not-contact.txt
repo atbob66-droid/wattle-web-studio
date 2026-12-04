@@ -1,0 +1,3 @@
+# Wattle Web Studio — do not contact, ever.
+# One email address or domain per line, then "# YYYY-MM-DD Business name".
+# Lines are never removed.
