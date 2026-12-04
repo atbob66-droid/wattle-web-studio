@@ -39,3 +39,4 @@ Format: `- YYYY-MM-DD | trade | town | STATE | candidates checked | leads saved`
 - 2026-12-04 | 15-trade x 16-town TrueLocal listing sweep (partial, ~190 sites triaged; most no-viewport hits were dead/blocked domains) | various | multi | ~190 | 0
 - 2026-12-04 | re-check near-misses under new §8 ruling: Metcalfe Constructions saved; Pike Design (no published hours anywhere, still fails) | Hervey Bay/Mount Gambier | QLD/SA | 2 | 1
 - 2026-12-04 | re-check near-misses: Gayle's Framing saved; Livewire/Chambers checked next | Toowoomba | QLD | 1 | 1
+- 2026-12-04 | re-check near-misses: Chambers Fencing saved, Livewire rejected (site current to 2026, no hours, ABN ambiguous) | Bunbury/Ballarat | WA/VIC | 2 | 1
