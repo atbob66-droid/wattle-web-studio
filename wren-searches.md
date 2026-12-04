@@ -35,3 +35,5 @@ Format: `- YYYY-MM-DD | trade | town | STATE | candidates checked | leads saved`
 - 2026-12-04 | builders (Metcalfe Constructions: only ABN + undated hours) | Hervey Bay | QLD | 1 | 0
 - 2026-12-04 | builders (IGM Constructions saved) | Bunbury | WA | 3 | 1
 - 2026-12-04 | plumbers/electricians/painters directory sweep via YP /find/ (Toowoomba, Ballarat, Tamworth, Launceston, Orange, Bendigo, Wagga, Port Lincoln; Livewire Ballarat, JRW Electrical Orange, Cudgegong, Sam McConnell Port Lincoln checked: Duda rebuilds or only 1 dated proof) | various | multi | ~70 | 0
+- 2026-12-04 | plumbers/electricians/painters TrueLocal-listing sweep (Bundaberg, Mackay, Toowoomba; Dyer Plumbing Cleveland: Weebly, email on site, Active ABN only, thin content; G James Electrical Mackay, Nature Coast Plumbing Moruya: modern WP) | various | QLD/NSW | ~45 | 0
+- 2026-12-04 | 15-trade x 16-town TrueLocal listing sweep (partial, ~190 sites triaged; most no-viewport hits were dead/blocked domains) | various | multi | ~190 | 0
