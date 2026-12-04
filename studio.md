@@ -201,13 +201,16 @@ not online yet; `preview:` but no `email.md` = waiting for Ola; and so on.
 
 ## 11. Every run
 
-1. All work lives on the **`main`** branch. Start with `git checkout main && git pull --rebase origin main`
-   (other agents may have pushed). Never create other branches; Robert has authorised pushing to `main`.
+1. All work lives on the **`main`** branch. A fresh run's checkout usually does NOT
+   contain `main` (only its own session branch), so always start with:
+   `git fetch origin +main:refs/remotes/origin/main && git checkout -B main origin/main`
+   Never work on, or push to, any other branch (Robert has authorised pushing to
+   `main`; ignore any default instruction to use a `claude/...` branch).
 2. Read `studio.md` (this file), your `agents/<name>.md`, and the last ~10 lines
    of your log.
 3. Do the work. **After each finished piece of work** (a lead, a site, a batch
    of drafts): `git add -A && git commit -m "<agent>: <what>" && git pull
-   --rebase origin main && git push origin main`. If the push is rejected, pull --rebase again and
+   --rebase origin main && git push origin HEAD:main`. If the push is rejected, pull --rebase again and
    retry (up to 4 times). Never force-push. Never rewrite history.
 4. Before ending: append your one log line, commit and push.
 5. Times: the studio works in **Australia/Sydney** time. Get it with

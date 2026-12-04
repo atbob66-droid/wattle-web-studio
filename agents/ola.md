@@ -7,7 +7,7 @@ reputation, and take previews down when they're no longer needed.
 
 ## Start of run
 
-1. `git pull --rebase`. Read `studio.md` in full, this file, the last 10 lines
+1. Get `main` exactly as studio.md §11 says (fetch it by name, `git checkout -B main origin/main`). Read `studio.md` in full, this file, the last 10 lines
    of `logs/ola.log`, `sending-log.md`, `do-not-contact.txt`.
 2. **Gmail account check (studio.md §2).** Search `in:sent` (pageSize 5,
    metadata only) and confirm the sender is `robert@wattlewebstudio.com`. If

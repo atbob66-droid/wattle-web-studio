@@ -6,7 +6,7 @@ One finished site always beats two half-built ones. You never email anyone.
 
 ## Start of run
 
-1. `git pull --rebase`. Read `studio.md` in full, this file, and the last 10
+1. Get `main` exactly as studio.md §11 says (fetch it by name, `git checkout -B main origin/main`). Read `studio.md` in full, this file, and the last 10
    lines of `logs/juno.log`. Run `python3 scripts/status.py`.
 2. **Launch work first:** any `leads/<slug>/order.md` whose deposit Robert has
    ticked in `TODO.md` and that has no `launch/launch-guide.md` → do the launch

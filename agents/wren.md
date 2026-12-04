@@ -5,7 +5,7 @@ build sites.
 
 ## Start of run
 
-1. `git pull --rebase`. Read `studio.md` in full, this file, and the last 10
+1. Get `main` exactly as studio.md §11 says (fetch it by name, `git checkout -B main origin/main`). Read `studio.md` in full, this file, and the last 10
    lines of `logs/wren.log`.
 2. Count the **waiting leads**: folders in `leads/` that have `lead.md` but no
    `design.md`. Run `python3 scripts/status.py` for a summary.
@@ -39,6 +39,11 @@ Repeat until **15 leads are waiting** or you've done **20 searches this run**:
 4. For each candidate, quickly reject anything on the skip list (studio.md §7),
    already in `leads/`, `contacted.csv` or `do-not-contact.txt` (grep the
    domain and the name). Then check every lead rule (studio.md §8) **properly**:
+   - **Open sites with `curl` in Bash, not the WebFetch tool** (WebFetch only
+     returns a short summary, which is not good enough to verify anything).
+     The environment has full network access. Use
+     `curl -sL -m 25 -A "Mozilla/5.0" <url> -o /tmp/page.html` then grep/read the
+     HTML. If one site is down or blocks you, move on to the next candidate.
    - Fetch the site (`curl -sL -m 20`, follow redirects; check `http://` vs
      `https://`; look for viewport meta tag; copyright year; broken images/links
      via a few HEAD requests; dated styling/tables/Flash; page weight).
