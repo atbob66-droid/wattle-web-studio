@@ -131,11 +131,11 @@ def page(fname, title, desc, body, path, extra_head="", og_image="images/laurie-
     (OUT / fname).write_text(html, "utf-8")
 
 
-def page_hero(kicker, h1, lead, img=None, alt=""):
+def page_hero(kicker, h1, lead, img=None, alt="", enquiry="contact.html"):
     pic = f'<div class="ph-img"><img src="images/{img}" alt="{alt}" width="1200" height="800"></div>' if img else ""
     return f'''<section class="page-hero{' has-img' if img else ''}"><div class="wrap ph-in">
   <div class="ph-text"><p class="kicker">{kicker}</p><h1>{h1}</h1><p class="lead">{lead}</p>
-  <div class="hero-actions"><a class="btn btn-primary" href="tel:{PHONE[1]}">{ICON["phone"]} Call {PHONE[0]}</a><a class="btn btn-ghost" href="contact.html">Send an enquiry</a></div></div>
+  <div class="hero-actions"><a class="btn btn-primary" href="tel:{PHONE[1]}">{ICON["phone"]} Call {PHONE[0]}</a><a class="btn btn-ghost" href="{enquiry}">Send an enquiry</a></div></div>
   {pic}
 </div></section>'''
 
@@ -393,7 +393,7 @@ page("testimonials.html", "Testimonials | Charm City Carpet Care &amp; Pest Cont
 
 # ---------------- CONTACT ----------------
 contact = page_hero("Contact", "Contact Charm City",
-                    "Call the office, Laurie&rsquo;s mobile, or send us an enquiry below and one of our team will be in touch shortly.") + f'''
+                    "Call the office, Laurie&rsquo;s mobile, or send us an enquiry below and one of our team will be in touch shortly.", enquiry="#enquiry") + f'''
 <section class="section"><div class="wrap contact-grid">
   <div class="contact-info">
     <h2>Get in touch</h2>
@@ -402,11 +402,11 @@ contact = page_hero("Contact", "Contact Charm City",
       <li>{ICON["phone"]}<div><span class="lbl">Office mobile</span>{tel(OFFMOB, "big")}</div></li>
       <li>{ICON["phone"]}<div><span class="lbl">Laurie&rsquo;s mobile</span>{tel(LAURIE, "big")}</div></li>
       <li>{ICON["mail"]}<div><span class="lbl">Email</span><a class="big" href="mailto:{EMAIL}">{EMAIL}</a></div></li>
-      <li>{ICON["pin"]}<div><span class="lbl">Address</span>40 Sextant Drive<br>Innes Park QLD 4670</div></li>
+      <li>{ICON["pin"]}<div><span class="lbl">Address</span>40 Sextant Drive<br>Innes Park QLD 4670<br><a href="https://www.google.com/maps/search/?api=1&amp;query=40+Sextant+Drive+Innes+Park+QLD+4670" rel="noopener">Open in Google Maps</a></div></li>
     </ul>
     <p class="muted">Servicing Bundaberg and surrounding areas.</p>
   </div>
-  <div class="form-card">
+  <div class="form-card" id="enquiry">
     <h2>Send us an enquiry</h2>
     <p>Please complete the required fields and one of our team members will be in touch shortly.</p>
     <form name="contact" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="bot-field">
@@ -421,9 +421,6 @@ contact = page_hero("Contact", "Contact Charm City",
       <button class="btn btn-primary" type="submit">Send enquiry</button>
     </form>
   </div>
-</div></section>
-<section class="map-band"><div class="wrap">
-  <iframe title="Map showing 40 Sextant Drive, Innes Park QLD" src="https://www.google.com/maps?q=40+Sextant+Drive,+Innes+Park+QLD+4670&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
 </div></section>
 '''
 page("contact.html", "Contact Us | Charm City Carpet Care &amp; Pest Control Bundaberg",
