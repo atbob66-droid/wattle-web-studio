@@ -49,3 +49,99 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: david@possumsolutions.com.au (on https://www.possumsolutions.com.au/contact.html)
 - YP: https://www.yellowpages.com.au/highbury-sa/bpp/possum-solutions-sa-580633125 | phone (08) 8396 4189 | years ? | hours: none on YP
 - search: pest-control:victor-harbor-sa | swept 2026-12-05
+
+### Austune Automotive — Invermay, TAS 7248
+- status: to check
+- dated score: 5 (© 2016, no https, jquery 1.11)
+- site: http://www.austune.com.au
+- email: carservice@mail.com (on http://www.austune.com.au)
+- YP: https://www.yellowpages.com.au/invermay-tas/bpp/austune-automotive-580527018 | phone (03) 6331 6105 | years ? | hours: Mon - Fri 8:30 am - 6:00 pm; Sun Closed
+- search: agricultural-machinery:devonport-tas | swept 2026-12-05
+
+### Gold Medal Meats — Tweed Heads South, NSW 2486
+- status: to check
+- dated score: 5 (no © year, table layout, font/center/frames, jquery 1.8, weebly)
+- site: https://www.goldmedalmeats.com.au/
+- email: goldmedalmeats@hotmail.com (on https://www.goldmedalmeats.com.au/)
+- YP: https://www.yellowpages.com.au/tweed-heads-south-nsw/bpp/gold-medal-meats-580273672 | phone (07) 5523 4700 | years ? | hours: Mon - Wed 7:00 am - 5:30 pm; Thu 7:00 am - 7:30 pm; Fri 7:00 am - 5:30 pm; Sat - Sun 7:00 am - 4:30 pm
+- search: butchers:casino-nsw | swept 2026-12-05
+
+### Peters Glazing Service Pty Ltd — Balcatta, WA 6021
+- status: to check
+- dated score: 5 (no viewport (not mobile), © 2020, jquery 1.4, gen: WordPress 6.7.12)
+- site: https://www.petersglazing.com.au/
+- email: admin@petersglazing.com.au (on https://www.petersglazing.com.au/contact/)
+- YP: https://www.yellowpages.com.au/balcatta-wa/bpp/peters-glazing-service-pty-ltd-580336753 | phone (08) 9344 2122 | years 53 | hours: Mon - Fri 8:30 am - 4:30 pm; Sat 8:30 am - 12:00 pm
+- search: glaziers:northam-wa | swept 2026-12-05
+
+### Britts Selected Meats — Tweed Heads South, NSW 2486
+- status: to check
+- dated score: 4 (© 2018, generator: WordPress 4.9.26)
+- site: https://brittsmeats.com
+- email: brittsmeats@ozemail.com.au (on https://brittsmeats.com)
+- YP: https://www.yellowpages.com.au/tweed-heads-south-nsw/bpp/britts-selected-meats-581017874 | phone (07) 5524 3302 | years ? | hours: none on YP
+- search: butchers:casino-nsw | swept 2026-12-05
+
+### Ernie's Creative Kitchens — Moruya, NSW 2537
+- status: to check
+- dated score: 4 (no viewport (not mobile), © 2023, no https)
+- site: http://www.erniescreativekitchens.com.au
+- email: admin@eckmoruya.com.au (on http://www.erniescreativekitchens.com.au)
+- YP: https://www.yellowpages.com.au/moruya-nsw/bpp/ernies-creative-kitchens-580518278 | phone (02) 4474 4012 | years ? | hours: Mon - Thu 7:30 am - 4:00 pm; Fri 7:30 am - 2:00 pm; Sat - Sun Closed
+- search: joinery:bega-nsw | swept 2026-12-05
+
+### Fridge Forensics — Salisbury, SA 5108
+- status: to check
+- dated score: 4 (© 2016, no https, gen: Mobirise v4.11.6, mobirise.com)
+- site: http://www.fridgeforensics.com.au
+- email: fridgefor@gmail.com (on http://www.fridgeforensics.com.au)
+- YP: https://www.yellowpages.com.au/salisbury-sa/bpp/fridge-forensics-580758126 | phone 0408 841 624 | years ? | hours: none on YP
+- search: caravan-repairs:gawler-sa | swept 2026-12-05
+
+### Monster Car Audio Pty Limited — Tuggerah, NSW 2259
+- status: to check
+- dated score: 4 (© 2017, no https, gen: WordPress 6.1.17, weebly)
+- site: http://www.monstercaraudio.com.au
+- email: erina@monstercaraudio.com.au (on http://www.monstercaraudio.com.au)
+- YP: https://www.yellowpages.com.au/tuggerah-nsw/bpp/monster-car-audio-pty-limited-580992262 | phone (02) 4353 6677 | years ? | hours: none on YP
+- search: auto-electricians:cessnock-nsw | swept 2026-12-05
+
+### Schier Cabinet Makers — Horsham, VIC 3400
+- status: to check
+- dated score: 4 (no viewport (not mobile), no © year, no https)
+- site: http://www.schier.com.au
+- email: reception@schier.com.au (on http://www.schier.com.au)
+- YP: https://www.yellowpages.com.au/horsham-vic/bpp/schier-cabinet-makers-580660249 | phone (03) 5381 1788 | years ? | hours: Mon - Fri 8:30 am - 5:00 pm; Sat - Sun Closed
+- search: joinery:ararat-vic | swept 2026-12-05
+
+### Hill Street Grocer — Latrobe, TAS 7307
+- status: to check
+- dated score: 3 (no viewport (not mobile), no © year)
+- site: https://latrobe.hillstreetgrocer.com
+- email: onlinesupport@hillstreetgrocer.com (on https://latrobe.hillstreetgrocer.com)
+- YP: https://www.yellowpages.com.au/latrobe-tas/bpp/hill-street-grocer-580908266 | phone (03) 6426 5000 | years ? | hours: none on YP
+- search: florists:devonport-tas | swept 2026-12-05
+
+### International Flowers & Balloonland — Launceston, TAS 7250
+- status: to check
+- dated score: 3 (no © year, table layout, font/center/frames)
+- site: https://www.internationalflowers.com.au/
+- email: info@internationalflowers.com.au (on https://www.internationalflowers.com.au/)
+- YP: https://www.yellowpages.com.au/launceston-tas/bpp/international-flowers-balloonland-580417236 | phone (03) 6331 9500 | years 47 | hours: Mon - Fri 8:30 am - 5:30 pm; Sat 8:30 am - 4:30 pm; Sun 9:00 am - 4:00 pm
+- search: florists:devonport-tas | swept 2026-12-05
+
+### Lee Pratt Beef — South Lismore, NSW 2480
+- status: to check
+- dated score: 3 (no © year, no https, generator: WordPress 4.2.3)
+- site: http://www.leeprattbeef.com.au
+- email: lennard@leeprattbeef.com.au (on http://www.leeprattbeef.com.au/about-lennard-blok/)
+- YP: https://www.yellowpages.com.au/south-lismore-nsw/bpp/lee-pratt-beef-580884029 | phone (02) 6621 4091 | years ? | hours: none on YP
+- search: butchers:casino-nsw | swept 2026-12-05
+
+### Murray Bridge Green — Murray Bridge, SA 5253
+- status: to check
+- dated score: 3 (© 2015, gen: WordPress 7.0.9)
+- site: https://murraybridgegreen.com.au/
+- email: massimo@mdcommercial.com.au (on https://murraybridgegreen.com.au/about/)
+- YP: https://www.yellowpages.com.au/murray-bridge-sa/bpp/murray-bridge-green-581077246 | phone (08) 8349 4722 | years ? | hours: none on YP
+- search: florists:murray-bridge-sa | swept 2026-12-05
