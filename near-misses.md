@@ -57,6 +57,15 @@ Approved section; `no` entries move to Rejected and are never suggested again.
 - found: 2026-12-05
 - decision: ?
 
+### Bearings and Seals Australia — Colac East, VIC
+- website: http://www.bearingsandseals.com.au
+- email: sales@bearingsandseals.com.au (published on http://www.bearingsandseals.com.au/contact.htm)
+- trade: bearings, seals, belts and chains supplier   score if built: 4
+- fails only: still trading — Yellow Pages hours Mon–Fri 8:30–5 (checked 2026-12-06), but the only ABN Lookup match for the trading name "Bearings & Seals Australia" (ABN 53 560 465 976) is postcode 3337 VIC, not Colac 3250, so it is ambiguous; no dated reviews/posts found
+- passes: Ozbizz table-layout site, no viewport (not mobile), no HTTPS, dated design with background image and nbsp spacing; real content (about by founder Patrick Bradford, product range lists, contact, mobile 0415 846 906)
+- found: 2026-12-06
+- decision: ?
+
 ## Approved (turned into leads)
 
 ## Rejected

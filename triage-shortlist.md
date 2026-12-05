@@ -491,7 +491,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: fencing-contractors:victor-harbor-sa | swept 2026-12-05
 
 ### Styleline Stainless — Warragul, VIC 3820
-- status: to check
+- status: rejected: Weebly site with 2026-refreshed copy, mobile menu CSS; not dated enough
 - dated score: 7 (no viewport (not mobile), © 2026, table layout, font/center/frames, jquery 1.8, weebly)
 - site: https://www.stylelinestainless.com.au
 - email: stylelinestainless@dcsi.net.au (on https://www.stylelinestainless.com.au/contact.html)
@@ -499,7 +499,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: steel-fabricators:sale-vic | swept 2026-12-05
 
 ### Bearings and Seals Australia — Colac East, VIC 3250
-- status: to check
+- status: near-miss: ABN trading name found only in postcode 3337, not 3250 (ambiguous)
 - dated score: 5 (no viewport (not mobile), no © year, no https, table layout)
 - site: http://www.bearingsandseals.com.au
 - email: sales@bearingsandseals.com.au (on http://www.bearingsandseals.com.au/contact.htm)
@@ -507,7 +507,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: auto-electricians:warrnambool-vic | swept 2026-12-05
 
 ### Marathon Tyres — Gunnedah, NSW 2380
-- status: to check
+- status: rejected: multi-branch national company (chain)
 - dated score: 4 (no viewport (not mobile), no © year, jquery 1.8, gen: 2018.1.1.386)
 - site: https://www.marathontyres.com.au/
 - email: info@marathontyres.com.au (on https://www.marathontyres.com.au/contact-us.html)
@@ -515,7 +515,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: tyre-retailers:gunnedah-nsw | swept 2026-12-05
 
 ### United Measures — Coburg North, VIC 3058
-- status: to check
+- status: rejected: one-page site, no hours/ABN, thin content
 - dated score: 4 (no viewport (not mobile), no © year, no https)
 - site: http://unitedmeasures.com
 - email: info@unitedmeasures.com (on http://unitedmeasures.com)
