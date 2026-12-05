@@ -187,7 +187,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: cabinet-makers:collie-wa | swept 2026-12-05
 
 ### J Anderson & Co Pty Ltd — North Geelong, VIC 3215
-- status: to check
+- status: lead saved
 - dated score: 9 (no viewport (not mobile), © 2018, no https, table layout, font/center/frames)
 - site: http://www.janderson.com.au
 - email: fred@janderson.com.au (on http://www.janderson.com.au/contact.html)
