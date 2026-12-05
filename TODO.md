@@ -9,6 +9,7 @@ Agents add items here and also send a `[Studio to-do]` draft to robert@wattleweb
 **Sites per day:** (filled in after the first few days of runs)
 
 ## Open
+- [ ] Google review link: if Wattle Web Studio has a Google Business Profile, paste its "Ask for reviews" link here (Google Business Profile → Read reviews / Ask for reviews → copy link). If not, write where you'd like reviews instead (e.g. a testimonial for wattlewebstudio.com). Ola uses this ~14 days after each launch.
 - [x] Confirm email for Grayce the Salon (Warrnambool): open https://www.facebook.com/p/Grayce-the-Salon-100069819531982/ on your phone, check grayce.thesalon@gmail.com is shown there and there's no "no marketing" note, then tick this (or write "wrong" after it) — confirmed by Robert 2026-12-05
 
 ## Done
