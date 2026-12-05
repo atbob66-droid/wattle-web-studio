@@ -225,3 +225,67 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: elphicksearthmoving@live.com.au (on http://www.elphicksearthmoving.com.au)
 - YP: https://www.yellowpages.com.au/nationwide/bpp/elphicks-earthmoving-579703231 | phone 0419 164 232 | years ? | hours: none on YP
 - search: fencing-contractors:wagga-wagga-nsw | swept 2026-12-05
+
+### Alex's Shoe Repair — Hampton, VIC 3188
+- status: to check
+- dated score: 8 (no viewport (not mobile), © 2009, no https, table layout)
+- site: http://www.alexsshoerepair.com.au
+- email: alex@alexsshoerepair.com.au (on http://www.alexsshoerepair.com.au)
+- YP: https://www.yellowpages.com.au/hampton-vic/bpp/alexs-shoe-repair-580787009 | phone (03) 9598 0670 | years ? | hours: Mon - Fri 9:00 am - 6:00 pm; Sat 9:00 am - 1:00 pm
+- search: shoe-repairs:wonthaggi-vic | swept 2026-12-05
+
+### Collie Mowers & More — Collie, WA 6225
+- status: to check
+- dated score: 5 (no viewport (not mobile), no © year, no https, table layout, few photos)
+- site: http://www.colliemowers.com.au
+- email: sales@colliemowers.com.au (on http://www.colliemowers.com.au)
+- YP: https://www.yellowpages.com.au/collie-wa/bpp/collie-mowers-more-580833653 | phone (08) 9734 1617 | years ? | hours: none on YP
+- search: lawn-mowers:manjimup-wa | swept 2026-12-05
+
+### CBA Pest & Weed Control — Malaga, WA 6090
+- status: to check
+- dated score: 4 (© 2017, no https, jquery 1.12)
+- site: http://www.cbapest.com.au
+- email: info@cbapest.com.au (on http://www.cbapest.com.au)
+- YP: https://www.yellowpages.com.au/malaga-wa/bpp/cba-pest-weed-control-580551281 | phone (08) 9209 2588 | years ? | hours: none on YP
+- search: pest-control:northam-wa | swept 2026-12-05
+
+### Franks Gourmet Meats — Fremantle, WA 6160
+- status: to check
+- dated score: 4 (© 2017, no https, jquery 1.12)
+- site: http://www.franksgourmetmeats.com.au
+- email: franksgourmetmeats@gmail.com (on http://www.franksgourmetmeats.com.au/contact)
+- YP: https://www.yellowpages.com.au/fremantle-wa/bpp/franks-gourmet-meats-580283490 | phone (08) 9335 2356 | years ? | hours: Mon - Fri 7:00 am - 6:00 pm; Sat 7:00 am - 5:00 pm; Sun Closed
+- search: butchers:northam-wa | swept 2026-12-05
+
+### Wing Hong Butcher & Food Services — Perth, WA 6000
+- status: to check
+- dated score: 4 (no © year, table layout, font/center/frames, jquery 1.4)
+- site: https://www.wh-food.com.au/
+- email: retail@wh-food.com.au (on https://www.wh-food.com.au/Contact-Us)
+- YP: https://www.yellowpages.com.au/perth-wa/bpp/wing-hong-butcher-food-services-580549565 | phone (08) 9227 6379 | years 36 | hours: Mon - Sun 9:00 am - 5:00 pm
+- search: butchers:northam-wa | swept 2026-12-05
+
+### AC Landscape Developments — warrnambool-vic
+- status: to check
+- dated score: 3 (no viewport (not mobile), no © year, gen: WordPress.com)
+- site: https://aclandscapedevelopments.wordpress.com/
+- email: aclandscapes@mail.com (on https://aclandscapedevelopments.wordpress.com/)
+- YP: https://www.yellowpages.com.au/warrnambool-vic/bpp/ac-landscape-developments-580757340 | phone 0411 508 049 | years ? | hours: none on YP
+- search: landscape-gardeners:warrnambool-vic | swept 2026-12-05
+
+### Direct Access and Equipment Pty Ltd — Derwent Park, TAS 7009
+- status: to check
+- dated score: 3 (© 2016)
+- site: https://directaccessandequipment.com.au/contact/
+- email: admin@directaccess.au (on https://directaccessandequipment.com.au/contact/)
+- YP: https://www.yellowpages.com.au/derwent-park-tas/bpp/direct-access-and-equipment-pty-ltd-580833400 | phone (03) 6273 2506 | years ? | hours: none on YP
+- search: lawn-mowers:sorell-tas | swept 2026-12-05
+
+### Suncoast Fabrication — Woree, QLD 4868
+- status: to check
+- dated score: 3 (no viewport (not mobile), no © year, gen: Jimdo Creator)
+- site: https://www.suncoastfabrication.com.au/
+- email: admin@suncoastfabrication.com.au (on https://www.suncoastfabrication.com.au/contact-us/)
+- YP: https://www.yellowpages.com.au/woree-qld/bpp/suncoast-fabrication-580289888 | phone 0419 747 450 | years 35 | hours: none on YP
+- search: steel-fabricators:atherton-qld | swept 2026-12-05
