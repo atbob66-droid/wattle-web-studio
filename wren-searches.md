@@ -170,3 +170,5 @@ Format: `- YYYY-MM-DD | trade | town | STATE | candidates checked | leads saved`
 - 2026-12-05 | cabinet-makers (YP auto-triage) | warrnambool-vic | VIC | ~8 | 0
 - 2026-12-05 | mechanics (YP auto-triage) | alice-springs-nt | NT | ~8 | 0
 - 2026-12-05 | cleaners (YP auto-triage) | albany-wa | WA | ~8 | 0
+- 2026-12-05 | electricians (WebSearch copyright-year) | mildura-vic | VIC | ~6 | 0
+- 2026-12-05 | plumbers (WebSearch family owned) | gympie-qld | QLD | ~6 | 0
