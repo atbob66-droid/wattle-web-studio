@@ -237,6 +237,9 @@ not online yet; `preview:` but no `email.md` = waiting for Ola; and so on.
 - `do-not-contact.txt` — one email address (or domain) per line, with a date
   and business name in a `#` comment. Never remove lines.
 - `wren-searches.md` — every search ever done, one line each.
+- `triage-shortlist.md`, `triage-seen.csv`, `triage-pairs.csv` — Wren's
+  Yellow Pages sweeps (scripts/triage.py): businesses to deep-check, domains
+  already checked, and trade+town pairs swept with their yield.
 - `sending-log.md` — Ola's warm-up record: first pitch sent date, sent count per
   day, bounces/spam reports.
 - `logs/wren.log`, `logs/juno.log`, `logs/ola.log` — **one line per run**:
