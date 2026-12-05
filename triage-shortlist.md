@@ -195,7 +195,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: steel-fabricators:colac-vic | swept 2026-12-05
 
 ### Finglinna Studios Pty Ltd — Crudine, NSW 2795
-- status: to check
+- status: lead saved
 - dated score: 8 (no viewport (not mobile), no © year, no https, font/center/frames, generator: Homestead SiteBuilder)
 - site: http://www.finglinna.com
 - email: bridget@finglinna.com (on http://www.finglinna.com/contact.html)
