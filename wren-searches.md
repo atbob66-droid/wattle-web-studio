@@ -160,3 +160,13 @@ Format: `- YYYY-MM-DD | trade | town | STATE | candidates checked | leads saved`
 - 2026-12-05 | sheet-metal-workers (YP auto-triage) | whyalla-sa | SA | ~8 | 0
 - 2026-12-05 | saddlers (YP auto-triage) | dubbo-nsw | NSW | ~8 | 0
 - 2026-12-05 | signwriters (YP auto-triage; lead Burgess Signs Seymour found via bendigo sweep) | bendigo-vic | VIC | ~8 | 1
+- 2026-12-05 | electricians (YP auto-triage) | tamworth-nsw | NSW | ~8 | 0
+- 2026-12-05 | painters (YP auto-triage) | mackay-qld | QLD | ~8 | 0
+- 2026-12-05 | fencing-contractors (YP auto-triage) | gympie-qld | QLD | ~8 | 0
+- 2026-12-05 | concreters (YP auto-triage) | bunbury-wa | WA | ~8 | 0
+- 2026-12-05 | tilers (YP auto-triage) | mount-gambier-sa | SA | ~8 | 0
+- 2026-12-05 | roofers (YP auto-triage) | launceston-tas | TAS | ~8 | 0
+- 2026-12-05 | landscapers (YP auto-triage) | queanbeyan-nsw | NSW | ~8 | 0
+- 2026-12-05 | cabinet-makers (YP auto-triage) | warrnambool-vic | VIC | ~8 | 0
+- 2026-12-05 | mechanics (YP auto-triage) | alice-springs-nt | NT | ~8 | 0
+- 2026-12-05 | cleaners (YP auto-triage) | albany-wa | WA | ~8 | 0
