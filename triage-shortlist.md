@@ -537,3 +537,59 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: fntrophycentre@bigpond.com (on http://www.shoalhaventrophies.com.au)
 - YP: https://www.yellowpages.com.au/nowra-nsw/bpp/shoalhaven-trophy-engraving-centre-580722528 | phone (02) 4480 7007 | years ? | hours: Mon - Fri 9:00 am - 5:00 pm; Sat 9:30 am - 12:30 pm
 - search: trophies:ulladulla-nsw | swept 2026-12-05
+
+### EVOLUTION PEST CONTROL — Sunshine, VIC 3020
+- status: to check
+- dated score: 6 (no viewport (not mobile), no © year, no https, flash)
+- site: http://www.evopest.com.au
+- email: emmetm@evopest.com.au (on http://www.evopest.com.au/contact.html)
+- YP: https://www.yellowpages.com.au/sunshine-vic/bpp/evolution-pest-control-580649695 | phone 1300 507 101 | years ? | hours: none on YP
+- search: pest-control:castlemaine-vic | swept 2026-12-05
+
+### P & M Concrete & Earthmoving — Moama, NSW 2731
+- status: to check
+- dated score: 5 (no viewport (not mobile), © 2022, no https, table layout)
+- site: http://www.pandmconcrete.com.au
+- email: info@pandmconcrete.com.au (on http://www.pandmconcrete.com.au/contact.html)
+- YP: https://www.yellowpages.com.au/moama-nsw/bpp/p-m-concrete-earthmoving-580845979 | phone 0408 833 464 | years ? | hours: Mon - Fri 7:00 am - 4:00 pm; Sat - Sun Closed
+- search: concrete-contractors:deniliquin-nsw | swept 2026-12-05
+
+### Signlime Signage — Fyshwick, ACT 2609
+- status: to check
+- dated score: 4 (no viewport (not mobile), no © year, no https)
+- site: http://www.signlime.com.au
+- email: accounts@signlime.com.au (on http://www.signlime.com.au)
+- YP: https://www.yellowpages.com.au/fyshwick-act/bpp/signlime-signage-580832209 | phone (02) 6280 6351 | years ? | hours: Mon - Fri 8:00 am - 5:00 pm; Sat - Sun Closed
+- search: signwriters:tuggeranong-act | swept 2026-12-05
+
+### rentgladstone.com — gladstone-qld
+- status: to check
+- dated score: 4 (no viewport (not mobile), no © year, no https)
+- site: http://www.rentgladstone.com
+- email: enquiries@rentgladstone.com (on http://www.rentgladstone.com)
+- YP: https://www.yellowpages.com.au/west-gladstone-qld/bpp/rentgladstone-com-580997695 | phone 0400 178 905 | years ? | hours: none on YP
+- search: hairdressers:gladstone-qld | swept 2026-12-05
+
+### Adam Cartwright Electrical — Myrtleford, VIC 3737
+- status: to check
+- dated score: 3 (© 2017, no https, gen: WordPress 5.3.28)
+- site: http://www.acelec.com.au
+- email: adam@acelec.com.au (on http://www.acelec.com.au)
+- YP: https://www.yellowpages.com.au/myrtleford-vic/bpp/adam-cartwright-electrical-580288914 | phone 0422 459 926 | years 24 | hours: Mon - Fri 9:00 am - 5:00 pm; Sat - Sun Closed
+- search: electricians-electrical-contractors:benalla-vic | swept 2026-12-05
+
+### BEC Group Pty Ltd — Cobram, VIC 3644
+- status: to check
+- dated score: 3 (© 2017, jquery 1.7)
+- site: https://becgroup.com.au
+- email: becgroup@bigpond.com (on https://becgroup.com.au)
+- YP: https://www.yellowpages.com.au/cobram-vic/bpp/bec-group-pty-ltd-580268947 | phone 0428 565 747 | years ? | hours: Mon - Sun Open 24 Hours
+- search: electricians-electrical-contractors:benalla-vic | swept 2026-12-05
+
+### Lindsay Courtois Furniture Restoration — The Oaks, NSW 2570
+- status: to check
+- dated score: 3 (no © year, no https, generator: WordPress 4.2.38)
+- site: http://lindsaycourtoisrestoration.com.au
+- email: info@lindsaycourtoisrestoration.com.au (on http://lindsaycourtoisrestoration.com.au)
+- YP: https://www.yellowpages.com.au/the-oaks-nsw/bpp/lindsay-courtois-furniture-restoration-580955941 | phone 0411 369 905 | years ? | hours: none on YP
+- search: furniture-restoration:lithgow-nsw | swept 2026-12-05
