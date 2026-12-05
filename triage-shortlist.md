@@ -291,7 +291,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: steel-fabricators:atherton-qld | swept 2026-12-05
 
 ### Dalby Price Rite Hire — Dalby, QLD 4405
-- status: to check
+- status: lead saved
 - dated score: 6 (no viewport (not mobile), no © year, no https, generator: WordPress 4.4.33)
 - site: http://dalbyhire.com.au/
 - email: admin@dalbyhire.com.au (on http://dalbyhire.com.au/contact-us/)
@@ -299,7 +299,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: lawn-mowers:dalby-qld | swept 2026-12-05
 
 ### Active Auto Electrical & Airconditioning Mt Barker — Mount Barker, SA 5251
-- status: to check
+- status: rejected: modern responsive-looking site
 - dated score: 5 (no viewport (not mobile), © 2020, no https)
 - site: http://www.activeae.com.au
 - email: info@activeae.com.au (on http://www.activeae.com.au)
@@ -307,7 +307,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: auto-electricians:murray-bridge-sa | swept 2026-12-05
 
 ### Harry's Auto Elec Solutions — Para Hills West, SA 5096
-- status: to check
+- status: rejected: placeholder email info@site.com, lorem ipsum filler
 - dated score: 5 (no viewport (not mobile), no © year, font/center/frames, gen: LMSOFT Web Creator Pro, Version:5.1.0.1)
 - site: https://www.harrysautoelecsolutions.com.au
 - email: info@site.com (on https://www.harrysautoelecsolutions.com.au)
@@ -315,7 +315,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: auto-electricians:murray-bridge-sa | swept 2026-12-05
 
 ### Dalby Hardware & Plumbing Supplies — Dalby, QLD 4405
-- status: to check
+- status: rejected: hardware store, not checked further (no ABN match tried)
 - dated score: 3 (no viewport (not mobile), no © year)
 - site: https://dalbyhardware.com.au
 - email: orders@dalbyhardware.com.au (on https://dalbyhardware.com.au)
@@ -323,7 +323,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: lawn-mowers:dalby-qld | swept 2026-12-05
 
 ### RMandCo — Bayswater, VIC 3153
-- status: to check
+- status: rejected: responsive WordPress site, not dated
 - dated score: 3 (© 2016)
 - site: https://rmandco.com.au/
 - email: admin@rmandco.com.au (on https://rmandco.com.au/contact-us/)
@@ -339,7 +339,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: panel-beaters:belconnen-act | swept 2026-12-05
 
 ### Space Craft Joinery — Strathalbyn, SA 5255
-- status: to check
+- status: rejected: modern WordPress site
 - dated score: 3 (no viewport (not mobile), no © year, gen: WordPress 7.1.5)
 - site: https://spacecraftjoinery.com.au/
 - email: hello@spacecraftjoinery.com.au (on https://spacecraftjoinery.com.au/)
