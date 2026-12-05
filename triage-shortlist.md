@@ -51,7 +51,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: pest-control:victor-harbor-sa | swept 2026-12-05
 
 ### Austune Automotive — Invermay, TAS 7248
-- status: to check
+- status: rejected: modern responsive site
 - dated score: 5 (© 2016, no https, jquery 1.11)
 - site: http://www.austune.com.au
 - email: carservice@mail.com (on http://www.austune.com.au)
@@ -107,7 +107,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: auto-electricians:cessnock-nsw | swept 2026-12-05
 
 ### Schier Cabinet Makers — Horsham, VIC 3400
-- status: to check
+- status: lead saved
 - dated score: 4 (no viewport (not mobile), no © year, no https)
 - site: http://www.schier.com.au
 - email: reception@schier.com.au (on http://www.schier.com.au)
@@ -123,7 +123,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: florists:devonport-tas | swept 2026-12-05
 
 ### International Flowers & Balloonland — Launceston, TAS 7250
-- status: to check
+- status: rejected: ABN ambiguous (postcode 7249 vs 7250), no dated trading evidence, thin catalogue content
 - dated score: 3 (no © year, table layout, font/center/frames)
 - site: https://www.internationalflowers.com.au/
 - email: info@internationalflowers.com.au (on https://www.internationalflowers.com.au/)
@@ -131,7 +131,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: florists:devonport-tas | swept 2026-12-05
 
 ### Lee Pratt Beef — South Lismore, NSW 2480
-- status: to check
+- status: rejected: modern responsive site
 - dated score: 3 (no © year, no https, generator: WordPress 4.2.3)
 - site: http://www.leeprattbeef.com.au
 - email: lennard@leeprattbeef.com.au (on http://www.leeprattbeef.com.au/about-lennard-blok/)
