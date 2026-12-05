@@ -13,7 +13,9 @@ shared site "wattle-previews". Netlify charges 0 credits for these (a normal
 production deploy costs 15). Makes sure visitors don't need a Netlify login
 (PATCH sso_login false), polls until ready, checks the live URL, and appends
 "preview: <url>" to design.md (only if it has no preview line yet).
-Older leads keep their own https://<slug>-preview.netlify.app sites.
+Older leads whose design.md already says preview: https://<slug>-preview.netlify.app
+are updated in place on that site instead (production deploy, 15 credits), so
+links already sent keep working.
 The token comes from NETLIFY_TOKEN and is never printed.
 """
 import hashlib
@@ -117,28 +119,40 @@ def main():
 
     alias = alias_for(slug)
     url = preview_url(slug)
+    existing = re.search(r"^preview:\s*(\S+)", design.read_text("utf-8"), re.M)
+    legacy = existing and re.fullmatch(r"https://([a-z0-9-]+-preview)\.netlify\.app/?", existing.group(1))
     try:
-        site = get_site_by_name(PREVIEW_SITE)
-        if site is None:
-            status, site = request("POST", "/sites", {"name": PREVIEW_SITE})
-            if status not in (200, 201):
-                die(f"could not create site {PREVIEW_SITE}: HTTP {status} {site}")
-            print(f"created site {PREVIEW_SITE}")
-        site_id = site["id"]
-        if site.get("sso_login") is not False:
-            # Team default is "team login required" (visitors get 401). Make previews public.
-            status, resp = request("PATCH", f"/sites/{site_id}", {"sso_login": False})
-            if status != 200:
-                die(f"could not make previews public: HTTP {status} {resp}")
-
         files, by_sha = collect_files(preview)
-        print(f"uploading {len(files)} files as branch deploy '{alias}' (0 credits)")
-        status, dep = request("POST", f"/sites/{site_id}/deploys",
-                              {"files": files, "draft": True, "branch": alias, "async": False})
-        if status not in (200, 201):
-            die(f"deploy failed: HTTP {status} {dep}")
-        if dep.get("context") == "production":
-            die("Netlify made this a production deploy (would cost credits); stopping")
+        if legacy:
+            # Older lead: its pitch links to its own <slug>-preview site, so update
+            # that site in place (a production deploy: 15 Netlify credits).
+            url = f"https://{legacy.group(1)}.netlify.app"
+            site = get_site_by_name(legacy.group(1))
+            if site is None:
+                die(f"{url} no longer exists (preview removed?) — not re-creating it")
+            print(f"updating older preview {url} in place ({len(files)} files; production deploy, 15 credits)")
+            status, dep = request("POST", f"/sites/{site['id']}/deploys", {"files": files, "async": False})
+            if status not in (200, 201):
+                die(f"deploy failed: HTTP {status} {dep}")
+        else:
+            site = get_site_by_name(PREVIEW_SITE)
+            if site is None:
+                status, site = request("POST", "/sites", {"name": PREVIEW_SITE})
+                if status not in (200, 201):
+                    die(f"could not create site {PREVIEW_SITE}: HTTP {status} {site}")
+                print(f"created site {PREVIEW_SITE}")
+            if site.get("sso_login") is not False:
+                # Team default is "team login required" (visitors get 401). Make previews public.
+                status, resp = request("PATCH", f"/sites/{site['id']}", {"sso_login": False})
+                if status != 200:
+                    die(f"could not make previews public: HTTP {status} {resp}")
+            print(f"uploading {len(files)} files as branch deploy '{alias}' (0 credits)")
+            status, dep = request("POST", f"/sites/{site['id']}/deploys",
+                                  {"files": files, "draft": True, "branch": alias, "async": False})
+            if status not in (200, 201):
+                die(f"deploy failed: HTTP {status} {dep}")
+            if dep.get("context") == "production":
+                die("Netlify made this a production deploy (would cost credits); stopping")
         dep_id = dep["id"]
         for sha in dep.get("required", []):
             f = by_sha[sha]

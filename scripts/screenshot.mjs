@@ -50,6 +50,12 @@ for (const v of views) {
     await page.goto(`${base}/${pg}`, { waitUntil: 'networkidle', timeout: 45000 }).catch(e => errs.push('load: ' + e.message));
     // trigger lazy images
     await page.evaluate(async () => { for (let y = 0; y < document.body.scrollHeight; y += 600) { window.scrollTo(0, y); await new Promise(r => setTimeout(r, 60)); } window.scrollTo(0, 0); });
+    // make sure every image is actually loaded before the full-page shot
+    await page.evaluate(async () => {
+      document.querySelectorAll('img[loading="lazy"]').forEach(i => { i.loading = 'eager'; });
+      await Promise.all([...document.images].map(i => i.complete ? null : new Promise(r => { i.onload = i.onerror = r; setTimeout(r, 8000); })));
+      await Promise.all([...document.images].map(i => i.decode ? i.decode().catch(() => null) : null));
+    });
     await page.waitForTimeout(400);
     const info = await page.evaluate(() => ({
       overflow: document.documentElement.scrollWidth - window.innerWidth,
