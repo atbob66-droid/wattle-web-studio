@@ -147,7 +147,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: florists:murray-bridge-sa | swept 2026-12-05
 
 ### Daylesford Carpet Cleaning Service — Hepburn, VIC 3461
-- status: to check
+- status: rejected: no ABN match or hours found (no trading proof), no viewport, thin site
 - dated score: 5 (no viewport (not mobile), © 2019)
 - site: https://www.daylesfordccs.com.au/
 - email: enquiries@daylesfordccs.com.au (on https://www.daylesfordccs.com.au/contact.php)
