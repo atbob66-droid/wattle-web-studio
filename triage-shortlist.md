@@ -345,3 +345,35 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: hello@spacecraftjoinery.com.au (on https://spacecraftjoinery.com.au/)
 - YP: https://www.yellowpages.com.au/strathalbyn-sa/bpp/space-craft-joinery-580281011 | phone (08) 8536 4680 | years 18 | hours: Mon - Fri 8:00 am - 4:30 pm; Sat - Sun Closed
 - search: joinery:mount-barker-sa | swept 2026-12-05
+
+### Affinity Kitchens & Joinery — Hume, ACT 2620
+- status: to check
+- dated score: 6 (no viewport (not mobile), no © year, no https, flash)
+- site: http://www.affinitykitchens.com.au
+- email: sales@affinitykitchens.com.au (on http://www.affinitykitchens.com.au)
+- YP: https://www.yellowpages.com.au/hume-act/bpp/affinity-kitchens-joinery-580550478 | phone 0408 918 025 | years ? | hours: none on YP
+- search: joinery:belconnen-act | swept 2026-12-05
+
+### Rural Wrecking Co Pty Ltd — Oakwood, NSW 2360
+- status: to check
+- dated score: 6 (no viewport (not mobile), no © year, no https, font/center/frames, few photos)
+- site: http://www.ruralwrecking.com.au/
+- email: parts@ruralwrecking.com.au (on http://www.ruralwrecking.com.au/)
+- YP: https://www.yellowpages.com.au/oakwood-nsw/bpp/rural-wrecking-co-pty-ltd-580335871 | phone (02) 6725 4617 | years ? | hours: none on YP
+- search: agricultural-machinery:glen-innes-nsw | swept 2026-12-05
+
+### P & K Joinery — Mitchell, ACT 2911
+- status: to check
+- dated score: 5 (© 2015, no https, jquery 1.11)
+- site: http://www.pkjoinery.com.au
+- email: sales@pkjoinery.com.au (on http://www.pkjoinery.com.au)
+- YP: https://www.yellowpages.com.au/mitchell-act/bpp/p-k-joinery-580333639 | phone (02) 6241 5699 | years ? | hours: none on YP
+- search: joinery:belconnen-act | swept 2026-12-05
+
+### Parchem Construction Supplies — Beresfield, NSW 2322
+- status: to check
+- dated score: 4 (no viewport (not mobile), no © year, jquery 1.8)
+- site: https://www.parchem.com.au/
+- email: privacy@duluxgroup.com.au (on https://www.parchem.com.au/contact/)
+- YP: https://www.yellowpages.com.au/beresfield-nsw/bpp/parchem-construction-supplies-580948236 | phone (02) 4964 4277 | years ? | hours: none on YP
+- search: concrete-contractors:muswellbrook-nsw | swept 2026-12-05
