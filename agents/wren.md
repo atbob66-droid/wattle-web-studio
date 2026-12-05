@@ -113,7 +113,14 @@ Spend roughly **one search in three** on businesses with no website at all.
   blocks curl: use `node scripts/screenshot-url.mjs <url> leads/<slug>/evidence/email`
   and read the screenshot, or a WebSearch snippet that quotes the page. If
   you can't see the email on their own page with your own eyes (screenshot),
-  reject it. Never from directories.
+  rely on a WebSearch snippet instead: the snippet must quote the email and
+  come from the business's own Facebook/Instagram/Google page URL. Record the
+  snippet word for word with its URL and date in lead.md under "Email
+  evidence", and add `- email-check: Robert to confirm` to lead.md. Never
+  from directories.
+- Content: Google Maps (`https://www.google.com/maps/search/<name>+<town>`
+  in the screenshot browser) loads; note services, hours, phone, area and any
+  owner description from it and from snippets/hipages/Oneflare profiles.
 - Content: check that Juno will have enough (studio.md §8 no-website check 5).
 - In lead.md add `- type: no-website`, set `website: none`, list the
   Facebook/Google/Instagram URLs under "Current site pages" (call the section

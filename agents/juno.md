@@ -70,6 +70,10 @@ One finished site always beats two half-built ones. You never email anyone.
   lead.md (text, services, hours, photos). If photos can't be downloaded, use
   the screenshots only for reference — never put a screenshot of Facebook on
   the site — and design around typography, colour and icons.
+- Content mostly comes from their Google Maps listing and the snippets in
+  lead.md (Facebook usually can't be opened). A smaller site is fine (home,
+  services, about, contact, plus thanks/404), but every fact must come from
+  lead.md or a source you can read; never invent. No customer review photos.
 - They have no domain yet: use a suggested domain
   `https://www.<businessname>.com.au` for canonical, og:url and sitemap.xml,
   and say in design.md "Domain not registered yet — suggested <domain>;

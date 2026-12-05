@@ -149,6 +149,12 @@ No cap per run (Robert decides how many to send). For each:
    you through that." Subject: `We built <Business> a website (free to look at)`.
    Before drafting, re-check the email is still on their own business page
    (screenshot) and still no "no marketing" notice.
+   **If lead.md has `email-check: Robert to confirm`:** do NOT draft the pitch
+   yet. Make sure TODO.md has (once) the item
+   `- [ ] Confirm email for <Business>: open <their page URL> on your phone, check <email> is shown there and there's no "no marketing" note, then tick this (or write "wrong" after it)`
+   and include it in the `[Studio to-do]` draft. Draft the pitch only after
+   Robert has ticked it `[x]`. If he wrote "wrong", set email.md status
+   `email not confirmed` and never pitch them.
 6. `create_draft` to the published address only. **Always pass both
    `htmlBody` and `body`** (this applies to every draft you make: pitches,
    follow-ups, replies, launch emails, to-dos). The Gmail connector rewrites

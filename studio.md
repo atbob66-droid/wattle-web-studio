@@ -98,7 +98,13 @@ Recipients are in Australia, so every email follows the Spam Act 2003:
   2026-12-05):** the email may come from a page the business itself controls
   and published: its own Facebook business page, Instagram business profile or
   Google Business Profile. Record the exact page URL, the date checked, and
-  save a screenshot as evidence in `leads/<slug>/evidence/`. Still never
+  save a screenshot as evidence in `leads/<slug>/evidence/`.
+  Facebook/Instagram usually can't be opened from the cloud, so when the email
+  is only visible in a search-result snippet quoting the business's own page,
+  record the snippet word for word, its URL and the date, and mark the lead
+  `email-check: Robert to confirm`. **No pitch is drafted until Robert has
+  opened that page himself and ticked the confirmation in TODO.md**
+  (Robert's ruling, 2026-12-05). Still never
   directories, never personal accounts, never guessed, and never if that page
   says no marketing/unsolicited email.
 - **Identify:** every email names Robert and Wattle Web Studio, with the studio
@@ -177,9 +183,12 @@ the account, the deploy script reuses it and replaces its contents.
 3. **Allowed to email:** email published on their own Facebook business page,
    Instagram business profile or Google Business Profile (see §6 exception),
    with a screenshot saved.
-5. **Enough content:** clear services, contact details and hours, plus a logo
-   or at least 4 good photos of their own work that can actually be
-   downloaded (test the image URLs), or enough text for a proper 4+ page site.
+5. **Enough content:** from sources that can actually be read (Google Maps
+   listing, search snippets of their own pages, hipages/Oneflare profiles
+   they wrote): clear services, phone, area, hours, and something real about
+   them (who they are, how long, what they specialise in). Enough for at least
+   a home, services, about and contact page with no invented facts. Photos are
+   a bonus, never required; never use customers' review photos.
 Checks 2 (still trading) and 4 (not skipped) apply unchanged.
 
 ## 9. Lead folder layout
