@@ -289,3 +289,59 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: admin@suncoastfabrication.com.au (on https://www.suncoastfabrication.com.au/contact-us/)
 - YP: https://www.yellowpages.com.au/woree-qld/bpp/suncoast-fabrication-580289888 | phone 0419 747 450 | years 35 | hours: none on YP
 - search: steel-fabricators:atherton-qld | swept 2026-12-05
+
+### Dalby Price Rite Hire — Dalby, QLD 4405
+- status: to check
+- dated score: 6 (no viewport (not mobile), no © year, no https, generator: WordPress 4.4.33)
+- site: http://dalbyhire.com.au/
+- email: admin@dalbyhire.com.au (on http://dalbyhire.com.au/contact-us/)
+- YP: https://www.yellowpages.com.au/dalby-qld/bpp/dalby-price-rite-hire-580730435 | phone 0429 448 803 | years 22 | hours: Mon - Fri 7:00 am - 5:00 pm; Sat - Sun Closed
+- search: lawn-mowers:dalby-qld | swept 2026-12-05
+
+### Active Auto Electrical & Airconditioning Mt Barker — Mount Barker, SA 5251
+- status: to check
+- dated score: 5 (no viewport (not mobile), © 2020, no https)
+- site: http://www.activeae.com.au
+- email: info@activeae.com.au (on http://www.activeae.com.au)
+- YP: https://www.yellowpages.com.au/mount-barker-sa/bpp/active-auto-electrical-airconditioning-mt-barker-580627790 | phone (08) 8391 0051 | years 29 | hours: Mon - Fri 8:30 am - 5:00 pm; Sat - Sun Closed
+- search: auto-electricians:murray-bridge-sa | swept 2026-12-05
+
+### Harry's Auto Elec Solutions — Para Hills West, SA 5096
+- status: to check
+- dated score: 5 (no viewport (not mobile), no © year, font/center/frames, gen: LMSOFT Web Creator Pro, Version:5.1.0.1)
+- site: https://www.harrysautoelecsolutions.com.au
+- email: info@site.com (on https://www.harrysautoelecsolutions.com.au)
+- YP: https://www.yellowpages.com.au/para-hills-west-sa/bpp/harrys-auto-elec-solutions-580639532 | phone (08) 7289 3618 | years 16 | hours: Mon - Fri 8:00 am - 5:00 pm; Sun Closed
+- search: auto-electricians:murray-bridge-sa | swept 2026-12-05
+
+### Dalby Hardware & Plumbing Supplies — Dalby, QLD 4405
+- status: to check
+- dated score: 3 (no viewport (not mobile), no © year)
+- site: https://dalbyhardware.com.au
+- email: orders@dalbyhardware.com.au (on https://dalbyhardware.com.au)
+- YP: https://www.yellowpages.com.au/dalby-qld/bpp/dalby-hardware-plumbing-supplies-580267980 | phone (07) 4662 3455 | years 23 | hours: Mon - Fri 7:00 am - 5:00 pm; Sat 8:00 am - 12:00 pm; Sun Closed
+- search: lawn-mowers:dalby-qld | swept 2026-12-05
+
+### RMandCo — Bayswater, VIC 3153
+- status: to check
+- dated score: 3 (© 2016)
+- site: https://rmandco.com.au/
+- email: admin@rmandco.com.au (on https://rmandco.com.au/contact-us/)
+- YP: https://www.yellowpages.com.au/bayswater-vic/bpp/rmandco-577751969 | phone (03) 9729 0006 | years ? | hours: Mon - Thu 8:30 am - 4:30 pm; Fri 8:30 am - 3:30 pm; Sat - Sun Closed
+- search: glaziers:wonthaggi-vic | swept 2026-12-05
+
+### Rusden Europro Automotive — Fyshwick, ACT 2609
+- status: to check
+- dated score: 3 (no © year, no https, generator: WordPress 3.3.2)
+- site: http://www.rusdeneuropro.com.au
+- email: rusdeneuropro@gmail.com (on http://www.rusdeneuropro.com.au)
+- YP: https://www.yellowpages.com.au/fyshwick-act/bpp/rusden-europro-automotive-579721488 | phone (02) 6280 6263 | years ? | hours: Mon - Fri 8:30 am - 5:00 pm; Sat 9:00 am - 1:00 pm; Sun Closed
+- search: panel-beaters:belconnen-act | swept 2026-12-05
+
+### Space Craft Joinery — Strathalbyn, SA 5255
+- status: to check
+- dated score: 3 (no viewport (not mobile), no © year, gen: WordPress 7.1.5)
+- site: https://spacecraftjoinery.com.au/
+- email: hello@spacecraftjoinery.com.au (on https://spacecraftjoinery.com.au/)
+- YP: https://www.yellowpages.com.au/strathalbyn-sa/bpp/space-craft-joinery-580281011 | phone (08) 8536 4680 | years 18 | hours: Mon - Fri 8:00 am - 4:30 pm; Sat - Sun Closed
+- search: joinery:mount-barker-sa | swept 2026-12-05
