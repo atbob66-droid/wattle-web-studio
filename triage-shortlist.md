@@ -489,3 +489,35 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: anfencing@yahoo.com (on https://adelaidenorthernfencing.com.au)
 - YP: https://www.yellowpages.com.au/craigmore-sa/bpp/adelaide-northern-fencing-578693491 | phone 0402 320 467 | years 20 | hours: Mon - Thu 7:00 am - 5:00 pm; Fri 9:00 am - 5:00 pm; Sat - Sun Closed
 - search: fencing-contractors:victor-harbor-sa | swept 2026-12-05
+
+### Styleline Stainless — Warragul, VIC 3820
+- status: to check
+- dated score: 7 (no viewport (not mobile), © 2026, table layout, font/center/frames, jquery 1.8, weebly)
+- site: https://www.stylelinestainless.com.au
+- email: stylelinestainless@dcsi.net.au (on https://www.stylelinestainless.com.au/contact.html)
+- YP: https://www.yellowpages.com.au/warragul-vic/bpp/styleline-stainless-579691719 | phone 0405 781 226 | years 16 | hours: Mon - Thu 7:00 am - 5:00 pm; Fri 7:00 am - 2:00 pm; Sat - Sun Closed
+- search: steel-fabricators:sale-vic | swept 2026-12-05
+
+### Bearings and Seals Australia — Colac East, VIC 3250
+- status: to check
+- dated score: 5 (no viewport (not mobile), no © year, no https, table layout)
+- site: http://www.bearingsandseals.com.au
+- email: sales@bearingsandseals.com.au (on http://www.bearingsandseals.com.au/contact.htm)
+- YP: https://www.yellowpages.com.au/colac-east-vic/bpp/bearings-and-seals-australia-581350796 | phone (03) 5231 5363 | years ? | hours: Mon - Fri 8:30 am - 5:00 pm
+- search: auto-electricians:warrnambool-vic | swept 2026-12-05
+
+### Marathon Tyres — Gunnedah, NSW 2380
+- status: to check
+- dated score: 4 (no viewport (not mobile), no © year, jquery 1.8, gen: 2018.1.1.386)
+- site: https://www.marathontyres.com.au/
+- email: info@marathontyres.com.au (on https://www.marathontyres.com.au/contact-us.html)
+- YP: https://www.yellowpages.com.au/gunnedah-nsw/bpp/marathon-tyres-580711218 | phone (02) 6742 4300 | years 56 | hours: Mon - Fri 8:00 am - 5:00 pm
+- search: tyre-retailers:gunnedah-nsw | swept 2026-12-05
+
+### United Measures — Coburg North, VIC 3058
+- status: to check
+- dated score: 4 (no viewport (not mobile), no © year, no https)
+- site: http://unitedmeasures.com
+- email: info@unitedmeasures.com (on http://unitedmeasures.com)
+- YP: https://www.yellowpages.com.au/coburg-north-vic/bpp/united-measures-580794338 | phone 0412 837 820 | years ? | hours: Wed - Sat 11:00 am - 5:00 pm
+- search: picture-framers:seymour-vic | swept 2026-12-05
