@@ -121,7 +121,7 @@ pages["index.html"] = head("index.html", "Schier Cabinet Makers | Kitchens, laun
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <p class="eyebrow">Horsham showroom &middot; Murtoa factory</p>
+      <p class="eyebrow">Horsham <p class="eyebrow">Horsham showroom &middot; Murtoa factory</p>amp; Murtoa, Victoria</p>
       <h1>Cabinetry with <em>practicality</em>, workmanship and experience</h1>
       <p class="lead">High-quality kitchens, laundries, bathrooms and corporate cabinetry, designed and made by a country, family-owned business for homes and businesses across Western Victoria.</p>
       <div class="btn-row"><a class="btn btn-primary" href="{TEL}">{PH} Call {PHONE}</a><a class="btn btn-line" href="contact.html">Ask for a quote {ARR}</a></div>
