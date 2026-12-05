@@ -1,0 +1,1520 @@
+{
+ "index": {
+  "links": [],
+  "imgs": [
+   "http://www.homestead.com/~media/elements/shared/javascript_disabled.gif",
+   "header.jpg",
+   "home1.jpg",
+   "home2.jpg",
+   "home3.jpg",
+   "/~site/Scripts_ExternalRedirect/ExternalRedirect.dll?CMD=CMDGetGif&amp;H_SITEID=RTK4&amp;H_AltURL=%2f%7esite%2ftp.gif&amp;H_HSGOTOURL=http%3a%2f%2fweb4.realtracker.com%2fnetpoll%2fimulti.asp%3fuser%3d1754352335%26pn%3d90006%26pp%3dindex%26js%3d0%26b%3d0%26to%3d-360"
+  ]
+ },
+ "religiousbuildings": {
+  "links": [
+   [
+    "001gosford_copy.jpg",
+    "Stained, painted and leaded, using a mixture of glasses. ",
+    "lightbox[element33]"
+   ],
+   [
+    "002_gosford.jpg",
+    "Detail of painted textures. ",
+    "lightbox[element33]"
+   ],
+   [
+    "003_gosford.jpg",
+    " ",
+    "lightbox[element33]"
+   ],
+   [
+    "004gosford.jpg",
+    " ",
+    "lightbox[element33]"
+   ],
+   [
+    "005gosford.jpg",
+    "Side windows with hand painted inscriptions. ",
+    "lightbox[element33]"
+   ],
+   [
+    "brightonlesands7.jpg",
+    "Sandblasted and engraved on clear float glass- doors and side lights. ",
+    "lightbox[element34]"
+   ],
+   [
+    "brightonlesands1.jpg",
+    "Detail of St Mary of the Cross. ",
+    "lightbox[element34]"
+   ],
+   [
+    "brightonlesands2.jpg",
+    "Sandblasted and engraved details of Australian plants ",
+    "lightbox[element34]"
+   ],
+   [
+    "brightonlesands3.jpg",
+    "Sandblasted and engraved details of Australian plants ",
+    "lightbox[element34]"
+   ],
+   [
+    "brightonlesands4.jpg",
+    "Sandblasted and engraved details of Australian plants ",
+    "lightbox[element34]"
+   ],
+   [
+    "brightonlesands5.jpg",
+    "Sandblasted and engraved details of Australian plants ",
+    "lightbox[element34]"
+   ],
+   [
+    "brightonlesands6.jpg",
+    " ",
+    "lightbox[element34]"
+   ],
+   [
+    "riverstone_full.jpg",
+    "Stained, painted and leaded  antique glass ",
+    "lightbox[element35]"
+   ],
+   [
+    "riverstone_detail2.jpg",
+    "Detail ",
+    "lightbox[element35]"
+   ],
+   [
+    "riverstone_detail1.jpg",
+    "Detail ",
+    "lightbox[element35]"
+   ],
+   [
+    "rydalstandrew.jpg",
+    "Sandblasted and engraved on clear float glass. Photo taken from  the outside so the inscription name is mirror image. ",
+    "lightbox[element36]"
+   ],
+   [
+    "057_rydal_copy.jpg",
+    "St Andrew backwards as photo was taken from the outside. ",
+    "lightbox[element36]"
+   ],
+   [
+    "rydal_detail.jpg",
+    "St Andrew detail taken from the inside looking out. ",
+    "lightbox[element36]"
+   ],
+   [
+    "rydal.jpg",
+    " ",
+    "lightbox[element36]"
+   ],
+   [
+    "054_rydal_copy.jpg",
+    " ",
+    "lightbox[element36]"
+   ],
+   [
+    "058_rydal_copy.jpg",
+    " ",
+    "lightbox[element36]"
+   ],
+   [
+    "059_rydal_copy.jpg",
+    " ",
+    "lightbox[element36]"
+   ],
+   [
+    "rydal_church.jpg",
+    " ",
+    "lightbox[element36]"
+   ],
+   [
+    "046_g_gong_copy.jpg",
+    "Stained and leaded glass windows at St Lukes Anglican Church, Gulgong NSW ",
+    "lightbox[element37]"
+   ],
+   [
+    "047_g_gong_copy.jpg",
+    "Detail from central right hand window ",
+    "lightbox[element37]"
+   ],
+   [
+    "045_gulgong_copy.jpg",
+    "Right hand side smaller window ",
+    "lightbox[element37]"
+   ],
+   [
+    "048_g_gong_copy.jpg",
+    "Left hand side smaller window ",
+    "lightbox[element37]"
+   ],
+   [
+    "049_g_gong_copy.jpg",
+    "Proposed sketch for stained glass windows. ",
+    "lightbox[element37]"
+   ],
+   [
+    "beaconhill_full.jpg",
+    "Painted stained and leaded antique glass.  ",
+    "lightbox[element38]"
+   ],
+   [
+    "beaconhill_detail.jpg",
+    "Detail of Peace be Still window with the inscription. ",
+    "lightbox[element38]"
+   ],
+   [
+    "leichhardt_pentecost_full.jpg",
+    "Painted, stained and leaded antique glass- Pentecost. ",
+    "lightbox[element39]"
+   ],
+   [
+    "leichhardt_pentecost_detail.jpg",
+    "Detail Pentecost window ",
+    "lightbox[element39]"
+   ],
+   [
+    "leichhardt_resurrection_full.jpg",
+    "Painted, stained and leaded antique glass- Resurrection. ",
+    "lightbox[element39]"
+   ],
+   [
+    "leichhardt_resurrection_detail.jpg",
+    "Detail- Resurrection ",
+    "lightbox[element39]"
+   ],
+   [
+    "leichhardt_resurrection_detail2.jpg",
+    "Detail- Resurrection ",
+    "lightbox[element39]"
+   ],
+   [
+    "mosman_annunciation.jpg",
+    "Painted, stained and leaded antique glass- Annunciation. ",
+    "lightbox[element40]"
+   ],
+   [
+    "mosman_tom.jpg",
+    "Painted, stained and leaded antique glass- St Thomas Aquinas ",
+    "lightbox[element40]"
+   ],
+   [
+    "mosman_francis.jpg",
+    "Painted, stained and leaded antique glass- St Francis of Assisi ",
+    "lightbox[element40]"
+   ],
+   [
+    "mosman_clare.jpg",
+    "Painted, stained and leaded antique glass- St Clare of Assisi ",
+    "lightbox[element40]"
+   ],
+   [
+    "mosman_pat.jpg",
+    "Painted, stained and leaded antique glass- St Patrick ",
+    "lightbox[element40]"
+   ],
+   [
+    "mosman_marymac.jpg",
+    "Painted, stained and leaded antique glass- St Mary of the Cross ",
+    "lightbox[element40]"
+   ],
+   [
+    "mosman_advent.jpg",
+    "Painted, stained and leaded antique glass- Advent ",
+    "lightbox[element40]"
+   ],
+   [
+    "mosman_natitivity.jpg",
+    "Painted, stained and leaded antique glass- Nativity ",
+    "lightbox[element40]"
+   ],
+   [
+    "pyrmont_1.jpg",
+    "Stained and painted glass. Images are as if you were walking around the church. This window broken by messanine floor. ",
+    "lightbox[element41]"
+   ],
+   [
+    "pyrmont_2.jpg",
+    " ",
+    "lightbox[element41]"
+   ],
+   [
+    "pyrmont_3.jpg",
+    " ",
+    "lightbox[element41]"
+   ],
+   [
+    "pyrmont_front.jpg",
+    "3 windows on each side of the nave join the old windows to the sanctuary windows. This is done by consistant leafy backgrounds which change in colour from gold here at the sanctuary to green at the entrance of the church. ",
+    "lightbox[element41]"
+   ],
+   [
+    "pyrmont_7.jpg",
+    " ",
+    "lightbox[element41]"
+   ],
+   [
+    "pyrmont_8.jpg",
+    " ",
+    "lightbox[element41]"
+   ],
+   [
+    "pyrmont_9.jpg",
+    "This window broken by messanine floor. ",
+    "lightbox[element41]"
+   ],
+   [
+    "034_kingsgrove_copy.jpg",
+    "Painted, acid etched, engraved and leaded antique glass- The Creation ",
+    "lightbox[element42]"
+   ],
+   [
+    "035_kgrove.jpg",
+    "Painted, acid etched, engraved and leaded antique glass- The Creation ",
+    "lightbox[element42]"
+   ],
+   [
+    "036_kgrove_copy.jpg",
+    "Painted, acid etched, engraved and leaded antique glass- The Creation ",
+    "lightbox[element42]"
+   ],
+   [
+    "040_kgrove_copy.jpg",
+    "Painted, acid etched, engraved and leaded antique glass- The Creation ",
+    "lightbox[element42]"
+   ],
+   [
+    "038_kgrove_copy.jpg",
+    "Painted, acid etched, engraved and leaded antique glass- The Creation ",
+    "lightbox[element42]"
+   ],
+   [
+    "037_kgrove_copy.jpg",
+    "Painted, acid etched, engraved and leaded antique glass- The Creation ",
+    "lightbox[element42]"
+   ],
+   [
+    "039_kgrove_copy.jpg",
+    "Painted, acid etched, engraved and leaded antique glass- The Creation ",
+    "lightbox[element42]"
+   ],
+   [
+    "031_kellyville_copy.jpg",
+    "Painted, stained and leaded antique glass- The Annunciation. This window was designed to continue and complement windows already carried out in the church by Stephen Moor. ",
+    "lightbox[element43]"
+   ],
+   [
+    "032_k_ville_copy.jpg",
+    "Detail ",
+    "lightbox[element43]"
+   ],
+   [
+    "033_kville_copy.jpg",
+    "Detail ",
+    "lightbox[element43]"
+   ],
+   [
+    "028_carnes_hill_copy.jpg",
+    "Painted, stained and leaded using a mixture of glasses- ceiling light.  ",
+    "lightbox[element44]"
+   ],
+   [
+    "030_c_hill_copy.jpg",
+    "Different angle of the ceiling light. ",
+    "lightbox[element44]"
+   ],
+   [
+    "029_c_hill_copy.jpg",
+    "Baptismal window. ",
+    "lightbox[element44]"
+   ],
+   [
+    "sutherland_full_op_732x459.jpg",
+    "Slab glass cast in epoxy resin- ceiling light. Dalles da Verre ",
+    "lightbox[element45]"
+   ],
+   [
+    "southerlanddetail.jpg",
+    "slab glass and epoxy panel in Blessed Sacrament Chapel. ",
+    "lightbox[element45]"
+   ],
+   [
+    "southerlandround.jpg",
+    "Slab glass, glass and acrylic tubing cast in epoxy resin- ceiling light in Lady Chapel.  ",
+    "lightbox[element45]"
+   ],
+   [
+    "grafton3.jpg",
+    "7 Bishops' clerestory windows, sandblasted, acid etched and engraved on float glass. ",
+    "lightbox[element46]"
+   ],
+   [
+    "grafton_2.jpg",
+    "Detail of engraving and sandblasting. of engraving ",
+    "lightbox[element46]"
+   ],
+   [
+    "grafton_detail.jpg",
+    "Detail of engraving ",
+    "lightbox[element46]"
+   ],
+   [
+    "sacred_heart_full_statue.jpg",
+    "Life size laminated and carved glass figure of the Sacred Heart of Jesus, which stands in front painted, stained and leaded antique glass window. ",
+    "lightbox[element47]"
+   ],
+   [
+    "sacred_heart_full_statue_detail.jpg",
+    "Alternate view of statue. ",
+    "lightbox[element47]"
+   ],
+   [
+    "sacred_heart_sanctuary_lamp.jpg",
+    "Sanctuary Lamp- bent, sandblasted and engraved glass. ",
+    "lightbox[element47]"
+   ],
+   [
+    "sacred_heart_tabernacle.jpg",
+    "Tabernacle- metal frame with inserts of laminated and carved glass. ",
+    "lightbox[element47]"
+   ],
+   [
+    "monavalewindow.jpg",
+    "Detail of window behind statue. ",
+    "lightbox[element47]"
+   ],
+   [
+    "WaverleyFriaryNSW.jpg",
+    "Acid etched, engraved and leaded on a mixture of glasses. ",
+    "lightbox[element50]"
+   ],
+   [
+    "waggawaggafull.jpg",
+    "Six laminated and painted glass doors with side painted windows being leaded - Doors approx 2010mm high ",
+    "lightbox[element53]"
+   ]
+  ],
+  "imgs": [
+   "http://www.homestead.com/~media/elements/shared/javascript_disabled.gif",
+   "header.jpg",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "publishImages/religiousbuildings~~element33~~0.jpg",
+   "publishImages/religiousbuildings~~element33~~1.jpg",
+   "publishImages/religiousbuildings~~element33~~2.jpg",
+   "publishImages/religiousbuildings~~element33~~3.jpg",
+   "publishImages/religiousbuildings~~element33~~4.jpg",
+   "publishImages/religiousbuildings~~element34~~6.jpg",
+   "publishImages/religiousbuildings~~element34~~0.jpg",
+   "publishImages/religiousbuildings~~element34~~1.jpg",
+   "publishImages/religiousbuildings~~element34~~2.jpg",
+   "publishImages/religiousbuildings~~element34~~3.jpg",
+   "publishImages/religiousbuildings~~element34~~4.jpg",
+   "publishImages/religiousbuildings~~element34~~5.jpg",
+   "publishImages/religiousbuildings~~element35~~0.jpg",
+   "publishImages/religiousbuildings~~element35~~1.jpg",
+   "publishImages/religiousbuildings~~element35~~2.jpg",
+   "publishImages/religiousbuildings~~element36~~0.jpg",
+   "publishImages/religiousbuildings~~element36~~7.jpg",
+   "publishImages/religiousbuildings~~element36~~2.jpg",
+   "publishImages/religiousbuildings~~element36~~1.jpg",
+   "publishImages/religiousbuildings~~element36~~4.jpg",
+   "publishImages/religiousbuildings~~element36~~8.jpg",
+   "publishImages/religiousbuildings~~element36~~9.jpg",
+   "publishImages/religiousbuildings~~element36~~3.jpg",
+   "publishImages/religiousbuildings~~element37~~4.jpg",
+   "publishImages/religiousbuildings~~element37~~3.jpg",
+   "publishImages/religiousbuildings~~element37~~0.jpg",
+   "publishImages/religiousbuildings~~element37~~2.jpg",
+   "publishImages/religiousbuildings~~element37~~1.jpg",
+   "publishImages/religiousbuildings~~element38~~0.jpg",
+   "publishImages/religiousbuildings~~element38~~1.jpg",
+   "publishImages/religiousbuildings~~element39~~0.jpg",
+   "publishImages/religiousbuildings~~element39~~1.jpg",
+   "publishImages/religiousbuildings~~element39~~2.jpg",
+   "publishImages/religiousbuildings~~element39~~3.jpg",
+   "publishImages/religiousbuildings~~element39~~4.jpg",
+   "publishImages/religiousbuildings~~element40~~0.jpg",
+   "publishImages/religiousbuildings~~element40~~1.jpg",
+   "publishImages/religiousbuildings~~element40~~2.jpg",
+   "publishImages/religiousbuildings~~element40~~3.jpg",
+   "publishImages/religiousbuildings~~element40~~4.jpg",
+   "publishImages/religiousbuildings~~element40~~5.jpg",
+   "publishImages/religiousbuildings~~element40~~6.jpg",
+   "publishImages/religiousbuildings~~element40~~7.jpg",
+   "publishImages/religiousbuildings~~element41~~1.jpg",
+   "publishImages/religiousbuildings~~element41~~2.jpg",
+   "publishImages/religiousbuildings~~element41~~3.jpg",
+   "publishImages/religiousbuildings~~element41~~0.jpg",
+   "publishImages/religiousbuildings~~element41~~4.jpg",
+   "publishImages/religiousbuildings~~element41~~5.jpg",
+   "publishImages/religiousbuildings~~element41~~6.jpg",
+   "publishImages/religiousbuildings~~element42~~0.jpg",
+   "publishImages/religiousbuildings~~element42~~1.jpg",
+   "publishImages/religiousbuildings~~element42~~2.jpg",
+   "publishImages/religiousbuildings~~element42~~6.jpg",
+   "publishImages/religiousbuildings~~element42~~4.jpg",
+   "publishImages/religiousbuildings~~element42~~3.jpg",
+   "publishImages/religiousbuildings~~element42~~5.jpg",
+   "publishImages/religiousbuildings~~element43~~0.jpg",
+   "publishImages/religiousbuildings~~element43~~1.jpg",
+   "publishImages/religiousbuildings~~element43~~2.jpg",
+   "publishImages/religiousbuildings~~element44~~0.jpg",
+   "publishImages/religiousbuildings~~element44~~2.jpg",
+   "publishImages/religiousbuildings~~element44~~1.jpg",
+   "publishImages/religiousbuildings~~element45~~3.jpg",
+   "publishImages/religiousbuildings~~element45~~1.jpg",
+   "publishImages/religiousbuildings~~element45~~2.jpg",
+   "publishImages/religiousbuildings~~element46~~1.jpg",
+   "publishImages/religiousbuildings~~element46~~0.jpg",
+   "publishImages/religiousbuildings~~element46~~2.jpg",
+   "publishImages/religiousbuildings~~element47~~0.jpg",
+   "publishImages/religiousbuildings~~element47~~1.jpg",
+   "publishImages/religiousbuildings~~element47~~2.jpg",
+   "publishImages/religiousbuildings~~element47~~3.jpg",
+   "publishImages/religiousbuildings~~element47~~5.jpg",
+   "header.jpg",
+   "publishImages/religiousbuildings~~element50~~0.jpg",
+   "publishImages/religiousbuildings~~element53~~0.jpg",
+   "/~site/Scripts_ExternalRedirect/ExternalRedirect.dll?CMD=CMDGetGif&amp;H_SITEID=RTK4&amp;H_AltURL=%2f%7esite%2ftp.gif&amp;H_HSGOTOURL=http%3a%2f%2fweb4.realtracker.com%2fnetpoll%2fimulti.asp%3fuser%3d1754352335%26pn%3d90006%26pp%3dreligiousbuildings%26js%3d0%26b%3d0%26to%3d-360"
+  ]
+ },
+ "Nonreliousbuildings": {
+  "links": [
+   [
+    "043_kite_copy.jpg",
+    "'Lets Fly a Kite' Painted and stained glass 3D kite in stainless steel frame- made in collaboration with Wal Murray ",
+    "lightbox[element42]"
+   ],
+   [
+    "042_kite_copy.jpg",
+    " 'Lets Fly a Kite' detail ",
+    "lightbox[element42]"
+   ],
+   [
+    "044_kite_copy.jpg",
+    "'Lets Fly a Kite' detail from original postion before it was moved to present postion. ",
+    "lightbox[element42]"
+   ],
+   [
+    "bankstown_sculpture.jpg",
+    "Glass sculpture in fish pond. Laser cut, acid etched and sandblasted and then laminated- using float glass. ",
+    "lightbox[element44]"
+   ],
+   [
+    "bankstown_sculpture_detail.jpg",
+    "Glass sculpture- detail of acid etching and sandblasting. ",
+    "lightbox[element44]"
+   ],
+   [
+    "club_bar_front.jpg",
+    "Bar front- tonal sandblasted glass. ",
+    "lightbox[element45]"
+   ],
+   [
+    "club_cut_rondels.jpg",
+    "Brilliant cut rondels laminated onto sandblasted, acid etched and engraved laminated glass. ",
+    "lightbox[element45]"
+   ],
+   [
+    "rsl_1.jpg",
+    "3D figure of Australin digger saluting his dead comrade made in laminated and carved float glass, in front of laminated, etched, sandblasted and engraved window with water feature. ",
+    "lightbox[element46]"
+   ],
+   [
+    "rsl_2.jpg",
+    "Sandblasted figures laminated onto acid etched, sandblasted and engraved background- continuing the image of a military patrol- the images continue along several windows. ",
+    "lightbox[element46]"
+   ],
+   [
+    "rooty_hill1.jpg",
+    "Stained and leaded window in staircase of St Agnes High School, Rooty Hill ",
+    "lightbox[element48]"
+   ],
+   [
+    "rooty_hill2.jpg",
+    "Stained and leaded window in staircase of St Agnes High School, Rooty Hill- window broken by staircase. ",
+    "lightbox[element48]"
+   ],
+   [
+    "rooty_hill_detail_1.jpg",
+    "detail of lead light ",
+    "lightbox[element48]"
+   ],
+   [
+    "rooty_hill_detail_2.jpg",
+    "detail of lead light with painted and silver stained stars ",
+    "lightbox[element48]"
+   ],
+   [
+    "bxhospdoor.jpg",
+    "Door and wall- showing a map of Bathurst and its rivers around the whole Quiet Room- using sandblasting and laminated dichroic glass. ",
+    "lightbox[element49]"
+   ],
+   [
+    "bxhospwall.jpg",
+    "Detail of lamination and sandblasting.  ",
+    "lightbox[element49]"
+   ],
+   [
+    "bxhospwindow.jpg",
+    "Detail of sandblasting.  ",
+    "lightbox[element49]"
+   ],
+   [
+    "bxhospwall2_op_720x437.jpg",
+    "Detail of lamination and sandblasting.  ",
+    "lightbox[element49]"
+   ],
+   [
+    "bxhospaboveneon1_op_720x128.jpg",
+    "Detail of lamination and sandblasting.  ",
+    "lightbox[element49]"
+   ],
+   [
+    "bxhospneon_op_720x132.jpg",
+    "Other rivers in Bathurst delineated by bare argon tubing mounted behind sandblasted glass. ",
+    "lightbox[element49]"
+   ],
+   [
+    "bxhospaboveneondetail.jpg",
+    "Detail of lamination and sandblasting.  ",
+    "lightbox[element49]"
+   ],
+   [
+    "bxhospdooroutside.jpg",
+    "Deatil of the outside of Quiet Room door and wall ",
+    "lightbox[element49]"
+   ],
+   [
+    "bxhospdetail.jpg",
+    "Detail of lamination and sandblasting.  ",
+    "lightbox[element49]"
+   ],
+   [
+    "bxhospdetail2.jpg",
+    "Detail of lamination and sandblasting.  ",
+    "lightbox[element49]"
+   ],
+   [
+    "bxhospdetail3.jpg",
+    "Detail of sandblasting.  ",
+    "lightbox[element49]"
+   ],
+   [
+    "school1.jpg",
+    "Lead light (designed using the school emblem) carried out in mixed glasses. ",
+    "lightbox[element50]"
+   ],
+   [
+    "school1detail_op_720x441.jpg",
+    "Detail of lead light. ",
+    "lightbox[element50]"
+   ],
+   [
+    "club_laminated.jpg",
+    "Laminated, sandblasted, acid etched and engraved onto lamintaed glass window. ",
+    "lightbox[element54]"
+   ],
+   [
+    "bxairportfull.jpg",
+    "Sandblasted images on float glass laminated onto toughened glass- showing the history of Ray Parer and various planes, made in collaboration with Wal Murray. ",
+    "lightbox[element55]"
+   ],
+   [
+    "bxairportdetail4.jpg",
+    "Full Ray Parer panel with text and image. ",
+    "lightbox[element55]"
+   ],
+   [
+    "bxairportdetail2.jpg",
+    "Ray Parer detail ",
+    "lightbox[element55]"
+   ],
+   [
+    "bxairportdetail.jpg",
+    "Deep multilevel sandblasted images of planes with explanatory text. ",
+    "lightbox[element55]"
+   ],
+   [
+    "bxairportdetail3.jpg",
+    "Deep multilevel sandblasted images of planes with explanatory text. ",
+    "lightbox[element55]"
+   ],
+   [
+    "bxairportdetail5_op_720x1909.jpg",
+    "Deep multilevel sandblasted images of planes with explanatory text. ",
+    "lightbox[element55]"
+   ]
+  ],
+  "imgs": [
+   "http://www.homestead.com/~media/elements/shared/javascript_disabled.gif",
+   "header.jpg",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "publishImages/Nonreliousbuildings~~element42~~1.jpg",
+   "publishImages/Nonreliousbuildings~~element42~~0.jpg",
+   "publishImages/Nonreliousbuildings~~element42~~2.jpg",
+   "publishImages/Nonreliousbuildings~~element44~~1.jpg",
+   "publishImages/Nonreliousbuildings~~element44~~0.jpg",
+   "publishImages/Nonreliousbuildings~~element45~~0.jpg",
+   "publishImages/Nonreliousbuildings~~element45~~2.jpg",
+   "publishImages/Nonreliousbuildings~~element46~~0.jpg",
+   "publishImages/Nonreliousbuildings~~element46~~1.jpg",
+   "publishImages/Nonreliousbuildings~~element48~~0.jpg",
+   "publishImages/Nonreliousbuildings~~element48~~1.jpg",
+   "publishImages/Nonreliousbuildings~~element48~~2.jpg",
+   "publishImages/Nonreliousbuildings~~element48~~3.jpg",
+   "publishImages/Nonreliousbuildings~~element49~~0.jpg",
+   "publishImages/Nonreliousbuildings~~element49~~1.jpg",
+   "publishImages/Nonreliousbuildings~~element49~~2.jpg",
+   "publishImages/Nonreliousbuildings~~element49~~5.jpg",
+   "publishImages/Nonreliousbuildings~~element49~~3.jpg",
+   "publishImages/Nonreliousbuildings~~element49~~4.jpg",
+   "publishImages/Nonreliousbuildings~~element49~~6.jpg",
+   "publishImages/Nonreliousbuildings~~element49~~7.jpg",
+   "publishImages/Nonreliousbuildings~~element49~~8.jpg",
+   "publishImages/Nonreliousbuildings~~element49~~9.jpg",
+   "publishImages/Nonreliousbuildings~~element49~~10.jpg",
+   "publishImages/Nonreliousbuildings~~element50~~0.jpg",
+   "publishImages/Nonreliousbuildings~~element50~~1.jpg",
+   "publishImages/Nonreliousbuildings~~element54~~0.jpg",
+   "publishImages/Nonreliousbuildings~~element55~~0.jpg",
+   "publishImages/Nonreliousbuildings~~element55~~1.jpg",
+   "publishImages/Nonreliousbuildings~~element55~~2.jpg",
+   "publishImages/Nonreliousbuildings~~element55~~3.jpg",
+   "publishImages/Nonreliousbuildings~~element55~~4.jpg",
+   "publishImages/Nonreliousbuildings~~element55~~5.jpg",
+   "/~site/Scripts_ExternalRedirect/ExternalRedirect.dll?CMD=CMDGetGif&amp;H_SITEID=RTK4&amp;H_AltURL=%2f%7esite%2ftp.gif&amp;H_HSGOTOURL=http%3a%2f%2fweb4.realtracker.com%2fnetpoll%2fimulti.asp%3fuser%3d1754352335%26pn%3d90006%26pp%3dNonreliousbuildings%26js%3d0%26b%3d0%26to%3d-360"
+  ]
+ },
+ "agedcare": {
+  "links": [
+   [
+    "scalabrini2.jpg",
+    "Stained and painted glass in private chapel nsw ",
+    "lightbox[element40]"
+   ],
+   [
+    "scalabrini1.jpg",
+    "Stained and painted glass in private chapel nsw ",
+    "lightbox[element40]"
+   ],
+   [
+    "darlinghurst_hospice_full.jpg",
+    "Stained and bent glasses laminated onto slumped and engraved backing glass. ",
+    "lightbox[element41]"
+   ],
+   [
+    "darlinghurst_hospice_1.jpg",
+    "Stained and bent glasses laminated onto slumped and engraved backing glass. ",
+    "lightbox[element41]"
+   ],
+   [
+    "darlinghurst_detail3.jpg",
+    "Stained and bent glasses laminated onto slumped and engraved backing glass. ",
+    "lightbox[element41]"
+   ],
+   [
+    "darlinghurst_detail2.jpg",
+    "Detail of stained and bent glasses laminated onto slumped and engraved backing glass. ",
+    "lightbox[element41]"
+   ],
+   [
+    "southerncrosscarecampbell.jpg",
+    "Stained glass window at Southern Cross Care in Campbell ACT ",
+    "lightbox[element43]"
+   ],
+   [
+    "southerncrosscarecampbelldetail.jpg",
+    "Detail ",
+    "lightbox[element43]"
+   ]
+  ],
+  "imgs": [
+   "http://www.homestead.com/~media/elements/shared/javascript_disabled.gif",
+   "header.jpg",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "publishImages/agedcare~~element40~~6.jpg",
+   "publishImages/agedcare~~element40~~5.jpg",
+   "publishImages/agedcare~~element41~~7.jpg",
+   "publishImages/agedcare~~element41~~8.jpg",
+   "publishImages/agedcare~~element41~~9.jpg",
+   "publishImages/agedcare~~element41~~10.jpg",
+   "publishImages/agedcare~~element43~~2.jpg",
+   "publishImages/agedcare~~element43~~1.jpg",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/~site/Scripts_ExternalRedirect/ExternalRedirect.dll?CMD=CMDGetGif&amp;H_SITEID=RTK4&amp;H_AltURL=%2f%7esite%2ftp.gif&amp;H_HSGOTOURL=http%3a%2f%2fweb4.realtracker.com%2fnetpoll%2fimulti.asp%3fuser%3d1754352335%26pn%3d90006%26pp%3dagedcare%26js%3d0%26b%3d0%26to%3d-360"
+  ]
+ },
+ "privateresidences": {
+  "links": [
+   [
+    "private_residence_bishop_nswfull.jpg",
+    "Full image placement of windows. Concept Christ's Passion, leaded antique glass. ",
+    "lightbox[element42]"
+   ],
+   [
+    "private_residence_bishop_nsw3.jpg",
+    " ",
+    "lightbox[element42]"
+   ],
+   [
+    "private_residence_bishop_nsw4.jpg",
+    " ",
+    "lightbox[element42]"
+   ],
+   [
+    "private_residence_bishop_nsw5.jpg",
+    " ",
+    "lightbox[element42]"
+   ],
+   [
+    "private_residence_bishop_nsw6.jpg",
+    " ",
+    "lightbox[element42]"
+   ],
+   [
+    "private_residence_bishop_nsw7.jpg",
+    " ",
+    "lightbox[element42]"
+   ],
+   [
+    "private_residence_bishop_nsw2.jpg",
+    "Acided, painted and stained heraldic shield laminated on sandblasted ground. ",
+    "lightbox[element42]"
+   ],
+   [
+    "clague_private_house.jpg",
+    "Underwater Forms, 2002, laminated, sandblasted and engraved. ",
+    "lightbox[element43]"
+   ],
+   [
+    "Evening_Drought.jpg",
+    "Evening Drought, double laminated, painted and etched antique glass panel. ",
+    "lightbox[element44]"
+   ],
+   [
+    "kiama_private_house.jpg",
+    "Drought image, painted and leaded  antique glass window. ",
+    "lightbox[element45]"
+   ],
+   [
+    "private_house_mirror.jpg",
+    "Bent glass laminated on sandblasted and engraved mirror. ",
+    "lightbox[element46]"
+   ],
+   [
+    "private_residence_mirror.jpg",
+    "Sandblated and engraved mirror. ",
+    "lightbox[element47]"
+   ],
+   [
+    "triptych_private_house.jpg",
+    "Detail from circular triptych, Evening Image Sofala, 1994, painted and copper foiled antique glass. ",
+    "lightbox[element49]"
+   ]
+  ],
+  "imgs": [
+   "http://www.homestead.com/~media/elements/shared/javascript_disabled.gif",
+   "header.jpg",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "publishImages/privateresidences~~element42~~0.jpg",
+   "publishImages/privateresidences~~element42~~3.jpg",
+   "publishImages/privateresidences~~element42~~4.jpg",
+   "publishImages/privateresidences~~element42~~5.jpg",
+   "publishImages/privateresidences~~element42~~7.jpg",
+   "publishImages/privateresidences~~element42~~6.jpg",
+   "publishImages/privateresidences~~element42~~2.jpg",
+   "publishImages/privateresidences~~element43~~0.jpg",
+   "publishImages/privateresidences~~element44~~1.jpg",
+   "publishImages/privateresidences~~element45~~0.jpg",
+   "publishImages/privateresidences~~element46~~0.jpg",
+   "publishImages/privateresidences~~element47~~0.jpg",
+   "publishImages/privateresidences~~element49~~0.jpg",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/~site/Scripts_ExternalRedirect/ExternalRedirect.dll?CMD=CMDGetGif&amp;H_SITEID=RTK4&amp;H_AltURL=%2f%7esite%2ftp.gif&amp;H_HSGOTOURL=http%3a%2f%2fweb4.realtracker.com%2fnetpoll%2fimulti.asp%3fuser%3d1754352335%26pn%3d90006%26pp%3dprivateresidences%26js%3d0%26b%3d0%26to%3d-360"
+  ]
+ },
+ "restoration": {
+  "links": [
+   [
+    "ascrose.jpg",
+    "Rose window- fully restored ",
+    "lightbox[element46]"
+   ],
+   [
+    "asc5full.jpg",
+    "Ambulatory windows ",
+    "lightbox[element46]"
+   ],
+   [
+    "ascfigurewdetail.jpg",
+    "Restored ambulatory window ",
+    "lightbox[element46]"
+   ],
+   [
+    "ascdetail.jpg",
+    "Restored ambulatory window- detail ",
+    "lightbox[element46]"
+   ],
+   [
+    "ascchoirfigure3_op_720x2117.jpg",
+    "Clerestory windows- restored ",
+    "lightbox[element46]"
+   ],
+   [
+    "ascchoirfigure2.jpg",
+    "Clerestory windows- restored ",
+    "lightbox[element46]"
+   ],
+   [
+    "ascchoirfigure1.jpg",
+    "Clerestory windows- restored ",
+    "lightbox[element46]"
+   ],
+   [
+    "ascwarriorschapel.jpg",
+    "Warrior chapel window- fully restored ",
+    "lightbox[element46]"
+   ],
+   [
+    "ascarticle.jpg",
+    "Article from Western Advocate 2013 ",
+    "lightbox[element47]"
+   ]
+  ],
+  "imgs": [
+   "http://www.homestead.com/~media/elements/shared/javascript_disabled.gif",
+   "header.jpg",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "publishImages/restoration~~element46~~0.jpg",
+   "publishImages/restoration~~element46~~1.jpg",
+   "publishImages/restoration~~element46~~6.jpg",
+   "publishImages/restoration~~element46~~2.jpg",
+   "publishImages/restoration~~element46~~3.jpg",
+   "publishImages/restoration~~element46~~4.jpg",
+   "publishImages/restoration~~element46~~5.jpg",
+   "publishImages/restoration~~element46~~7.jpg",
+   "publishImages/restoration~~element47~~0.jpg",
+   "/~site/Scripts_ExternalRedirect/ExternalRedirect.dll?CMD=CMDGetGif&amp;H_SITEID=RTK4&amp;H_AltURL=%2f%7esite%2ftp.gif&amp;H_HSGOTOURL=http%3a%2f%2fweb4.realtracker.com%2fnetpoll%2fimulti.asp%3fuser%3d1754352335%26pn%3d90006%26pp%3drestoration%26js%3d0%26b%3d0%26to%3d-360"
+  ]
+ },
+ "exhibitions": {
+  "links": [
+   [
+    "008_crowning_copy.jpg",
+    "Crowning \u2013 laminated and carved float glass ",
+    "lightbox[element87]"
+   ],
+   [
+    "009_crowning_copy.jpg",
+    "Crowning, detail. laminated, carved and polished float glass. ",
+    "lightbox[element87]"
+   ],
+   [
+    "010_building_block_copy.jpg",
+    "Building Block, laminated, carved and polished float glass ",
+    "lightbox[element87]"
+   ],
+   [
+    "7_stages_of_woman.jpg",
+    "7 Stages of Woman, laminated and carved float glass, metal hinge fittings. ",
+    "lightbox[element89]"
+   ],
+   [
+    "7_stages_of_woman_detail.jpg",
+    "7 Stages of Woman detail of hollow carvings inside polished laminated balls. ",
+    "lightbox[element89]"
+   ],
+   [
+    "021_mother_or_child.jpg",
+    "Mother or Child detail  ",
+    "lightbox[element91]"
+   ],
+   [
+    "Faith.jpg",
+    "Faith, 1987, laminated and carved glass. Power House Museum Collection, Sydney.  ",
+    "lightbox[element92]"
+   ],
+   [
+    "Faithdetailt.jpg",
+    "Faith detail. ",
+    "lightbox[element92]"
+   ],
+   [
+    "Hope.jpg",
+    "Hope, 1987, laminated, carved and polished glass. Power House Museum Collection, Sydney. ",
+    "lightbox[element92]"
+   ],
+   [
+    "Hopedetail.jpg",
+    " ",
+    "lightbox[element92]"
+   ],
+   [
+    "013_gift_copy.jpg",
+    "The Gift, 1987, laminated and carved float glass. Private collection Adelaide ",
+    "lightbox[element92]"
+   ],
+   [
+    "014_web.jpg",
+    "The Web, 1987, engraving. Private collection USA ",
+    "lightbox[element92]"
+   ],
+   [
+    "contained3Box_op_720x284.jpg",
+    "Contained 3, Cast and polished glass with negative space image inside. Collected by Bathurst Regional Gallery to tour with 'Art in a Suitcase' ",
+    "lightbox[element93]"
+   ],
+   [
+    "025_nude_copy.jpg",
+    "Nude 2002, fused, slummped and cast Bullseye glass. ",
+    "lightbox[element97]"
+   ],
+   [
+    "026_celtic_goddess_copy.jpg",
+    "Celtic Goddess, 2003, fused and slumped Bullseye glass ",
+    "lightbox[element97]"
+   ],
+   [
+    "027_modern_goddess_copy.jpg",
+    "Modern Goddess, 2003, watercolour ",
+    "lightbox[element97]"
+   ],
+   [
+    "Caul.jpg",
+    "Caul- knitted and fired fibre glass.  ",
+    "lightbox[element98]"
+   ],
+   [
+    "caul_detail.jpg",
+    "Caul- knitted and fired fibre glass- detail. ",
+    "lightbox[element98]"
+   ],
+   [
+    "paddy12_op_720x504.jpg",
+    "The Fishermen- 12 different kniited Aran patterns in fibre glass, fired and then slumped. ",
+    "lightbox[element100]"
+   ],
+   [
+    "paddy12detail.jpg",
+    "The Fishermen detail. ",
+    "lightbox[element100]"
+   ],
+   [
+    "paddybirds_op_720x492.jpg",
+    "Bird foetuses engraved inside float glass- then polished - sitting in bowl representing water ",
+    "lightbox[element101]"
+   ],
+   [
+    "paddybirds2_op_720x440.jpg",
+    "Fish foetuses engraved inside float glass- then polished - sitting in bowl representing water. ",
+    "lightbox[element101]"
+   ],
+   [
+    "paddyturtledetail.jpg",
+    "detail of Turtle series- internally carved, laminated and polished. ",
+    "lightbox[element101]"
+   ],
+   [
+    "paddycorn.jpg",
+    "Fused, slumped, painted and engraved float glass- Corn ",
+    "lightbox[element101]"
+   ],
+   [
+    "paddysoy.jpg",
+    "Fused, slumped, painted and engraved on float glass- Soy ",
+    "lightbox[element101]"
+   ],
+   [
+    "paddyeuclayptus.jpg",
+    "Fused, slumped, painted and engraved on float glass- Eucalyptus 1 ",
+    "lightbox[element101]"
+   ],
+   [
+    "paddygumnut.jpg",
+    "Fused, slumped, painted and engraved on float glass- Eucalyptus 2 ",
+    "lightbox[element101]"
+   ],
+   [
+    "paddywattle.jpg",
+    "Fused, slumped, painted and engraved on float glass- Wattle 1 ",
+    "lightbox[element101]"
+   ],
+   [
+    "paddyjustnotcricket.JPG",
+    "Just Not Cricket, 2013. Knitted fibre glass cricket sweater placed on polished glass stool with a 10 second recurring projection loop of camouflage pattern. ",
+    "lightbox[element102]"
+   ],
+   [
+    "paddycamoranamok13.jpg",
+    "Just Not Cricket, 2013 alternate setting. ",
+    "lightbox[element102]"
+   ],
+   [
+    "paddyrobinson-Pink_fullimage.jpg",
+    "Pink: Drawn thread and embroidered fibreglass, fired - approx 1300 x 400 mm ",
+    "lightbox[element107]"
+   ]
+  ],
+  "imgs": [
+   "http://www.homestead.com/~media/elements/shared/javascript_disabled.gif",
+   "header.jpg",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "header.jpg",
+   "publishImages/exhibitions~~element87~~0.jpg",
+   "publishImages/exhibitions~~element87~~2.jpg",
+   "publishImages/exhibitions~~element87~~3.jpg",
+   "publishImages/exhibitions~~element89~~0.jpg",
+   "publishImages/exhibitions~~element89~~1.jpg",
+   "publishImages/exhibitions~~element91~~0.jpg",
+   "publishImages/exhibitions~~element91~~1.jpg",
+   "publishImages/exhibitions~~element91~~2.jpg",
+   "publishImages/exhibitions~~element92~~2.jpg",
+   "publishImages/exhibitions~~element92~~3.jpg",
+   "publishImages/exhibitions~~element92~~4.jpg",
+   "publishImages/exhibitions~~element92~~5.jpg",
+   "publishImages/exhibitions~~element92~~0.jpg",
+   "publishImages/exhibitions~~element92~~1.jpg",
+   "publishImages/exhibitions~~element93~~1.jpg",
+   "publishImages/exhibitions~~element93~~0.jpg",
+   "publishImages/exhibitions~~element93~~3.jpg",
+   "publishImages/exhibitions~~element93~~4.jpg",
+   "publishImages/exhibitions~~element93~~2.jpg",
+   "publishImages/exhibitions~~element94~~0.jpg",
+   "publishImages/exhibitions~~element95~~0.jpg",
+   "publishImages/exhibitions~~element95~~1.jpg",
+   "publishImages/exhibitions~~element95~~2.jpg",
+   "publishImages/exhibitions~~element97~~0.jpg",
+   "publishImages/exhibitions~~element97~~1.jpg",
+   "publishImages/exhibitions~~element97~~2.jpg",
+   "publishImages/exhibitions~~element98~~0.jpg",
+   "publishImages/exhibitions~~element98~~1.jpg",
+   "publishImages/exhibitions~~element100~~0.jpg",
+   "publishImages/exhibitions~~element100~~1.jpg",
+   "publishImages/exhibitions~~element101~~0.jpg",
+   "publishImages/exhibitions~~element101~~1.jpg",
+   "publishImages/exhibitions~~element101~~8.jpg",
+   "publishImages/exhibitions~~element101~~3.jpg",
+   "publishImages/exhibitions~~element101~~6.jpg",
+   "publishImages/exhibitions~~element101~~4.jpg",
+   "publishImages/exhibitions~~element101~~5.jpg",
+   "publishImages/exhibitions~~element101~~7.jpg",
+   "publishImages/exhibitions~~element102~~0.jpg",
+   "publishImages/exhibitions~~element102~~1.jpg",
+   "publishImages/exhibitions~~element107~~0.jpg",
+   "/~site/Scripts_ExternalRedirect/ExternalRedirect.dll?CMD=CMDGetGif&amp;H_SITEID=RTK4&amp;H_AltURL=%2f%7esite%2ftp.gif&amp;H_HSGOTOURL=http%3a%2f%2fweb4.realtracker.com%2fnetpoll%2fimulti.asp%3fuser%3d1754352335%26pn%3d90006%26pp%3dexhibitions%26js%3d0%26b%3d0%26to%3d-360"
+  ]
+ },
+ "bridgetexhibitions": {
+  "links": [
+   [
+    "bridgetsmiles_op_720x612.jpg",
+    "'Courtesy Smile', 2007, installation of 50 cast smiles cast from life, installed in 4 x 7' light box walls with 2 small entrances. ",
+    "lightbox[element102]"
+   ],
+   [
+    "bridget1smiles.jpg",
+    "Courtesy Smiles, 2007, cast glass- cast from life. ",
+    "lightbox[element102]"
+   ],
+   [
+    "bridget2smiles.jpg",
+    "Courtesy Smiles, 2007, cast glass- cast from life. ",
+    "lightbox[element102]"
+   ],
+   [
+    "bridget3smiles.jpg",
+    "Courtesy Smiles, 2007, cast glass- cast from life. ",
+    "lightbox[element102]"
+   ],
+   [
+    "bridgetscreenprintedsmiles.jpg",
+    "Courtesy Smiles, 2007, screen printed on float glass. ",
+    "lightbox[element102]"
+   ],
+   [
+    "bridgetscreenprintedsmilesdetail.jpg",
+    "Courtesy Smiles, 2007, screen printed on float glass. Detail ",
+    "lightbox[element102]"
+   ],
+   [
+    "Thomas_Bridget_MA15_.jpg",
+    "MA15+, 2008, cast and coldworked glass, 1 of series of 6 ",
+    "lightbox[element104]"
+   ],
+   [
+    "Thomas_Bridget_Self_Portrait_copy.jpg",
+    "Self Portrait, 2008, cast and cold worked glass ",
+    "lightbox[element104]"
+   ],
+   [
+    "bridget1.jpg",
+    "My Response to the DipEd, 2009, Cut and coldworked 3mm black glass letters, glued into a stack. Collected and lives in Melbourne. ",
+    "lightbox[element105]"
+   ],
+   [
+    "bridgetsmilecircle.jpg",
+    "Proposed piece using cast glass smiles. ",
+    "lightbox[element105]"
+   ],
+   [
+    "Thomas_Bridget_Failure_To_Launch.jpg",
+    "Failure to Launch. 2010. Cast and cold worked glass ",
+    "lightbox[element106]"
+   ],
+   [
+    "bridgetfailuretolaunch.jpg",
+    "Failure to Launch detail ",
+    "lightbox[element106]"
+   ],
+   [
+    "bridgettwitter.jpg",
+    "Do You Twitter? 2010, Mould blown and colworked glass birds- dimensions variable ",
+    "lightbox[element106]"
+   ],
+   [
+    "doyoutwitter2.jpg",
+    "Do You Twitter? Detail ",
+    "lightbox[element106]"
+   ],
+   [
+    "Thomas_Bridget_Hostess_copy.jpg",
+    "Hostess, 2010. Self life casting and hot mould blown glass sections, which breaks down into 8 serving bowls, presented standing as complete 6'3\" figure. ",
+    "lightbox[element106]"
+   ],
+   [
+    "Hostess_detail_2_copy.jpg",
+    "Hostess, 2010. Detail of head with lid. ",
+    "lightbox[element106]"
+   ],
+   [
+    "Eat_.jpg",
+    "Hand To Mouth, 2012. cutlery, mug handles and napkin ring- clear glass life-cast fingers- added stainless steel cutlery parts, bowl stipple engraved, mug is blown with cast fingers attached hot. ",
+    "lightbox[element107]"
+   ],
+   [
+    "handsandcuttlery_op_720x452.jpg",
+    "Detail of stipple engraving and knife and fork ",
+    "lightbox[element107]"
+   ],
+   [
+    "poetinthegrass2.jpg",
+    "Poet in the Grass, 2012, Slumped 10mm float glass from life casting 900 cm x 1300 cm- displayed on 2m x 3m grass and flowering garden. ",
+    "lightbox[element108]"
+   ],
+   [
+    "poetinthegrass1.jpg",
+    "Poet in the Grass, detail. ",
+    "lightbox[element108]"
+   ],
+   [
+    "poetinthegrass3.jpg",
+    "Poet in the Grass, detail. ",
+    "lightbox[element108]"
+   ],
+   [
+    "poetintheleaves.jpg",
+    "Poet in the Leaves, 2013, slumped 10mm float glass- proposed piece for Scenic World, Katoomba. ",
+    "lightbox[element108]"
+   ],
+   [
+    "trees1.jpg",
+    "Tree.psd, 2014, 1300 x 720mm laminated antique glass squares 10mm x 10mm.  ",
+    "lightbox[element109]"
+   ],
+   [
+    "treees2.jpg",
+    "Tree.psd, 2014, 1300 x 720mm laminated antique glass squares 10mm x 10mm. different light ",
+    "lightbox[element109]"
+   ],
+   [
+    "treees3.jpg",
+    "Tree.psd, 2014, detail. ",
+    "lightbox[element109]"
+   ],
+   [
+    "7_stages_of_man_op_720x304.jpg",
+    "7 Stages of Man, 2004, digital image with hand made bronze seed pod. ",
+    "lightbox[element113]"
+   ],
+   [
+    "bridgethandbowl.jpg",
+    "Serving Plate, 2013, 28 cm diameter slumped float glass from life-cast hands and sculpted plate. Exhibited with Hostess and other slumped bowls.   ",
+    "lightbox[element115]"
+   ],
+   [
+    "bridgethandbowl2.jpg",
+    "Serving Plate, 2013, alternate view. ",
+    "lightbox[element115]"
+   ],
+   [
+    "bridgethandbowl3.jpg",
+    "Serving Plate, 2013, detail. ",
+    "lightbox[element115]"
+   ],
+   [
+    "Bs_Building_Blocks.jpg",
+    "Bs Building Blocks, sandblasted, engraved and copperfoiled 3D building blocks- 6 cm x 6 cm- with different images engraved- birds, boats, boots, bilbys,etc. Show was currated by Mel George and collected by CMAG. ",
+    "lightbox[element116]"
+   ],
+   [
+    "Bs_Building_Blocks_and_others.jpg",
+    "Image of A B C D E F taken from https://www.craftact.org.au/alphabet - check this for the details of other artists. ",
+    "lightbox[element116]"
+   ],
+   [
+    "Bridget_Thomas-_Arete_full.jpg",
+    "Arete - contained photographic image in laminated glass overlaid with laminated glass parquet  - 1350 x 450 mm high ",
+    "lightbox[element120]"
+   ]
+  ],
+  "imgs": [
+   "http://www.homestead.com/~media/elements/shared/javascript_disabled.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "header.jpg",
+   "header.jpg",
+   "publishImages/bridgetexhibitions~~element102~~0.jpg",
+   "publishImages/bridgetexhibitions~~element102~~1.jpg",
+   "publishImages/bridgetexhibitions~~element102~~2.jpg",
+   "publishImages/bridgetexhibitions~~element102~~3.jpg",
+   "publishImages/bridgetexhibitions~~element102~~4.jpg",
+   "publishImages/bridgetexhibitions~~element102~~5.jpg",
+   "publishImages/bridgetexhibitions~~element104~~0.jpg",
+   "publishImages/bridgetexhibitions~~element104~~1.jpg",
+   "publishImages/bridgetexhibitions~~element105~~0.jpg",
+   "publishImages/bridgetexhibitions~~element105~~1.jpg",
+   "publishImages/bridgetexhibitions~~element106~~5.jpg",
+   "publishImages/bridgetexhibitions~~element106~~0.jpg",
+   "publishImages/bridgetexhibitions~~element106~~1.jpg",
+   "publishImages/bridgetexhibitions~~element106~~2.jpg",
+   "publishImages/bridgetexhibitions~~element106~~4.jpg",
+   "publishImages/bridgetexhibitions~~element106~~3.jpg",
+   "publishImages/bridgetexhibitions~~element107~~0.jpg",
+   "publishImages/bridgetexhibitions~~element107~~1.jpg",
+   "publishImages/bridgetexhibitions~~element108~~1.jpg",
+   "publishImages/bridgetexhibitions~~element108~~0.jpg",
+   "publishImages/bridgetexhibitions~~element108~~2.jpg",
+   "publishImages/bridgetexhibitions~~element108~~4.jpg",
+   "publishImages/bridgetexhibitions~~element109~~0.jpg",
+   "publishImages/bridgetexhibitions~~element109~~1.jpg",
+   "publishImages/bridgetexhibitions~~element109~~2.jpg",
+   "publishImages/bridgetexhibitions~~element113~~0.jpg",
+   "publishImages/bridgetexhibitions~~element115~~0.jpg",
+   "publishImages/bridgetexhibitions~~element115~~1.jpg",
+   "publishImages/bridgetexhibitions~~element115~~2.jpg",
+   "publishImages/bridgetexhibitions~~element116~~0.jpg",
+   "publishImages/bridgetexhibitions~~element116~~1.jpg",
+   "publishImages/bridgetexhibitions~~element120~~0.jpg",
+   "/~site/Scripts_ExternalRedirect/ExternalRedirect.dll?CMD=CMDGetGif&amp;H_SITEID=RTK4&amp;H_AltURL=%2f%7esite%2ftp.gif&amp;H_HSGOTOURL=http%3a%2f%2fweb4.realtracker.com%2fnetpoll%2fimulti.asp%3fuser%3d1754352335%26pn%3d90006%26pp%3dbridgetexhibitions%26js%3d0%26b%3d0%26to%3d-360"
+  ]
+ },
+ "publications": {
+  "links": [
+   [
+    "publicationimagesinglass.jpg",
+    " ",
+    "lightbox[element50]"
+   ],
+   [
+    "O_and_G_1_publication.jpg",
+    " ",
+    "lightbox[element50]"
+   ],
+   [
+    "O_and_G_3_publication.jpg",
+    " ",
+    "lightbox[element50]"
+   ],
+   [
+    "ranamok13cover.jpg",
+    " ",
+    "lightbox[element51]"
+   ],
+   [
+    "ranamok13.jpg",
+    " ",
+    "lightbox[element51]"
+   ],
+   [
+    "paddycamoranamok13.jpg",
+    " ",
+    "lightbox[element51]"
+   ],
+   [
+    "ranamok12cover.jpg",
+    " ",
+    "lightbox[element52]"
+   ],
+   [
+    "ranamok12.jpg",
+    " ",
+    "lightbox[element52]"
+   ],
+   [
+    "paddy12_op_720x504publications.jpg",
+    " ",
+    "lightbox[element52]"
+   ],
+   [
+    "stainedcover.jpg",
+    " ",
+    "lightbox[element53]"
+   ],
+   [
+    "stainedcatalogue.jpg",
+    " ",
+    "lightbox[element53]"
+   ],
+   [
+    "craft_arts1.jpg",
+    " ",
+    "lightbox[element54]"
+   ],
+   [
+    "craft_arts_2_copy.jpg",
+    " ",
+    "lightbox[element54]"
+   ]
+  ],
+  "imgs": [
+   "http://www.homestead.com/~media/elements/shared/javascript_disabled.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "/tp.gif",
+   "header.jpg",
+   "header.jpg",
+   "publishImages/publications~~element50~~2.jpg",
+   "publishImages/publications~~element50~~0.jpg",
+   "publishImages/publications~~element50~~1.jpg",
+   "publishImages/publications~~element51~~0.jpg",
+   "publishImages/publications~~element51~~1.jpg",
+   "publishImages/publications~~element51~~2.jpg",
+   "publishImages/publications~~element52~~0.jpg",
+   "publishImages/publications~~element52~~1.jpg",
+   "publishImages/publications~~element52~~2.jpg",
+   "publishImages/publications~~element53~~0.jpg",
+   "publishImages/publications~~element53~~1.jpg",
+   "publishImages/publications~~element54~~1.jpg",
+   "publishImages/publications~~element54~~0.jpg",
+   "/~site/Scripts_ExternalRedirect/ExternalRedirect.dll?CMD=CMDGetGif&amp;H_SITEID=RTK4&amp;H_AltURL=%2f%7esite%2ftp.gif&amp;H_HSGOTOURL=http%3a%2f%2fweb4.realtracker.com%2fnetpoll%2fimulti.asp%3fuser%3d1754352335%26pn%3d90006%26pp%3dpublications%26js%3d0%26b%3d0%26to%3d-360"
+  ]
+ },
+ "aboutus": {
+  "links": [],
+  "imgs": [
+   "http://www.homestead.com/~media/elements/shared/javascript_disabled.gif",
+   "header.jpg",
+   "bridget2.jpg",
+   "kath.jpg",
+   "paddy.JPG",
+   "/~site/Scripts_ExternalRedirect/ExternalRedirect.dll?CMD=CMDGetGif&amp;H_SITEID=RTK4&amp;H_AltURL=%2f%7esite%2ftp.gif&amp;H_HSGOTOURL=http%3a%2f%2fweb4.realtracker.com%2fnetpoll%2fimulti.asp%3fuser%3d1754352335%26pn%3d90006%26pp%3daboutus%26js%3d0%26b%3d0%26to%3d-360"
+  ]
+ },
+ "contact": {
+  "links": [],
+  "imgs": [
+   "http://www.homestead.com/~media/elements/shared/javascript_disabled.gif",
+   "header.jpg",
+   "contact1.jpg",
+   "/~site/Scripts_ExternalRedirect/ExternalRedirect.dll?CMD=CMDGetGif&amp;H_SITEID=RTK4&amp;H_AltURL=%2f%7esite%2ftp.gif&amp;H_HSGOTOURL=http%3a%2f%2fweb4.realtracker.com%2fnetpoll%2fimulti.asp%3fuser%3d1754352335%26pn%3d90006%26pp%3dcontact%26js%3d0%26b%3d0%26to%3d-360"
+  ]
+ }
+}
