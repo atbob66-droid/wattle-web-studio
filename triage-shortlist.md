@@ -521,3 +521,19 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: info@unitedmeasures.com (on http://unitedmeasures.com)
 - YP: https://www.yellowpages.com.au/coburg-north-vic/bpp/united-measures-580794338 | phone 0412 837 820 | years ? | hours: Wed - Sat 11:00 am - 5:00 pm
 - search: picture-framers:seymour-vic | swept 2026-12-05
+
+### Total Pest Management — Garbutt, QLD 4814
+- status: to check
+- dated score: 6 (no viewport (not mobile), © 2023, font/center/frames, jquery 1.12, few photos)
+- site: https://totalpestnq.com.au/
+- email: admin@totalpestnq.com.au (on https://totalpestnq.com.au/)
+- YP: https://www.yellowpages.com.au/garbutt-qld/bpp/total-pest-management-580755761 | phone (07) 4779 6200 | years 14 | hours: Mon - Fri 8:00 am - 4:00 pm
+- search: pest-control:ingham-qld | swept 2026-12-05
+
+### Shoalhaven Trophy & Engraving Centre — Nowra, NSW 2541
+- status: to check
+- dated score: 3 (© 2020, no https, jquery 1.12)
+- site: http://www.shoalhaventrophies.com.au
+- email: fntrophycentre@bigpond.com (on http://www.shoalhaventrophies.com.au)
+- YP: https://www.yellowpages.com.au/nowra-nsw/bpp/shoalhaven-trophy-engraving-centre-580722528 | phone (02) 4480 7007 | years ? | hours: Mon - Fri 9:00 am - 5:00 pm; Sat 9:30 am - 12:30 pm
+- search: trophies:ulladulla-nsw | swept 2026-12-05

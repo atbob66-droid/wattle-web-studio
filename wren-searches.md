@@ -184,3 +184,4 @@ Format: `- YYYY-MM-DD | trade | town | STATE | candidates checked | leads saved`
 - 2026-12-06 | triage sweep (40 pairs) | various | all | ~200 sites checked | see shortlist
 - 2026-12-06 | triage sweep (40 pairs) | various | all | ~200 sites checked | 1 lead saved (Adelaide Northern Fencing)
 - 2026-12-06 | triage sweep (40 pairs) | various | all | 131 sites checked | 0 leads saved (4 shortlisted)
+- 2026-12-06 | triage sweep (40 pairs) | various | all | ~100 sites checked | 0 leads saved (2 shortlisted)
