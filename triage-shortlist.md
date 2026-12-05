@@ -203,7 +203,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: glaziers:orange-nsw | swept 2026-12-05
 
 ### Lasty's Automotive — South Geelong, VIC 3220
-- status: to check
+- status: rejected: only 3 thin pages with lorem ipsum filler, not enough content
 - dated score: 6 (© 2014, no https, generator: RapidWeaver)
 - site: http://www.lastysautomotive.com.au
 - email: darren@lastys.com.au (on http://www.lastysautomotive.com.au/Contact/index.html)
@@ -211,7 +211,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: panel-beaters:colac-vic | swept 2026-12-05
 
 ### Blackman Gallery — Clare, SA 5453
-- status: to check
+- status: lead saved
 - dated score: 3 (© 2013)
 - site: https://www.blackmangallery.com.au/
 - email: info@blackmangallery.com.au (on https://www.blackmangallery.com.au/)
@@ -219,7 +219,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: picture-framers:kadina-sa | swept 2026-12-05
 
 ### Elphicks Earthmoving — wagga-wagga-nsw
-- status: to check
+- status: rejected: no hours published and ABN ambiguous, trading not provable
 - dated score: 3 (no © year, no https, generator: WordPress 4.4.29)
 - site: http://www.elphicksearthmoving.com.au
 - email: elphicksearthmoving@live.com.au (on http://www.elphicksearthmoving.com.au)
