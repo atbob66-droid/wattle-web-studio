@@ -1,0 +1,193 @@
+<!DOCTYPE html
+  PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+  <title>Contact Us - Ray Tobin Signs Dubbo - Signwriter - Signs - Signage</title>
+  <meta name="keywords" content="" />
+  <meta name="description" content="" />
+  <link rel="stylesheet" type="text/css" href="assets/css/colorbox.css" />
+  <link rel="stylesheet" type="text/css" href="assets/css/global.css" />
+  <script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/1.6.2/jquery.js"></script>
+  <script type="text/javascript">
+
+    var _gaq = _gaq || [];
+    _gaq.push(['_setAccount', 'UA-2815545-64']);
+    _gaq.push(['_trackPageview']);
+
+    (function () {
+      var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+      ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+      var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+    })();
+
+  </script>
+</head>
+
+<body>
+  <div id="header">
+    <div class="inner">
+      <div class="logo"><img src="assets/img/ray_tobin_logo.png" width="284" height="149" /></div>
+      <div class="giraffe" style="left: 766px; top: 21px;"><img src="assets/img/ray_tobin_giraffe.png" width="195"
+          height="220" /></div>
+
+      <br />
+      <ul class="main">
+        <li><a href='/home'>Home</a></li>
+        <li><a href='/about-us'>About Us</a></li>
+        <li><a href='/services'>Services</a></li>
+        <li><a href='/contact-us'>Contact Us</a></li>
+      </ul>
+    </div>
+  </div>
+  <div id="content">
+    <div class="inner">
+      <div class="leftsidebar">
+        <h1>Your Complete Sign Service!</h1>
+        <div class="sidebar_nav">
+          <ul>
+            <li><a href='/illuminated-signs'>Illuminated Signs</a></li>
+            <li><a href='/large-format-digital-printing'>Large Format Digital Printing</a></li>
+            <li><a href='/neon-signs'>Neon Signs</a></li>
+            <li><a href='/signs-built-erected'>Signs Built &amp; Erected</a></li>
+            <li><a href='/banners'>Banners</a></li>
+            <li><a href='/vehicles'>Vehicles</a></li>
+            <li><a href='/shop-fronts'>Shop Fronts</a></li>
+            <li><a href='/engraved-signs'>Engraved Signs</a></li>
+            <li><a href='/safety-signs'>Safety Signs</a></li>
+            <li><a href='/braile-signs'>Braile Signs</a></li>
+            <li><a href='/screen-printing'>Screen Printing</a></li>
+            <li><a href='/fridge-magnets'>Fridge Magnets</a></li>
+          </ul>
+        </div>
+        <div class="sidebar_details">
+          <h1>Established 1984</h1>
+          <h2>Locally manufactured</h2>
+          <p class="sidebar_details_gold">6884 2793</p>
+          <p class="sidebar_details_gold">0418 638 138 </p>
+          <p>Unit 2 / 15 McKenzie Street Dubbo</p>
+          <p>ray@raytobinsigns.com.au</p>
+        </div>
+      </div>
+      <div class="innercontent">
+        <table style="width: 100%;" border="0" cellspacing="5" cellpadding="5">
+          <tbody>
+            <tr>
+              <td style="width: 250px;" colspan="2" valign="top">
+                <p>For more information please contact us either by phone or email, or simply completing the form.</p>
+                <div id="contactdetails">
+                  <p><strong>CONTACT DETAILS</strong></p>
+                  <p>15 McKenzie Street Dubbo</p>
+                  <p><strong>p. 02 6884 2793</strong></p>
+                  <p><strong>m. 0418 638 138</strong></p>
+                  <p>e. <a href="mailto:ray@raytobinsigns.com.au">ray@raytobinsigns.com.au</a></p>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td colspan="2" valign="top">
+                <p>You can use the form on this page to contact us, We look forward to hearing from you soon.</p>
+                <div id="contactFormArea">
+                  <form enctype='multipart/form-data' id='contactForm' method='post'><input type='hidden' name='form-name' value='contactForm' />
+                    <fieldset>
+                      <p>
+                        <label for="name">Name </label>
+                        <br />
+                        <input class="input" type="text" name="name" id="name" value="" />
+                      </p>
+                      <p>
+                        <label for="email">E-mail </label>
+                        <br />
+                        <input class="input" type="text" name="replyto_email" id="email" value="" />
+                      </p>
+                      <p>
+                        <label for="subject">Subject </label>
+                        <br />
+                        <input class="input" type="text" name="subject" id="subject" value="" />
+                      </p>
+                      <p>
+                        <label for="message">Message </label>
+                        <br />
+                        <textarea name="message" id="message" cols="50" rows="5"></textarea>
+                      </p>
+                      <p><input type="submit" class="btn" name="send" value="Submit" /></p>
+
+
+                      <input type="hidden" name="recipient_email" value="ray@raytobinsigns.com.au" />
+
+                    </fieldset>
+                  </form>
+
+                  <div id="response"></div>
+
+                  <script>
+                    const contactForm = document.getElementById("contactForm");
+
+                    const handleSubmit = (event) => {
+                      event.preventDefault();
+
+                      const formData = new FormData(contactForm);
+
+                      document.getElementById("response").innerHTML = "Sending...";
+                      const responseElement = document.getElementById("response");
+                      responseElement.innerHTML = "Sending...";
+                      responseElement.className = "sending";
+
+                      console.log("Form Data:", new URLSearchParams(formData).toString())
+
+
+                      fetch("/", {
+                        method: "POST",
+                        headers: { "Content-Type": "application/x-www-form-urlencoded" },
+                        body: new URLSearchParams(formData).toString(),
+                      })
+                        .then(() => {
+                          responseElement.className = "success";
+                          responseElement.innerHTML = "Thank you for your enquiry. A member of our team will be in touch shortly.";
+                          contactForm.reset();
+
+                        })
+                        .catch((error) => {
+                          responseElement.className = "error";
+                          responseElement.innerHTML = "An error occurred. Please email you enquiry to ray@raytobinsigns.com.au";
+                        });
+                    };
+
+                    contactForm.addEventListener("submit", handleSubmit);
+                  </script>
+                </div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="clear"></div>
+      </div>
+      <div class="clear"></div>
+    </div>
+  </div>
+  <div id="footer">
+    <div class="inner">
+      <ul>
+        <li><a href='/privacy-policy'>Privacy Policy</a></li>
+        <li><a href='/terms-of-use'>Terms of Use</a></li>
+        <li><a href='/site-map'>Site Map</a></li>
+      </ul>
+      <div class="copyright">&copy; 2011 - 2023 Ray Tobin Signs Dubbo - Signwriter - Signs - Signage
+      </div>
+    </div>
+    <script type="text/javascript" src="assets/js/slideshow.js"></script>
+    <script type="text/javascript" src="assets/js/jquery.innerfade.js"></script>
+    <script type="text/javascript" src="assets/js/jquery.cycle.js"></script>
+    <script type="text/javascript" src="assets/js/jquery.hoverIntent.min.js"></script>
+    <script type="text/javascript" src="assets/js/jquery.colorbox-min.js"></script>
+    <script type="text/javascript" src="assets/js/global.js"></script>
+    <!--[if IE 6]>
+	<script type="text/javascript" src="assets/js/DD_belatedPNG.min.js"></script>
+	<script type="text/javascript">
+		DD_belatedPNG.fix('.credit, #submitSubscribe');
+	</script>
+<![endif]-->
+</body>
+
+</html>
