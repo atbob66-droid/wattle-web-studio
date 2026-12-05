@@ -185,3 +185,43 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: admin@simplycabinets.com.au (on https://simplycabinets.com.au/contact-us/)
 - YP: https://www.yellowpages.com.au/vasse-wa/bpp/simply-cabinets-580309389 | phone (08) 9755 8111 | years 22 | hours: Mon - Fri 7:00 am - 3:00 pm; Sat - Sun Closed
 - search: cabinet-makers:collie-wa | swept 2026-12-05
+
+### J Anderson & Co Pty Ltd — North Geelong, VIC 3215
+- status: to check
+- dated score: 9 (no viewport (not mobile), © 2018, no https, table layout, font/center/frames)
+- site: http://www.janderson.com.au
+- email: fred@janderson.com.au (on http://www.janderson.com.au/contact.html)
+- YP: https://www.yellowpages.com.au/north-geelong-vic/bpp/j-anderson-co-pty-ltd-576337470 | phone (03) 5240 4888 | years ? | hours: Mon - Fri 7:30 am - 5:00 pm; Sat - Sun Closed
+- search: steel-fabricators:colac-vic | swept 2026-12-05
+
+### Finglinna Studios Pty Ltd — Crudine, NSW 2795
+- status: to check
+- dated score: 8 (no viewport (not mobile), no © year, no https, font/center/frames, generator: Homestead SiteBuilder)
+- site: http://www.finglinna.com
+- email: bridget@finglinna.com (on http://www.finglinna.com/contact.html)
+- YP: https://www.yellowpages.com.au/crudine-nsw/bpp/finglinna-studios-pty-ltd-580274046 | phone 0413 800 245 | years 37 | hours: Mon - Fri 9:00 am - 5:30 pm; Sat - Sun Closed
+- search: glaziers:orange-nsw | swept 2026-12-05
+
+### Lasty's Automotive — South Geelong, VIC 3220
+- status: to check
+- dated score: 6 (© 2014, no https, generator: RapidWeaver)
+- site: http://www.lastysautomotive.com.au
+- email: darren@lastys.com.au (on http://www.lastysautomotive.com.au/Contact/index.html)
+- YP: https://www.yellowpages.com.au/south-geelong-vic/bpp/lastys-automotive-580289718 | phone (03) 5222 3010 | years ? | hours: Mon - Fri 8:00 am - 5:00 pm; Sat - Sun Closed
+- search: panel-beaters:colac-vic | swept 2026-12-05
+
+### Blackman Gallery — Clare, SA 5453
+- status: to check
+- dated score: 3 (© 2013)
+- site: https://www.blackmangallery.com.au/
+- email: info@blackmangallery.com.au (on https://www.blackmangallery.com.au/)
+- YP: https://www.yellowpages.com.au/clare-sa/bpp/blackman-gallery-580275903 | phone (08) 8842 1444 | years 14 | hours: Mon - Fri 9:00 am - 6:00 pm; Sat - Sun Closed
+- search: picture-framers:kadina-sa | swept 2026-12-05
+
+### Elphicks Earthmoving — wagga-wagga-nsw
+- status: to check
+- dated score: 3 (no © year, no https, generator: WordPress 4.4.29)
+- site: http://www.elphicksearthmoving.com.au
+- email: elphicksearthmoving@live.com.au (on http://www.elphicksearthmoving.com.au)
+- YP: https://www.yellowpages.com.au/nationwide/bpp/elphicks-earthmoving-579703231 | phone 0419 164 232 | years ? | hours: none on YP
+- search: fencing-contractors:wagga-wagga-nsw | swept 2026-12-05
