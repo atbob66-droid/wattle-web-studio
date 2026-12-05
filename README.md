@@ -14,8 +14,10 @@ can be off. You manage everything from your phone: Gmail drafts to approve,
 - `agents/wren.md`, `agents/juno.md`, `agents/ola.md` — each agent's instructions.
 - `scripts/` — `deploy_preview.py` (Netlify preview, with safety checks),
   `delete_preview.py`, `make_preview.py`, `check_site.py`, `screenshot.mjs`,
-  `screenshot-url.mjs`, `dns_check.py`, `status.py`, `make_zip.py`.
+  `screenshot-url.mjs`, `dns_check.py`, `status.py`, `make_zip.py`,
+  `triage.py` (Wren's Yellow Pages sweep).
 - State: `leads/`, `contacted.csv`, `do-not-contact.txt`, `wren-searches.md`,
+  `triage-shortlist.md` / `triage-*.csv` (Wren's sweeps),
   `sending-log.md`, `logs/*.log`, `TODO.md`.
 
 ## Your daily loop (phone)

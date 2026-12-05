@@ -13,98 +13,77 @@ build sites.
 
 ## The loop
 
-Repeat until **15 leads are waiting** or you've done **20 searches this run**:
+Repeat until **15 leads are waiting**, or you've done **4 sweeps and worked
+through the shortlist**:
 
-1. **Pick a new search**: one trade/service + one Australian city or regional
-   town, not already in `wren-searches.md` (exact trade+town pair). Spread them:
-   - rotate through every state and territory (NSW, VIC, QLD, WA, SA, TAS, ACT,
-     NT) — look at the last ~30 lines of `wren-searches.md` and favour the
-     states and trades that appear least;
-   - mostly regional towns and suburbs, not just capitals (e.g. Dubbo, Bendigo,
-     Mackay, Bunbury, Mount Gambier, Launceston, Alice Springs, Tamworth,
-     Warrnambool, Gympie, Albany, Whyalla, Devonport, Queanbeyan…);
-   - trades: plumbers, electricians, builders, painters, roofers, fencers,
-     concreters, tilers, cafés, bakeries, hairdressers, barbers, beauty salons,
-     cleaners, landscapers, gardeners, mechanics, auto electricians, tyre shops,
-     pet groomers, dog trainers, photographers, picture framers, upholsterers,
-     florists, locksmiths, removalists, saddlers, bike shops, butchers, small
-     shops, signwriters, glaziers, pest control, pool services, mobile
-     mechanics, small engine repairs, caravan repairs, joiners, cabinetmakers.
-2. **Record the search immediately** in `wren-searches.md` as
-   `- YYYY-MM-DD | <trade> | <town> | <STATE> | <n candidates> | <n leads saved>`
-   (update the counts when done with it).
-3. **Search** for candidates, and check **at least 6–10 businesses per
-   search**, not just the top 2–3. Top search results are mostly businesses
-   with modern, SEO'd sites, so dig deeper:
-   - Use directories to *list* businesses (never as a source of email):
-     `curl -sL -A "Mozilla/5.0" "https://www.yellowpages.com.au/search/listings?clue=<trade>&locationClue=<town>+<STATE>"`,
-     truelocal.com.au, hipages, localsearch.com.au, the town's chamber of
-     commerce/business directory page. Collect each listing's own website.
-   - WebSearch variations that surface older sites: `<trade> <town>
-     "copyright 2015"` (also 2012–2019), `<trade> <town> "best viewed"`,
-     `<trade> <town> site:.com.au -facebook -yellowpages`, `<trade> <town>
-     family owned since`, `<town> <trade> "contact us" "email"`.
-   - Quickly triage each candidate's homepage (curl + grep for viewport meta,
-     copyright year, `http://` only, table layouts, old jQuery/Flash,
-     Weebly/old Wix "wsite" markers). Only spend time on the ones that look
-     dated or messy; drop modern Squarespace/Duda/new-Wix/Elementor sites
-     immediately.
-   - If curl gets a bot-check page, try
-     `node scripts/screenshot-url.mjs <url> /tmp/wren-shot` (a real browser)
-     before giving up.
-   Ignore directory listings as sources of email addresses (they help you
-   *find* businesses, never for contact details).
-4. For each candidate, quickly reject anything on the skip list (studio.md §7),
-   already in `leads/`, `contacted.csv` or `do-not-contact.txt` (grep the
-   domain and the name). Then check every lead rule (studio.md §8) **properly**:
+1. **Work the shortlist first.** Open `triage-shortlist.md` and take entries
+   with `status: to check`, best dated score first. Skip any with a `!!`
+   no-unsolicited-email flag (set `status: rejected: no-unsolicited statement`).
+2. **If fewer than ~5 entries are waiting to check, sweep:**
+   `python3 scripts/triage.py --pick 40 --no-website` (about a minute). It
+   picks 40 new Yellow Pages trade+town pairs, favouring older trades
+   (signwriters, upholsterers, framers, saddlery, butchers, bakeries, mower and
+   small-engine repairs, fabricators, agricultural machinery, caravan repairs…)
+   and towns of ~5,000–40,000 people in every state, and learns from
+   `triage-pairs.csv` which trades produce. It opens every listed website and
+   only shortlists sites that look dated **and** show an email on their own
+   pages; modern builders, dead sites and sites with no email are dropped
+   automatically. New finds go into `triage-shortlist.md`; every checked domain
+   goes into `triage-seen.csv` (not re-checked for 60 days). Then go back to 1.
+   - You may also pass your own pairs: `python3 scripts/triage.py signwriters:dubbo-nsw butchers:mudgee-nsw`
+     (Yellow Pages slugs: `/<town>-<state>/<category>`, as in the script's lists).
+   - Add one line per sweep to `wren-searches.md`:
+     `- YYYY-MM-DD | triage sweep (40 pairs) | various | all | <n sites checked> | <n leads saved>`.
+   - Don't use WebSearch footer-phrase searches (`"copyright 2015"`, `"best viewed"`):
+     search engines ignore them and they've produced nothing.
+3. **Deep-check each shortlisted business** against every lead rule (studio.md
+   §8) **properly** — the script is only a filter:
+   - Reject anything on the skip list (studio.md §7), already in `leads/`,
+     `contacted.csv` or `do-not-contact.txt` (grep the domain and the name).
    - **Open sites with `curl` in Bash, not the WebFetch tool** (WebFetch only
-     returns a short summary, which is not good enough to verify anything).
-     The environment has full network access. Use
-     `curl -sL -m 25 -A "Mozilla/5.0" <url> -o /tmp/page.html` then grep/read the
-     HTML. If one site is down or blocks you, move on to the next candidate.
-   - Fetch the site (`curl -sL -m 20`, follow redirects; check `http://` vs
-     `https://`; look for viewport meta tag; copyright year; broken images/links
-     via a few HEAD requests; dated styling/tables/Flash; page weight).
-     For a visual check you may screenshot it:
+     returns a short summary). `curl -sL -m 25 -A "Mozilla/5.0" <url> -o /tmp/page.html`
+     then grep/read the HTML; check every page, broken images/links (a few
+     HEAD requests), phone layout. For a visual check:
      `node scripts/screenshot-url.mjs <url> /tmp/wren-shot` (desktop + phone).
-   - Find the email on **their own site** — the page URL where it appears.
-     Decode obfuscated `mailto:`/Cloudflare email-protection if present.
-     Look for "no unsolicited email"-type statements.
-   - Trading evidence with dates: Google/Facebook reviews in the last 6 months,
-     social posts in the last 3 months, current hours, ABN status on
-     abr.business.gov.au (`https://abr.business.gov.au/Search/ResultsActive?SearchText=<name>`).
-     **Where dated trading evidence usually turns up** (Google Maps and
-     Facebook pages often won't load with curl, so try these):
-     - ABN: first look for an ABN printed on their own site (footer, contact,
-       terms page), then `curl -sL "https://abr.business.gov.au/ABN/View?abn=<ABN>"`
-       for its status. When searching ABN Lookup by name, match on the
-       postcode/state and the trading name; if it's still ambiguous, it
+     A © year that updates itself doesn't make an old site modern — judge the
+     site, not the footer.
+   - Confirm the email on **their own site** and the exact page URL. Decode
+     obfuscated `mailto:`/Cloudflare email-protection if present. Look for
+     "no unsolicited email"-type statements.
+   - Trading evidence with dates (two proofs, studio.md §8). The shortlist
+     gives the Yellow Pages hours and years in business as a start; per
+     Robert's ruling an **Active ABN + currently published hours** counts as
+     two proofs. Where else dated evidence turns up:
+     - ABN: first look for an ABN on their own site (footer, contact, terms),
+       then `curl -sL "https://abr.business.gov.au/ABN/View?abn=<ABN>"`.
+       When searching ABN Lookup by name
+       (`https://abr.business.gov.au/Search/ResultsActive?SearchText=<name>`),
+       match on postcode/state and trading name; if still ambiguous it
        doesn't count.
      - Review sites with dated reviews that curl can open: hipages.com.au,
        oneflare.com.au, productreview.com.au, yellowpages.com.au,
        truelocal.com.au, wordofmouth.com.au, yelp.com.au, houzz.com.au.
-     - WebSearch result snippets that show dates for their Facebook/Instagram
-       posts or Google reviews (e.g. search `"<business name>" <town> facebook`
-       or `"<business name>" reviews`). Record the snippet, its date and URL.
-     - Dated content on their own site: a news/blog post, "closed over
-       Christmas 2026" or public-holiday hours notice, a 2026 price list or
-       promotion, an events calendar.
-     - Recent local news or council/market listings naming them.
-     Spend no more than ~5 minutes per candidate; if two dated items can't be
-     found, reject it and move on (that's normal, many candidates fail).
+     - WebSearch snippets showing dates for their Facebook/Instagram posts or
+       Google reviews (`"<business name>" <town> facebook`). Record snippet,
+       date and URL.
+     - Dated content on their own site (2026 holiday hours, price list, news).
+     Spend no more than ~5 minutes per business; many fail, that's normal.
    - Enough real content (text, photos, services) for a full site.
-5. If it passes everything, **write `leads/<slug>/lead.md`** (template below),
-   then immediately:
-   `git add -A && git commit -m "wren: lead <slug>" && git pull --rebase && git push`.
-6. Usually aim for 1–3 leads per search. Quality over quantity: a lead you're
-   not sure about is not a lead.
+4. **Record the outcome** in `triage-shortlist.md` on that entry's status line:
+   `lead saved`, `near-miss` (then add it to near-misses.md, below) or
+   `rejected: <short reason>`. If it passes everything, **write
+   `leads/<slug>/lead.md`** (template below), then immediately
+   `git add -A && git commit -m "wren: lead <slug>" && git pull --rebase origin main && git push origin HEAD:main`.
+   Commit `triage-*.csv` and `triage-shortlist.md` after every sweep too.
+5. Quality over quantity: a lead you're not sure about is not a lead.
 
 ## No-website leads
 
-Spend roughly **one search in three** on businesses with no website at all.
-- Find them: Yellow Pages / TrueLocal / hipages / Oneflare listings that show a
-  phone number but no website link; WebSearch `<trade> <town>` results where
-  the business only has a Facebook page; `"<trade>" <town> facebook` searches.
+Spend roughly **one run in five** on businesses with no website at all (they
+rarely have a clean, confirmable email, so old websites come first).
+- Find them: the "NO WEBSITE on YP" list printed by `triage.py --no-website`
+  (name, phone, hours, YP page), then `"<business name>" <town> facebook`
+  searches for their own page.
 - Confirm there's no site: WebSearch `"<business name>" <town>` and check
   their Facebook/Google profile for a website field. Any site of their own
   (even a free Wix/Weebly one) means it's a normal lead, not no-website.
@@ -193,6 +172,6 @@ Spend roughly **one search in three** on businesses with no website at all.
 ## End of run
 
 Append to `logs/wren.log`:
-`YYYY-MM-DD HH:MM (Sydney) | searches: N | leads saved: N | waiting for Juno: N | next: <idea>`
+`YYYY-MM-DD HH:MM (Sydney) | sweeps: N | shortlist checked: N | leads saved: N | waiting for Juno: N | next: <idea>`
 Then commit and push. Your final message is a short summary: searches done,
 leads saved (names + towns), queue size.
