@@ -181,3 +181,4 @@ Format: `- YYYY-MM-DD | trade | town | STATE | candidates checked | leads saved`
 - 2026-12-06 | triage sweep (40 pairs) | various | all | see shortlist | 0 saved yet
 - 2026-12-06 | triage sweep (40 pairs) | various | all | 216 sites checked | 1 lead saved (Rural Wrecking Inverell)
 - 2026-12-06 | triage sweep (40 pairs) | various | all | ~200 sites checked | see shortlist
+- 2026-12-06 | triage sweep (40 pairs) | various | all | ~200 sites checked | see shortlist

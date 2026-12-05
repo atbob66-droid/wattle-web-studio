@@ -417,3 +417,51 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: wfm@westnet.com.au (on https://whyallaforeshoremarine.com.au/)
 - YP: https://www.yellowpages.com.au/whyalla-sa/bpp/whyalla-foreshore-marine-580285318 | phone (08) 8645 7676 | years 27 | hours: Mon - Fri 8:00 am - 5:30 pm; Sat 8:00 am - 12:00 pm; Sun Closed
 - search: trophies:port-pirie-sa | swept 2026-12-05
+
+### Adelaide Custom Glass and Etching — Plympton, SA 5038
+- status: to check
+- dated score: 4 (no © year, font/center/frames, jquery 1.8, weebly, few photos)
+- site: https://www.customglassetch.com/
+- email: adelaidecustomglassandetching@yahoo.com (on https://www.customglassetch.com/contact.html)
+- YP: https://www.yellowpages.com.au/plympton-sa/bpp/adelaide-custom-glass-and-etching-581023770 | phone 0423 327 866 | years ? | hours: Mon - Fri 9:30 am - 4:00 pm; Sat - Sun Closed
+- search: trophies:gawler-sa | swept 2026-12-05
+
+### O'Brien Electrical & Air Conditioning Bendigo — East Bendigo, VIC 3550
+- status: to check
+- dated score: 4 (© 2014, jquery 1.10, gen: IdeaBank Pty Ltd - Copyright (C) 2006-2014. All rights reserved.)
+- site: https://www.laserelectrical.com.au/
+- email: getlaser@lasergroup.com.au (on https://www.laserelectrical.com.au/)
+- YP: https://www.yellowpages.com.au/east-bendigo-vic/bpp/obrien-electrical-air-conditioning-bendigo-580766583 | phone (03) 5442 1455 | years 52 | hours: Mon - Fri 7:30 am - 5:00 pm; Sat - Sun Closed
+- search: electricians-electrical-contractors:maryborough-vic | swept 2026-12-05
+
+### Yass Valley Smash Repairs — Yass, NSW 2582
+- status: to check
+- dated score: 4 (no viewport (not mobile), no © year, no https)
+- site: http://yassvalleysmashrepairs.com.au/
+- email: enquiry@yassvalleysmashrepairs.com.au (on http://yassvalleysmashrepairs.com.au/)
+- YP: https://www.yellowpages.com.au/yass-nsw/bpp/yass-valley-smash-repairs-580896136 | phone (02) 6226 1766 | years ? | hours: none on YP
+- search: panel-beaters:queanbeyan-nsw | swept 2026-12-05
+
+### AAA Silverwarerestoration — Glynde, SA 5070
+- status: to check
+- dated score: 3 (© 2019, no https)
+- site: http://www.silverwarerestoration.com.au
+- email: silverwarerestoration@yahoo.com (on http://www.silverwarerestoration.com.au)
+- YP: https://www.yellowpages.com.au/glynde-sa/bpp/aaa-silverwarerestoration-580648727 | phone (08) 8336 7173 | years 43 | hours: none on YP
+- search: trophies:gawler-sa | swept 2026-12-05
+
+### Fells Powerline & Electrical Pty Ltd — Daylesford, VIC 3460
+- status: to check
+- dated score: 3 (© 2018, no https, gen: WordPress 6.2.16)
+- site: http://fellselectrical.com
+- email: admin@fellselectrical.com (on http://fellselectrical.com)
+- YP: https://www.yellowpages.com.au/daylesford-vic/bpp/fells-powerline-electrical-pty-ltd-580273268 | phone (03) 5348 2492 | years 80 | hours: Mon - Fri 7:30 am - 4:30 pm; Sat - Sun Closed
+- search: electricians-electrical-contractors:maryborough-vic | swept 2026-12-05
+
+### Powercom Electrical — Prospect Vale, TAS 7250
+- status: to check
+- dated score: 3 (© 2013, gen: WordPress 5.2.21)
+- site: https://powercomelectrical.com.au/local-electricians/
+- email: simonf@powercomelectrical.com.au (on https://powercomelectrical.com.au/local-electricians/)
+- YP: https://www.yellowpages.com.au/prospect-vale-tas/bpp/powercom-electrical-580290576?lid=1002195891828 | phone (03) 6154 2578 | years 26 | hours: Mon - Sun Open 24 Hours
+- search: electricians-electrical-contractors:launceston-tas | swept 2026-12-05
