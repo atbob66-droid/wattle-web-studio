@@ -11,7 +11,7 @@
 - address: Craigmore SA 5114 (service area: Adelaide northern suburbs; owner Dennis Vidal)
 - hours: Mon–Thu 7:00am–5:00pm; Fri 9:00am–5:00pm; Sat–Sun closed (Yellow Pages, checked 2026-12-06; not on own site)
 - score: 4
-- found: 2026-12-06 by Wren (search: fencing-contractors in Goondiwindi/triage sweep 4)
+- found: 2026-12-06 by Wren (search: YP triage sweep 4, fencing-contractors)
 - Building Licence on contact page: BLD207161 (printed on their own site, may be quoted as on the site)
 
 ## Services
