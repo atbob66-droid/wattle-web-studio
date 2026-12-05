@@ -26,3 +26,5 @@ $50 setup + $29/month (promo until 31 December): a two-artist studio that will w
 - Not used on purpose: the scanned Western Advocate article and the magazine/catalogue page scans (other publishers' pages); they're listed as text.
 - Bridget's portrait on their site is only 150px wide, so it's shown small; a better photo of Bridget (and recent work after 2014) would lift the About and exhibition pages.
 - The content is from their site, which hasn't been updated since about 2014 (latest exhibition 2014); worth asking them what's new.
+
+preview: https://finglinna-studios-crudine--wattle-previews.netlify.app
