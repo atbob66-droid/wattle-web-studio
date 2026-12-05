@@ -523,7 +523,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: picture-framers:seymour-vic | swept 2026-12-05
 
 ### Total Pest Management — Garbutt, QLD 4814
-- status: to check
+- status: rejected: single-page site builder, thin content
 - dated score: 6 (no viewport (not mobile), © 2023, font/center/frames, jquery 1.12, few photos)
 - site: https://totalpestnq.com.au/
 - email: admin@totalpestnq.com.au (on https://totalpestnq.com.au/)
@@ -531,7 +531,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: pest-control:ingham-qld | swept 2026-12-05
 
 ### Shoalhaven Trophy & Engraving Centre — Nowra, NSW 2541
-- status: to check
+- status: rejected: modern responsive site (viewport, FA 6.7)
 - dated score: 3 (© 2020, no https, jquery 1.12)
 - site: http://www.shoalhaventrophies.com.au
 - email: fntrophycentre@bigpond.com (on http://www.shoalhaventrophies.com.au)
