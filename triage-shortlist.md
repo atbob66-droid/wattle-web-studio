@@ -331,7 +331,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: glaziers:wonthaggi-vic | swept 2026-12-05
 
 ### Rusden Europro Automotive — Fyshwick, ACT 2609
-- status: to check
+- status: lead saved
 - dated score: 3 (no © year, no https, generator: WordPress 3.3.2)
 - site: http://www.rusdeneuropro.com.au
 - email: rusdeneuropro@gmail.com (on http://www.rusdeneuropro.com.au)
