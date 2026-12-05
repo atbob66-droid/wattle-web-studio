@@ -6,7 +6,7 @@ can be off. You manage everything from your phone: Gmail drafts to approve,
 
 | Agent | Job | When (Sydney) | Model |
 |---|---|---|---|
-| **Wren** — scout | Finds and checks leads → `leads/<slug>/lead.md` | 7am, 11am, 3pm, 7pm | Sonnet |
+| **Wren** — scout | Finds and checks leads → `leads/<slug>/lead.md` | every hour, 6:25am–10:25pm | Sonnet |
 | **Juno** — designer | Builds a complete site + private preview on Netlify | every hour 8am–11pm | Opus |
 | **Ola** — outreach | Gmail **drafts** of pitches, replies, follow-ups; records; opt-outs | every 2 h 8am–8pm | Sonnet |
 
