@@ -187,7 +187,7 @@ index_body = f'''
       <h2>A wide variety of signage</h2>
       <p class="lead">Here are some of the main kinds of work we do. See <a href="services.html">signs &amp; services</a> for the full list.</p>
     </div>
-    <div class="cards">{what_cards}</div>
+    <div class="cards cards-3">{what_cards}</div>
   </div>
 </section>
 
@@ -316,7 +316,7 @@ resto_body = f'''
     <div>
       <p class="eyebrow">Carriages &amp; jinkers</p>
       <h2>Carriages, jinkers, buggies and wagons</h2>
-      <p>Refurbishment of carriages and jinkers is one of our specialties. Wheels, panels and lettering are painted and lined by hand, the way they were originally done.</p>
+      <p>Refurbishment of carriages and jinkers is one of our specialties. Wheels, panels and lettering are painted and lined by hand.</p>
       <ul class="tick-list">
         <li>Refurbishment of carriages, jinkers and buggies</li>
         <li>Hand-painted wheels, lining and scroll work</li>
@@ -466,11 +466,11 @@ contact_body = f'''
       <ul class="contact-list">
         <li>{icon('phone')}<div><strong>Phone / fax</strong><a href="{TEL}">{PHONE}</a></div></li>
         <li>{icon('mail')}<div><strong>Email</strong><a href="mailto:{EMAIL}">{EMAIL}</a></div></li>
-        <li>{icon('pin')}<div><strong>Workshop</strong>82 Emily Street, Seymour VIC 3660<br><a href="https://www.google.com/maps/search/?api=1&amp;query=82+Emily+Street+Seymour+VIC+3660">Open in Google Maps</a></div></li>
+        <li>{icon('pin')}<div><strong>Workshop</strong>82 Emily Street, Seymour VIC 3660</div></li>
         <li>{icon('mail')}<div><strong>Postal address</strong>PO Box 178, Seymour VIC 3661</div></li>
         <li>{icon('clock')}<div><strong>Hours</strong>Open Monday to Friday</div></li>
       </ul>
-      <iframe class="map" title="Map showing Burgess Signs at 82 Emily Street, Seymour" src="https://maps.google.com/maps?q=82%20Emily%20Street%2C%20Seymour%20VIC%203660&amp;z=15&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      <div class="findus"><p class="eyebrow" style="color:var(--gold)">Find the workshop</p><p class="findus-addr">82 Emily Street<br>Seymour VIC 3660</p><a class="btn btn-primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=82+Emily+Street+Seymour+VIC+3660">{icon('pin', False)} Get directions</a></div>
     </div>
     <form class="form" name="contact" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="bot-field">
       <h2>Send us a message</h2>

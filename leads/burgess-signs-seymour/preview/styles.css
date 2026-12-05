@@ -225,3 +225,9 @@ dialog.lightbox button{position:absolute;top:.3rem;right:.3rem;background:var(--
 .big-mark b{font-size:3.6rem}
 
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.section-dark .photo-card,.section-dark .photo-card:hover{color:var(--ink)}
+.section-dark .photo-card .more{color:var(--red-dark)}
+@media (min-width:760px){.cards-3{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1000px){.cards-3{grid-template-columns:repeat(3,1fr)}}
+.findus{background:var(--ink);color:#fff;border-radius:14px;padding:1.6rem;border-left:8px solid var(--red);background-image:repeating-linear-gradient(-45deg,rgba(255,255,255,.03) 0 14px,transparent 14px 28px)}
+.findus-addr{font-family:var(--head);font-weight:800;font-size:1.5rem;line-height:1.25;margin-bottom:1.1rem}
