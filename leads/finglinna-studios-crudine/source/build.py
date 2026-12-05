@@ -257,9 +257,9 @@ hero_imgs = [(pic("religiousbuildings", "Blessed Sacrament"), "Annunciation wind
 triptych = "".join(f'<figure class="lancet l{i}"><img src="{p}" alt="{esc(a)}"></figure>' for i, (p, a) in enumerate(hero_imgs))
 
 cats = [("religiousbuildings.html", "Religious buildings", pic("religiousbuildings", "Our Lady of Fatima", 1), "Painted, acid-etched, engraved and leaded antique glass ceiling, The Creation, Our Lady of Fatima, Kingsgrove", "Windows, ceiling lights, screens, a carved glass statue and doors for churches, cathedrals and a friary."),
-        ("Nonreliousbuildings.html", "Public buildings", pic("Nonreliousbuildings", "Bathurst Memorial"), "Let's Fly a Kite, a painted and stained glass 3D kite in a stainless steel frame, Bathurst Memorial Entertainment Centre", "Entertainment centres, schools, a hospital quiet room, an airport and clubs."),
+        ("Nonreliousbuildings.html", "Public buildings", pic("Nonreliousbuildings", "Bankstown RSL"), "Glass sculpture in a fish pond: laser-cut, acid-etched, sandblasted and laminated float glass, Bankstown RSL", "Entertainment centres, schools, a hospital quiet room, an airport and clubs."),
         ("agedcare.html", "Aged care", pic("agedcare", "Sacred Heart Hospice"), "Stained and bent glasses laminated onto slumped and engraved backing glass, Sacred Heart Hospice, Darlinghurst", "Chapels and quiet spaces at Sacred Heart Hospice, Southern Cross Care and a private chapel."),
-        ("privateresidences.html", "Private residences", pic("privateresidences", "Private residence, Kiama"), "Drought image, painted and leaded antique glass window in a private house at Kiama", "Windows, mirrors, panels and a private chapel for homes across NSW.")]
+        ("privateresidences.html", "Private residences", pic("privateresidences", "Private residence, O'Connell"), "Underwater Forms, 2002, laminated, sandblasted and engraved glass in a private house at O'Connell", "Windows, mirrors, panels and a private chapel for homes across NSW.")]
 cat_cards = "".join(f'''<a class="cat" href="{h}"><img src="{p}" alt="{esc(a)}"><span class="cat-body"><span class="cat-title">{t}</span><span class="cat-text">{x}</span><span class="cat-more">View {t.lower()} {ic("arrow")}</span></span></a>''' for h, t, p, a, x in cats)
 
 techniques = ["Stained, painted &amp; leaded glass", "Slab glass &ndash; dalles de verre", "Engraving", "Laminating", "Sandblasting &amp; acid etching", "Fused &amp; slumped glass", "Cast glass", "Knitted &amp; embroidered fibre glass"]
@@ -551,7 +551,7 @@ about = f'''<section class="page-hero">
 </section>
 <section class="section stone">
   <div class="wrap person flip">
-    <img src="images/bridget-thomas.jpg" alt="Bridget Thomas">
+    <img class="small" src="images/bridget-thomas.jpg" alt="Bridget Thomas">
     <div>
       <p class="eyebrow eyebrow-dark">Glass artist</p>
       <h2>Bridget Thomas</h2>
