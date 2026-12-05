@@ -326,7 +326,7 @@ food = f'''
         <p>Chicken and leek, potato, lamb shank in red wine, chilli and pizza pies, plus our silver medal steak pies. Pasties and sausage rolls every day.</p>
       </article>
       <article class="food-card">
-        {fig("images/vanilla-slice-hot-chocolate.jpg","A vanilla slice on a plate beside a tall hot chocolate","food-img",lazy=False)}
+        {fig("images/lamington-sponge.jpg","A cream-filled lamington sponge cake","food-img",lazy=False)}
         <h2>Vanilla slice &amp; cakes</h2>
         <p>Our &lsquo;Australia&rsquo;s Best&rsquo; vanilla slice, fresh cream cakes, eclairs, mocha rings, choc rolls, cream kisses, rum balls and donuts.</p>
       </article>
@@ -364,7 +364,7 @@ food = f'''
       </ul>
       <p class="quote">&hellip;and of course, as Mable says, &ldquo;it was very very nice&rdquo;.</p>
     </div>
-    {fig("images/pizza-pies-baking.jpg","Pies and pizza pies baking in the oven","rounded")}
+    {fig("images/pizza-pies-baking.jpg","Golden baked goods fresh from the oven","rounded")}
   </div>
 </section>
 '''

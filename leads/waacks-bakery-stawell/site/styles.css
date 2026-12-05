@@ -141,7 +141,7 @@ svg{width:1.2em;height:1.2em;fill:none;stroke:currentColor;stroke-width:2;stroke
 .shop-layout{display:grid;gap:2rem;align-items:start}
 @media (min-width:900px){.shop-layout{grid-template-columns:1.6fr 1fr;gap:3rem}}
 .shop-main .rounded{margin-bottom:1.75rem}
-.shop-main>.rounded:first-child img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.shop-main>.rounded:first-child img{aspect-ratio:16/10;object-fit:cover;object-position:center 15%;width:100%}
 .small-fig{max-width:420px;margin-top:1.75rem}
 .small-fig img{aspect-ratio:4/3;object-fit:cover;width:100%}
 .info-card{background:var(--paper);border-radius:var(--radius);padding:1.5rem;box-shadow:var(--shadow);border-top:6px solid var(--yellow)}
