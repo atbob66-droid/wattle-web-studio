@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
-"""Delete a lead's preview site. Only ever deletes '<slug>-preview' sites.
+"""Take a lead's preview offline.
 
 Usage: python3 scripts/delete_preview.py <slug>
+New previews: deletes the lead's branch deploys (branch = its alias) on the
+shared "wattle-previews" site; never the site itself.
+Older previews: deletes the lead's own '<slug>-preview' site.
 Refuses: anything not ending in -preview, the studio's own site, and the
 previews of businesses contacted from Robert's old address.
 """
@@ -11,6 +14,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from netlify_api import NetlifyError, die, get_site_by_name, request  # noqa: E402
+from deploy_preview import PREVIEW_SITE, alias_for  # noqa: E402
 
 PROTECTED = {
     "wattlewebstudio",
@@ -33,9 +37,26 @@ def main():
     if name in PROTECTED or not name.endswith("-preview"):
         die(f"refusing: {name} is protected")
     try:
+        removed = 0
+        shared = get_site_by_name(PREVIEW_SITE)
+        if shared is not None:
+            alias = alias_for(slug)
+            st, deps = request("GET", f"/sites/{shared['id']}/deploys?branch={alias}&per_page=100")
+            if st != 200:
+                die(f"listing deploys failed: HTTP {st} {deps}")
+            for d in deps:
+                if d.get("branch") != alias or d.get("context") == "production":
+                    continue
+                st, resp = request("DELETE", f"/sites/{shared['id']}/deploys/{d['id']}")
+                if st not in (200, 204):
+                    die(f"deleting deploy {d['id']} failed: HTTP {st} {resp}")
+                removed += 1
+            if removed:
+                print(f"deleted {removed} deploy(s): https://{alias}--{PREVIEW_SITE}.netlify.app")
         site = get_site_by_name(name)
         if site is None:
-            print(f"{name} does not exist (already removed)")
+            if not removed:
+                print(f"no preview found for {slug} (already removed)")
             return
         if site.get("name") != name:
             die("site name mismatch, refusing")

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Put a lead's preview online at https://<slug>-preview.netlify.app.
+"""Put a lead's preview online at https://<slug>--wattle-previews.netlify.app.
 
 Usage: python3 scripts/deploy_preview.py leads/<slug> [--check-only]
 
@@ -8,19 +8,20 @@ Refuses to upload unless:
   * no live Netlify form remains (no data-netlify / netlify / netlify-honeypot attributes)
   * robots.txt exists and blocks everything (User-agent: * / Disallow: /)
   * the folder is under 50 MB
-Then: creates the site if needed, deploys a zip (forward-slash paths) with
-POST /sites/{id}/deploys, polls until ready, makes the site public with
-PATCH /sites/{id} {"sso_login_context": "non_production"}, checks the live URL,
-and appends "preview: <url>" to design.md.
+Then uploads the folder as a *branch deploy* (draft, branch=<slug>) on the one
+shared site "wattle-previews". Netlify charges 0 credits for these (a normal
+production deploy costs 15). Makes sure visitors don't need a Netlify login
+(PATCH sso_login false), polls until ready, checks the live URL, and appends
+"preview: <url>" to design.md (only if it has no preview line yet).
+Older leads keep their own https://<slug>-preview.netlify.app sites.
 The token comes from NETLIFY_TOKEN and is never printed.
 """
-import io
-import os
+import hashlib
 import re
+import urllib.parse
 import sys
 import time
 import urllib.request
-import zipfile
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -69,15 +70,28 @@ def check_preview(preview: Path):
     return problems
 
 
-def build_zip(preview: Path) -> bytes:
-    buf = io.BytesIO()
-    with zipfile.ZipFile(buf, "w", zipfile.ZIP_DEFLATED) as z:
-        for f in sorted(preview.rglob("*")):
-            if f.is_file() and not f.name.startswith(".") and f.name != "Thumbs.db":
-                # Forward slashes only: backslash paths break every image on Netlify.
-                arc = f.relative_to(preview).as_posix().replace("\\", "/")
-                z.write(f, arc)
-    return buf.getvalue()
+PREVIEW_SITE = "wattle-previews"
+
+
+def alias_for(slug: str) -> str:
+    """Branch alias: DNS label '<alias>--wattle-previews' must stay <= 63 chars."""
+    a = re.sub(r"-{2,}", "-", slug)[: 63 - len("--" + PREVIEW_SITE)].strip("-")
+    return a
+
+
+def preview_url(slug: str) -> str:
+    return f"https://{alias_for(slug)}--{PREVIEW_SITE}.netlify.app"
+
+
+def collect_files(preview: Path):
+    files, by_sha = {}, {}
+    for f in sorted(preview.rglob("*")):
+        if f.is_file() and not f.name.startswith(".") and f.name != "Thumbs.db":
+            path = "/" + f.relative_to(preview).as_posix().replace("\\", "/")
+            sha = hashlib.sha1(f.read_bytes()).hexdigest()
+            files[path] = sha
+            by_sha.setdefault(sha, f)
+    return files, by_sha
 
 
 def main():
@@ -101,40 +115,48 @@ def main():
     if check_only:
         return
 
-    name = f"{slug}-preview"
-    url = f"https://{name}.netlify.app"
+    alias = alias_for(slug)
+    url = preview_url(slug)
     try:
-        site = get_site_by_name(name)
+        site = get_site_by_name(PREVIEW_SITE)
         if site is None:
-            status, site = request("POST", "/sites", {"name": name})
+            status, site = request("POST", "/sites", {"name": PREVIEW_SITE})
             if status not in (200, 201):
-                die(f"could not create site {name}: HTTP {status} {site}")
-            print(f"created site {name}")
-        else:
-            print(f"reusing site {name}")
+                die(f"could not create site {PREVIEW_SITE}: HTTP {status} {site}")
+            print(f"created site {PREVIEW_SITE}")
         site_id = site["id"]
+        if site.get("sso_login") is not False:
+            # Team default is "team login required" (visitors get 401). Make previews public.
+            status, resp = request("PATCH", f"/sites/{site_id}", {"sso_login": False})
+            if status != 200:
+                die(f"could not make previews public: HTTP {status} {resp}")
 
-        data = build_zip(preview)
-        print(f"uploading {len(data)/1e6:.2f} MB zip")
-        status, dep = request("POST", f"/sites/{site_id}/deploys", data,
-                              content_type="application/zip", timeout=600)
+        files, by_sha = collect_files(preview)
+        print(f"uploading {len(files)} files as branch deploy '{alias}' (0 credits)")
+        status, dep = request("POST", f"/sites/{site_id}/deploys",
+                              {"files": files, "draft": True, "branch": alias, "async": False})
         if status not in (200, 201):
-            die(f"deploy upload failed: HTTP {status} {dep}")
+            die(f"deploy failed: HTTP {status} {dep}")
+        if dep.get("context") == "production":
+            die("Netlify made this a production deploy (would cost credits); stopping")
         dep_id = dep["id"]
-        state = dep.get("state")
+        for sha in dep.get("required", []):
+            f = by_sha[sha]
+            rel = urllib.parse.quote(f.relative_to(preview).as_posix())
+            st, resp = request("PUT", f"/deploys/{dep_id}/files/{rel}", f.read_bytes(),
+                               content_type="application/octet-stream", timeout=300)
+            if st != 200:
+                die(f"upload of {rel} failed: HTTP {st} {resp}")
+        state = None
         deadline = time.time() + 600
         while state not in ("ready", "error") and time.time() < deadline:
-            time.sleep(4)
             status, dep = request("GET", f"/deploys/{dep_id}")
             state = dep.get("state") if isinstance(dep, dict) else None
             print(f"  deploy state: {state}")
+            if state not in ("ready", "error"):
+                time.sleep(4)
         if state != "ready":
             die(f"deploy did not become ready (state={state}): {dep.get('error_message') if isinstance(dep, dict) else dep}")
-
-        # Team default is "team login required" (visitors get 401). Make it public.
-        status, resp = request("PATCH", f"/sites/{site_id}", {"sso_login_context": "non_production"})
-        if status != 200:
-            die(f"could not make the site public: HTTP {status} {resp}")
     except NetlifyError as e:
         die(str(e), 2)
 

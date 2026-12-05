@@ -37,3 +37,139 @@ Format: `- YYYY-MM-DD | trade | town | STATE | candidates checked | leads saved`
 - 2026-12-04 | plumbers/electricians/painters directory sweep via YP /find/ (Toowoomba, Ballarat, Tamworth, Launceston, Orange, Bendigo, Wagga, Port Lincoln; Livewire Ballarat, JRW Electrical Orange, Cudgegong, Sam McConnell Port Lincoln checked: Duda rebuilds or only 1 dated proof) | various | multi | ~70 | 0
 - 2026-12-04 | plumbers/electricians/painters TrueLocal-listing sweep (Bundaberg, Mackay, Toowoomba; Dyer Plumbing Cleveland: Weebly, email on site, Active ABN only, thin content; G James Electrical Mackay, Nature Coast Plumbing Moruya: modern WP) | various | QLD/NSW | ~45 | 0
 - 2026-12-04 | 15-trade x 16-town TrueLocal listing sweep (partial, ~190 sites triaged; most no-viewport hits were dead/blocked domains) | various | multi | ~190 | 0
+- 2026-12-04 | re-check near-misses under new §8 ruling: Metcalfe Constructions saved; Pike Design (no published hours anywhere, still fails) | Hervey Bay/Mount Gambier | QLD/SA | 2 | 1
+- 2026-12-04 | re-check near-misses: Gayle's Framing saved; Livewire/Chambers checked next | Toowoomba | QLD | 1 | 1
+- 2026-12-04 | re-check near-misses: Chambers Fencing saved, Livewire rejected (site current to 2026, no hours, ABN ambiguous) | Bunbury/Ballarat | WA/VIC | 2 | 1
+- 2026-12-05 | hairdressers (YP sweep) | tamworth-nsw | multi | ~8 | 0
+- 2026-12-05 | barbers (YP sweep) | bendigo-vic | multi | ~8 | 0
+- 2026-12-05 | florists (YP sweep) | mackay-qld | multi | ~8 | 0
+- 2026-12-05 | bakeries (YP sweep) | albany-wa | multi | ~8 | 0
+- 2026-12-05 | landscapers (YP sweep) | mount-gambier-sa | multi | ~8 | 0
+- 2026-12-05 | mechanics (YP sweep) | launceston-tas | multi | ~8 | 0
+- 2026-12-05 | roofers (YP sweep) | gympie-qld | multi | ~8 | 0
+- 2026-12-05 | tilers (YP sweep) | dubbo-nsw | multi | ~8 | 0
+- 2026-12-05 | cleaners (YP sweep) | warrnambool-vic | multi | ~8 | 0
+- 2026-12-05 | photographers (YP sweep) | whyalla-sa | multi | ~8 | 0
+- 2026-12-05 | removalists (YP sweep) | devonport-tas | multi | ~8 | 0
+- 2026-12-05 | dog-trainers (YP sweep) | bunbury-wa | multi | ~8 | 0
+- 2026-12-05 | cabinet-makers (YP sweep) | wagga-wagga-nsw | multi | ~8 | 0
+- 2026-12-05 | glaziers (YP sweep) | townsville-qld | multi | ~8 | 0
+- 2026-12-05 | electricians (YP sweep) | alice-springs-nt | multi | ~8 | 0
+- 2026-12-05 | plumbers (YP sweep) | geraldton-wa | multi | ~8 | 0
+- 2026-12-05 | builders (YP sweep) | mount-gambier-sa | multi | ~10 | 0
+- 2026-12-05 | builders (YP sweep) | launceston-tas | multi | ~10 | 0
+- 2026-12-05 | builders (YP sweep) | albany-wa | multi | ~10 | 0
+- 2026-12-05 | builders (YP sweep) | warrnambool-vic | multi | ~10 | 0
+- 2026-12-05 | joiners (YP sweep) | toowoomba-qld | multi | ~10 | 0
+- 2026-12-05 | landscapers (YP sweep) | bendigo-vic | multi | ~10 | 0
+- 2026-12-05 | mechanics (YP sweep) | mackay-qld | multi | ~10 | 0
+- 2026-12-05 | mechanics (YP sweep) | gympie-qld | multi | ~10 | 0
+- 2026-12-05 | roofers (YP sweep) | tamworth-nsw | multi | ~10 | 0
+- 2026-12-05 | painters (YP sweep) | dubbo-nsw | multi | ~10 | 0
+- 2026-12-05 | fencing (YP sweep) | albany-wa | multi | ~10 | 0
+- 2026-12-05 | concreters (YP sweep) | devonport-tas | multi | ~10 | 0
+- 2026-12-05 | auto-electricians (YP sweep) | wagga-wagga-nsw | multi | ~10 | 0
+- 2026-12-05 | caravan-repairs (YP sweep) | bunbury-wa | multi | ~10 | 0
+- 2026-12-05 | pool-services (YP sweep) | rockhampton-qld | multi | ~10 | 0
+- 2026-12-05 | upholsterers (YP sweep) | bendigo-vic | multi | ~10 | 0
+- 2026-12-05 | engineering (YP sweep) | whyalla-sa | multi | ~10 | 0
+- 2026-12-05 | air-conditioning (YP sweep) | darwin-nt | multi | ~10 | 0
+- 2026-12-05 | tyres (YP sweep) | geraldton-wa | multi | ~10 | 0
+- 2026-12-05 | locksmiths (YP sweep) | cairns-qld | multi | ~10 | 0
+- 2026-12-05 | upholsterers (Wilson Upholsterers saved) | Bendigo | VIC | 3 | 1
+- 2026-12-05 | mechanics/plumbers near-misses (Gold City Steering Gympie: mobile-friendly, fast, only copyright 2017; Hanson Plumbing Geraldton: one-page Flash site, too thin; Ace Industries Devonport: stock photos, no trading proof) | various | QLD/WA/TAS | 3 | 0
+- 2026-12-05 | butchers (YP sweep) | orange-nsw | NSW | ~10 | 0
+- 2026-12-05 | saddlers (YP sweep) | tamworth-nsw | NSW | ~10 | 0
+- 2026-12-05 | signwriters (YP sweep) | launceston-tas | TAS | ~10 | 0
+- 2026-12-05 | plumbers (YP sweep) | dubbo-nsw | NSW | ~10 | 0
+- 2026-12-05 | electricians (YP sweep) | bendigo-vic | VIC | ~10 | 0
+- 2026-12-05 | painters (YP sweep) | launceston-tas | TAS | ~10 | 0
+- 2026-12-05 | mechanics (YP sweep) | whyalla-sa | SA | ~10 | 0
+- 2026-12-05 | builders (YP sweep) | mackay-qld | QLD | ~10 | 0
+- 2026-12-05 | plumbers (YP sweep) | bunbury-wa | WA | ~10 | 0
+- 2026-12-05 | electricians (YP sweep) | toowoomba-qld | QLD | ~10 | 0
+- 2026-12-05 | cleaners (YP sweep) | alice-springs-nt | NT | ~10 | 0
+- 2026-12-05 | landscapers (YP sweep) | queanbeyan-nsw | NSW | ~10 | 0
+- 2026-12-05 | builders (YP sweep) | devonport-tas | TAS | ~10 | 0
+- 2026-12-05 | plumbers (YP sweep) | ballarat-vic | VIC | ~10 | 0
+- 2026-12-05 | electricians (YP sweep) | mount-gambier-sa | SA | ~10 | 0
+- 2026-12-05 | painters (YP sweep) | bunbury-wa | WA | ~10 | 0
+- 2026-12-05 | mechanics (YP sweep) | bundaberg-qld | QLD | ~10 | 0
+- 2026-12-05 | builders (YP sweep) | alice-springs-nt | NT | ~10 | 0
+- 2026-12-05 | landscapers (YP sweep) | tamworth-nsw | NSW | ~10 | 0
+- 2026-12-05 | cabinet-makers (YP sweep) | launceston-tas | TAS | ~10 | 0
+- 2026-12-05 | near-miss: Fells Powerline & Electrical Daylesford (old WP, Active ABN, but no published hours/recent dates) rejected | Daylesford | VIC | 1 | 0
+- 2026-12-05 | auto triage sweep (YP, 32 trade+town pairs: plumbers/electricians/builders/mechanics/painters/roofing/cabinet-makers/bakeries/etc, mixed NSW/VIC/SA/QLD/WA/TAS) | various | multi | ~300 sites | 0
+- 2026-12-05 | auto triage sweep (YP, 40 trade+town pairs incl. photographers/framers/upholsterers/saddlers/fencing, mixed states) | various | multi | ~400 sites | 0
+- 2026-12-05 | near-misses rejected: CJ Bell Builders Gladstone (old template, 2016, but YP lists no regular hours); Owen Hughes Photography Launceston (1990s site, no ABN match); A Cleaner Peninsula (no trading proof); Giddings Building Port Lincoln (responsive, not dated enough); RDG Electrical Mildura (modern enough) | various | multi | 5 | 0
+- 2026-12-05 | no-website: hairdressers | Warrnambool | VIC | 8 (Grayce the Salon, Hair and Beauty, Bonni and Clyde, Mane Studio, Cut Collective, Hannah Ashley, Chevron, Grizzly Adams) | 0 — Facebook login-walled, Instagram 429, Google search captcha; only Google Maps loads (shows no email)
+- 2026-12-05 | no-website re-check (snippet rule): hairdressers | Warrnambool | VIC | 1 (Grayce the Salon) | 1 — Facebook page email via search summary, email-check: Robert to confirm; other Warrnambool salons not pursued (no email surfaced)
+- 2026-12-05 | no-website: dog groomers / mobile mechanics / saddlers (Facebook snippet searches) | Toowoomba, Mount Gambier, Dubbo, Launceston | QLD/SA/NSW/TAS | ~4 | 0 — WebSearch ignores site:facebook.com; Launceston Pooch Parlour (TAS) surfaced with a Facebook Gmail snippet but not checked (search cap reached)
+- 2026-12-05 | no-website: dog groomers/mobile mechanics/barbers (WebSearch snippets) | Launceston, Mount Gambier, Albany | TAS/SA/WA | 3 | 0 — Launceston Pooch Parlour rejected (own Square booking site, Facebook vs booking-site emails disagree, ABN ambiguous); Mount Gambier/Albany results had no usable own-page email
+- 2026-12-05 | painters (YP sweep + near-miss Bizibrush Warrnambool) | warrnambool-vic | VIC | 3 | 0
+- 2026-12-05 | plumbers (YP auto-triage) | lismore | NSW | ~8 | 0
+- 2026-12-05 | electricians (YP auto-triage) | port-macquarie | NSW | ~8 | 0
+- 2026-12-05 | concreters (YP auto-triage) | rockhampton | QLD | ~8 | 0
+- 2026-12-05 | roofing (YP auto-triage) | devonport | TAS | ~8 | 0
+- 2026-12-05 | landscapers (YP auto-triage) | geraldton | WA | ~8 | 0
+- 2026-12-05 | plumbers (YP auto-triage) | whyalla | SA | ~8 | 0
+- 2026-12-05 | electricians (YP auto-triage) | katherine | NT | ~8 | 0
+- 2026-12-05 | mechanics (YP auto-triage) | shepparton | VIC | ~8 | 0
+- 2026-12-05 | fencing (YP auto-triage) | albany | WA | ~8 | 0
+- 2026-12-05 | tilers (YP auto-triage) | bunbury | WA | ~8 | 0
+- 2026-12-05 | locksmiths (YP auto-triage) | mildura | VIC | ~8 | 0
+- 2026-12-05 | plumbers (YP auto-triage) | murray-bridge | SA | ~8 | 0
+- 2026-12-05 | bakeries / auto-triage batch #2 (12 pairs); lead Waack's Bakery | Horsham/Stawell | VIC | ~100 sites | 1
+- 2026-12-05 | signwriters (YP auto-triage) | dubbo-nsw | NSW | ~8 | 1
+- 2026-12-05 | upholsterers (YP auto-triage) | launceston-tas | TAS | ~8 | 0
+- 2026-12-05 | plumbers (YP auto-triage) | wagga-wagga-nsw | NSW | ~8 | 0
+- 2026-12-05 | bakeries (YP auto-triage) | warrnambool-vic | VIC | ~8 | 0
+- 2026-12-05 | locksmiths (YP auto-triage) | bendigo-vic | VIC | ~8 | 0
+- 2026-12-05 | removalists (YP auto-triage) | mackay-qld | QLD | ~8 | 0
+- 2026-12-05 | pest-control (YP auto-triage) | townsville-qld | QLD | ~8 | 0
+- 2026-12-05 | sign-makers (YP auto-triage) | wagga-wagga-nsw | NSW | ~8 | 0
+- 2026-12-05 | signwriters (YP auto-triage) | rockhampton-qld | QLD | ~8 | 0
+- 2026-12-05 | signwriters (YP auto-triage) | shepparton-vic | VIC | ~8 | 0
+- 2026-12-05 | signwriters (YP auto-triage) | bunbury-wa | WA | ~8 | 0
+- 2026-12-05 | signwriters (YP auto-triage) | devonport-tas | TAS | ~8 | 0
+- 2026-12-05 | saddlers (YP auto-triage) | armidale-nsw | NSW | ~8 | 0
+- 2026-12-05 | upholsterers (YP auto-triage) | ballarat-vic | VIC | ~8 | 0
+- 2026-12-05 | upholsterers (YP auto-triage) | mackay-qld | QLD | ~8 | 0
+- 2026-12-05 | picture-framers (YP auto-triage) | bendigo-vic | VIC | ~8 | 0
+- 2026-12-05 | engravers (YP auto-triage) | launceston-tas | TAS | ~8 | 0
+- 2026-12-05 | boat-builders (YP auto-triage) | hobart-tas | TAS | ~8 | 0
+- 2026-12-05 | welders (YP auto-triage) | toowoomba-qld | QLD | ~8 | 0
+- 2026-12-05 | blacksmiths (YP auto-triage) | tamworth-nsw | NSW | ~8 | 0
+- 2026-12-05 | trophies (YP auto-triage) | dubbo-nsw | NSW | ~8 | 0
+- 2026-12-05 | tool-repairs (YP auto-triage) | ballarat-vic | VIC | ~8 | 0
+- 2026-12-05 | small-engine-repairs (YP auto-triage) | orange-nsw | NSW | ~8 | 0
+- 2026-12-05 | lawn-mower-repairs (YP auto-triage) | bendigo-vic | VIC | ~8 | 0
+- 2026-12-05 | caravan-repairs (YP auto-triage) | bundaberg-qld | QLD | ~8 | 0
+- 2026-12-05 | bike-shops (YP auto-triage) | launceston-tas | TAS | ~8 | 0
+- 2026-12-05 | locksmiths (YP auto-triage) | geelong-vic | VIC | ~8 | 0
+- 2026-12-05 | signwriters (YP auto-triage) | albany-wa | WA | ~8 | 0
+- 2026-12-05 | signwriters (YP auto-triage) | launceston-tas | TAS | ~8 | 0
+- 2026-12-05 | signwriters (YP auto-triage) | mount-gambier-sa | SA | ~8 | 0
+- 2026-12-05 | signwriters (YP auto-triage) | bendigo-vic | VIC | ~8 | 0
+- 2026-12-05 | signwriters (YP auto-triage) | toowoomba-qld | QLD | ~8 | 0
+- 2026-12-05 | picture-framers (YP auto-triage) | ballarat-vic | VIC | ~8 | 0
+- 2026-12-05 | picture-framers (YP auto-triage) | bundaberg-qld | QLD | ~8 | 0
+- 2026-12-05 | engravers (YP auto-triage) | geelong-vic | VIC | ~8 | 0
+- 2026-12-05 | boat-repairs (YP auto-triage) | port-lincoln-sa | SA | ~8 | 0
+- 2026-12-05 | welders (YP auto-triage) | mildura-vic | VIC | ~8 | 0
+- 2026-12-05 | sheet-metal-workers (YP auto-triage) | whyalla-sa | SA | ~8 | 0
+- 2026-12-05 | saddlers (YP auto-triage) | dubbo-nsw | NSW | ~8 | 0
+- 2026-12-05 | signwriters (YP auto-triage; lead Burgess Signs Seymour found via bendigo sweep) | bendigo-vic | VIC | ~8 | 1
+- 2026-12-05 | electricians (YP auto-triage) | tamworth-nsw | NSW | ~8 | 0
+- 2026-12-05 | painters (YP auto-triage) | mackay-qld | QLD | ~8 | 0
+- 2026-12-05 | fencing-contractors (YP auto-triage) | gympie-qld | QLD | ~8 | 0
+- 2026-12-05 | concreters (YP auto-triage) | bunbury-wa | WA | ~8 | 0
+- 2026-12-05 | tilers (YP auto-triage) | mount-gambier-sa | SA | ~8 | 0
+- 2026-12-05 | roofers (YP auto-triage) | launceston-tas | TAS | ~8 | 0
+- 2026-12-05 | landscapers (YP auto-triage) | queanbeyan-nsw | NSW | ~8 | 0
+- 2026-12-05 | cabinet-makers (YP auto-triage) | warrnambool-vic | VIC | ~8 | 0
+- 2026-12-05 | mechanics (YP auto-triage) | alice-springs-nt | NT | ~8 | 0
+- 2026-12-05 | cleaners (YP auto-triage) | albany-wa | WA | ~8 | 0
+- 2026-12-05 | electricians (WebSearch copyright-year) | mildura-vic | VIC | ~6 | 0
+- 2026-12-05 | plumbers (WebSearch family owned) | gympie-qld | QLD | ~6 | 0
+- 2026-12-05 | 33 YP auto-triage pairs (plumbers toowoomba, electricians bendigo, painters launceston, hairdressers dubbo, florists devonport, builders queanbeyan, etc.) | various | all | ~300 sites | 0 (1 near-miss: Griffin Constructions Canberra)

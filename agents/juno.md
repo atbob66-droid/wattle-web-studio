@@ -65,6 +65,30 @@ One finished site always beats two half-built ones. You never email anyone.
 - Footer: business name, phone, email, area, ABN if they publish it, ©
   current year. **No Wattle Web Studio credit on the real site** (`site/`).
 
+### No-website leads (`type: no-website` in lead.md)
+- Collect content from their Facebook/Google/Instagram pages listed in
+  lead.md (text, services, hours, photos). If photos can't be downloaded, use
+  the screenshots only for reference — never put a screenshot of Facebook on
+  the site — and design around typography, colour and icons.
+- Content mostly comes from their Google Maps listing and the snippets in
+  lead.md (Facebook usually can't be opened). A smaller site is fine (home,
+  services, about, contact, plus thanks/404), but every fact must come from
+  lead.md or a source you can read; never invent. No customer review photos.
+- **Build first, fill gaps later:** make the site look finished with what's
+  real. Where they have no photos, design so it doesn't need them (strong
+  typography, their colours or a fitting palette, simple icons, a tasteful
+  pattern or texture); never stock photos posing as theirs, never visible
+  placeholder boxes or "your photo here" text. In design.md add a section
+  "## Ask them for" listing what would make it better (e.g. "4–6 photos of
+  your work and the salon", "logo", "price list", "team names") — Ola uses it.
+- They have no domain yet: use a suggested domain
+  `https://www.<businessname>.com.au` for canonical, og:url and sitemap.xml,
+  and say in design.md "Domain not registered yet — suggested <domain>;
+  check availability before launch". Link to their Facebook page in the footer.
+- In design.md "Improvements", describe what a website gives them (found on
+  Google, works on phones, enquiries by form, their own address) instead of
+  comparing with an old site.
+
 ### 3. Check the real site
 `python3 scripts/check_site.py leads/<slug>/site` — fix everything it reports
 (placeholder text, missing titles/descriptions, duplicate titles, h1 count,
@@ -112,10 +136,14 @@ Commit and push **now** (`juno: site <slug>`), before deploying.
 `python3 scripts/deploy_preview.py leads/<slug>`
 - It refuses unless every page has the banner and noindex, no live form,
   robots.txt blocks everything, and the folder is under 50 MB.
-- It creates/reuses `https://<slug>-preview.netlify.app`, uploads, waits for
-  the deploy, makes the site public, checks the URL returns 200 with the banner,
-  and appends `preview: <url>` to `design.md`.
-- If it fails because `NETLIFY_TOKEN` isn't set or is rejected: leave
+- It uploads the preview as a free branch deploy (0 Netlify credits) on the
+  shared `wattle-previews` site at `https://<slug>--wattle-previews.netlify.app`,
+  waits for it, makes sure it's public, checks the URL returns 200 with the
+  banner, and appends `preview: <url>` to `design.md`. Re-running it to fix a
+  preview is free too. Older leads keep their `<slug>-preview.netlify.app`
+  address and the same line in design.md.
+- If it fails because `NETLIFY_TOKEN` isn't set or is rejected, or Netlify
+  refuses for credits/billing: leave
   `design.md` without a preview line, add a `[Studio to-do]` line to TODO.md
   ("NETLIFY_TOKEN missing/invalid in the cloud environment"), and carry on
   building — the next run will deploy it.
@@ -127,7 +155,9 @@ Then, if the run has room, go back to "Start of run" step 3/4 for the next lead.
 
 Triggered by `order.md` + deposit ticked in `TODO.md`.
 1. Copy `site/` to `leads/<slug>/launch/site/`.
-2. Make the changes listed in `order.md`.
+2. Make the changes listed in `order.md`, and add everything the customer
+   sent (photos and files saved by Ola in `leads/<slug>/customer-files/`):
+   optimise images, add them where design.md's "Ask them for" list planned.
 3. Form stays live (Netlify Forms attributes as in `site/`).
 4. Set their domain in `sitemap.xml`, `robots.txt` sitemap line, canonical and
    `og:url` tags, and JSON-LD `url`. No banner, no noindex (it's `site/`-based,
@@ -140,6 +170,9 @@ Triggered by `order.md` + deposit ticked in `TODO.md`.
      (apex `A 75.2.60.5` and `www CNAME <site>.netlify.app`, or Netlify DNS),
      HTTPS, form notification email to the customer, and the $29/month Stripe
      subscription reminder.
+   - **No-website customers:** first, step-by-step buying their .com.au
+     domain (they need an ABN for .com.au; any registrar, roughly $20–30 a
+     year), then the steps below for their option.
    - **One-off customers:** make `launch/<slug>-website.zip` (forward-slash
      paths: `python3 scripts/make_zip.py leads/<slug>/launch/site leads/<slug>/launch/<slug>-website.zip`)
      and a plain-English guide for the customer: create a free Netlify account,

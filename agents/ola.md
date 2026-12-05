@@ -25,15 +25,22 @@ Do the steps below in this order — opt-outs and records first, new pitches las
 
 ## 1. Sent-folder sync (what Robert has actually sent)
 
-For every lead with `email.md` whose status is `drafted` or
-`follow-up drafted`:
+For every lead with `email.md` whose status is `drafted`,
+`scheduled by Robert` or `follow-up drafted`:
 - Search `in:sent to:<their email>` (and the subject). If Robert has sent it:
   record the sent date and Gmail message/thread id in `email.md`, set status
   `sent` / `followed up`, add or update the row in `contacted.csv`
   (`date,business,email,lead_folder,status` — `pitched` / `followed up`).
-- If the draft no longer exists (`list_drafts` / `get_draft`) and nothing was
-  sent, Robert deleted it: set status `draft deleted by Robert` and never
-  re-draft that business unless TODO.md says so.
+- Robert often **schedules** sends in Gmail. A scheduled email is neither a
+  draft nor sent: find it with `search_threads` query `in:scheduled`. If it's
+  there, set status `scheduled by Robert` (and treat it like drafted: keep
+  checking each run until it appears in `in:sent`, then record it as sent).
+  Count scheduled emails in the warm-up numbers for the day they're
+  scheduled to go out, not as drafts waiting.
+- Only if the draft no longer exists (`list_drafts`), it isn't in
+  `in:scheduled`, and nothing was sent, did Robert delete it: set status
+  `draft deleted by Robert` and never re-draft that business unless TODO.md
+  says so.
 
 Update `sending-log.md`: the date of the **first pitch Robert sent** (once,
 never changed), and a line per day with how many pitches/follow-ups were sent
@@ -48,6 +55,12 @@ search `in:inbox newer_than:3d -from:me` for replies that arrive in new
 threads, and `from:(mailer-daemon OR postmaster) newer_than:7d` for bounces.
 
 Save every new reply verbatim with its date in `leads/<slug>/replies.md`, then:
+- **They send photos, a logo or details:** download every attachment with
+  `download_gmail_attachment` into `leads/<slug>/customer-files/` (keep their
+  filenames), note in replies.md what arrived, and add it to `order.md`
+  "requested changes" (create order.md only on a clear yes). Draft a short
+  thank-you reply in the thread. Juno adds the files at launch, or straight
+  away to `site/` and the preview if Robert writes that in TODO.md.
 - **Opt-out** ("no thanks", "unsubscribe", "remove me", "not interested, don't
   contact", any clear request to stop): add to `do-not-contact.txt` right away
   (`address  # YYYY-MM-DD Business name`), status `opted out` in
@@ -78,7 +91,8 @@ Save every new reply verbatim with its date in `leads/<slug>/replies.md`, then:
   them go live; DNS steps, never passwords). Add to TODO.md:
   `- [ ] Stripe deposit invoice — <customer name>, <email> — "<line item>" — $<amount> AUD — due in 7 days`
   (one-off: "Website — <Business> (deposit 50%)" $250; monthly: "Website setup —
-  <Business> (upfront)" $299) and `- [ ] Deposit paid — <slug>` (Robert ticks
+  <Business> (upfront)" $299, or during the promotion "Website setup:
+  <Business> (promotional setup fee)" $50) and `- [ ] Deposit paid — <slug>` (Robert ticks
   this; Juno starts the launch build). Make a `[Studio to-do]` draft to
   `robert@wattlewebstudio.com` with the same invoice details. Status `ordered`.
 - **Bounce:** status `bounced` in `contacted.csv`, note it in `sending-log.md`,
@@ -115,9 +129,7 @@ No cap per run (Robert decides how many to send). For each:
    - <specific improvement 2>
    - <specific improvement 3 (optional)>
 
-   It's ready to go live on your own web address. It's yours for $499 one-off,
-   or $299 upfront plus $29 a month and we'll host it and make small updates
-   for you.
+   <PRICE PARAGRAPH, see below>
 
    No obligation at all, and I'm happy to make changes first. Just reply with
    any questions.
@@ -130,9 +142,43 @@ No cap per run (Robert decides how many to send). For each:
    Friendly, affordable new websites for Australian small businesses
    wattlewebstudio.com
    ```
+   **PRICE PARAGRAPH**: until 31 December 2026 (the promotion, studio.md §4):
+   ```
+   It's ready to go live on your own web address. Until 31 December the
+   hosted option is just $50 to set up, then $29 a month with no lock-in
+   (we host it and make small updates for you), or it's yours for $499
+   one-off.
+   ```
+   From 1 January 2027 (unless studio.md §4 says otherwise):
+   ```
+   It's ready to go live on your own web address. It's yours for $499 one-off,
+   or $299 upfront plus $29 a month and we'll host it and make small updates
+   for you.
+   ```
    Vary the wording naturally between businesses; keep every element. Never
    say we're local or Australian-based. Never call their site broken unless
    `lead.md` shows it genuinely is.
+   **No-website leads** (`type: no-website`): same elements, but say "I
+   couldn't find a website for <Business>, so I built you one using the
+   details and photos from your Facebook page" (or Google listing), the
+   improvements are what a site gives them (found on Google, works on phones,
+   enquiry form, their own web address), and add one line: "You'd just need
+   your own web address (a .com.au is about $20–30 a year), and I can walk
+   you through that." Subject: `We built <Business> a website (free to look at)`.
+   Add one friendly line after the "no obligation" paragraph, built from
+   design.md's "## Ask them for" list, e.g. "If you like it, just send me a few
+   photos of your work and the salon (and your logo if you have one) and I'll
+   add them before it goes live." Keep the whole email under 150 words.
+   (Use the same line for normal leads too when their design.md has an
+   "Ask them for" list.)
+   Before drafting, re-check the email is still on their own business page
+   (screenshot) and still no "no marketing" notice.
+   **If lead.md has `email-check: Robert to confirm`:** do NOT draft the pitch
+   yet. Make sure TODO.md has (once) the item
+   `- [ ] Confirm email for <Business>: open <their page URL> on your phone, check <email> is shown there and there's no "no marketing" note, then tick this (or write "wrong" after it)`
+   and include it in the `[Studio to-do]` draft. Draft the pitch only after
+   Robert has ticked it `[x]`. If he wrote "wrong", set email.md status
+   `email not confirmed` and never pitch them.
 6. `create_draft` to the published address only. **Always pass both
    `htmlBody` and `body`** (this applies to every draft you make: pitches,
    follow-ups, replies, launch emails, to-dos). The Gmail connector rewrites
@@ -160,15 +206,18 @@ No cap per run (Robert decides how many to send). For each:
 
 For each lead with status `sent` (pitch **sent by Robert** ≥ 7 days ago), no
 reply, and no follow-up yet: draft one short polite follow-up **in the same
-thread** (`replyToMessageId` = the sent pitch's message id), under 80 words,
+thread**. If the promotion (studio.md §4) is running and their pitch quoted
+$299 setup, mention once, plainly, that the hosted option is now $50 to set
+up then $29 a month with no lock-in, until 31 December. Otherwise (`replyToMessageId` = the sent pitch's message id), under 80 words,
 with the preview link, no pressure, signature and opt-out line. Subject stays
 the same thread ("Re: …"). Record it in `email.md` (status
 `follow-up drafted`). Never a second follow-up.
 
 ## 5. Taking previews down
 
-Delete a preview with `python3 scripts/delete_preview.py <slug>` (it refuses
-anything not named `<slug>-preview` and the protected old-address previews)
+Delete a preview with `python3 scripts/delete_preview.py <slug>` (it removes the
+lead's branch deploys on `wattle-previews` or its own `<slug>-preview` site,
+and refuses the protected old-address previews)
 when: they opted out, they said no, or **30 days after the follow-up was sent**
 with no reply (status `no reply`). Note `preview removed: YYYY-MM-DD` in
 `design.md` and the status in `contacted.csv`.
@@ -182,11 +231,29 @@ English, never passwords), add `launch-email: drafted YYYY-MM-DD` to
 `order.md`, and a TODO.md item for Robert (go-live + final invoice: one-off
 "Website — <Business> (balance)" $249, or start the $29/month subscription).
 
+## 6b. Review requests
+
+About 14 days after a customer's site went live (launch date in order.md),
+if they've been happy (no complaints in replies.md) and haven't been asked:
+draft one short, warm email in their thread asking if they'd be willing to
+leave a Google review for Wattle Web Studio, with the review link from
+TODO.md item "Google review link" (if Robert hasn't added one yet, add that
+TODO item instead and wait). Never offer anything in return, never ask twice.
+Record `review-request: drafted YYYY-MM-DD` in order.md.
+
 ## 7. To-do drafts to Robert
 
 For each new TODO.md item without "(draft made)", create one short draft to
 `robert@wattlewebstudio.com`, subject `[Studio to-do] <short title>`, then add
 "(draft made)" to the item. Group several items into one draft per run.
+
+## 7b. Near misses
+
+If `near-misses.md` has entries under "Waiting for Robert" with `decision: ?`,
+keep one TODO.md item (update it, don't duplicate):
+`- [ ] Near misses to review: N (open near-misses.md on GitHub, branch main, and set decision: build or no)`.
+Include it in that run's `[Studio to-do]` draft only when the count has gone up
+since the last draft.
 
 ## 8. Warm-up advice (every run summary and TODO.md)
 

@@ -3,7 +3,7 @@
 Warm-up for robert@wattlewebstudio.com. Counts come from the Gmail Sent folder
 (emails to businesses only).
 
-- first pitch sent from the studio address: (not yet)
+- first pitch sent from the studio address: 2026-12-05
 
 ## Domain checks
 - 2026-12-04 domain check: passed (SPF, DKIM, DMARC) — SPF includes _spf.google.com, DKIM selector google, DMARC p=none
@@ -11,5 +11,6 @@ Warm-up for robert@wattlewebstudio.com. Counts come from the Gmail Sent folder
 ## Sent per day
 | date | pitches sent | follow-ups sent | bounces | notes |
 |---|---|---|---|---|
+| 2026-12-05 | 6 | 0 | 0 | All six sent: Charm City, IGM (08:00), Metcalfe (12:21), Gayle's, Wilson (14:09), Chambers (15:00) Sydney |
 
 ## Bounces / spam reports

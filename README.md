@@ -6,7 +6,7 @@ can be off. You manage everything from your phone: Gmail drafts to approve,
 
 | Agent | Job | When (Sydney) | Model |
 |---|---|---|---|
-| **Wren** — scout | Finds and checks leads → `leads/<slug>/lead.md` | 7am, 11am, 3pm, 7pm | Sonnet |
+| **Wren** — scout | Finds and checks leads → `leads/<slug>/lead.md` | every hour, 6:25am–10:25pm | Sonnet |
 | **Juno** — designer | Builds a complete site + private preview on Netlify | every hour 8am–11pm | Opus |
 | **Ola** — outreach | Gmail **drafts** of pitches, replies, follow-ups; records; opt-outs | every 2 h 8am–8pm | Sonnet |
 
@@ -45,3 +45,12 @@ In the Claude app: the session's cloud environment menu → the
 3. **Connectors on the routines:** Gmail must be attached to the Ola routine
    (and is harmless on the others), signed in to **robert@wattlewebstudio.com**.
    Every Ola run checks this and stops if it's signed in as anything else.
+
+## Netlify plan
+
+Personal plan (US$9/month, 1,000 credits, auto recharge **off** so it can never
+cost more). New previews are free branch deploys on the one `wattle-previews`
+site (`https://<slug>--wattle-previews.netlify.app`, 0 credits). Credits are
+used by visitors' bandwidth (20/GB) and by customers' live sites (15 per
+production deploy). If credits ever run out, every site on the account goes
+offline until the next month, so keep an eye on Netlify's 50%/75% emails.

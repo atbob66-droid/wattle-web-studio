@@ -68,6 +68,17 @@ A half-built site never gets a preview or an email.
 - **$299 upfront + $29/month:** we host it and make small updates (text, hours,
   photos). Cancel any time. Payment: **$299** up front; the **$29/month**
   starts at launch.
+- **PROMOTION until 31 December 2026 (Robert, 2026-12-05):** the monthly
+  plan's setup fee is **$50 instead of $299**: $50 up front, then $29/month
+  from launch, **no minimum term**, cancel any time. The $499 one-off is
+  unchanged. It applies to anyone who says yes on or before 31 December 2026
+  (Sydney time), and also to everyone already pitched. From 1 January 2027
+  agents automatically go back to $299 + $29/month unless this section
+  is changed. The end date is real: mention it plainly once ("until 31
+  December"), never as pressure, and never extend or invent urgency.
+  Stripe line item: "Website setup: <Business> (promotional setup fee)" $50.
+- **Reviews:** happy customers are asked (once, politely, never pushed, no
+  incentives offered) for a Google review of Wattle Web Studio after launch.
 - Never claim GST is charged or included. Don't mention GST at all unless asked;
   if asked: "There's no GST on our prices."
 - **Agents never touch Stripe.** Robert sends every invoice himself. Agents give
@@ -94,6 +105,19 @@ Recipients are in Australia, so every email follows the Spam Act 2003:
   page it's published on. Never guess addresses (info@…), never use directories,
   Google listings, or personal social accounts. Skip businesses with only a
   contact form, or with a "no unsolicited email / no marketing" statement.
+- **Exception — businesses with no website at all (Robert's ruling,
+  2026-12-05):** the email may come from a page the business itself controls
+  and published: its own Facebook business page, Instagram business profile or
+  Google Business Profile. Record the exact page URL, the date checked, and
+  save a screenshot as evidence in `leads/<slug>/evidence/`.
+  Facebook/Instagram usually can't be opened from the cloud, so when the email
+  is only visible in a search-result snippet quoting the business's own page,
+  record the snippet word for word, its URL and the date, and mark the lead
+  `email-check: Robert to confirm`. **No pitch is drafted until Robert has
+  opened that page himself and ticked the confirmation in TODO.md**
+  (Robert's ruling, 2026-12-05). Still never
+  directories, never personal accounts, never guessed, and never if that page
+  says no marketing/unsolicited email.
 - **Identify:** every email names Robert and Wattle Web Studio, with the studio
   email and website (the signature does this).
 - **Unsubscribe:** every email has this line, word for word:
@@ -163,6 +187,21 @@ the account, the deploy script reuses it and replaces its contents.
 5. **Enough real content** on the current site to build a proper multi-page
    site from (services, about, photos, contact details).
 
+**No-website leads** (`type: no-website` in lead.md) replace checks 1, 3 and 5:
+1. **No website:** searching their business name + town finds no site of
+   their own (only Facebook/Google/directories), and no domain in their
+   Facebook/Google profile.
+3. **Allowed to email:** email published on their own Facebook business page,
+   Instagram business profile or Google Business Profile (see §6 exception),
+   with a screenshot saved.
+5. **Enough content:** from sources that can actually be read (Google Maps
+   listing, search snippets of their own pages, hipages/Oneflare profiles
+   they wrote): clear services, phone, area, hours, and something real about
+   them (who they are, how long, what they specialise in). Enough for at least
+   a home, services, about and contact page with no invented facts. Photos are
+   a bonus, never required; never use customers' review photos.
+Checks 2 (still trading) and 4 (not skipped) apply unchanged.
+
 ## 9. Lead folder layout
 
 ```
@@ -181,7 +220,9 @@ leads/<slug>/
 
 `<slug>` is lowercase-hyphenated business name + town, e.g.
 `carleton-upholstery-toowoomba`. The preview lives at
-`https://<slug>-preview.netlify.app`. Keep slugs ≤ 50 characters.
+`https://<slug>--wattle-previews.netlify.app` (a free branch deploy; leads
+previewed before 2026-12-06 use `https://<slug>-preview.netlify.app`). The URL
+is always the `preview:` line in design.md. Keep slugs ≤ 46 characters.
 
 **Lead status** is read from the files: no `site/` = waiting for Juno;
 `site/` but no `design.md` = half-built; `design.md` without `preview:` line =
@@ -201,6 +242,8 @@ not online yet; `preview:` but no `email.md` = waiting for Ola; and so on.
 - `logs/wren.log`, `logs/juno.log`, `logs/ola.log` — **one line per run**:
   `YYYY-MM-DD HH:MM (Sydney) | what was done | what's next`.
 - `TODO.md` — everything only Robert can do, newest at the top, with tick boxes.
+- `near-misses.md` — businesses that failed exactly one waivable lead check
+  (cleanup, trading or content); Robert marks `decision: build` or `no`.
 
 ## 11. Every run
 
