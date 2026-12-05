@@ -78,3 +78,24 @@ Format: `- YYYY-MM-DD | trade | town | STATE | candidates checked | leads saved`
 - 2026-12-05 | locksmiths (YP sweep) | cairns-qld | multi | ~10 | 0
 - 2026-12-05 | upholsterers (Wilson Upholsterers saved) | Bendigo | VIC | 3 | 1
 - 2026-12-05 | mechanics/plumbers near-misses (Gold City Steering Gympie: mobile-friendly, fast, only copyright 2017; Hanson Plumbing Geraldton: one-page Flash site, too thin; Ace Industries Devonport: stock photos, no trading proof) | various | QLD/WA/TAS | 3 | 0
+- 2026-12-05 | butchers (YP sweep) | orange-nsw | NSW | ~10 | 0
+- 2026-12-05 | saddlers (YP sweep) | tamworth-nsw | NSW | ~10 | 0
+- 2026-12-05 | signwriters (YP sweep) | launceston-tas | TAS | ~10 | 0
+- 2026-12-05 | plumbers (YP sweep) | dubbo-nsw | NSW | ~10 | 0
+- 2026-12-05 | electricians (YP sweep) | bendigo-vic | VIC | ~10 | 0
+- 2026-12-05 | painters (YP sweep) | launceston-tas | TAS | ~10 | 0
+- 2026-12-05 | mechanics (YP sweep) | whyalla-sa | SA | ~10 | 0
+- 2026-12-05 | builders (YP sweep) | mackay-qld | QLD | ~10 | 0
+- 2026-12-05 | plumbers (YP sweep) | bunbury-wa | WA | ~10 | 0
+- 2026-12-05 | electricians (YP sweep) | toowoomba-qld | QLD | ~10 | 0
+- 2026-12-05 | cleaners (YP sweep) | alice-springs-nt | NT | ~10 | 0
+- 2026-12-05 | landscapers (YP sweep) | queanbeyan-nsw | NSW | ~10 | 0
+- 2026-12-05 | builders (YP sweep) | devonport-tas | TAS | ~10 | 0
+- 2026-12-05 | plumbers (YP sweep) | ballarat-vic | VIC | ~10 | 0
+- 2026-12-05 | electricians (YP sweep) | mount-gambier-sa | SA | ~10 | 0
+- 2026-12-05 | painters (YP sweep) | bunbury-wa | WA | ~10 | 0
+- 2026-12-05 | mechanics (YP sweep) | bundaberg-qld | QLD | ~10 | 0
+- 2026-12-05 | builders (YP sweep) | alice-springs-nt | NT | ~10 | 0
+- 2026-12-05 | landscapers (YP sweep) | tamworth-nsw | NSW | ~10 | 0
+- 2026-12-05 | cabinet-makers (YP sweep) | launceston-tas | TAS | ~10 | 0
+- 2026-12-05 | near-miss: Fells Powerline & Electrical Daylesford (old WP, Active ABN, but no published hours/recent dates) rejected | Daylesford | VIC | 1 | 0
