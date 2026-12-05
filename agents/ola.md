@@ -195,6 +195,14 @@ For each new TODO.md item without "(draft made)", create one short draft to
 `robert@wattlewebstudio.com`, subject `[Studio to-do] <short title>`, then add
 "(draft made)" to the item. Group several items into one draft per run.
 
+## 7b. Near misses
+
+If `near-misses.md` has entries under "Waiting for Robert" with `decision: ?`,
+keep one TODO.md item (update it, don't duplicate):
+`- [ ] Near misses to review: N (open near-misses.md on GitHub, branch main, and set decision: build or no)`.
+Include it in that run's `[Studio to-do]` draft only when the count has gone up
+since the last draft.
+
 ## 8. Warm-up advice (every run summary and TODO.md)
 
 From `sending-log.md` (first pitch sent date, sent per day):

@@ -201,6 +201,8 @@ not online yet; `preview:` but no `email.md` = waiting for Ola; and so on.
 - `logs/wren.log`, `logs/juno.log`, `logs/ola.log` — **one line per run**:
   `YYYY-MM-DD HH:MM (Sydney) | what was done | what's next`.
 - `TODO.md` — everything only Robert can do, newest at the top, with tick boxes.
+- `near-misses.md` — businesses that failed exactly one waivable lead check
+  (cleanup, trading or content); Robert marks `decision: build` or `no`.
 
 ## 11. Every run
 
