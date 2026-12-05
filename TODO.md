@@ -1,4 +1,4 @@
-**Today's safe sending number (2026-12-05): 8 new emails in total — week 1 of warm-up, 6 sent today, 2 drafts waiting (Grayce, Waack's), so up to 2 more can go today.**
+**Today's safe sending number (2026-12-05): 8 new emails in total — week 1 of warm-up, 6 sent today, 4 drafts waiting (Grayce, Waack's, Ray Tobin, Burgess), so up to 2 more should go today.**
 # TODO — things only Robert can do
 
 Tick a box (`[x]`) when done; agents read this file. Newest items at the top.
