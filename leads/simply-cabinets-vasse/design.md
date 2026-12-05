@@ -24,3 +24,5 @@ $50 setup + $29/month (promo until 31 December): a busy trade that will want pho
 - Two active ABNs trade as "Simply Cabinets" in 6280, so no ABN is shown and no owner is named. The testimonial mentions "Andrew", quoted exactly as published.
 - Several gallery photos are from their 2012-era gallery at 720–900px wide; they're used at gallery size only. Newer high-res photos of recent jobs would lift the site further.
 - The address 19a Burler Drive, Vasse is shown with a "Get directions" link; their site doesn't say whether it's a showroom open to visitors, so the site doesn't call it one.
+
+preview: https://simply-cabinets-vasse--wattle-previews.netlify.app
