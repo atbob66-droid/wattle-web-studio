@@ -355,7 +355,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: joinery:belconnen-act | swept 2026-12-05
 
 ### Rural Wrecking Co Pty Ltd — Oakwood, NSW 2360
-- status: to check
+- status: lead saved
 - dated score: 6 (no viewport (not mobile), no © year, no https, font/center/frames, few photos)
 - site: http://www.ruralwrecking.com.au/
 - email: parts@ruralwrecking.com.au (on http://www.ruralwrecking.com.au/)
