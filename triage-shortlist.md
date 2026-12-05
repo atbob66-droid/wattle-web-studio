@@ -419,7 +419,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: trophies:port-pirie-sa | swept 2026-12-05
 
 ### Adelaide Custom Glass and Etching — Plympton, SA 5038
-- status: to check
+- status: rejected: Weebly responsive; ABN postcode 5023 vs 5038 mismatch
 - dated score: 4 (no © year, font/center/frames, jquery 1.8, weebly, few photos)
 - site: https://www.customglassetch.com/
 - email: adelaidecustomglassandetching@yahoo.com (on https://www.customglassetch.com/contact.html)
@@ -427,7 +427,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: trophies:gawler-sa | swept 2026-12-05
 
 ### O'Brien Electrical & Air Conditioning Bendigo — East Bendigo, VIC 3550
-- status: to check
+- status: rejected: part of Laser Electrical group, franchise/chain
 - dated score: 4 (© 2014, jquery 1.10, gen: IdeaBank Pty Ltd - Copyright (C) 2006-2014. All rights reserved.)
 - site: https://www.laserelectrical.com.au/
 - email: getlaser@lasergroup.com.au (on https://www.laserelectrical.com.au/)
@@ -435,7 +435,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: electricians-electrical-contractors:maryborough-vic | swept 2026-12-05
 
 ### Yass Valley Smash Repairs — Yass, NSW 2582
-- status: to check
+- status: rejected: clean HTML5UP template, 3 pages only, no hours so no 2nd trading proof
 - dated score: 4 (no viewport (not mobile), no © year, no https)
 - site: http://yassvalleysmashrepairs.com.au/
 - email: enquiry@yassvalleysmashrepairs.com.au (on http://yassvalleysmashrepairs.com.au/)
@@ -443,7 +443,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: panel-beaters:queanbeyan-nsw | swept 2026-12-05
 
 ### AAA Silverwarerestoration — Glynde, SA 5070
-- status: to check
+- status: rejected: Bootstrap responsive site, not dated enough; thin content
 - dated score: 3 (© 2019, no https)
 - site: http://www.silverwarerestoration.com.au
 - email: silverwarerestoration@yahoo.com (on http://www.silverwarerestoration.com.au)
@@ -451,7 +451,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: trophies:gawler-sa | swept 2026-12-05
 
 ### Fells Powerline & Electrical Pty Ltd — Daylesford, VIC 3460
-- status: to check
+- status: rejected: already rejected earlier (WordPress 6, modern)
 - dated score: 3 (© 2018, no https, gen: WordPress 6.2.16)
 - site: http://fellselectrical.com
 - email: admin@fellselectrical.com (on http://fellselectrical.com)
@@ -459,7 +459,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: electricians-electrical-contractors:maryborough-vic | swept 2026-12-05
 
 ### Powercom Electrical — Prospect Vale, TAS 7250
-- status: to check
+- status: rejected: multi-branch group site, not a small single business
 - dated score: 3 (© 2013, gen: WordPress 5.2.21)
 - site: https://powercomelectrical.com.au/local-electricians/
 - email: simonf@powercomelectrical.com.au (on https://powercomelectrical.com.au/local-electricians/)
