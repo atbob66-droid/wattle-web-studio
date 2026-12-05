@@ -5,6 +5,8 @@ import { createRequire } from 'node:module';
 const require = createRequire(import.meta.url);
 const { chromium } = require('playwright');
 const [url, out = '/tmp/shot'] = process.argv.slice(2);
+import fs from 'node:fs'; import path from 'node:path';
+fs.mkdirSync(path.dirname(path.resolve(out)), { recursive: true });
 let browser;
 try { browser = await chromium.launch(); }
 catch { browser = await chromium.launch({ executablePath: '/opt/pw-browsers/chromium', args: ['--headless', '--no-sandbox'] }); }
