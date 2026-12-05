@@ -28,3 +28,5 @@ $50 setup + $29/month (promo until 31 December): an established older-style busi
 - Higher-resolution photos of recent work (their online photos are small scans of prints)
 - A high-resolution copy of their logo
 - Opening times (start/finish) if they want them shown
+
+preview: https://burgess-signs-seymour-preview.netlify.app
