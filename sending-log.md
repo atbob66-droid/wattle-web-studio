@@ -11,6 +11,6 @@ Warm-up for robert@wattlewebstudio.com. Counts come from the Gmail Sent folder
 ## Sent per day
 | date | pitches sent | follow-ups sent | bounces | notes |
 |---|---|---|---|---|
-| 2026-12-05 | 2 | 0 | 0 | Charm City, IGM (sent 08:00 Sydney) |
+| 2026-12-05 | 3 | 0 | 0 | Charm City, IGM (08:00), Metcalfe (12:21 Sydney); Chambers scheduled |
 
 ## Bounces / spam reports

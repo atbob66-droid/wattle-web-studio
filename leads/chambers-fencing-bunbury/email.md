@@ -1,4 +1,4 @@
-- status: drafted
+- status: scheduled by Robert
 - to: chambersfencing@bigpond.com
 - drafted: 2026-12-04
 - draft id: r-4609722151360707030

@@ -1,10 +1,10 @@
-**Today's safe sending number (2026-12-05): 8 new emails in total — week 1 of warm-up, 2 already sent today (Charm City, IGM), so about 6 more; 4 drafts waiting (Metcalfe, Chambers, Gayle's, Wilson).**
+**Today's safe sending number (2026-12-05): 8 new emails in total — week 1 of warm-up, 3 sent today (Charm City, IGM, Metcalfe), 1 scheduled (Chambers), so about 4 more; 2 drafts waiting (Gayle's, Wilson).**
 # TODO — things only Robert can do
 
 Tick a box (`[x]`) when done; agents read this file. Newest items at the top.
 Agents add items here and also send a `[Studio to-do]` draft to robert@wattlewebstudio.com.
 
-**Today's safe sending number (2026-12-04): 0 new emails — warm-up not started (no pitch sent yet); 2 real drafts waiting (Charm City Carpet Care, IGM Constructions), 0 sent today. Once the first pitch is sent: 5–10 a day for weeks 1–2.**
+**Today's safe sending number (2026-12-05): 8 new emails in total — week 1 of warm-up, 3 sent today (Charm City, IGM, Metcalfe), 1 scheduled (Chambers), so about 4 more; 2 drafts waiting (Gayle's, Wilson).**
 
 **Sites per day:** (filled in after the first few days of runs)
 
