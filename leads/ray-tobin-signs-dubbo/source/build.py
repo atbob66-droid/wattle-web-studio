@@ -92,16 +92,16 @@ SERV = [
  ('bulb', 'Illuminated &amp; neon signs', 'Light up your shopfront or building with illuminated and neon signs.', 'forty-winks-illuminated-signs.jpg'),
  ('shop', 'Shop fronts', 'Fascias, awnings and shopfront signage that make your business stand out and help customers find you.', 'great-eastern-hotel-signs.jpg'),
  ('hammer', 'Signs built &amp; erected', 'Quality indoor and outdoor signs of any size, made in our Dubbo factory and installed by our team.', 'pylon-sign-installation.jpg'),
- ('print', 'Large format digital printing', 'Billboards, posters and large prints for marketing and promotion.', 'rex-billboard.jpg'),
+ ('print', 'Large format digital printing', 'Large format prints, like billboards, for marketing and promotion.', 'rex-billboard.jpg'),
  ('truck', 'Vehicle signage', 'We make cars, utes and work vehicles stand out.', 'ray-tobin-signs-ute.jpg'),
  ('sign', 'Metal &amp; 3D lettering', 'Signs made from aluminium, acrylic and stainless steel, including dimensional lettering.', 'abington-3d-lettering.jpg'),
 ]
 SMALL = [
- ('flag', 'Banners', 'Banners for events, promotions and shopfronts.'),
- ('pen', 'Engraved signs', 'Engraved signs and plates.'),
- ('warning', 'Safety signs', 'Safety signs for workplaces and sites.'),
+ ('flag', 'Banners', 'Banners for your marketing and promotional needs.'),
+ ('pen', 'Engraved signs', 'Engraved signs, made in our Dubbo factory.'),
+ ('warning', 'Safety signs', 'Safety signs to suit your requirements.'),
  ('braille', 'Braille signs', 'Signs in braille.'),
- ('print', 'Screen printing', 'Screen printing for signs and promotional items.'),
+ ('print', 'Screen printing', 'Screen printing as part of our complete sign service.'),
  ('magnet', 'Fridge magnets', 'Promotional fridge magnets for your business.'),
 ]
 serv_cards = ''.join(f'<a class="photo-card" href="services.html">{img(f)}<div><h3>{t}</h3><p>{d}</p></div></a>' for ic, t, d, f in SERV)
@@ -133,7 +133,7 @@ index_body = f'''
       <p>From our factory in West Dubbo we are well equipped to meet the needs of businesses of all shapes and sizes. Our signwriters produce signs in aluminium, acrylic and stainless steel, as well as safety signs and even signs in braille. We make cars and shopfronts stand out, and can light up any building with neon signs.</p>
       <p class="note"><strong>We have the technology, and we know how to use it!</strong> From banners down to fridge magnets, we can meet all your marketing and promotional needs.</p>
     </div>
-    <figure class="framed">{img('ray-tobin-signs-ute.jpg')}<figcaption>The Ray Tobin Signs ute, out on the job.</figcaption></figure>
+    <figure class="framed">{img('western-plains-windows-glass-building.jpg')}<figcaption>Building signage for Western Plains Windows &amp; Glass.</figcaption></figure>
   </div>
 </section>
 
@@ -148,7 +148,7 @@ index_body = f'''
 <section class="section section-dark">
   <div class="wrap">
     <div class="section-head"><p class="eyebrow" style="color:var(--gold)">Our work</p><h2>Signs around Dubbo and beyond</h2></div>
-    <div class="strip">{img('bottle-shop-illuminated-sign.jpg')}{img('western-plains-windows-glass-building.jpg')}{img('tafe-dimensional-lettering.jpg')}{img('coles-shopfront-signs.jpg')}</div>
+    <div class="strip">{img('bottle-shop-illuminated-sign.jpg')}{img('shopping-centre-kiosk-signs.jpg')}{img('tafe-dimensional-lettering.jpg')}{img('coles-shopfront-signs.jpg')}</div>
     <div class="btn-row"><a class="btn btn-primary" href="our-work.html">See more of our work {icon('arrow', False)}</a></div>
   </div>
 </section>
@@ -175,7 +175,7 @@ services_body = f'''
 <section class="section">{feature('bottle-shop-illuminated-sign.jpg', 'Illuminated &amp; neon signs', 'Light up your business', 'Illuminated signs and neon signs are among our specialities. We can light up any building, so your business is easy to find day and night.')}</section>
 <section class="section section-alt">{feature('great-eastern-hotel-signs.jpg', 'Shop fronts', 'Shopfronts that stand out', 'Fascias, awnings and shopfront signs for shops, hotels and businesses of all shapes and sizes, to make your brand stand out from the crowd.', True)}</section>
 <section class="section">{feature('pylon-sign-installation.jpg', 'Signs built &amp; erected', 'Made in Dubbo, installed by our team', 'We produce and install quality indoor and outdoor signs of any size or application, from our factory in West Dubbo. Our signwriters work in aluminium, acrylic and stainless steel.')}</section>
-<section class="section section-alt">{feature('rex-billboard.jpg', 'Large format digital printing', 'Big, bold digital prints', 'Large format digital printing for billboards, posters and banners: all your marketing and promotional needs.', True)}</section>
+<section class="section section-alt">{feature('rex-billboard.jpg', 'Large format digital printing', 'Big, bold digital prints', 'Large format digital printing for billboards and banners: all your marketing and promotional needs.', True)}</section>
 <section class="section">{feature('ray-tobin-signs-ute.jpg', 'Vehicle signage', 'Make your vehicles work for you', 'We make cars and work vehicles stand out, so your business is seen wherever you go.')}</section>
 <section class="section section-alt"><div class="wrap">
   <div class="section-head"><p class="eyebrow">And also</p><h2>From banners down to fridge magnets</h2></div>
