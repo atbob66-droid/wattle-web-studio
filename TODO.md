@@ -9,6 +9,7 @@ Agents add items here and also send a `[Studio to-do]` draft to robert@wattleweb
 **Sites per day:** (filled in after the first few days of runs)
 
 ## Open
+- [ ] Confirm email for Grayce the Salon (Warrnambool): open https://www.facebook.com/p/Grayce-the-Salon-100069819531982/ on your phone, check grayce.thesalon@gmail.com is shown there and there's no "no marketing" note, then tick this (or write "wrong" after it)
 
 ## Done
 - [x] Gmail sender name set to Robert | Wattle Web Studio (2026-12-04).
