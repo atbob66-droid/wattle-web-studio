@@ -377,3 +377,43 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: privacy@duluxgroup.com.au (on https://www.parchem.com.au/contact/)
 - YP: https://www.yellowpages.com.au/beresfield-nsw/bpp/parchem-construction-supplies-580948236 | phone (02) 4964 4277 | years ? | hours: none on YP
 - search: concrete-contractors:muswellbrook-nsw | swept 2026-12-05
+
+### Horsham Auto Electrical Pty Ltd — Horsham, VIC 3400
+- status: to check
+- dated score: 4 (© 2016, no https, gen: Powered by LayerSlider 5.6.9 - Multi-Purpose, Responsive, Parallax, Mobile-Friendly Slider Plugin for WordPress.)
+- site: http://horshamautoelectrical.com.au/
+- email: admin@horshamautoelectrical.com.au (on http://horshamautoelectrical.com.au/)
+- YP: https://www.yellowpages.com.au/horsham-vic/bpp/horsham-auto-electrical-pty-ltd-580387192 | phone (03) 5382 3810 | years ? | hours: none on YP
+- search: auto-electricians:stawell-vic | swept 2026-12-05
+
+### Marz Glass — Traralgon, VIC 3844
+- status: to check
+- dated score: 4 (© 2015, no https, gen: concrete5)
+- site: http://www.marz24.com
+- email: marzglass@marz24.com (on http://www.marz24.com)
+- YP: https://www.yellowpages.com.au/traralgon-vic/bpp/marz-glass-580666488 | phone (03) 5174 6234 | years 25 | hours: Mon - Fri 9:00 am - 4:30 pm; Sat - Sun Closed
+- search: glaziers:sale-vic | swept 2026-12-05
+
+### Roverworks — Mitchell, ACT 2911
+- status: to check
+- dated score: 4 (© 2014, no https, gen: Spyropress 3.3.0)
+- site: http://www.roverworks.com.au
+- email: info@roverworks.com.au (on http://www.roverworks.com.au)
+- YP: https://www.yellowpages.com.au/mitchell-act/bpp/roverworks-581095414 | phone (02) 6241 8777 | years ? | hours: none on YP
+- search: motor-mechanics:mitchell-act | swept 2026-12-05
+
+### Sisters Beach Retreat — Sisters Beach, TAS 7321
+- status: to check
+- dated score: 4 (no viewport (not mobile), no © year, jquery 1.3)
+- site: https://sistersbeachretreat.com.au/
+- email: sistersbeachretreat@gmail.com (on https://sistersbeachretreat.com.au/)
+- YP: https://www.yellowpages.com.au/sisters-beach-tas/bpp/sisters-beach-retreat-580819919 | phone 0408 056 843 | years ? | hours: none on YP
+- search: hairdressers:smithton-tas | swept 2026-12-05
+
+### Whyalla Foreshore Marine — Whyalla, SA 5600
+- status: to check
+- dated score: 3 (© 2020, font/center/frames, gen: Site Kit by Google 1.193.0)
+- site: https://whyallaforeshoremarine.com.au/
+- email: wfm@westnet.com.au (on https://whyallaforeshoremarine.com.au/)
+- YP: https://www.yellowpages.com.au/whyalla-sa/bpp/whyalla-foreshore-marine-580285318 | phone (08) 8645 7676 | years 27 | hours: Mon - Fri 8:00 am - 5:30 pm; Sat 8:00 am - 12:00 pm; Sun Closed
+- search: trophies:port-pirie-sa | swept 2026-12-05
