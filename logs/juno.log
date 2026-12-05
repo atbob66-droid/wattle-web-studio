@@ -15,3 +15,4 @@
 2026-12-05 18:02 (Sydney) | built: grayce-the-salon-warrnambool | preview: https://grayce-the-salon-warrnambool-preview.netlify.app | next: none waiting
 2026-12-05 19:06 (Sydney) | built: waacks-bakery-stawell | preview: https://waacks-bakery-stawell-preview.netlify.app | next: none waiting
 2026-12-05 20:11 (Sydney) | built: burgess-signs-seymour, ray-tobin-signs-dubbo | preview: https://burgess-signs-seymour-preview.netlify.app, ray-tobin pending (Netlify credits exhausted, TODO added) | next: deploy ray-tobin-signs-dubbo
+2026-12-05 20:57 (Sydney) | built: none (0 waiting, 0 half-built, no orders); retried ray-tobin-signs-dubbo deploy: still 403 Netlify credits exceeded | preview: pending | next: deploy ray-tobin-signs-dubbo once credits added
