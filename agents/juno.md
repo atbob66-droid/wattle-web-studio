@@ -136,10 +136,14 @@ Commit and push **now** (`juno: site <slug>`), before deploying.
 `python3 scripts/deploy_preview.py leads/<slug>`
 - It refuses unless every page has the banner and noindex, no live form,
   robots.txt blocks everything, and the folder is under 50 MB.
-- It creates/reuses `https://<slug>-preview.netlify.app`, uploads, waits for
-  the deploy, makes the site public, checks the URL returns 200 with the banner,
-  and appends `preview: <url>` to `design.md`.
-- If it fails because `NETLIFY_TOKEN` isn't set or is rejected: leave
+- It uploads the preview as a free branch deploy (0 Netlify credits) on the
+  shared `wattle-previews` site at `https://<slug>--wattle-previews.netlify.app`,
+  waits for it, makes sure it's public, checks the URL returns 200 with the
+  banner, and appends `preview: <url>` to `design.md`. Re-running it to fix a
+  preview is free too. Older leads keep their `<slug>-preview.netlify.app`
+  address and the same line in design.md.
+- If it fails because `NETLIFY_TOKEN` isn't set or is rejected, or Netlify
+  refuses for credits/billing: leave
   `design.md` without a preview line, add a `[Studio to-do]` line to TODO.md
   ("NETLIFY_TOKEN missing/invalid in the cloud environment"), and carry on
   building — the next run will deploy it.

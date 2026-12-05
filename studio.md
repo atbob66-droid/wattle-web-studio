@@ -220,7 +220,9 @@ leads/<slug>/
 
 `<slug>` is lowercase-hyphenated business name + town, e.g.
 `carleton-upholstery-toowoomba`. The preview lives at
-`https://<slug>-preview.netlify.app`. Keep slugs ≤ 50 characters.
+`https://<slug>--wattle-previews.netlify.app` (a free branch deploy; leads
+previewed before 2026-12-06 use `https://<slug>-preview.netlify.app`). The URL
+is always the `preview:` line in design.md. Keep slugs ≤ 46 characters.
 
 **Lead status** is read from the files: no `site/` = waiting for Juno;
 `site/` but no `design.md` = half-built; `design.md` without `preview:` line =

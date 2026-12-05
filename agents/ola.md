@@ -215,8 +215,9 @@ the same thread ("Re: …"). Record it in `email.md` (status
 
 ## 5. Taking previews down
 
-Delete a preview with `python3 scripts/delete_preview.py <slug>` (it refuses
-anything not named `<slug>-preview` and the protected old-address previews)
+Delete a preview with `python3 scripts/delete_preview.py <slug>` (it removes the
+lead's branch deploys on `wattle-previews` or its own `<slug>-preview` site,
+and refuses the protected old-address previews)
 when: they opted out, they said no, or **30 days after the follow-up was sent**
 with no reply (status `no reply`). Note `preview removed: YYYY-MM-DD` in
 `design.md` and the status in `contacted.csv`.
