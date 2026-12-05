@@ -27,3 +27,5 @@ $50 setup + $29/month (promo until 31 December): a busy one-owner salon with no 
 - Hours are from Fresha (Mon closed, Tue–Fri 9–8, Sat 9–1, Sun closed); Sustainable Salons shows the same but leaves Sunday blank.
 - Beth's quotes ("it's all about how you make people feel", "honest hairdresser", "most beautiful salon") and the building history are from The Standard's 2021 article, attributed. No opening year, staff numbers or ratings used.
 - "Wheelchair accessible" is from their Google Maps listing.
+
+preview: https://grayce-the-salon-warrnambool-preview.netlify.app
