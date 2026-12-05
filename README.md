@@ -15,7 +15,8 @@ can be off. You manage everything from your phone: Gmail drafts to approve,
 - `scripts/` — `deploy_preview.py` (Netlify preview, with safety checks),
   `delete_preview.py`, `make_preview.py`, `check_site.py`, `screenshot.mjs`,
   `screenshot-url.mjs`, `dns_check.py`, `status.py`, `make_zip.py`,
-  `triage.py` (Wren's Yellow Pages sweep).
+  `triage.py` (Wren's Yellow Pages sweep), `optimise_images.py`,
+  `selfhost_fonts.py` and `quality.py` (Juno's speed and Lighthouse checks).
 - State: `leads/`, `contacted.csv`, `do-not-contact.txt`, `wren-searches.md`,
   `triage-shortlist.md` / `triage-*.csv` (Wren's sweeps),
   `sending-log.md`, `logs/*.log`, `TODO.md`.

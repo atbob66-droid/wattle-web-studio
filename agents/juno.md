@@ -16,6 +16,8 @@ One finished site always beats two half-built ones. You never email anyone.
    but no `preview:` line → just make/check the preview and deploy it.
 4. **Otherwise** pick the highest `score:` lead with no `site/` and no
    `design.md` (ties: oldest `found:` date).
+5. **Nothing waiting at all** → polish older sites (see "When nothing is
+   waiting" below).
 
 ## Building a site
 
@@ -31,6 +33,21 @@ One finished site always beats two half-built ones. You never email anyone.
   SVG) rather than inventing imagery.
 - Note services, hours, phone, email, address/service area, ABN, licence
   numbers **only if they publish them**.
+
+### 2a. Design brief first (5 minutes, in `leads/<slug>/source/brief.md`)
+Before writing any HTML, decide and write down:
+- **Who visits and what they want in 10 seconds** (e.g. "farmer needing a
+  mower fixed before harvest: phone number, what they repair, where").
+- **The one main action** (call, quote form, book, visit) — it gets the
+  strongest button, top right on desktop and in the first screen on phones.
+- **A direction that fits this business, not a template:** palette from their
+  logo/signage/shopfront (2 brand colours + neutrals), one display face and
+  one text face that suit the trade (e.g. a slab/grotesk for trades, a refined
+  serif for a salon or framer), and a signature detail drawn from their world
+  (a sign-writer's stripe, a stitched seam, a timber grain edge, a price-tag
+  label…). Each site should look like it was designed for them; never reuse
+  the previous site's layout and colours.
+- **The best real photo for the hero** and the 6–12 strongest supporting photos.
 
 ### 2. Build `leads/<slug>/site/` — as if going live tomorrow
 - `index.html` + one page per main section (e.g. `services.html`,
@@ -57,6 +74,32 @@ One finished site always beats two half-built ones. You never email anyone.
     logo can't be used.
   - `sitemap.xml` (their current domain), `robots.txt` (allow all + sitemap
     line), `404.html`.
+- **Design standard (what makes it look professionally designed):**
+  - A clear type scale (e.g. 1.25 ratio) with fluid sizes via `clamp()`;
+    body 17–18px, line length 60–75 characters, headings tight (line-height
+    ~1.1), generous section spacing (64–120px desktop) from one spacing scale.
+  - A strong first screen: real photo or bold typographic hero, the
+    business's value in one line in their own words, the main action and the
+    phone number visible without scrolling on a 390px phone.
+  - Rhythm: alternate section backgrounds/layouts so the page doesn't read as
+    a stack of identical card grids; at most one card grid per page.
+  - Real photos shown well: consistent aspect ratios (`aspect-ratio` +
+    `object-fit: cover`), no stretched or blurry images, no tiny thumbnails
+    as the main visual. Low-res photos go small or in a gallery, never full
+    width.
+  - Trust from real facts only: years trading / "since" year, licence
+    numbers, memberships, service area, real reviews from their own site,
+    photos of real work — shown near the main action.
+  - Phones: a sticky "Call" bar or button at the bottom on small screens for
+    call-led businesses; tap targets ≥ 44px; nothing cut off.
+  - Polish: hover/focus states on every link and button, a subtle consistent
+    border radius and shadow style, icons from one family (inline SVG),
+    consistent capitalisation, no orphan words in big headings
+    (`text-wrap: balance`), favicon and social preview image set.
+  - Useful extras when the facts exist: opening hours table, a "Get
+    directions" link to Google Maps (link, not an embedded map), service-area
+    list, FAQ written only from their real information.
+- **Hero image as `<img>`** (not a CSS background) so it loads first.
 - **Content:** only their real details. Fix their typos and tidy their wording,
   but don't change facts. **Never invent** testimonials, reviews, awards,
   prices, qualifications, years in business, guarantees or stats. If they
@@ -94,6 +137,20 @@ One finished site always beats two half-built ones. You never email anyone.
 (placeholder text, missing titles/descriptions, duplicate titles, h1 count,
 broken internal links/images, missing alt, form attributes, sitemap/robots/404).
 
+### 3b. Make it fast (Google ranks fast sites higher; phones on 4G)
+1. `python3 scripts/optimise_images.py leads/<slug>/site` — WebP photos at
+   the right sizes, `srcset`, width/height (no layout jumping), lazy loading
+   below the fold and priority for the hero. Safe to re-run after changes.
+2. `python3 scripts/selfhost_fonts.py leads/<slug>/site` — serves the Google
+   Fonts from the site itself (no waiting on Google). Max 2 families, 4 weights.
+3. `python3 scripts/quality.py leads/<slug>/site` — Lighthouse on a simulated
+   phone for every page. **Targets: Performance ≥ 90, Accessibility 100,
+   Best practices 100, SEO 100.** Fix what it lists (common: heading order,
+   contrast, oversized images, render-blocking CSS/JS, layout shift) and
+   re-run until every page passes or you've tried 3 times; note any page that
+   still misses in design.md "Robert, please check" with its scores.
+4. Re-run `check_site.py`.
+
 ### 4. Make the preview copy
 `python3 scripts/make_preview.py leads/<slug> "<Business name>"` copies
 `site/` to `preview/` and: adds the banner
@@ -108,9 +165,22 @@ when the site goes live"). Don't hand-edit `preview/`; fix `site/` and re-run.
 `node scripts/screenshot.mjs leads/<slug>/preview` → desktop (1366 wide) and
 phone (390 wide) full-page PNGs of every page in `leads/<slug>/screenshots/`,
 plus a report of horizontal overflow, broken images and console errors.
-**Open and look at the screenshots** (Read tool). Fix anything: placeholder
-text, overlapping or cut-off elements, unreadable text on phones, broken
-images, huge empty gaps, ugly crops. Repeat 3–5 until clean. Commit the
+**Open and look at the screenshots** (Read tool), the phone ones first. Fix
+anything: placeholder text, overlapping or cut-off elements, unreadable text
+on phones, broken images, huge empty gaps, ugly crops.
+
+Then **critique it like a demanding art director** — score the home page
+1–5 on each and fix every item below 4, then re-screenshot:
+1. First impression: would the owner say "wow, that's us"?
+2. First screen on a phone: value, main action and phone visible?
+3. Typography: clear hierarchy, comfortable reading, nothing cramped?
+4. Photos: sharp, well cropped, consistent, used big where they're good?
+5. Rhythm and spacing: varied sections, consistent spacing, no dead gaps?
+6. Distinctive: does it look made for this business, not a template?
+7. Better than their current site in every way (compare with Wren's
+   screenshots / their live site)?
+Write the scores (after fixes) in design.md under "## Self-review". Repeat
+3–5 until clean, then make the preview again (step 4). Commit the
 screenshots (they're small JPEGs) so Robert can look at them on GitHub.
 
 ### 6. Write `leads/<slug>/design.md` (this marks the site finished)
@@ -126,6 +196,10 @@ screenshots (they're small JPEGs) so Robert can look at them on GitHub.
 
 ## Suggested offer
 <$499 one-off or $299 + $29/month, and why in one line>
+
+## Self-review (1–5 after fixes)
+- first impression x, phone first screen x, typography x, photos x, rhythm x, distinctive x, better than current x
+- Lighthouse (phone, site/): performance xx, accessibility xx, best practices xx, SEO xx
 
 ## Robert, please check
 - <anything uncertain: e.g. "hours differ between their site and Google">
@@ -150,6 +224,19 @@ Commit and push **now** (`juno: site <slug>`), before deploying.
 Commit and push (`juno: preview <slug>`).
 
 Then, if the run has room, go back to "Start of run" step 3/4 for the next lead.
+
+## When nothing is waiting: polish older sites
+
+If there are no launches, no half-built sites and no waiting leads, upgrade up
+to **2 finished sites per run** that have a `preview:` line but no
+`polished:` line in design.md, newest first. Skip any whose `contacted.csv`
+status is opted out / said no / no reply, or whose design.md says
+`preview removed`. For each: steps 3b (speed), the art-director critique in
+step 5, fixes, check_site, make_preview, screenshots, then re-deploy with
+`deploy_preview.py` (it keeps the same preview address and design.md line).
+Add `polished: YYYY-MM-DD (Lighthouse phone: perf xx / a11y xx / bp xx / seo xx)`
+to design.md and commit/push (`juno: polish <slug>`). Never change facts,
+the business's content or the preview banner while polishing.
 
 ## When someone buys
 
