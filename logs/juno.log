@@ -19,3 +19,4 @@
 2026-12-05 21:57 (Sydney) | built: none (0 waiting, 0 half-built, no orders); retried ray-tobin-signs-dubbo deploy: still 403 Netlify credits exceeded | preview: pending | next: deploy ray-tobin-signs-dubbo once credits added
 2026-12-05 22:57 (Sydney) | built: none (0 waiting, 0 half-built, no orders); retried ray-tobin-signs-dubbo deploy: still 403 Netlify credits exceeded | preview: pending | next: deploy ray-tobin-signs-dubbo once credits added
 2026-12-06 03:25 (Sydney) | built: none waiting; polished ray-tobin-signs-dubbo (LH phone perf 98-100/a11y 100/bp 100/seo 100; CLS fix, phone call bar, 4 font weights) and redeployed | preview: https://ray-tobin-signs-dubbo--wattle-previews.netlify.app | next: polish burgess-signs-seymour
+2026-12-06 08:06 (Sydney) | built: schier-cabinet-makers-horsham (LH phone perf 99-100/a11y 100/bp 100/seo 100) | preview: https://schier-cabinet-makers-horsham--wattle-previews.netlify.app | next: simply-cabinets-vasse
