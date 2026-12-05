@@ -12,6 +12,15 @@ Approved section; `no` entries move to Rejected and are never suggested again.
 
 ## Waiting for Robert
 
+### Possum Solutions SA — Highbury, SA
+- website: https://www.possumsolutions.com.au/
+- email: david@possumsolutions.com.au (published on https://www.possumsolutions.com.au/contact.html)
+- trade: pest control (possum removal)   score if built: 4
+- fails only: still trading — Active ABN 38 209 671 638 (David & Joanne Bennett, trading name Possum Solutions SA, SA 5089, checked 2026-12-05), but no opening hours published anywhere (YP none) and no dated reviews/posts found
+- passes: Adobe Muse site with no viewport meta (not mobile friendly) and a separate /phone/ redirect, contact form errors ("The server encountered an error"), dated design, Adobe webfont script failing; real content (possums, cockroaches, rodents, spiders/ants, wasps; contact, downloads; licence 2016-84441; phone 0419 834 748)
+- found: 2026-12-05
+- decision: ?
+
 ### Bizibrush Painters — Warrnambool, VIC
 - website: http://www.bizibrush.com.au
 - email: paint@bizibrush.com.au (published on http://www.bizibrush.com.au/contact_us.html)

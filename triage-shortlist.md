@@ -3,7 +3,7 @@
 Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and changes its status line to `lead saved`, `near-miss` or `rejected: <reason>`.
 
 ### Aqua Line Plumbing & Gas — Huntingfield, TAS 7055
-- status: to check
+- status: rejected: modern responsive Weebly site rebuilt 2026, not dated
 - dated score: 8 (© 2015, table layout, font/center/frames, jquery 1.8, weebly)
 - site: https://www.aqualineplumbing.com.au/
 - email: admin@aqualineplumbing.net.au (on https://www.aqualineplumbing.com.au/)
@@ -11,7 +11,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: plumbers-gasfitters:kingston-tas | swept 2026-12-05
 
 ### Eureka Antiques & Gallery — Norwood, SA 5067
-- status: to check
+- status: rejected: site behind bot-check, content/email/trading could not be verified
 - dated score: 6 (no viewport (not mobile), © 2018, no https)
 - site: http://www.eurekaantiques.com.au/French_Polishing_Furniture_Restoration.html
 - email: eurekaantiques@internode.on.net (on http://www.eurekaantiques.com.au/French_Polishing_Furniture_Restoration.html)
@@ -19,7 +19,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: furniture-restoration:gawler-sa | swept 2026-12-05
 
 ### Matthew Johnson Painting & Decorating — leongatha-vic
-- status: to check
+- status: rejected: modern responsive Weebly site, not dated
 - dated score: 5 (no © year, table layout, font/center/frames, jquery 1.8, weebly)
 - site: https://www.matthewjohnsonpainting.com
 - email: info@matthewjohnsonpainting.com (on https://www.matthewjohnsonpainting.com)
@@ -27,7 +27,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: painters-decorators:leongatha-vic | swept 2026-12-05
 
 ### ANG Repairs - Tool Service Centre — Pooraka, SA 5095
-- status: to check
+- status: rejected: modern responsive Weebly site (2026), not dated
 - dated score: 4 (© 2026, table layout, font/center/frames, jquery 1.8, weebly)
 - site: https://www.angrepairs.com.au
 - email: angrepairs@bigpond.com (on https://www.angrepairs.com.au)
@@ -35,7 +35,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: lawn-mowers:gawler-sa | swept 2026-12-05
 
 ### Laser Plumbing — Moonah, TAS 7009
-- status: to check
+- status: rejected: franchise/network (Laser Group)
 - dated score: 4 (© 2014, jquery 1.10, gen: IdeaBank Pty Ltd - Copyright (C) 2006-2014. All rights reserved.)
 - site: https://www.laserplumbing.com.au/
 - email: getlaser@lasergroup.com.au (on https://www.laserplumbing.com.au/)
@@ -43,7 +43,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: plumbers-gasfitters:kingston-tas | swept 2026-12-05
 
 ### Possum Solutions SA — Highbury, SA 5089
-- status: to check
+- status: near-miss: Active ABN but no hours or dated evidence (fails trading only)
 - dated score: 4 (no viewport (not mobile), no © year, jquery 1.8, gen: 2015.2.1.352)
 - site: https://www.possumsolutions.com.au/
 - email: david@possumsolutions.com.au (on https://www.possumsolutions.com.au/contact.html)
