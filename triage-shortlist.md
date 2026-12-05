@@ -59,7 +59,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: agricultural-machinery:devonport-tas | swept 2026-12-05
 
 ### Gold Medal Meats — Tweed Heads South, NSW 2486
-- status: to check
+- status: lead saved
 - dated score: 5 (no © year, table layout, font/center/frames, jquery 1.8, weebly)
 - site: https://www.goldmedalmeats.com.au/
 - email: goldmedalmeats@hotmail.com (on https://www.goldmedalmeats.com.au/)
@@ -67,7 +67,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: butchers:casino-nsw | swept 2026-12-05
 
 ### Peters Glazing Service Pty Ltd — Balcatta, WA 6021
-- status: to check
+- status: rejected: responsive, modern enough
 - dated score: 5 (no viewport (not mobile), © 2020, jquery 1.4, gen: WordPress 6.7.12)
 - site: https://www.petersglazing.com.au/
 - email: admin@petersglazing.com.au (on https://www.petersglazing.com.au/contact/)
@@ -75,7 +75,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: glaziers:northam-wa | swept 2026-12-05
 
 ### Britts Selected Meats — Tweed Heads South, NSW 2486
-- status: to check
+- status: rejected: site returns Not found / dead
 - dated score: 4 (© 2018, generator: WordPress 4.9.26)
 - site: https://brittsmeats.com
 - email: brittsmeats@ozemail.com.au (on https://brittsmeats.com)
@@ -83,7 +83,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: butchers:casino-nsw | swept 2026-12-05
 
 ### Ernie's Creative Kitchens — Moruya, NSW 2537
-- status: to check
+- status: rejected: modern responsive site
 - dated score: 4 (no viewport (not mobile), © 2023, no https)
 - site: http://www.erniescreativekitchens.com.au
 - email: admin@eckmoruya.com.au (on http://www.erniescreativekitchens.com.au)
@@ -91,7 +91,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: joinery:bega-nsw | swept 2026-12-05
 
 ### Fridge Forensics — Salisbury, SA 5108
-- status: to check
+- status: rejected: modern responsive site
 - dated score: 4 (© 2016, no https, gen: Mobirise v4.11.6, mobirise.com)
 - site: http://www.fridgeforensics.com.au
 - email: fridgefor@gmail.com (on http://www.fridgeforensics.com.au)
@@ -99,7 +99,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: caravan-repairs:gawler-sa | swept 2026-12-05
 
 ### Monster Car Audio Pty Limited — Tuggerah, NSW 2259
-- status: to check
+- status: rejected: ABN postcode (2560) does not match Erina/Tuggerah, ambiguous; multi-store retailer
 - dated score: 4 (© 2017, no https, gen: WordPress 6.1.17, weebly)
 - site: http://www.monstercaraudio.com.au
 - email: erina@monstercaraudio.com.au (on http://www.monstercaraudio.com.au)
@@ -115,7 +115,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: joinery:ararat-vic | swept 2026-12-05
 
 ### Hill Street Grocer — Latrobe, TAS 7307
-- status: to check
+- status: rejected: franchise/network (Hill Street Grocer)
 - dated score: 3 (no viewport (not mobile), no © year)
 - site: https://latrobe.hillstreetgrocer.com
 - email: onlinesupport@hillstreetgrocer.com (on https://latrobe.hillstreetgrocer.com)
