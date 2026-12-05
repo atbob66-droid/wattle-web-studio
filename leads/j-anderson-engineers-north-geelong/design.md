@@ -7,8 +7,8 @@
 ## Improvements over their current site
 - Works on phones: the current site has no viewport tag and a fixed 950px table layout. The new one is built phone-first, with a Call / Email bar always at the bottom.
 - Their real strength is now front and centre: the equipment list is turned into clear spec tables (quantities, envelopes, tonnages), and the first screen shows what they do, since 1958, 3,000 m²+, 7 × 10 t cranes and the phone number.
-- Their 2,000-era 150px thumbnails are replaced by their own larger photos shown properly (cropped consistently, no baked-in captions), with a tidy 24-project gallery and the 1,600 mm valve / mining gearbox refurbishment work explained next to the photos.
-- One clear way to get in touch: sales phone and email on every page, a proper enquiry form, and the three managers' direct lines on About and Contact. The 2018 copyright, red-square bullets and broken-looking placeholder images are gone.
+- Their tiny 150px thumbnails are replaced by their own larger photos shown properly (cropped consistently, no baked-in captions), with a tidy 24-project gallery and the 1,600 mm valve / mining gearbox refurbishment work explained next to the photos.
+- One clear way to get in touch: sales phone and email on every page, a proper enquiry form, and the three managers' direct lines on About and Contact. The 2018 copyright and red-square menu bullets are gone.
 - Secure-ready and fast for Google: HTTPS on launch (the current site is HTTP only), proper titles/descriptions per page, business details marked up for Google, Lighthouse 96–99 on phones.
 
 ## Suggested offer
@@ -26,3 +26,5 @@ $499 one-off: an established company with 20+ staff and an existing web designer
 - The ISO 9001:2008 certificate logo (AU1621) is on their current site, but that standard version has expired, so certification isn't mentioned. Worth asking them whether they hold current ISO 9001:2015 certification.
 - The team and staff photos are from their current site and look about 2009; the management names, emails and direct lines (John Bath, Tim Beckwith, Fred Webster) are as published. The ABN shown in the footer is from the ABR (Active), not their own site.
 - Their photos are only 640–800px wide, so they're used at card/gallery size; fresh high-res photos of the workshop and recent jobs would lift the site further.
+
+preview: https://j-anderson-engineers-north-geelong--wattle-previews.netlify.app
