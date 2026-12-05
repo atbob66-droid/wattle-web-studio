@@ -1,4 +1,4 @@
-**Today's safe sending number (2026-12-05): 8 new emails in total — week 1 of warm-up, 3 sent today (Charm City, IGM, Metcalfe), 1 scheduled (Chambers), so about 4 more; 2 drafts waiting (Gayle's, Wilson).**
+**Today's safe sending number (2026-12-05): 8 new emails in total — week 1 of warm-up, 6 sent today, 0 drafts waiting, so about 2 more only if new pitches are ready (none are).**
 # TODO — things only Robert can do
 
 Tick a box (`[x]`) when done; agents read this file. Newest items at the top.
