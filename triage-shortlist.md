@@ -139,9 +139,49 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: butchers:casino-nsw | swept 2026-12-05
 
 ### Murray Bridge Green — Murray Bridge, SA 5253
-- status: to check
+- status: rejected: contact email on a different business domain, modern WP
 - dated score: 3 (© 2015, gen: WordPress 7.0.9)
 - site: https://murraybridgegreen.com.au/
 - email: massimo@mdcommercial.com.au (on https://murraybridgegreen.com.au/about/)
 - YP: https://www.yellowpages.com.au/murray-bridge-sa/bpp/murray-bridge-green-581077246 | phone (08) 8349 4722 | years ? | hours: none on YP
 - search: florists:murray-bridge-sa | swept 2026-12-05
+
+### Daylesford Carpet Cleaning Service — Hepburn, VIC 3461
+- status: to check
+- dated score: 5 (no viewport (not mobile), © 2019)
+- site: https://www.daylesfordccs.com.au/
+- email: enquiries@daylesfordccs.com.au (on https://www.daylesfordccs.com.au/contact.php)
+- YP: https://www.yellowpages.com.au/hepburn-vic/bpp/daylesford-carpet-cleaning-service-580439881 | phone (03) 5348 2267 | years ? | hours: none on YP
+- search: carpet-cleaning:maryborough-vic | swept 2026-12-05
+
+### Riverina Tree Care — Wodonga, VIC 3690
+- status: rejected: not checked in depth, no hours or ABN confirmed
+- dated score: 4 (© 2016, no https)
+- site: http://www.riverinatreecare.com.au
+- email: quotes@riverinatreecare.com.au (on http://www.riverinatreecare.com.au/contact.html)
+- YP: https://www.yellowpages.com.au/wodonga-vic/bpp/riverina-tree-care-581379099?lid=1002195014773 | phone 0409 208 046 | years ? | hours: none on YP
+- search: lawn-mowers:wodonga-vic | swept 2026-12-05
+
+### Mott Painting Services — Beulah Park, SA 5067
+- status: rejected: not checked in depth
+- dated score: 3 (© 2019, jquery 1.10)
+- site: https://mott.com.au/
+- email: alltrades@mott.com.au (on https://mott.com.au/)
+- YP: https://www.yellowpages.com.au/beulah-park-sa/bpp/mott-painting-services-580439692 | phone (08) 8364 3888 | years ? | hours: none on YP
+- search: painters-decorators:murray-bridge-sa | swept 2026-12-05
+
+### SMR Painting — Athelstone, SA 5076
+- status: rejected: not checked in depth
+- dated score: 3 (© 2017, no https)
+- site: http://smrpainting.com.au
+- email: scott@smrpainting.com.au (on http://smrpainting.com.au/contact-us/)
+- YP: https://www.yellowpages.com.au/athelstone-sa/bpp/smr-painting-580843917 | phone 0405 252 147 | years ? | hours: none on YP
+- search: painters-decorators:murray-bridge-sa | swept 2026-12-05
+
+### Simply Cabinets — Vasse, WA 6280
+- status: lead saved
+- dated score: 3 (no viewport (not mobile), no © year, few photos)
+- site: https://simplycabinets.com.au/
+- email: admin@simplycabinets.com.au (on https://simplycabinets.com.au/contact-us/)
+- YP: https://www.yellowpages.com.au/vasse-wa/bpp/simply-cabinets-580309389 | phone (08) 9755 8111 | years 22 | hours: Mon - Fri 7:00 am - 3:00 pm; Sat - Sun Closed
+- search: cabinet-makers:collie-wa | swept 2026-12-05
