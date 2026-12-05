@@ -347,7 +347,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: joinery:mount-barker-sa | swept 2026-12-05
 
 ### Affinity Kitchens & Joinery — Hume, ACT 2620
-- status: to check
+- status: rejected: site behind bot-check, content/email could not be verified
 - dated score: 6 (no viewport (not mobile), no © year, no https, flash)
 - site: http://www.affinitykitchens.com.au
 - email: sales@affinitykitchens.com.au (on http://www.affinitykitchens.com.au)
@@ -363,7 +363,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: agricultural-machinery:glen-innes-nsw | swept 2026-12-05
 
 ### P & K Joinery — Mitchell, ACT 2911
-- status: to check
+- status: rejected: site behind bot-check (Mod_Security 406), could not be verified
 - dated score: 5 (© 2015, no https, jquery 1.11)
 - site: http://www.pkjoinery.com.au
 - email: sales@pkjoinery.com.au (on http://www.pkjoinery.com.au)
@@ -371,7 +371,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: joinery:belconnen-act | swept 2026-12-05
 
 ### Parchem Construction Supplies — Beresfield, NSW 2322
-- status: to check
+- status: rejected: Dulux Group brand, not a small business; email is privacy@duluxgroup
 - dated score: 4 (no viewport (not mobile), no © year, jquery 1.8)
 - site: https://www.parchem.com.au/
 - email: privacy@duluxgroup.com.au (on https://www.parchem.com.au/contact/)
