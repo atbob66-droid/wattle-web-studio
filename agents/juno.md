@@ -74,6 +74,13 @@ One finished site always beats two half-built ones. You never email anyone.
   lead.md (Facebook usually can't be opened). A smaller site is fine (home,
   services, about, contact, plus thanks/404), but every fact must come from
   lead.md or a source you can read; never invent. No customer review photos.
+- **Build first, fill gaps later:** make the site look finished with what's
+  real. Where they have no photos, design so it doesn't need them (strong
+  typography, their colours or a fitting palette, simple icons, a tasteful
+  pattern or texture); never stock photos posing as theirs, never visible
+  placeholder boxes or "your photo here" text. In design.md add a section
+  "## Ask them for" listing what would make it better (e.g. "4–6 photos of
+  your work and the salon", "logo", "price list", "team names") — Ola uses it.
 - They have no domain yet: use a suggested domain
   `https://www.<businessname>.com.au` for canonical, og:url and sitemap.xml,
   and say in design.md "Domain not registered yet — suggested <domain>;
@@ -144,7 +151,9 @@ Then, if the run has room, go back to "Start of run" step 3/4 for the next lead.
 
 Triggered by `order.md` + deposit ticked in `TODO.md`.
 1. Copy `site/` to `leads/<slug>/launch/site/`.
-2. Make the changes listed in `order.md`.
+2. Make the changes listed in `order.md`, and add everything the customer
+   sent (photos and files saved by Ola in `leads/<slug>/customer-files/`):
+   optimise images, add them where design.md's "Ask them for" list planned.
 3. Form stays live (Netlify Forms attributes as in `site/`).
 4. Set their domain in `sitemap.xml`, `robots.txt` sitemap line, canonical and
    `og:url` tags, and JSON-LD `url`. No banner, no noindex (it's `site/`-based,

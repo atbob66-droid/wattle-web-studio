@@ -55,6 +55,12 @@ search `in:inbox newer_than:3d -from:me` for replies that arrive in new
 threads, and `from:(mailer-daemon OR postmaster) newer_than:7d` for bounces.
 
 Save every new reply verbatim with its date in `leads/<slug>/replies.md`, then:
+- **They send photos, a logo or details:** download every attachment with
+  `download_gmail_attachment` into `leads/<slug>/customer-files/` (keep their
+  filenames), note in replies.md what arrived, and add it to `order.md`
+  "requested changes" (create order.md only on a clear yes). Draft a short
+  thank-you reply in the thread. Juno adds the files at launch, or straight
+  away to `site/` and the preview if Robert writes that in TODO.md.
 - **Opt-out** ("no thanks", "unsubscribe", "remove me", "not interested, don't
   contact", any clear request to stop): add to `do-not-contact.txt` right away
   (`address  # YYYY-MM-DD Business name`), status `opted out` in
@@ -147,6 +153,12 @@ No cap per run (Robert decides how many to send). For each:
    enquiry form, their own web address), and add one line: "You'd just need
    your own web address (a .com.au is about $20–30 a year), and I can walk
    you through that." Subject: `We built <Business> a website (free to look at)`.
+   Add one friendly line after the "no obligation" paragraph, built from
+   design.md's "## Ask them for" list, e.g. "If you like it, just send me a few
+   photos of your work and the salon (and your logo if you have one) and I'll
+   add them before it goes live." Keep the whole email under 150 words.
+   (Use the same line for normal leads too when their design.md has an
+   "Ask them for" list.)
    Before drafting, re-check the email is still on their own business page
    (screenshot) and still no "no marketing" notice.
    **If lead.md has `email-check: Robert to confirm`:** do NOT draft the pitch
