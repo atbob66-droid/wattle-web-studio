@@ -464,7 +464,7 @@ capacity = f'''<section class="page-hero">
   </div>
 </section>
 
-{cta("Not sure if it fits?", "Send us the drawing or the dimensions and we'll tell you straight away whether it fits our machines.")}'''
+{cta("Not sure if it fits?", "Send us the drawing or the dimensions and we'll let you know whether it fits our machines.")}'''
 
 page("capacity.html", "Capacity & equipment list | J. Anderson & Co, North Geelong",
      "Equipment list and machine capacities: manual and CNC lathes, mills and borers, 300 tonne brake press, plate rollers and seven 10 tonne overhead cranes in a 3,000 m² Geelong workshop.",
@@ -495,13 +495,7 @@ projects = [
  ("large-hydraulic-oil-tank", "Very large hydraulic oil tank on a trailer", "Largest hydraulic oil tank built in the Southern Hemisphere"),
  ("gantry-pins", "Machined gantry pins and bronze bushes", "Gantry pins"),
  ("hydraulic-tester", "Blue hydraulic tester on wheels", "Hydraulic tester"),
- ("bronze-pump-housing", "Machined bronze pump housings", "Bronze pump housing"),
- ("machine-sections-assembly", "Blue machine sections being assembled", "Machine build in progress"),
- ("production-line-frame", "Long blue production line frame", "Production line"),
- ("machine-assembly-green", "Green machine assembly with a lifting arm", "Machine assembly"),
- ("teal-machine-platform", "Teal machine platform with stairs", "Machine platform"),
- ("blue-machine-stands", "Three tall blue machine stands", "Machine stands"),
- ("rolled-drum-machining", "Large rolled steel drum on a machine in the workshop", "Large drum in the workshop"),
+ ("bronze-pump-housing", "Machined bronze pump housings", "Bronze pump housing")
 ]
 cards = "\n".join(f'<li><figure class="ph"><img src="images/{f}.jpg" alt="{a}"><figcaption>{c}</figcaption></figure></li>' for f, a, c in projects)
 proj = f'''<section class="page-hero">
@@ -551,8 +545,8 @@ about = f'''<section class="page-hero">
     </div>
     <ol class="timeline" aria-label="Milestones">
       <li><strong>1958</strong><span>Jack Anderson starts the business as a two-man operation, on the same site we work from today.</span></li>
-      <li><strong>5</strong><span>major building extensions since, growing to more than 3,000 m&sup2; of undercover workshop.</span></li>
-      <li><strong>20+</strong><span>people in the workforce, with dozens of engineering machines.</span></li>
+      <li><strong>5</strong><span>major building extensions since 1958, plus dozens of engineering machines added.</span></li>
+      <li><strong>20+</strong><span>people in the workforce today.</span></li>
     </ol>
   </div>
 </section>
@@ -610,7 +604,7 @@ contact = f'''<section class="page-hero">
           <li>{ic("pin")}<div><b>Workshop</b>121 Douro Street<br>North Geelong VIC 3215<br><a href="https://www.google.com/maps/search/?api=1&amp;query=121+Douro+Street+North+Geelong+VIC+3215">Get directions {ic("arrow")}</a></div></li>
           <li>{ic("mail")}<div><b>Postal</b>PO Box 5340<br>Geelong North VIC 3215</div></li>
           <li>{ic("clock")}<div><b>Hours</b>
-            <table class="hours"><tbody><tr><th scope="row">Monday&ndash;Friday</th><td>7:30 am &ndash; 5:00 pm</td></tr><tr><th scope="row">Saturday&ndash;Sunday</th><td>Closed</td></tr></tbody></table></div></li>
+            <table class="hours"><tbody><tr><th scope="row">Mon<th scope="row">Monday&ndash;Friday</th>ndash;Fri</th><td>7:30 am &ndash; 5:00 pm</td></tr><tr><th scope="row">Sat<th scope="row">Saturday&ndash;Sunday</th>ndash;Sun</th><td>Closed</td></tr></tbody></table></div></li>
         </ul>
         <p class="fax">Fax (03) 5278 8120</p>
       </div>

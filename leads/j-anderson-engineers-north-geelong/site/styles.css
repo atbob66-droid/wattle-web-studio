@@ -83,7 +83,7 @@ p { margin: 0 0 var(--s2); }
 
 /* eyebrow + dimension line signature */
 .eyebrow { font-size: .8rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--green); margin-bottom: .75rem; }
-.eyebrow-light { color: var(--green-lt); }
+.eyebrow-light, .section-dark .eyebrow { color: var(--green-lt); }
 .dia { display: inline-block; margin: 0 .35em; font-size: .9em; }
 .dim { display: flex; align-items: center; gap: .75rem; width: min(220px, 60%); margin: .25rem 0 var(--s3); color: var(--green); }
 .dim-line { position: relative; flex: 1; height: 11px; border-left: 1.5px solid currentColor; border-right: 1.5px solid currentColor; }
@@ -97,7 +97,7 @@ p { margin: 0 0 var(--s2); }
 .section-dark .dim, .hero .dim, .page-hero .dim, .values .dim { color: var(--green-lt); }
 
 /* hero */
-.hero, .page-hero, .section-dark, .cta { background-color: var(--ink); color: #dfe4e1;
+.hero, .page-hero, .section-dark { background-color: var(--ink); color: #dfe4e1;
   background-image: linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px);
   background-size: 32px 32px; }
 .hero h1, .page-hero h1, .section-dark h2, .section-dark h3, .cta h2 { color: #fff; }
@@ -258,9 +258,13 @@ p { margin: 0 0 var(--s2); }
 .field input:focus, .field select:focus, .field textarea:focus { border-color: var(--green); outline: 3px solid rgba(1,100,53,.25); outline-offset: 0; }
 
 /* cta */
-.cta { padding: var(--s6) 0; border-top: 4px solid var(--green); }
+.cta { padding: var(--s6) 0; background-color: var(--green); color: #fff;
+  background-image: linear-gradient(rgba(255,255,255,.06) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.06) 1px, transparent 1px); background-size: 32px 32px; }
+.cta .btn-green { background: #fff; color: var(--green); }
+.cta .btn-green:hover { background: var(--ink); color: #fff; }
+.cta .btn-ghost { border-color: rgba(255,255,255,.75); }
 .cta-row { display: grid; grid-template-columns: 1.1fr 1fr; gap: var(--s4); align-items: center; }
-.cta p { color: #c9d1cd; margin: 0; max-width: 34em; }
+.cta p { color: #eef5f1; margin: 0; max-width: 34em; }
 .cta-actions { display: flex; flex-wrap: wrap; gap: .75rem; justify-content: flex-end; }
 
 /* footer */
