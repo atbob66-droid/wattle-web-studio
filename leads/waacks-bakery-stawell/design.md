@@ -26,4 +26,4 @@ $50 setup + $29/month (promo until 31 December): three shops with changing hours
 - Catering prices and terms are copied from their 2027 PDFs (uploaded Nov 2026) and say "inc GST" as their forms do.
 - Lunch pack orders go to shane@waacksbakery.com.au, as printed on their own form.
 - Postcode shown only for Stawell (3380, on their site); Ararat/Horsham postcodes omitted because they don't publish them.
-- ABN 37 659 191 367 is registered as "WAACK'S ARARAT BAKERY"; shown in the footer — confirm it's the right entity for the whole business before launch.
+- ABN left off the site because their own site doesn't publish it (ABR shows 37 659 191 367, "WAACK'S ARARAT BAKERY"); add it at launch if they want it.
