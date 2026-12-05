@@ -140,6 +140,15 @@ No cap per run (Robert decides how many to send). For each:
    Vary the wording naturally between businesses; keep every element. Never
    say we're local or Australian-based. Never call their site broken unless
    `lead.md` shows it genuinely is.
+   **No-website leads** (`type: no-website`): same elements, but say "I
+   couldn't find a website for <Business>, so I built you one using the
+   details and photos from your Facebook page" (or Google listing), the
+   improvements are what a site gives them (found on Google, works on phones,
+   enquiry form, their own web address), and add one line: "You'd just need
+   your own web address (a .com.au is about $20–30 a year), and I can walk
+   you through that." Subject: `We built <Business> a website (free to look at)`.
+   Before drafting, re-check the email is still on their own business page
+   (screenshot) and still no "no marketing" notice.
 6. `create_draft` to the published address only. **Always pass both
    `htmlBody` and `body`** (this applies to every draft you make: pitches,
    follow-ups, replies, launch emails, to-dos). The Gmail connector rewrites

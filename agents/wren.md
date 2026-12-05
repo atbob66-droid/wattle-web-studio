@@ -99,6 +99,28 @@ Repeat until **15 leads are waiting** or you've done **20 searches this run**:
 6. Usually aim for 1–3 leads per search. Quality over quantity: a lead you're
    not sure about is not a lead.
 
+## No-website leads
+
+Spend roughly **one search in three** on businesses with no website at all.
+- Find them: Yellow Pages / TrueLocal / hipages / Oneflare listings that show a
+  phone number but no website link; WebSearch `<trade> <town>` results where
+  the business only has a Facebook page; `"<trade>" <town> facebook` searches.
+- Confirm there's no site: WebSearch `"<business name>" <town>` and check
+  their Facebook/Google profile for a website field. Any site of their own
+  (even a free Wix/Weebly one) means it's a normal lead, not no-website.
+- Email: only from their own Facebook business page, Instagram business
+  profile or Google Business Profile (studio.md §6 exception). Facebook often
+  blocks curl: use `node scripts/screenshot-url.mjs <url> leads/<slug>/evidence/email`
+  and read the screenshot, or a WebSearch snippet that quotes the page. If
+  you can't see the email on their own page with your own eyes (screenshot),
+  reject it. Never from directories.
+- Content: check that Juno will have enough (studio.md §8 no-website check 5).
+- In lead.md add `- type: no-website`, set `website: none`, list the
+  Facebook/Google/Instagram URLs under "Current site pages" (call the section
+  "Their pages"), and under "What's wrong" describe what they're missing
+  (e.g. "no website: customers searching Google only find a Facebook page").
+  Score these 4–5 if they have strong reviews.
+
 ## Near misses (Robert decides)
 
 - **At the start of every run**, after reading the files: for each entry in

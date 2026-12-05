@@ -65,6 +65,19 @@ One finished site always beats two half-built ones. You never email anyone.
 - Footer: business name, phone, email, area, ABN if they publish it, ©
   current year. **No Wattle Web Studio credit on the real site** (`site/`).
 
+### No-website leads (`type: no-website` in lead.md)
+- Collect content from their Facebook/Google/Instagram pages listed in
+  lead.md (text, services, hours, photos). If photos can't be downloaded, use
+  the screenshots only for reference — never put a screenshot of Facebook on
+  the site — and design around typography, colour and icons.
+- They have no domain yet: use a suggested domain
+  `https://www.<businessname>.com.au` for canonical, og:url and sitemap.xml,
+  and say in design.md "Domain not registered yet — suggested <domain>;
+  check availability before launch". Link to their Facebook page in the footer.
+- In design.md "Improvements", describe what a website gives them (found on
+  Google, works on phones, enquiries by form, their own address) instead of
+  comparing with an old site.
+
 ### 3. Check the real site
 `python3 scripts/check_site.py leads/<slug>/site` — fix everything it reports
 (placeholder text, missing titles/descriptions, duplicate titles, h1 count,
@@ -140,6 +153,9 @@ Triggered by `order.md` + deposit ticked in `TODO.md`.
      (apex `A 75.2.60.5` and `www CNAME <site>.netlify.app`, or Netlify DNS),
      HTTPS, form notification email to the customer, and the $29/month Stripe
      subscription reminder.
+   - **No-website customers:** first, step-by-step buying their .com.au
+     domain (they need an ABN for .com.au; any registrar, roughly $20–30 a
+     year), then the steps below for their option.
    - **One-off customers:** make `launch/<slug>-website.zip` (forward-slash
      paths: `python3 scripts/make_zip.py leads/<slug>/launch/site leads/<slug>/launch/<slug>-website.zip`)
      and a plain-English guide for the customer: create a free Netlify account,

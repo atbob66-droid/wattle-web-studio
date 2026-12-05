@@ -94,6 +94,13 @@ Recipients are in Australia, so every email follows the Spam Act 2003:
   page it's published on. Never guess addresses (info@…), never use directories,
   Google listings, or personal social accounts. Skip businesses with only a
   contact form, or with a "no unsolicited email / no marketing" statement.
+- **Exception — businesses with no website at all (Robert's ruling,
+  2026-12-05):** the email may come from a page the business itself controls
+  and published: its own Facebook business page, Instagram business profile or
+  Google Business Profile. Record the exact page URL, the date checked, and
+  save a screenshot as evidence in `leads/<slug>/evidence/`. Still never
+  directories, never personal accounts, never guessed, and never if that page
+  says no marketing/unsolicited email.
 - **Identify:** every email names Robert and Wattle Web Studio, with the studio
   email and website (the signature does this).
 - **Unsubscribe:** every email has this line, word for word:
@@ -162,6 +169,18 @@ the account, the deploy script reuses it and replaces its contents.
 4. **Not skipped** — section 7.
 5. **Enough real content** on the current site to build a proper multi-page
    site from (services, about, photos, contact details).
+
+**No-website leads** (`type: no-website` in lead.md) replace checks 1, 3 and 5:
+1. **No website:** searching their business name + town finds no site of
+   their own (only Facebook/Google/directories), and no domain in their
+   Facebook/Google profile.
+3. **Allowed to email:** email published on their own Facebook business page,
+   Instagram business profile or Google Business Profile (see §6 exception),
+   with a screenshot saved.
+5. **Enough content:** clear services, contact details and hours, plus a logo
+   or at least 4 good photos of their own work that can actually be
+   downloaded (test the image URLs), or enough text for a proper 4+ page site.
+Checks 2 (still trading) and 4 (not skipped) apply unchanged.
 
 ## 9. Lead folder layout
 
