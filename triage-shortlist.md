@@ -547,7 +547,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: pest-control:castlemaine-vic | swept 2026-12-05
 
 ### P & M Concrete & Earthmoving — Moama, NSW 2731
-- status: to check
+- status: rejected: no ABN match, no dated trading proof
 - dated score: 5 (no viewport (not mobile), © 2022, no https, table layout)
 - site: http://www.pandmconcrete.com.au
 - email: info@pandmconcrete.com.au (on http://www.pandmconcrete.com.au/contact.html)
@@ -555,7 +555,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: concrete-contractors:deniliquin-nsw | swept 2026-12-05
 
 ### Signlime Signage — Fyshwick, ACT 2609
-- status: to check
+- status: rejected: site looks professional on screen; only an accounts@ address published
 - dated score: 4 (no viewport (not mobile), no © year, no https)
 - site: http://www.signlime.com.au
 - email: accounts@signlime.com.au (on http://www.signlime.com.au)
@@ -563,7 +563,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: signwriters:tuggeranong-act | swept 2026-12-05
 
 ### rentgladstone.com — gladstone-qld
-- status: to check
+- status: rejected: property rental site, not a trade business, no trading proof
 - dated score: 4 (no viewport (not mobile), no © year, no https)
 - site: http://www.rentgladstone.com
 - email: enquiries@rentgladstone.com (on http://www.rentgladstone.com)
@@ -571,7 +571,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: hairdressers:gladstone-qld | swept 2026-12-05
 
 ### Adam Cartwright Electrical — Myrtleford, VIC 3737
-- status: to check
+- status: rejected: responsive WordPress site, only weak dated signals (no HTTPS, 2017); not clearly needing cleanup
 - dated score: 3 (© 2017, no https, gen: WordPress 5.3.28)
 - site: http://www.acelec.com.au
 - email: adam@acelec.com.au (on http://www.acelec.com.au)
@@ -579,7 +579,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: electricians-electrical-contractors:benalla-vic | swept 2026-12-05
 
 ### BEC Group Pty Ltd — Cobram, VIC 3644
-- status: to check
+- status: rejected: blocks fetch (Mod_Security), could not verify cleanup/hours
 - dated score: 3 (© 2017, jquery 1.7)
 - site: https://becgroup.com.au
 - email: becgroup@bigpond.com (on https://becgroup.com.au)
@@ -587,7 +587,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: electricians-electrical-contractors:benalla-vic | swept 2026-12-05
 
 ### Lindsay Courtois Furniture Restoration — The Oaks, NSW 2570
-- status: to check
+- status: rejected: no hours or dated trading proof, no ABN checked match
 - dated score: 3 (no © year, no https, generator: WordPress 4.2.38)
 - site: http://lindsaycourtoisrestoration.com.au
 - email: info@lindsaycourtoisrestoration.com.au (on http://lindsaycourtoisrestoration.com.au)
