@@ -227,7 +227,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: fencing-contractors:wagga-wagga-nsw | swept 2026-12-05
 
 ### Alex's Shoe Repair — Hampton, VIC 3188
-- status: to check
+- status: near-miss: single-page site, thin content for a multi-page build
 - dated score: 8 (no viewport (not mobile), © 2009, no https, table layout)
 - site: http://www.alexsshoerepair.com.au
 - email: alex@alexsshoerepair.com.au (on http://www.alexsshoerepair.com.au)
@@ -235,7 +235,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: shoe-repairs:wonthaggi-vic | swept 2026-12-05
 
 ### Collie Mowers & More — Collie, WA 6225
-- status: to check
+- status: rejected: no hours or ABN published, trading not provable
 - dated score: 5 (no viewport (not mobile), no © year, no https, table layout, few photos)
 - site: http://www.colliemowers.com.au
 - email: sales@colliemowers.com.au (on http://www.colliemowers.com.au)
@@ -243,7 +243,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: lawn-mowers:manjimup-wa | swept 2026-12-05
 
 ### CBA Pest & Weed Control — Malaga, WA 6090
-- status: to check
+- status: rejected: no hours published, trading not provable
 - dated score: 4 (© 2017, no https, jquery 1.12)
 - site: http://www.cbapest.com.au
 - email: info@cbapest.com.au (on http://www.cbapest.com.au)
@@ -251,7 +251,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: pest-control:northam-wa | swept 2026-12-05
 
 ### Franks Gourmet Meats — Fremantle, WA 6160
-- status: to check
+- status: near-miss: cleanup passes, but only one trading proof (ABN not matched)
 - dated score: 4 (© 2017, no https, jquery 1.12)
 - site: http://www.franksgourmetmeats.com.au
 - email: franksgourmetmeats@gmail.com (on http://www.franksgourmetmeats.com.au/contact)
@@ -259,7 +259,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: butchers:northam-wa | swept 2026-12-05
 
 ### Wing Hong Butcher & Food Services — Perth, WA 6000
-- status: to check
+- status: rejected: large wholesale/retail food group, not a small business
 - dated score: 4 (no © year, table layout, font/center/frames, jquery 1.4)
 - site: https://www.wh-food.com.au/
 - email: retail@wh-food.com.au (on https://www.wh-food.com.au/Contact-Us)
@@ -267,7 +267,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: butchers:northam-wa | swept 2026-12-05
 
 ### AC Landscape Developments — warrnambool-vic
-- status: to check
+- status: rejected: tiny WordPress.com page, no hours or ABN
 - dated score: 3 (no viewport (not mobile), no © year, gen: WordPress.com)
 - site: https://aclandscapedevelopments.wordpress.com/
 - email: aclandscapes@mail.com (on https://aclandscapedevelopments.wordpress.com/)
@@ -275,7 +275,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: landscape-gardeners:warrnambool-vic | swept 2026-12-05
 
 ### Direct Access and Equipment Pty Ltd — Derwent Park, TAS 7009
-- status: to check
+- status: rejected: no hours published, trading not provable
 - dated score: 3 (© 2016)
 - site: https://directaccessandequipment.com.au/contact/
 - email: admin@directaccess.au (on https://directaccessandequipment.com.au/contact/)
@@ -283,7 +283,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: lawn-mowers:sorell-tas | swept 2026-12-05
 
 ### Suncoast Fabrication — Woree, QLD 4868
-- status: to check
+- status: rejected: no hours published, thin site, trading not provable
 - dated score: 3 (no viewport (not mobile), no © year, gen: Jimdo Creator)
 - site: https://www.suncoastfabrication.com.au/
 - email: admin@suncoastfabrication.com.au (on https://www.suncoastfabrication.com.au/contact-us/)

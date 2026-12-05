@@ -12,6 +12,24 @@ Approved section; `no` entries move to Rejected and are never suggested again.
 
 ## Waiting for Robert
 
+### Alex's Shoe Repair — Hampton, VIC
+- website: http://www.alexsshoerepair.com.au
+- email: alex@alexsshoerepair.com.au (mailto on http://www.alexsshoerepair.com.au; page text also shows alexshurik@hotmail.com)
+- trade: shoe repair, key cutting, engraving, dry cleaning   score if built: 3
+- fails only: enough content — a one-page site (services, products, hours, address 8 Railway Walk, Nth Hampton), no about text, no photos
+- passes: © 2009, no viewport (not mobile), no HTTPS, table layout, black background with gold/red Georgia text; Active ABN 61 399 068 787 (Alex Sapozhnik, VIC 3188, checked 2026-12-06) and hours on site (Mon–Fri 9–6, Sat 9–1)
+- found: 2026-12-06
+- decision: ?
+
+### Franks Gourmet Meats — Fremantle, WA
+- website: http://www.franksgourmetmeats.com.au
+- email: franksgourmetmeats@gmail.com (published on http://www.franksgourmetmeats.com.au/contact)
+- trade: butcher   score if built: 4
+- fails only: still trading — hours on own site and Yellow Pages (Mon–Fri 7–6, Sat 7–5, checked 2026-12-06) but no ABN matched (ABN Lookup name hits are in postcode 6150, not 6160) and no dated reviews/posts found
+- passes: unprofessional design: huge red serif title overlapping the hero photo, clashing menu, © 2017 Daniti Designs, no HTTPS; plenty of real content (meat categories, sausages made on premises, about the butcher)
+- found: 2026-12-06
+- decision: ?
+
 ### Possum Solutions SA — Highbury, SA
 - website: https://www.possumsolutions.com.au/
 - email: david@possumsolutions.com.au (published on https://www.possumsolutions.com.au/contact.html)
