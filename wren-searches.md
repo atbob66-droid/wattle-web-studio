@@ -99,3 +99,6 @@ Format: `- YYYY-MM-DD | trade | town | STATE | candidates checked | leads saved`
 - 2026-12-05 | landscapers (YP sweep) | tamworth-nsw | NSW | ~10 | 0
 - 2026-12-05 | cabinet-makers (YP sweep) | launceston-tas | TAS | ~10 | 0
 - 2026-12-05 | near-miss: Fells Powerline & Electrical Daylesford (old WP, Active ABN, but no published hours/recent dates) rejected | Daylesford | VIC | 1 | 0
+- 2026-12-05 | auto triage sweep (YP, 32 trade+town pairs: plumbers/electricians/builders/mechanics/painters/roofing/cabinet-makers/bakeries/etc, mixed NSW/VIC/SA/QLD/WA/TAS) | various | multi | ~300 sites | 0
+- 2026-12-05 | auto triage sweep (YP, 40 trade+town pairs incl. photographers/framers/upholsterers/saddlers/fencing, mixed states) | various | multi | ~400 sites | 0
+- 2026-12-05 | near-misses rejected: CJ Bell Builders Gladstone (old template, 2016, but YP lists no regular hours); Owen Hughes Photography Launceston (1990s site, no ABN match); A Cleaner Peninsula (no trading proof); Giddings Building Port Lincoln (responsive, not dated enough); RDG Electrical Mildura (modern enough) | various | multi | 5 | 0
