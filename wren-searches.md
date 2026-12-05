@@ -106,3 +106,16 @@ Format: `- YYYY-MM-DD | trade | town | STATE | candidates checked | leads saved`
 - 2026-12-05 | no-website re-check (snippet rule): hairdressers | Warrnambool | VIC | 1 (Grayce the Salon) | 1 — Facebook page email via search summary, email-check: Robert to confirm; other Warrnambool salons not pursued (no email surfaced)
 - 2026-12-05 | no-website: dog groomers / mobile mechanics / saddlers (Facebook snippet searches) | Toowoomba, Mount Gambier, Dubbo, Launceston | QLD/SA/NSW/TAS | ~4 | 0 — WebSearch ignores site:facebook.com; Launceston Pooch Parlour (TAS) surfaced with a Facebook Gmail snippet but not checked (search cap reached)
 - 2026-12-05 | no-website: dog groomers/mobile mechanics/barbers (WebSearch snippets) | Launceston, Mount Gambier, Albany | TAS/SA/WA | 3 | 0 — Launceston Pooch Parlour rejected (own Square booking site, Facebook vs booking-site emails disagree, ABN ambiguous); Mount Gambier/Albany results had no usable own-page email
+- 2026-12-05 | painters (YP sweep + near-miss Bizibrush Warrnambool) | warrnambool-vic | VIC | 3 | 0
+- 2026-12-05 | plumbers (YP auto-triage) | lismore | NSW | ~8 | 0
+- 2026-12-05 | electricians (YP auto-triage) | port-macquarie | NSW | ~8 | 0
+- 2026-12-05 | concreters (YP auto-triage) | rockhampton | QLD | ~8 | 0
+- 2026-12-05 | roofing (YP auto-triage) | devonport | TAS | ~8 | 0
+- 2026-12-05 | landscapers (YP auto-triage) | geraldton | WA | ~8 | 0
+- 2026-12-05 | plumbers (YP auto-triage) | whyalla | SA | ~8 | 0
+- 2026-12-05 | electricians (YP auto-triage) | katherine | NT | ~8 | 0
+- 2026-12-05 | mechanics (YP auto-triage) | shepparton | VIC | ~8 | 0
+- 2026-12-05 | fencing (YP auto-triage) | albany | WA | ~8 | 0
+- 2026-12-05 | tilers (YP auto-triage) | bunbury | WA | ~8 | 0
+- 2026-12-05 | locksmiths (YP auto-triage) | mildura | VIC | ~8 | 0
+- 2026-12-05 | plumbers (YP auto-triage) | murray-bridge | SA | ~8 | 0
