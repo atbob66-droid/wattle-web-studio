@@ -129,17 +129,7 @@ No cap per run (Robert decides how many to send). For each:
    - <specific improvement 2>
    - <specific improvement 3 (optional)>
 
-   It's ready to go live on your own web address. It's yours for $499 one-off,
-   or $299 upfront plus $29 a month and we'll host it and make small updates
-   for you.
-   ```
-   **During the promotion (until 31 December 2026, see studio.md §4)** replace
-   that paragraph with:
-   ```
-   It's ready to go live on your own web address. Until 31 December the
-   hosted option is just $50 to set up, then $29 a month with no lock-in
-   (we host it and make small updates for you), or it's yours for $499
-   one-off.
+   <PRICE PARAGRAPH, see below>
 
    No obligation at all, and I'm happy to make changes first. Just reply with
    any questions.
@@ -151,6 +141,19 @@ No cap per run (Robert decides how many to send). For each:
    Wattle Web Studio
    Friendly, affordable new websites for Australian small businesses
    wattlewebstudio.com
+   ```
+   **PRICE PARAGRAPH**: until 31 December 2026 (the promotion, studio.md §4):
+   ```
+   It's ready to go live on your own web address. Until 31 December the
+   hosted option is just $50 to set up, then $29 a month with no lock-in
+   (we host it and make small updates for you), or it's yours for $499
+   one-off.
+   ```
+   From 1 January 2027 (unless studio.md §4 says otherwise):
+   ```
+   It's ready to go live on your own web address. It's yours for $499 one-off,
+   or $299 upfront plus $29 a month and we'll host it and make small updates
+   for you.
    ```
    Vary the wording naturally between businesses; keep every element. Never
    say we're local or Australian-based. Never call their site broken unless
