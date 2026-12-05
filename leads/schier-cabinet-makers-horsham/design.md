@@ -8,7 +8,7 @@
 - Works properly on phones (their current site is a fixed 800px table layout with no viewport), with a sticky "Call" bar.
 - Secure, modern and fast: no Flash leftovers or old Facebook script; Lighthouse 99–100 on every page.
 - Phone, hours, address and "Get directions" on every page instead of small text in a footer bar.
-- Their kitchen and bathroom photos shown big and sharp, with all seven of their real customer testimonials placed next to the matching rooms.
+- Their kitchen and bathroom photos shown big and sharp, with all six of their real customer testimonials placed next to the matching rooms.
 - Quote form keeps their original fields (cabinets required, best time to contact, how did you hear about us) and works on Netlify Forms.
 
 ## Suggested offer
@@ -24,3 +24,5 @@ $50 setup + $29/month (promo until 31 December): a busy family business with ~20
 - Facebook link in the footer uses the URL from lead.md (facebook.com/schiercabinetmakers); their old site links an older /pages/ URL.
 - Sunday "Closed" on the home page hours table comes from Yellow Pages; their own site only lists Mon–Fri and Saturday by appointment.
 - Canonical/sitemap use https://www.schier.com.au/ (their current domain, which is http-only today).
+
+preview: https://schier-cabinet-makers-horsham--wattle-previews.netlify.app
