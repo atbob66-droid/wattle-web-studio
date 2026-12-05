@@ -465,3 +465,27 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: simonf@powercomelectrical.com.au (on https://powercomelectrical.com.au/local-electricians/)
 - YP: https://www.yellowpages.com.au/prospect-vale-tas/bpp/powercom-electrical-580290576?lid=1002195891828 | phone (03) 6154 2578 | years 26 | hours: Mon - Sun Open 24 Hours
 - search: electricians-electrical-contractors:launceston-tas | swept 2026-12-05
+
+### Lloyds Transportable Homes — Goulburn, NSW 2580
+- status: to check
+- dated score: 5 (© 2013, no https, jquery 1.7)
+- site: http://www.lloydshomes.biz
+- email: info@lloydshomes.biz (on http://www.lloydshomes.biz)
+- YP: https://www.yellowpages.com.au/goulburn-nsw/bpp/lloyds-transportable-homes-580830589 | phone (02) 4822 1322 | years ? | hours: none on YP
+- search: builders-building-contractors:yass-nsw | swept 2026-12-05
+
+### Tasmanian Fire Doors — Quoiba, TAS 7310
+- status: to check
+- dated score: 5 (no viewport (not mobile), © 2023, font/center/frames, gen: Site Kit by Google 1.149.1)
+- site: https://tasmanianfiredoors.com.au/
+- email: info@tasmanianfiredoors.com.au (on https://tasmanianfiredoors.com.au/about/)
+- YP: https://www.yellowpages.com.au/quoiba-tas/bpp/tasmanian-fire-doors-580512014 | phone (03) 6424 7666 | years 41 | hours: Mon - Fri 8:30 am - 5:00 pm; Sat - Sun Closed
+- search: joinery:george-town-tas | swept 2026-12-05
+
+### Adelaide Northern Fencing — Craigmore, SA 5114
+- status: to check
+- dated score: 4 (© 2016, jquery 1.9)
+- site: https://adelaidenorthernfencing.com.au
+- email: anfencing@yahoo.com (on https://adelaidenorthernfencing.com.au)
+- YP: https://www.yellowpages.com.au/craigmore-sa/bpp/adelaide-northern-fencing-578693491 | phone 0402 320 467 | years 20 | hours: Mon - Thu 7:00 am - 5:00 pm; Fri 9:00 am - 5:00 pm; Sat - Sun Closed
+- search: fencing-contractors:victor-harbor-sa | swept 2026-12-05
