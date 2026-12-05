@@ -27,3 +27,5 @@ $50 setup + $29/month (promo until 31 December): three shops with changing hours
 - Lunch pack orders go to shane@waacksbakery.com.au, as printed on their own form.
 - Postcode shown only for Stawell (3380, on their site); Ararat/Horsham postcodes omitted because they don't publish them.
 - ABN left off the site because their own site doesn't publish it (ABR shows 37 659 191 367, "WAACK'S ARARAT BAKERY"); add it at launch if they want it.
+
+preview: https://waacks-bakery-stawell-preview.netlify.app
