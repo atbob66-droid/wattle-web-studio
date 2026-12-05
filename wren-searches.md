@@ -120,3 +120,10 @@ Format: `- YYYY-MM-DD | trade | town | STATE | candidates checked | leads saved`
 - 2026-12-05 | locksmiths (YP auto-triage) | mildura | VIC | ~8 | 0
 - 2026-12-05 | plumbers (YP auto-triage) | murray-bridge | SA | ~8 | 0
 - 2026-12-05 | bakeries / auto-triage batch #2 (12 pairs); lead Waack's Bakery | Horsham/Stawell | VIC | ~100 sites | 1
+- 2026-12-05 | signwriters (YP auto-triage) | dubbo-nsw | NSW | ~8 | 0
+- 2026-12-05 | upholsterers (YP auto-triage) | launceston-tas | TAS | ~8 | 0
+- 2026-12-05 | plumbers (YP auto-triage) | wagga-wagga-nsw | NSW | ~8 | 0
+- 2026-12-05 | bakeries (YP auto-triage) | warrnambool-vic | VIC | ~8 | 0
+- 2026-12-05 | locksmiths (YP auto-triage) | bendigo-vic | VIC | ~8 | 0
+- 2026-12-05 | removalists (YP auto-triage) | mackay-qld | QLD | ~8 | 0
+- 2026-12-05 | pest-control (YP auto-triage) | townsville-qld | QLD | ~8 | 0
