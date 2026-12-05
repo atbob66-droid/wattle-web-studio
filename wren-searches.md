@@ -172,3 +172,4 @@ Format: `- YYYY-MM-DD | trade | town | STATE | candidates checked | leads saved`
 - 2026-12-05 | cleaners (YP auto-triage) | albany-wa | WA | ~8 | 0
 - 2026-12-05 | electricians (WebSearch copyright-year) | mildura-vic | VIC | ~6 | 0
 - 2026-12-05 | plumbers (WebSearch family owned) | gympie-qld | QLD | ~6 | 0
+- 2026-12-05 | 33 YP auto-triage pairs (plumbers toowoomba, electricians bendigo, painters launceston, hairdressers dubbo, florists devonport, builders queanbeyan, etc.) | various | all | ~300 sites | 0 (1 near-miss: Griffin Constructions Canberra)
