@@ -119,3 +119,4 @@ Format: `- YYYY-MM-DD | trade | town | STATE | candidates checked | leads saved`
 - 2026-12-05 | tilers (YP auto-triage) | bunbury | WA | ~8 | 0
 - 2026-12-05 | locksmiths (YP auto-triage) | mildura | VIC | ~8 | 0
 - 2026-12-05 | plumbers (YP auto-triage) | murray-bridge | SA | ~8 | 0
+- 2026-12-05 | bakeries / auto-triage batch #2 (12 pairs); lead Waack's Bakery | Horsham/Stawell | VIC | ~100 sites | 1
