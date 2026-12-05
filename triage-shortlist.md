@@ -467,7 +467,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: electricians-electrical-contractors:launceston-tas | swept 2026-12-05
 
 ### Lloyds Transportable Homes — Goulburn, NSW 2580
-- status: to check
+- status: rejected: site behind bot-check (Mod_Security), could not be verified
 - dated score: 5 (© 2013, no https, jquery 1.7)
 - site: http://www.lloydshomes.biz
 - email: info@lloydshomes.biz (on http://www.lloydshomes.biz)
@@ -475,7 +475,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: builders-building-contractors:yass-nsw | swept 2026-12-05
 
 ### Tasmanian Fire Doors — Quoiba, TAS 7310
-- status: to check
+- status: rejected: WordPress site 2023, responsive, not dated
 - dated score: 5 (no viewport (not mobile), © 2023, font/center/frames, gen: Site Kit by Google 1.149.1)
 - site: https://tasmanianfiredoors.com.au/
 - email: info@tasmanianfiredoors.com.au (on https://tasmanianfiredoors.com.au/about/)
@@ -483,7 +483,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: joinery:george-town-tas | swept 2026-12-05
 
 ### Adelaide Northern Fencing — Craigmore, SA 5114
-- status: to check
+- status: lead saved
 - dated score: 4 (© 2016, jquery 1.9)
 - site: https://adelaidenorthernfencing.com.au
 - email: anfencing@yahoo.com (on https://adelaidenorthernfencing.com.au)
