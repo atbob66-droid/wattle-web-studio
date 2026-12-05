@@ -91,7 +91,8 @@ Save every new reply verbatim with its date in `leads/<slug>/replies.md`, then:
   them go live; DNS steps, never passwords). Add to TODO.md:
   `- [ ] Stripe deposit invoice — <customer name>, <email> — "<line item>" — $<amount> AUD — due in 7 days`
   (one-off: "Website — <Business> (deposit 50%)" $250; monthly: "Website setup —
-  <Business> (upfront)" $299) and `- [ ] Deposit paid — <slug>` (Robert ticks
+  <Business> (upfront)" $299, or during the promotion "Website setup:
+  <Business> (promotional setup fee)" $50) and `- [ ] Deposit paid — <slug>` (Robert ticks
   this; Juno starts the launch build). Make a `[Studio to-do]` draft to
   `robert@wattlewebstudio.com` with the same invoice details. Status `ordered`.
 - **Bounce:** status `bounced` in `contacted.csv`, note it in `sending-log.md`,
@@ -131,6 +132,14 @@ No cap per run (Robert decides how many to send). For each:
    It's ready to go live on your own web address. It's yours for $499 one-off,
    or $299 upfront plus $29 a month and we'll host it and make small updates
    for you.
+   ```
+   **During the promotion (until 31 December 2026, see studio.md §4)** replace
+   that paragraph with:
+   ```
+   It's ready to go live on your own web address. Until 31 December the
+   hosted option is just $50 to set up, then $29 a month with no lock-in
+   (we host it and make small updates for you), or it's yours for $499
+   one-off.
 
    No obligation at all, and I'm happy to make changes first. Just reply with
    any questions.
@@ -194,7 +203,9 @@ No cap per run (Robert decides how many to send). For each:
 
 For each lead with status `sent` (pitch **sent by Robert** ≥ 7 days ago), no
 reply, and no follow-up yet: draft one short polite follow-up **in the same
-thread** (`replyToMessageId` = the sent pitch's message id), under 80 words,
+thread**. If the promotion (studio.md §4) is running and their pitch quoted
+$299 setup, mention once, plainly, that the hosted option is now $50 to set
+up then $29 a month with no lock-in, until 31 December. Otherwise (`replyToMessageId` = the sent pitch's message id), under 80 words,
 with the preview link, no pressure, signature and opt-out line. Subject stays
 the same thread ("Re: …"). Record it in `email.md` (status
 `follow-up drafted`). Never a second follow-up.
@@ -215,6 +226,16 @@ For each `order.md` whose `launch/launch-guide.md` exists and has no
 English, never passwords), add `launch-email: drafted YYYY-MM-DD` to
 `order.md`, and a TODO.md item for Robert (go-live + final invoice: one-off
 "Website — <Business> (balance)" $249, or start the $29/month subscription).
+
+## 6b. Review requests
+
+About 14 days after a customer's site went live (launch date in order.md),
+if they've been happy (no complaints in replies.md) and haven't been asked:
+draft one short, warm email in their thread asking if they'd be willing to
+leave a Google review for Wattle Web Studio, with the review link from
+TODO.md item "Google review link" (if Robert hasn't added one yet, add that
+TODO item instead and wait). Never offer anything in return, never ask twice.
+Record `review-request: drafted YYYY-MM-DD` in order.md.
 
 ## 7. To-do drafts to Robert
 

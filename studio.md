@@ -68,6 +68,17 @@ A half-built site never gets a preview or an email.
 - **$299 upfront + $29/month:** we host it and make small updates (text, hours,
   photos). Cancel any time. Payment: **$299** up front; the **$29/month**
   starts at launch.
+- **PROMOTION until 31 December 2026 (Robert, 2026-12-05):** the monthly
+  plan's setup fee is **$50 instead of $299**: $50 up front, then $29/month
+  from launch, **no minimum term**, cancel any time. The $499 one-off is
+  unchanged. It applies to anyone who says yes on or before 31 December 2026
+  (Sydney time), and also to everyone already pitched. From 1 January 2027
+  agents automatically go back to $299 + $29/month unless this section
+  is changed. The end date is real: mention it plainly once ("until 31
+  December"), never as pressure, and never extend or invent urgency.
+  Stripe line item: "Website setup: <Business> (promotional setup fee)" $50.
+- **Reviews:** happy customers are asked (once, politely, never pushed, no
+  incentives offered) for a Google review of Wattle Web Studio after launch.
 - Never claim GST is charged or included. Don't mention GST at all unless asked;
   if asked: "There's no GST on our prices."
 - **Agents never touch Stripe.** Robert sends every invoice himself. Agents give
