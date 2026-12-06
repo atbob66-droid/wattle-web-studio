@@ -1035,7 +1035,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: joinery:kempsey-nsw | swept 2026-12-06
 
 ### Greenvalley Mowers — Greensborough, VIC 3088
-- status: to check
+- status: rejected: site blocks curl (Mod_Security), could not verify
 - dated score: 9 (no viewport (not mobile), © 2012, no https, flash)
 - site: http://www.greenvalleymowers.com.au
 - email: hello@greenvalleymowers.com.au (on http://www.greenvalleymowers.com.au)
@@ -1043,7 +1043,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: lawn-mowers:warragul-vic | swept 2026-12-06
 
 ### C Hauke Painting Contractors — Golden Gully, VIC 3555
-- status: to check
+- status: rejected: unverified, low dated score (3)
 - dated score: 3 (no viewport (not mobile), © 2026, no https, gen: SilverStripe - http://silverstripe.org)
 - site: http://www.clhauke-painting.com.au
 - email: info@clhauke-painting.com.au (on http://www.clhauke-painting.com.au/contact-us/)
