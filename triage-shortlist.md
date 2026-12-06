@@ -881,3 +881,51 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: kane@acclaimkitchens.com.au (on https://www.acclaimkitchens.com.au/contact/)
 - YP: https://www.yellowpages.com.au/derwent-park-tas/bpp/acclaim-kitchens-cabinets-580264883 | phone (03) 6273 3011 | years 19 | hours: Mon - Fri 8:00 am - 4:00 pm; Sat - Sun Closed
 - search: joinery:kingston-tas | swept 2026-12-06
+
+### A Team Concreting Pty Ltd — Bendigo, VIC 3550
+- status: rejected: bot-blocked (Mod_Security), cannot verify
+- dated score: 8 (no viewport (not mobile), © 2013, no https, table layout)
+- site: http://www.ateamconcreting.com.au
+- email: dave@ateamconcreting.com.au (on http://www.ateamconcreting.com.au/Contact-Us.html)
+- YP: https://www.yellowpages.com.au/bendigo-vic/bpp/a-team-concreting-pty-ltd-580726614 | phone 0448 662 291 | years 17 | hours: Mon - Fri 8:00 am - 6:00 pm
+- search: concrete-contractors:echuca-vic | swept 2026-12-06
+
+### Australian Furniture Repairs — Maribyrnong, VIC 3032
+- status: near-miss: Active ABN (3032) but no hours/second proof
+- dated score: 7 (no viewport (not mobile), no © year, no https, table layout, font/center/frames)
+- site: http://www.australianfurniturerepairs.com.au
+- email: info@australianfurniturerepairs.com.au (on http://www.australianfurniturerepairs.com.au/contact.htm)
+- YP: https://www.yellowpages.com.au/maribyrnong-vic/bpp/australian-furniture-repairs-580378391 | phone 1300 237 000 | years ? | hours: none on YP
+- search: furniture-restoration:kyneton-vic | swept 2026-12-06
+
+### Scotty's Wholesale Meats — Craigieburn, VIC 3064
+- status: rejected: wholesale, no hours/trading proof
+- dated score: 7 (no viewport (not mobile), © 2011, no https, gen: SilverStripe - http://silverstripe.org)
+- site: http://www.scottysmeats.com
+- email: admin@scottysmeats.com (on http://www.scottysmeats.com/contact-us/)
+- YP: https://www.yellowpages.com.au/craigieburn-vic/bpp/scottys-wholesale-meats-580641046 | phone (03) 8339 4400 | years ? | hours: none on YP
+- search: butchers:seymour-vic | swept 2026-12-06
+
+### Ausform Pty Ltd — Golden Square, VIC 3555
+- status: rejected: commercial civil contractor, 2019 site, no hours/second proof
+- dated score: 6 (no viewport (not mobile), © 2019, no https)
+- site: http://www.ausform.com.au
+- email: office@ausform.com.au (on http://www.ausform.com.au)
+- YP: https://www.yellowpages.com.au/golden-square-vic/bpp/ausform-pty-ltd-580777403 | phone (03) 5447 3681 | years ? | hours: none on YP
+- search: concrete-contractors:echuca-vic | swept 2026-12-06
+
+### University Meat — Coolaroo, VIC 3048
+- status: rejected: responsive e-commerce platform site (Pronto)
+- dated score: 5 (© 2016, table layout, jquery 1.9, gen: PRONTO-Xi Avenue)
+- site: https://www.universitymeat.com.au
+- email: sales@universitymeat.com.au (on https://www.universitymeat.com.au)
+- YP: https://www.yellowpages.com.au/coolaroo-vic/bpp/university-meat-580385887 | phone (03) 9347 6933 | years ? | hours: Mon - Fri 7:00 am - 3:00 pm; Sat - Sun Closed
+- search: butchers:seymour-vic | swept 2026-12-06
+
+### Ellamber Park Equestrian — Broadford, VIC 3658
+- status: rejected: Weebly, no trading proof
+- dated score: 4 (no © year, font/center/frames, jquery 1.8, weebly)
+- site: https://ellamberparkequestrian.weebly.com/
+- email: ellamberparkequestrian@gmail.com (on https://ellamberparkequestrian.weebly.com/contactbusiness-hours.html)
+- YP: https://www.yellowpages.com.au/broadford-vic/bpp/ellamber-park-equestrian-581104620 | phone 0428 260 127 | years ? | hours: none on YP
+- search: saddlery:castlemaine-vic | swept 2026-12-06

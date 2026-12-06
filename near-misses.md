@@ -12,6 +12,15 @@ Approved section; `no` entries move to Rejected and are never suggested again.
 
 ## Waiting for Robert
 
+### Australian Furniture Repairs — Maribyrnong, VIC
+- website: http://www.australianfurniturerepairs.com.au
+- email: info@australianfurniturerepairs.com.au (published on http://www.australianfurniturerepairs.com.au/contact.htm)
+- trade: furniture repair and restoration   score if built: 4
+- fails only: still trading — Active business-name ABN 48 648 411 758 (3032 VIC, checked 2026-12-06) but no hours or dated reviews found
+- passes: 5-page 1990s-style table site, no viewport, no https, no © year, font/center tags
+- found: 2026-12-06
+- decision: ?
+
 ### Sew Neat Upholstery — Mount Ku-ring-gai, NSW
 - website: http://www.sewneat.com.au
 - email: peter@sewneat.com.au (published on http://www.sewneat.com.au/ , mailto in footer)
