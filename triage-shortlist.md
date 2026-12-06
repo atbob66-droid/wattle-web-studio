@@ -1113,3 +1113,67 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: mail@zulugraphics.com.au (on http://www.zulugraphics.com.au)
 - YP: https://www.yellowpages.com.au/new-lambton-nsw/bpp/zulu-graphics-580567845 | phone (02) 4955 0550 | years ? | hours: Mon - Fri 8:30 am - 5:00 pm
 - search: screen-printers:cessnock-nsw | swept 2026-12-06
+
+### Clifton Automotive — Port Macquarie, NSW 2444
+- status: to check
+- dated score: 7 (© 2018, table layout, font/center/frames, jquery 1.8, weebly)
+- site: https://www.cliftonauto.com.au
+- email: cliftonauto@westnet.com.au (on https://www.cliftonauto.com.au/contact.html)
+- YP: https://www.yellowpages.com.au/port-macquarie-nsw/bpp/clifton-automotive-580379393 | phone (02) 6583 4121 | years ? | hours: Sat - Sun Closed
+- search: motor-mechanics:kempsey-nsw | swept 2026-12-06
+
+### FUMAPEST Termite & Pest Control Sydney — Bankstown, NSW 2200
+- status: to check
+- dated score: 6 (© 1995, table layout, font/center/frames, gen: Mozilla/4.03 [en] (win95/98; I) [Netscape])
+- site: https://www.fumapest.com.au/pest-control/council.aspx?council=City+of+Sydney
+- email: service@fumapest.com.au (on https://www.fumapest.com.au/pest-control/council.aspx?council=City+of+Sydney)
+- YP: https://www.yellowpages.com.au/bankstown-nsw/bpp/fumapest-termite-pest-control-sydney-580710122 | phone 1300 241 500 | years 62 | hours: Mon - Fri 8:00 am - 5:00 pm; Sat 8:00 am - 12:00 pm; Sun Closed
+- search: pest-control:lithgow-nsw | swept 2026-12-06
+
+### Andrew Gallagher Cabinet Maker Pty Ltd — Warragul, VIC 3820
+- status: to check
+- dated score: 4 (no viewport (not mobile), no © year, no https, gen: All in One SEO (AIOSEO) 4.8.3.2)
+- site: http://agcabinets.com.au
+- email: reception@agcabinets.com.au (on http://agcabinets.com.au/contact-us/)
+- YP: https://www.yellowpages.com.au/warragul-vic/bpp/andrew-gallagher-cabinet-maker-pty-ltd-580297546 | phone (03) 5623 6637 | years ? | hours: none on YP
+- search: cabinet-makers:sale-vic | swept 2026-12-06
+
+### Can Do Kitchens — Chinchilla, QLD 4413
+- status: to check
+- dated score: 4 (no viewport (not mobile), no © year, weebly, few photos)
+- site: https://candokitchens.weebly.com/
+- email: pk_west@hotmail.com (on https://candokitchens.weebly.com/contact.html)
+- YP: https://www.yellowpages.com.au/chinchilla-qld/bpp/can-do-kitchens-580334295 | phone (07) 4669 1268 | years ? | hours: Mon - Fri 7:00 am - 4:00 pm
+- search: joinery:dalby-qld | swept 2026-12-06
+
+### Cushion Corner — Burwood East, VIC 3151
+- status: to check
+- dated score: 4 (no viewport (not mobile), no © year, no https)
+- site: http://www.cushioncorner.com.au
+- email: accounts@cushioncorner.com.au (on http://www.cushioncorner.com.au)
+- YP: https://www.yellowpages.com.au/burwood-east-vic/bpp/cushion-corner-580459692 | phone (03) 9887 6114 | years ? | hours: none on YP
+- search: upholsterers:leongatha-vic | swept 2026-12-06
+
+### Walker Cypress Mills Pty Ltd — Cecil Plains, QLD 4407
+- status: to check
+- dated score: 4 (no viewport (not mobile), © 2026, table layout, jquery 1.10)
+- site: https://www.cypressmills.com.au/
+- email: office@cypressmills.com.au (on https://www.cypressmills.com.au/)
+- YP: https://www.yellowpages.com.au/cecil-plains-qld/bpp/walker-cypress-mills-pty-ltd-580464112 | phone (07) 4668 0291 | years 52 | hours: none on YP
+- search: joinery:dalby-qld | swept 2026-12-06
+
+### Punch Manufacturing — Gepps Cross, SA 5094
+- status: to check
+- dated score: 3 (no © year, no https, generator: WordPress 3.9.40)
+- site: http://punchmanufacturing.com.au
+- email: info@punchmanufacturing.com.au (on http://punchmanufacturing.com.au)
+- YP: https://www.yellowpages.com.au/gepps-cross-sa/bpp/punch-manufacturing-580856112 | phone (08) 8162 9813 | years ? | hours: Mon - Fri 7:30 am - 4:00 pm; Sat - Sun Closed
+- search: steel-fabricators:victor-harbor-sa | swept 2026-12-06
+
+### St Clair Pest Control — St Clair, NSW 2759
+- status: to check
+- dated score: 3 (© 2020, generator: WordPress 4.9.26)
+- site: https://pioneerpestcontrol.com.au/
+- email: info@pioneerpestcontrol.com.au (on https://pioneerpestcontrol.com.au/)
+- YP: https://www.yellowpages.com.au/st-clair-nsw/bpp/st-clair-pest-control-580414168 | phone (02) 9670 1640 | years 42 | hours: Mon - Sun Open 24 Hours
+- search: pest-control:lithgow-nsw | swept 2026-12-06
