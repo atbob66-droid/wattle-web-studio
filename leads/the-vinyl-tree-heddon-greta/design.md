@@ -25,3 +25,5 @@ $50 setup + $29/month (promotion until 31 December): they publish prices "subjec
 - The photos show customers' business names and phone numbers. They're already on The Vinyl Tree's public gallery, but they may want to drop some.
 - Skype button and the template's Twitter/RSS links were removed. The Facebook link is their old-style page URL (facebook.com/pages/The-Vinyl-Tree/198197033624); check it still opens their page.
 - No ABN on the site (they don't publish one).
+
+preview: https://the-vinyl-tree-heddon-greta--wattle-previews.netlify.app
