@@ -955,7 +955,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: builders-building-contractors:collie-wa | swept 2026-12-06
 
 ### AG&D Automatic Gate & Door Service — Templestowe Lower, VIC 3107
-- status: to check
+- status: rejected: site blocks curl (Mod_Security), could not verify
 - dated score: 4 (© 2015, no https)
 - site: http://www.agdautomaticgatedoor.com.au
 - email: neil.fitt@bigpond.com (on http://www.agdautomaticgatedoor.com.au/contact-neil/)
@@ -963,7 +963,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: joinery:warragul-vic | swept 2026-12-06
 
 ### Graphic Engraving (Vic) Pty Ltd — Knoxfield, VIC 3180
-- status: to check
+- status: rejected: site blocks curl (Mod_Security), could not verify
 - dated score: 4 (no viewport (not mobile), no © year, no https, few photos)
 - site: http://www.graphicengraving.com.au
 - email: sales@graphicengraving.com.au (on http://www.graphicengraving.com.au)
@@ -971,7 +971,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: engravers:seymour-vic | swept 2026-12-06
 
 ### Playsafe Fencing Pty Ltd — Minto, NSW 2566
-- status: to check
+- status: lead saved
 - dated score: 4 (no viewport (not mobile), no © year, table layout, gen: Web Presence Builder 18.0.69)
 - site: https://www.playsafefencing.com.au/
 - email: info@playsafefencing.com.au (on https://www.playsafefencing.com.au/)
