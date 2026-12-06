@@ -28,3 +28,5 @@ $299 + $29/month (currently $50 setup until 31 December): an established, busy f
 - Not used from their old site: the shopfront photo (a Google Street View image carrying a "© Google" watermark), the obvious stock photos (models in cars, studio shots of an Audi/Maserati, a mechanic), and the insurer logo strip (so no endorsement is implied). Insurers are named in text only, as they word it on their Fleet page ("recommended repairer for all major insurance companies including NRMA, CGU and RACV").
 - "Established in 1960" comes from the line under their logo; "family owned, over 50 years" comes from their home and about pages.
 - Their ABN isn't published on their site, so it isn't in the footer.
+
+preview: https://goumas-smash-repairs-fitzroy--wattle-previews.netlify.app
