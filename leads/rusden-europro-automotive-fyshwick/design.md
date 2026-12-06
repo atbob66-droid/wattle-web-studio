@@ -26,3 +26,5 @@ $50 + $29/month promo (until 31 December): they publish prices for tyres and par
 - The "Recent work" photos (painted wheels, exhausts, Lancer, Subaru) are uncaptioned on their site, so captions only describe what's visible. The before/after collages are shown small.
 - The Lyell Street sign in their photo still reads "Rusden Motors / Monaro Automatics"; it's used as the "visit us" photo because it's their real premises at number 22. Swap it if they'd rather not.
 - Pan's photo file on their site says "General Manager" but the page text says "Office Manager"; the site uses Office Manager. WeChat ID (Europro_canberra) and fax are on Contact. ABN isn't shown (not on their site).
+
+preview: https://rusden-europro-automotive-fyshwick--wattle-previews.netlify.app
