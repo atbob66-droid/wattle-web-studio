@@ -195,7 +195,7 @@ p { margin: 0 0 var(--s2); }
 /* gallery */
 .gal-sec { padding: var(--s6) 0; }
 .gal-sec h2 { margin-bottom: var(--s3); }
-.gal { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 200px)); gap: 12px; }
+.gal { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 12px; }
 .gal img { width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 3px; box-shadow: var(--shadow); }
 
 /* about */

@@ -28,6 +28,7 @@ P = {
  'gate': '<path d="M15 16v17M33 16v17M15 19h18M15 30h18M21 19v11M27 19v11"/>',
  'pool': '<path d="M13 22c2.2-1.6 4.4-1.6 6.6 0s4.4 1.6 6.6 0 4.4-1.6 6.6 0M13 28c2.2-1.6 4.4-1.6 6.6 0s4.4 1.6 6.6 0 4.4-1.6 6.6 0"/>',
  'repair': '<path d="m28 15 5 5-3 3-5-5zM25 18 15 28l-1 6 6-1 10-10"/>',
+ 'kit': '<path d="M14 20l10-5 10 5v9l-10 5-10-5zM14 20l10 5 10-5M24 25v9"/>',
  'wall': '<path d="M13 17h22v15H13zM13 22h22M13 27h22M19 17v5M29 17v5M24 22v5M17 27v5M31 27v5"/>',
 }
 
@@ -147,9 +148,9 @@ def img(fn, alt, cls='', w=None, h=None):
 
 
 TESTI = [
-    ('Debra', 'Thank you for coming &amp; fixing the mess the other contractor had made. I wish I called you in the first place. I will be calling you in the future when there is more work.'),
+    ('Debra', 'thank you for coming &amp; fixing the mess the other contractor had made. I wish I called you in the first place. I will be calling you in the future when there is more work.'),
     ('Bill', 'I have seen the fence &amp; it is exactly what I wanted. You did a great job. Thanks again.'),
-    ('Penny', 'It was a pleasure to do business with you &amp; I will use you again on the other houses that I am building. I am very happy with the finished product &amp; so glad you were referred to me.'),
+    ('Penny', 'it was a pleasure to do business with you &amp; I will use you again on the other houses that I am building. I am very happy with the finished product &amp; so glad you were referred to me.'),
 ]
 
 
@@ -356,10 +357,10 @@ svc = f'''<section class="page-hero">
       <h2>Walls, screens, repairs and more</h2>
     </div>
     <div class="more-grid">
-      <div class="more-item">{plaque('wall')}<h3>Retaining walls</h3><p>Retaining walls to go with your new fence line.</p></div>
+      <div class="more-item">{plaque('wall')}<h3>Retaining walls</h3><p>We build retaining walls as well as fences.</p></div>
       <div class="more-item">{plaque('colorbond')}<h3>Winterlite &amp; plinths</h3><p>Winterlite screening and underfence plinths.</p></div>
       <div class="more-item">{plaque('repair')}<h3>Repairs &amp; insurance jobs</h3><p>Quality fencing repairs, including insurance work.</p></div>
-      <div class="more-item">{plaque('pool')}<h3>DIY kits</h3><p>Doing it yourself? DIY kits are available.</p></div>
+      <div class="more-item">{plaque('kit')}<h3>DIY kits</h3><p>Doing it yourself? DIY kits are available.</p></div>
     </div>
     <div class="banner-row">
       <figure>{img('retaining-wall-banner.jpg', 'Retaining wall under a new Colorbond fence')}<figcaption>Retaining wall</figcaption></figure>
