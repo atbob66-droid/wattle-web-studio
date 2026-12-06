@@ -31,3 +31,5 @@ $299 + $29/month (currently $50 setup until 31 December): a one-man trade with a
 - Testimonials (Debra, Bill, Penny) are quoted from their own site (posted Aug 2015), first names only as published.
 - Canonical domain: https://adelaidenorthernfencing.com.au/
 - To rebuild: restore site/images/*.jpg from git, run `python3 source/build.py`, then optimise_images.py and selfhost_fonts.py again.
+
+preview: https://adelaide-northern-fencing-craigmore--wattle-previews.netlify.app
