@@ -977,3 +977,59 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: info@playsafefencing.com.au (on https://www.playsafefencing.com.au/)
 - YP: https://www.yellowpages.com.au/minto-nsw/bpp/playsafe-fencing-pty-ltd-580282736 | phone (02) 9820 1200 | years 44 | hours: Mon - Fri 6:30 am - 4:30 pm; Sat 8:00 am - 12:00 pm; Sun Closed
 - search: fencing-contractors:lithgow-nsw | swept 2026-12-06
+
+### New England Wood Turning Supplies — Gilgai, NSW 2360
+- status: to check
+- dated score: 9 (no viewport (not mobile), © 2019, no https, table layout, font/center/frames, gen: Namo WebEditor v5.0)
+- site: http://www.newagemultimedia.com/woodwork/
+- email: newts@newagemultimedia.com (on http://www.newagemultimedia.com/woodwork/)
+- YP: https://www.yellowpages.com.au/gilgai-nsw/bpp/new-england-wood-turning-supplies-580639036 | phone (02) 6723 1350 | years 33 | hours: Tue - Sat 9:00 am - 4:00 pm
+- search: joinery:inverell-nsw | swept 2026-12-06
+
+### Oceanside Kitchens & Joinery — Gerringong, NSW 2534
+- status: to check
+- dated score: 7 (no viewport (not mobile), no © year, font/center/frames, generator: WordPress 3.4.1)
+- site: https://oceansidekitchens.com.au/
+- email: oceansidekitchens@outlook.com.au (on https://oceansidekitchens.com.au/contact/)
+- YP: https://www.yellowpages.com.au/gerringong-nsw/bpp/oceanside-kitchens-joinery-580480197 | phone (02) 4234 4688 | years ? | hours: Mon - Fri 8:00 am - 4:00 pm; Sat - Sun Closed
+- search: joinery:nowra-nsw | swept 2026-12-06
+
+### Smithfield Group Pty Ltd — broome-wa
+- status: to check
+- dated score: 7 (no viewport (not mobile), © 2011, no https)
+- site: http://www.smithfieldgroup.com.au
+- email: smithfieldelectrical@bigpond.com (on http://www.smithfieldgroup.com.au)
+- YP: https://www.yellowpages.com.au/minyirr-wa/bpp/smithfield-group-pty-ltd-580622391 | phone 0409 822 351 | years ? | hours: none on YP
+- search: electricians-electrical-contractors:broome-wa | swept 2026-12-06
+
+### All Tyre & Wheel Service — Bairnsdale, VIC 3875
+- status: to check
+- dated score: 6 (no viewport (not mobile), © 2015, gen: YMedia)
+- site: https://www.alltyreandwheelservice.com.au/
+- email: sales@alltyreandwheelservice.com.au (on https://www.alltyreandwheelservice.com.au/contact.html)
+- YP: https://www.yellowpages.com.au/bairnsdale-vic/bpp/all-tyre-wheel-service-580466234 | phone (03) 5152 2845 | years 25 | hours: Mon - Fri 7:00 am - 5:00 pm; Sat - Sun Closed
+- search: agricultural-machinery:sale-vic | swept 2026-12-06
+
+### Dick Burey Country Kitchens — Guyra, NSW 2365
+- status: to check
+- dated score: 4 (no viewport (not mobile), © 2020)
+- site: https://dbcountrykitchens.com.au/
+- email: richard@dbcountrykitchens.com.au (on https://dbcountrykitchens.com.au/)
+- YP: https://www.yellowpages.com.au/guyra-nsw/bpp/dick-burey-country-kitchens-580303563 | phone (02) 6779 2199 | years ? | hours: Mon - Fri 8:00 am - 5:00 pm; Sun Closed
+- search: joinery:inverell-nsw | swept 2026-12-06
+
+### McDonald Electrical Contracting — Warrnambool, VIC 3280
+- status: to check
+- dated score: 4 (no © year, font/center/frames, jquery 1.8, weebly, few photos)
+- site: https://www.mcdonaldelectrical.com.au/
+- email: mcdonaldelectrical@yahoo.com (on https://www.mcdonaldelectrical.com.au/contact.html)
+- YP: https://www.yellowpages.com.au/warrnambool-vic/bpp/mcdonald-electrical-contracting-580940297 | phone 0408 128 043 | years ? | hours: none on YP
+- search: electricians-electrical-contractors:hamilton-vic | swept 2026-12-06
+
+### Coastal Designer Kitchens — Nambucca Heads, NSW 2448
+- status: to check
+- dated score: 3 (no © year, font/center/frames, jquery 1.8, few photos)
+- site: https://www.cdkitchens.com.au/
+- email: enquiries@cdkitchens.com.au (on https://www.cdkitchens.com.au/)
+- YP: https://www.yellowpages.com.au/nambucca-heads-nsw/bpp/coastal-designer-kitchens-580543048 | phone (02) 6568 7808 | years ? | hours: Mon - Fri 7:30 am - 4:30 pm; Sat - Sun Closed
+- search: joinery:kempsey-nsw | swept 2026-12-06
