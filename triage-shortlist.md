@@ -603,7 +603,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: panel-beaters:warragul-vic | swept 2026-12-06
 
 ### The Vinyl Tree — Heddon Greta, NSW 2321
-- status: to check
+- status: lead saved
 - dated score: 7 (no viewport (not mobile), no © year, font/center/frames, jquery 1.8, weebly)
 - site: https://www.thevinyltree.com.au/
 - email: thevinyltree@gmail.com (on https://www.thevinyltree.com.au/contact-us.html)
