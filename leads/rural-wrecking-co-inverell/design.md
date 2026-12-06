@@ -24,3 +24,5 @@ $50 setup + $29/month (promo until 31 December): their "Now wrecking" list chang
 - Many tractor photos are 640×480 originals, so they're kept small in the gallery; the aerial, MX285 and STX500 photos are sharp and used big.
 - Captions only name a model where their own filename or the photo shows it (e.g. "Case MX285", "Steiger Panther ST325"); others say "John Deere", "Arriving on the float" etc.
 - The yard tour video (their YouTube) loads only when someone presses Play, so it doesn't slow the page.
+
+preview: https://rural-wrecking-co-inverell--wattle-previews.netlify.app
