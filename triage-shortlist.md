@@ -643,7 +643,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: panel-beaters:warragul-vic | swept 2026-12-06
 
 ### Proserpine Machinery Service — Proserpine, QLD 4800
-- status: to check
+- status: rejected: responsive Weebly site (viewport), AGCO dealer
 - dated score: 5 (no © year, table layout, font/center/frames, jquery 1.8, weebly)
 - site: https://www.prosmachinery.com.au/contact.html
 - email: sales@prosmachinery.com.au (on https://www.prosmachinery.com.au/contact.html)
@@ -651,7 +651,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: agricultural-machinery:bowen-qld | swept 2026-12-06
 
 ### Canberra Gungahlin Glass — Palmerston, ACT 2913
-- status: to check
+- status: rejected: thin content, no hours, no dated trading proof
 - dated score: 3 (no viewport (not mobile), no © year, few photos)
 - site: https://www.canberragungahlinglass.com/
 - email: cgglass@mail.com (on https://www.canberragungahlinglass.com/)
@@ -659,7 +659,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: glaziers:mitchell-act | swept 2026-12-06
 
 ### John King Signs — Berwick, VIC 3806
-- status: to check
+- status: rejected: site is a different business (BE Automotive)
 - dated score: 3 (© 2017, gen: WordPress 7.1.4, weebly)
 - site: https://www.beautomotive.com.au/
 - email: stuart@beautomotive.com.au (on https://www.beautomotive.com.au/)
@@ -667,7 +667,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: signwriters:leongatha-vic | swept 2026-12-06
 
 ### R & TL Tatnell Pty Ltd — Hobart, TAS 7000
-- status: to check
+- status: rejected: business closed 30 June 2026
 - dated score: 3 (no viewport (not mobile), no © year, few photos)
 - site: https://tatnellpainters.com.au/
 - email: info@tatnellpainters.com.au (on https://tatnellpainters.com.au/)
@@ -675,7 +675,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: painters-decorators:sorell-tas | swept 2026-12-06
 
 ### Ultrasigns — Hallam, VIC 3803
-- status: to check
+- status: rejected: Cloudflare bot-block, cannot verify
 - dated score: 3 (© 2019, no https, gen: WP Rocket 3.21.3)
 - site: http://ultrasigns.com.au/
 - email: sales@ultrasigns.com.au (on http://ultrasigns.com.au/)
