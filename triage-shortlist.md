@@ -539,7 +539,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: trophies:ulladulla-nsw | swept 2026-12-05
 
 ### EVOLUTION PEST CONTROL — Sunshine, VIC 3020
-- status: to check
+- status: rejected: only 1 trading proof (Active ABN 3020 VIC; no hours or dated reviews found)
 - dated score: 6 (no viewport (not mobile), no © year, no https, flash)
 - site: http://www.evopest.com.au
 - email: emmetm@evopest.com.au (on http://www.evopest.com.au/contact.html)
@@ -593,3 +593,51 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: info@lindsaycourtoisrestoration.com.au (on http://lindsaycourtoisrestoration.com.au)
 - YP: https://www.yellowpages.com.au/the-oaks-nsw/bpp/lindsay-courtois-furniture-restoration-580955941 | phone 0411 369 905 | years ? | hours: none on YP
 - search: furniture-restoration:lithgow-nsw | swept 2026-12-05
+
+### Goumas Smash Repairs — Fitzroy, VIC 3065
+- status: to check
+- dated score: 7 (no viewport (not mobile), © 2015, table layout, gen: DotNetNuke )
+- site: https://www.goumas.com.au/
+- email: mail@goumas.com.au (on https://www.goumas.com.au/)
+- YP: https://www.yellowpages.com.au/fitzroy-vic/bpp/goumas-smash-repairs-580299480 | phone (03) 9417 4448 | years ? | hours: Mon - Fri 8:00 am - 5:00 pm; Sat 8:00 am - 12:00 pm
+- search: panel-beaters:warragul-vic | swept 2026-12-06
+
+### The Vinyl Tree — Heddon Greta, NSW 2321
+- status: to check
+- dated score: 7 (no viewport (not mobile), no © year, font/center/frames, jquery 1.8, weebly)
+- site: https://www.thevinyltree.com.au/
+- email: thevinyltree@gmail.com (on https://www.thevinyltree.com.au/contact-us.html)
+- YP: https://www.yellowpages.com.au/heddon-greta-nsw/bpp/the-vinyl-tree-580390151 | phone 0404 481 040 | years 17 | hours: Mon - Fri 9:00 am - 5:00 pm; Sat - Sun Closed
+- search: signwriters:singleton-nsw | swept 2026-12-06
+
+### Aloha Joinery — Rosebud, VIC 3939
+- status: to check
+- dated score: 5 (© 2018, no https, generator: WordPress 4.9.26)
+- site: http://alohajoinery.com.au/
+- email: info@alohajoinery.com.au (on http://alohajoinery.com.au/)
+- YP: https://www.yellowpages.com.au/rosebud-vic/bpp/aloha-joinery-580274459 | phone 0422 257 078 | years 15 | hours: Mon - Sat 6:00 am - 6:00 pm
+- search: joinery:leongatha-vic | swept 2026-12-06
+
+### Signs At The Bay — Fingal Bay, NSW 2315
+- status: to check
+- dated score: 5 (no viewport (not mobile), © 2019, gen: WordPress 7.1.5)
+- site: https://signsatthebay.com.au/
+- email: david@signsatthebay.com.au (on https://signsatthebay.com.au/)
+- YP: https://www.yellowpages.com.au/fingal-bay-nsw/bpp/signs-at-the-bay-580747111 | phone (02) 4981 1180 | years ? | hours: none on YP
+- search: signwriters:singleton-nsw | swept 2026-12-06
+
+### Ky Exhaust & Automotive Repairs — Kyabram, VIC 3620
+- status: to check
+- dated score: 4 (no viewport (not mobile), no © year, jquery 1.2)
+- site: https://www.jeffsshed.net.au/site/
+- email: info@jeffsshed.net.au (on https://www.jeffsshed.net.au/site/)
+- YP: https://www.yellowpages.com.au/kyabram-vic/bpp/ky-exhaust-automotive-repairs-580570127 | phone (03) 5852 1822 | years ? | hours: Mon - Fri 8:30 am - 5:30 pm; Sat 9:00 am - 12:00 pm; Sun Closed
+- search: motor-mechanics:kyabram-vic | swept 2026-12-06
+
+### D -Line Smash Repairs — Warragul, VIC 3820
+- status: to check
+- dated score: 3 (© 2017, jquery 1.3, gen: DotNetNuke )
+- site: https://www.dlinesmash.com.au/
+- email: dlinesmash@bigpond.com (on https://www.dlinesmash.com.au/)
+- YP: https://www.yellowpages.com.au/warragul-vic/bpp/d-line-smash-repairs-580292518?lid=1002195816071 | phone (03) 5660 8027 | years 28 | hours: Mon - Thu 8:00 am - 5:00 pm; Fri 8:00 am - 4:00 pm; Sat - Sun Closed
+- search: panel-beaters:warragul-vic | swept 2026-12-06
