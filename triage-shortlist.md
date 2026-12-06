@@ -745,3 +745,59 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: ben@thesignhouse.com.au (on https://thesignhouse.com.au/)
 - YP: https://www.yellowpages.com.au/moana-sa/bpp/the-signhouse-580887245 | phone 0412 966 516 | years ? | hours: none on YP
 - search: signwriters:victor-harbor-sa | swept 2026-12-06
+
+### Twin Cities Glass & Aluminium — Garbutt, QLD 4814
+- status: to check
+- dated score: 5 (no © year, table layout, font/center/frames, jquery 1.8, weebly)
+- site: https://www.twincities.com.au
+- email: sales@twincities.com.au (on https://www.twincities.com.au)
+- YP: https://www.yellowpages.com.au/garbutt-qld/bpp/twin-cities-glass-aluminium-580267898 | phone (07) 4773 7711 | years 39 | hours: none on YP
+- search: glaziers:ayr-qld | swept 2026-12-06
+
+### Orange Precision Metalcraft Pty Ltd — orange-nsw
+- status: to check
+- dated score: 4 (© 2016, no https)
+- site: http://www.orangeprecisionmetalcraft.com
+- email: sales@o-p-m.com.au (on http://www.orangeprecisionmetalcraft.com/contact.html)
+- YP: https://www.yellowpages.com.au/orange-nsw/bpp/orange-precision-metalcraft-pty-ltd-580689912 | phone (02) 6362 6700 | years 52 | hours: Mon - Fri 7:30 am - 4:00 pm; Sat - Sun Closed
+- search: lawn-mowers:orange-nsw | swept 2026-12-06
+
+### RJM Communications & Electrical — Orange, NSW 2800
+- status: to check
+- dated score: 4 (no viewport (not mobile), no © year, table layout)
+- site: https://www.rjmcoms.com.au
+- email: admin_rjm@rjmcoms.com.au (on https://www.rjmcoms.com.au/contact.html)
+- YP: https://www.yellowpages.com.au/orange-nsw/bpp/rjm-communications-electrical-580284642?lid=1002195662026 | phone (02) 5317 7504 | years 36 | hours: Mon - Fri 9:00 am - 5:00 pm; Sat - Sun Closed
+- search: electricians-electrical-contractors:orange-nsw | swept 2026-12-06
+
+### Boat Sales Tasmania — Hobart, TAS 7000
+- status: to check
+- dated score: 3 (no viewport (not mobile), no © year)
+- site: https://boatsalestas.com.au/
+- email: matthew@boatsalestas.com.au (on https://boatsalestas.com.au/about/)
+- YP: https://www.yellowpages.com.au/hobart-tas/bpp/boat-sales-tasmania-580380272 | phone 1300 288 007 | years ? | hours: none on YP
+- search: trophies:huonville-tas | swept 2026-12-06
+
+### JRW Electrical & Communications — orange-nsw
+- status: to check
+- dated score: 3 (© 2017, no https)
+- site: http://jrwelec.com
+- email: joe@jrwelec.com (on http://jrwelec.com)
+- YP: https://www.yellowpages.com.au/orange-nsw/bpp/jrw-electrical-communications-580270046?lid=1002195974830 | phone (02) 5317 7669 | years ? | hours: Mon - Sat 9:00 am - 6:00 pm; Sun Closed
+- search: electricians-electrical-contractors:orange-nsw | swept 2026-12-06
+
+### Mower Pro — Bathurst, NSW 2795
+- status: to check
+- dated score: 3 (© 2016, gen: WordPress.com)
+- site: https://mower-pro.com
+- email: mowerpro@aapt.net.au (on https://mower-pro.com/about/)
+- YP: https://www.yellowpages.com.au/bathurst-nsw/bpp/mower-pro-580288700 | phone (02) 6332 1543 | years ? | hours: Mon - Fri 8:30 am - 5:30 pm; Sat - Sun Closed
+- search: lawn-mowers:orange-nsw | swept 2026-12-06
+
+### Warrnambool Locksmiths — Warrnambool, VIC 3280
+- status: to check
+- dated score: 3 (© 2016)
+- site: https://www.warrnamboollocksmiths.com.au
+- email: admin@warrnamboollocksmiths.com.au (on https://www.warrnamboollocksmiths.com.au/contact-us)
+- YP: https://www.yellowpages.com.au/warrnambool-vic/bpp/warrnambool-locksmiths-580280846 | phone (03) 5561 2973 | years 37 | hours: Mon - Fri 8:30 am - 5:30 pm; Sat - Sun Closed
+- search: joinery:warrnambool-vic | swept 2026-12-06
