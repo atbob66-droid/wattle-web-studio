@@ -595,7 +595,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: furniture-restoration:lithgow-nsw | swept 2026-12-05
 
 ### Goumas Smash Repairs — Fitzroy, VIC 3065
-- status: to check
+- status: lead saved
 - dated score: 7 (no viewport (not mobile), © 2015, table layout, gen: DotNetNuke )
 - site: https://www.goumas.com.au/
 - email: mail@goumas.com.au (on https://www.goumas.com.au/)
