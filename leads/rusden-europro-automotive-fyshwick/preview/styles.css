@@ -317,3 +317,17 @@ p { margin: 0 0 1rem; }
 .callbar a:first-child { background: var(--red); }
 @media (min-width: 800px) { .callbar { display: none; } }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+/* phone compaction */
+@media (max-width: 599px) {
+  .svc-grid { gap: .7rem; }
+  .svc { display: grid; grid-template-columns: 2.4rem 1fr; column-gap: .9rem; padding: 1rem 1.1rem; }
+  .svc-i { grid-row: span 2; margin: .15rem 0 0; width: 1.9rem; height: 1.9rem; }
+  .svc-t { font-size: 1.3rem; margin-bottom: .2rem; }
+  .svc-d { font-size: .97rem; }
+  .job { padding: 1.25rem; }
+  .job-price { font-size: 2.5rem; }
+  .job-list { grid-template-columns: 1fr 1fr; gap: .35rem .75rem; font-size: .93rem; line-height: 1.3; }
+  .hero-facts strong { font-size: 1.6rem; }
+}
+.duo-tile::before { background: linear-gradient(180deg, rgba(0,0,0,0) 25%, rgba(12,12,14,.92) 85%); }

@@ -220,7 +220,7 @@ index = f'''<section class="hero">
       <ul class="hero-facts">
         <li><strong>$140</strong><span>logbook service from</span></li>
         <li><strong>30+ yrs</strong><span>experienced mechanics</span></li>
-        <li><strong>Sat</strong><span>open 9 am &ndash; 1 pm</span></li>
+        <li><strong>Sat</strong><span>open Saturday 9&ndash;1</span></li>
       </ul>
     </div>
     <figure class="hero-photo">
@@ -333,6 +333,7 @@ services = f'''<section class="page-hero">
 </section>
 
 <section class="section">
+  <h2 class="sr-only">Our services</h2>
   <div class="wrap sblocks">
     {block("repairs", "wrench", "Mechanical repairs", ul(["Engine and diesel engine", "Transmission", "Cooling system", "Brakes and clutch", "Electrical system", "Suspension system", "Exhaust system", "Window regulators and door locks", "A/C system and A/C re-gas"]), "mechanic-under-bonnet.jpg", "Mechanic working under the bonnet of a car in the workshop", 1200, 798)}
     <div class="sblock sb-jobs" id="servicing">
@@ -391,7 +392,7 @@ shop = f'''<section class="page-hero">
 </section>
 <section class="section">
   <div class="wrap shop-grid">
-    <div class="price-cols">{shop_html}</div>
+    <div class="price-cols"><h2 class="sr-only">Price list</h2>{shop_html}</div>
     <aside class="shop-side">
       <figure class="side-photo"><img src="images/parts-shop-shelves.jpg" alt="Shelves of oils, coolant and car care products in the Rusden parts shop" width="640" height="480"></figure>
       <figure class="side-photo"><img src="images/btc-surface-wipes.jpg" alt="Packs of BTC surface wipes on the shop counter" width="640" height="480"></figure>
