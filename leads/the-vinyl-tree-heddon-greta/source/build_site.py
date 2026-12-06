@@ -76,7 +76,7 @@ def header(page):
       <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><span class="bars" aria-hidden="true"></span>Menu</button>
       <ul id="menu">{links}</ul>
     </nav>
-    <a class="btn btn-lime hdr-call" href="{TEL}">{icon('phone')}<span>{PHONE}</span></a>
+    <a class="btn btn-lime hdr-call" href="{TEL}" aria-label="Call {PHONE}">{icon('phone')}<span>{PHONE}</span></a>
   </div>
 </header>
 '''
@@ -184,7 +184,7 @@ home = f'''<section class="hero">
     <ul class="makes">
       <li class="make">
         <a href="signs.html#business">
-          <span class="sticker">{img('general-store-cold-beer-wine')}</span>
+          <span class="sticker">{img('stock-and-supply-shopfront')}</span>
           <span class="make-t">{icon('sign')}Signs</span>
           <span class="make-d">Shopfronts, A-frames, Alumabond, corflute job-site and safety signs.</span>
         </a>
@@ -259,7 +259,6 @@ home = f'''<section class="hero">
       <figure class="m3 sticker">{img('boat-name-boomerang')}</figure>
       <figure class="m4 sticker">{img('racing-shirt-stanton-731')}</figure>
       <figure class="m5 sticker">{img('van-door-amar-mobile-mechanic')}</figure>
-      <figure class="m6 sticker">{img('barn-buddies-banner')}</figure>
     </div>
   </div>
 </section>
