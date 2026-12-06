@@ -929,3 +929,19 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: ellamberparkequestrian@gmail.com (on https://ellamberparkequestrian.weebly.com/contactbusiness-hours.html)
 - YP: https://www.yellowpages.com.au/broadford-vic/bpp/ellamber-park-equestrian-581104620 | phone 0428 260 127 | years ? | hours: none on YP
 - search: saddlery:castlemaine-vic | swept 2026-12-06
+
+### Hireworks — Winnellie, NT 0820
+- status: rejected: WordPress site, no hours/trading proof
+- dated score: 3 (© 2018, no https, gen: WordPress 7.1.5)
+- site: http://www.hireworksnt.com.au
+- email: hire@hireworksnt.com.au (on http://www.hireworksnt.com.au)
+- YP: https://www.yellowpages.com.au/winnellie-nt/bpp/hireworks-580799810 | phone (08) 8947 1102 | years ? | hours: none on YP
+- search: lawn-mowers:palmerston-nt | swept 2026-12-06
+
+### Thompson & Son Electrical — Mossy Point, NSW 2537
+- status: rejected: Weebly, no hours/trading proof
+- dated score: 3 (no © year, font/center/frames, weebly)
+- site: https://thompsonandsonelectrical.weebly.com/
+- email: rythompson4@gmail.com (on https://thompsonandsonelectrical.weebly.com/contact.html)
+- YP: https://www.yellowpages.com.au/mossy-point-nsw/bpp/thompson-son-electrical-580976541 | phone 0456 247 070 | years ? | hours: none on YP
+- search: electricians-electrical-contractors:bega-nsw | swept 2026-12-06
