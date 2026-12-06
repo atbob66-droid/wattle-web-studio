@@ -1051,7 +1051,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: painters-decorators:kyneton-vic | swept 2026-12-06
 
 ### Central West Gates & Fencing — Dubbo, NSW 2830
-- status: to check
+- status: rejected: site blocks curl (Mod_Security), could not verify
 - dated score: 7 (no viewport (not mobile), no © year, no https, table layout, font/center/frames)
 - site: http://www.centwestgates.com.au
 - email: sales@cwgf.com.au (on http://www.centwestgates.com.au/contact_us.htm)
@@ -1059,7 +1059,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: fencing-contractors:mudgee-nsw | swept 2026-12-06
 
 ### S & J Automotive — Edwardstown, SA 5039
-- status: to check
+- status: rejected: responsive bootstrap site
 - dated score: 5 (© 2010, font/center/frames)
 - site: https://www.sjautomotive.com.au/
 - email: dan@sjautomotive.com.au (on https://www.sjautomotive.com.au/contact-S-and-J-Automotive.htm)
@@ -1075,7 +1075,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: electricians-electrical-contractors:dubbo-nsw | swept 2026-12-06
 
 ### Southern Radiators & Airconditioning — Lonsdale, SA 5160
-- status: to check
+- status: lead saved
 - dated score: 4 (no viewport (not mobile), no © year, no https)
 - site: http://www.southernradiators.com.au
 - email: sales@southernradiators.com.au (on http://www.southernradiators.com.au/page/contact_us.html)
