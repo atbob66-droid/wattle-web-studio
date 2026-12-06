@@ -83,7 +83,7 @@ def page(fname, title, desc, body, extra=""):
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap head-row">
-    <a class="brand" href="index.html"><img src="images/price-rite-badge.png" alt="" width="109" height="106"><span class="brand-text"><span class="brand-top">Dalby</span><span class="brand-name">Price-Rite <b>Hire</b></span></span><span class="sr-only">, home</span></a>
+    <a class="brand" href="index.html"><img src="images/price-rite-badge.png" alt="" width="103" height="95"><span class="brand-text"><span class="brand-top">Dalby</span><span class="brand-name">Price-Rite <b>Hire</b></span></span><span class="sr-only">, home</span></a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">{ic("menu")}<span>Menu</span></button>
     <nav id="site-nav" class="site-nav" aria-label="Main"><ul>{nav}</ul></nav>
     <a class="btn btn-yellow head-call" href="{TEL}">{ic("phone")} {PHONE}</a>
@@ -169,7 +169,13 @@ cards = "".join(f'''<li class="m-card">
     <span class="m-body"><span class="m-name">{name}</span><span class="m-text">{txt}</span></span>
     {tag(amt, unit, pre)}
   </a>
-</li>''' for a, name, img, alt, txt, amt, unit, pre in CARDS)
+</li>''' for a, name, img, alt, txt, amt, unit, pre in CARDS) + f'''<li class="m-card m-att">
+  <a href="equipment.html#attachments">
+    <span class="m-photo"><img src="images/post-hole-borer.jpg" alt="Post hole borer attachment on a skid steer"></span>
+    <span class="m-body"><span class="m-name">Attachments</span><span class="m-text">Post hole borer, trencher and sweeper broom for the skid steers and Dingo; spreader bar at no charge.</span></span>
+    {tag("$33&ndash;44", "/day")}
+  </a>
+</li>'''
 
 index = f'''<section class="hero">
   <div class="wrap hero-grid">
@@ -278,7 +284,7 @@ equipment = f'''<section class="page-hero">
       {head("Skid steers", "Two sizes: SDK 5 and SDK 8", "Attachments for the skid steers are available on request for a minor additional fee.")}
       {row("toyota-sdk5-skid-steer", "Toyota SDK 5 skid steer with bucket", "Toyota SDK 5 skid steer", "Simple and easy to operate, giving you maximum muscle at your disposal. The compact model of the fleet, it&rsquo;s great for confined areas and is transported on its own trailer. Post hole borer, trencher and spreader bar attachments are available for the SDK 5.", tag("$220"), 406, 298)}
       {row("toyota-huski-sdk8-skid-steer", "Toyota Huski SDK 8 skid steer with bucket", "Toyota Huski SDK 8 skid steer", "Built for the job and made for the operator: a spacious cabin with low-vibration, low-fatigue controls for outstanding operator comfort. Class-leading visibility makes it the contractor&rsquo;s choice for larger jobs. Broom and spreader bar attachments are available for the SDK 8.", tag("$280"), 406, 298)}
-      <div class="att">
+      <div class="att" id="attachments">
         <h3>Attachments available</h3>
         <ul class="att-list">{atts}</ul>
       </div>
@@ -355,7 +361,7 @@ rates = f'''<section class="page-hero">
   <div class="wrap rate-wrap">
     <div class="rate-sheet">
       <table class="rates">
-        <caption>Daily hire rates, Dalby Price-Rite Hire</caption>
+        <caption>Daily hire rates</caption>
         <thead><tr><th scope="col">Machine / attachment</th><th scope="col">Daily rate</th></tr></thead>
         {rows}
       </table>

@@ -235,7 +235,8 @@ p { margin: 0 0 var(--s2); }
 .sectors { background: var(--ink); color: var(--white); padding: clamp(2.5rem, 6vw, 4rem) 0; }
 .sectors-h { font-size: var(--fs-2); color: var(--y); }
 .sector-list { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .5rem 2rem; font-family: var(--f-d); font-weight: 800; text-transform: uppercase; font-size: clamp(2rem, 1.4rem + 3vw, 3.6rem); line-height: 1.1; }
-.sector-list li:not(:last-child)::after { content: "\2022"; color: var(--y); margin-left: 2rem; }
+.sector-list li { border-left: 6px solid var(--y); padding-left: .8rem; }
+@media (min-width: 900px) { .sector-list li { border: 0; padding: 0; } .sector-list li:not(:last-child)::after { content: "\2022"; color: var(--y); margin-left: 2rem; } }
 
 /* about */
 .prose p { max-width: 62ch; }
@@ -286,3 +287,14 @@ p { margin: 0 0 var(--s2); }
 @media (min-width: 800px) { .callbar { display: none; } }
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } html { scroll-behavior: auto; } }
+
+/* phones: compact machine rows instead of tall cards */
+@media (max-width: 599px) {
+  .m-grid { gap: .85rem; }
+  .m-card a { display: grid; grid-template-columns: 112px 1fr; grid-template-rows: auto auto; column-gap: .9rem; padding: .9rem; border-bottom-width: 4px; }
+  .m-photo { grid-row: span 2; height: 100px; padding: 0; }
+  .m-body { padding: 0; }
+  .m-name { font-size: 1.35rem; }
+  .m-text { font-size: .95rem; }
+  .m-card .tag { position: static; justify-self: start; margin-top: .6rem; }
+}
