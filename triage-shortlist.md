@@ -763,7 +763,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: lawn-mowers:orange-nsw | swept 2026-12-06
 
 ### RJM Communications & Electrical — Orange, NSW 2800
-- status: to check
+- status: lead saved
 - dated score: 4 (no viewport (not mobile), no © year, table layout)
 - site: https://www.rjmcoms.com.au
 - email: admin_rjm@rjmcoms.com.au (on https://www.rjmcoms.com.au/contact.html)
