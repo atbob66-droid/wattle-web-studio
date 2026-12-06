@@ -803,7 +803,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: joinery:warrnambool-vic | swept 2026-12-06
 
 ### Creative Colours — Mindarie, WA 6030
-- status: to check
+- status: rejected: no hours, awards to 2022 only, one trading proof
 - dated score: 8 (no viewport (not mobile), © 2008, no https, table layout)
 - site: http://www.creativecolours.com.au
 - email: creativecolours@iinet.net.au (on http://www.creativecolours.com.au)
@@ -811,7 +811,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: painters-decorators:northam-wa | swept 2026-12-06
 
 ### Greaves Memorials & Stone Masonry — Goulburn, NSW 2580
-- status: to check
+- status: near-miss: only one trading proof (Active ABN 2580), no hours published
 - dated score: 6 (no viewport (not mobile), no © year, no https, font/center/frames)
 - site: http://www.greavesmemorials.bravehost.com
 - email: greavesmemorial@bigpond.com (on http://www.greavesmemorials.bravehost.com/Contact.html)
@@ -835,7 +835,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: electricians-electrical-contractors:bathurst-nsw | swept 2026-12-06
 
 ### Underground Designs — St Agnes, SA 5097
-- status: to check
+- status: rejected: one-page site, not enough content
 - dated score: 4 (no viewport (not mobile), no © year, no https)
 - site: http://www.undergrounddesigns.com.au
 - email: signs@undergrounddesigns.com.au (on http://www.undergrounddesigns.com.au)
@@ -843,7 +843,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: engravers:gawler-sa | swept 2026-12-06
 
 ### Bircham Kitchens and Cabinetry Pty Ltd — Salisbury, SA 5108
-- status: to check
+- status: rejected: modern Strikingly site
 - dated score: 3 (© 2015)
 - site: https://birchamkitchens.mystrikingly.com/
 - email: birchamkitchens@gmail.com (on https://birchamkitchens.mystrikingly.com/)
@@ -851,7 +851,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: engravers:gawler-sa | swept 2026-12-06
 
 ### Dynamix Signs — Gawler South, SA 5118
-- status: to check
+- status: rejected: responsive WP site, subpages behind bot-check
 - dated score: 3 (© 2017, no https, gen: Powered by LayerSlider 5.6.9 - Multi-Purpose, Responsive, Parallax, Mobile-Friendly Slider Plugin for WordPress.)
 - site: http://www.dynamixsigns.com.au
 - email: info@dynamixsigns.com.au (on http://www.dynamixsigns.com.au)

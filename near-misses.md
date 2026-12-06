@@ -12,6 +12,24 @@ Approved section; `no` entries move to Rejected and are never suggested again.
 
 ## Waiting for Robert
 
+### Sew Neat Upholstery — Mount Ku-ring-gai, NSW
+- website: http://www.sewneat.com.au
+- email: peter@sewneat.com.au (published on http://www.sewneat.com.au/ , mailto in footer)
+- trade: upholsterer   score if built: 3
+- fails only: still trading — Active ABN 34 458 179 205 (2080 NSW, checked 2026-12-06) but no hours or dated reviews found anywhere
+- passes: dated 1990s-style table site, no viewport, no https
+- found: 2026-12-06
+- decision: ?
+
+### Greaves Memorials & Stonemasonry — Goulburn, NSW
+- website: http://www.greavesmemorials.bravehost.com
+- email: greavesmemorial@bigpond.com (published on http://www.greavesmemorials.bravehost.com/Contact.html)
+- trade: monumental mason / stonemason   score if built: 4
+- fails only: still trading — Active ABN 60 571 575 649 (2580 NSW, checked 2026-12-06) but no hours on YP or site
+- passes: © 2007 Razamataz Designs, no viewport, no https, 9-page site
+- found: 2026-12-06
+- decision: ?
+
 ### Alex's Shoe Repair — Hampton, VIC
 - website: http://www.alexsshoerepair.com.au
 - email: alex@alexsshoerepair.com.au (mailto on http://www.alexsshoerepair.com.au; page text also shows alexshurik@hotmail.com)
