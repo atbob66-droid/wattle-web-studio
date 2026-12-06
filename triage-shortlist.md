@@ -1067,7 +1067,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: motor-mechanics:victor-harbor-sa | swept 2026-12-06
 
 ### D&C Powerline Constructions — Gulgong, NSW 2852
-- status: to check
+- status: rejected: modern responsive Weebly
 - dated score: 4 (© 2024, font/center/frames, jquery 1.8, weebly)
 - site: https://www.dcpowerlines.com.au/
 - email: dave@dcpowerlines.com.au (on https://www.dcpowerlines.com.au/contact-us.html)
@@ -1083,7 +1083,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: motor-mechanics:victor-harbor-sa | swept 2026-12-06
 
 ### Australian Pest Controllers Association Inc. — singleton-nsw
-- status: to check
+- status: rejected: association, not a trading business
 - dated score: 3 (no © year, table layout, font/center/frames, few photos)
 - site: https://www.pestcontrol.org.au/
 - email: apca@pestcontrol.org.au (on https://www.pestcontrol.org.au/)
@@ -1091,7 +1091,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: pest-control:singleton-nsw | swept 2026-12-06
 
 ### Hunter & Coast Pest Control — New Lambton Heights, NSW 2305
-- status: to check
+- status: rejected: modern WordPress, not dated
 - dated score: 3 (© 2012, gen: All in One SEO Pro (AIOSEO) 5.0.6.2)
 - site: https://hcpest.com.au/
 - email: contact@hcpest.com.au (on https://hcpest.com.au/)
@@ -1099,7 +1099,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: pest-control:singleton-nsw | swept 2026-12-06
 
 ### MBC Constructions — Warwick, QLD 4370
-- status: to check
+- status: rejected: thin 5-page site, no trading proof
 - dated score: 3 (no viewport (not mobile), © 2026, no https)
 - site: http://www.mbcconstructions.com.au/contact
 - email: admin@mbcconstructions.com.au (on http://www.mbcconstructions.com.au/contact)
@@ -1107,7 +1107,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: builders-building-contractors:stanthorpe-qld | swept 2026-12-06
 
 ### Zulu Graphics — New Lambton, NSW 2305
-- status: to check
+- status: rejected: bot-check page, could not verify
 - dated score: 3 (© 2020, no https, jquery 1.8, gen: 2018.0.0.379)
 - site: http://www.zulugraphics.com.au
 - email: mail@zulugraphics.com.au (on http://www.zulugraphics.com.au)
