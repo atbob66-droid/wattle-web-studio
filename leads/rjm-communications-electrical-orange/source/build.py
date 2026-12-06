@@ -190,6 +190,7 @@ pages = {}
 home = f"""<section class="hero">
   <div class="matrix" aria-hidden="true"></div>
   <svg class="cables" viewBox="0 0 800 400" preserveAspectRatio="none" aria-hidden="true"><path d="M0 300 C200 300 250 120 420 140 S650 320 800 260"/><path d="M0 330 C180 320 300 180 450 190 S640 360 800 300"/><path d="M0 270 C220 270 230 60 400 90 S700 260 800 210"/></svg>
+  {dots_svg("hero-dots")}
   <div class="wrap hero-in">
     <p class="eyebrow">{ic("pin")}Orange, Central West NSW &middot; since 1990</p>
     <h1>Phones, data and electrical. <span>One local team.</span></h1>
@@ -257,7 +258,7 @@ home = f"""<section class="hero">
 
 <section class="trust">
   <div class="wrap">
-    {ports(18)}
+    {ports(44)}
     <ul class="trust-list">
       <li>{ic("shield")}<span><strong>ACA-qualified</strong> technicians</span></li>
       <li>{ic("bolt")}<span><strong>Licensed</strong> electrical contractor ECO40786</span></li>
