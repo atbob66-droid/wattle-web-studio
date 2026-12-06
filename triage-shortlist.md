@@ -819,7 +819,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: engravers:ulladulla-nsw | swept 2026-12-06
 
 ### Sew Neat Upholstery — St Ives, NSW 2075
-- status: to check
+- status: near-miss: Active ABN but no hours/second proof
 - dated score: 5 (no viewport (not mobile), no © year, no https, table layout)
 - site: http://www.sewneat.com.au
 - email: peter@sewneat.com.au (on http://www.sewneat.com.au)
@@ -827,7 +827,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: upholsterers:lithgow-nsw | swept 2026-12-06
 
 ### Bathurst Air Conditioning — bathurst-nsw
-- status: to check
+- status: lead saved
 - dated score: 4 (no viewport (not mobile), no © year, no https)
 - site: http://www.bathurstairconditioning.com.au
 - email: brett@bathurstairconditioning.com.au (on http://www.bathurstairconditioning.com.au/contact.html)
