@@ -26,3 +26,5 @@ $50 + $29/month promo (until 31 December): a small owner-run hire yard whose sit
 - Their contact banner also mentioned an "elevated work platform"; it isn't on their equipment or rates pages, so it's left out.
 - No street address is published (only PO Box 246), so there's no map/directions link. The ABN is not shown because it isn't on their own site.
 - The forklift text said "container mask" on their site; corrected to "container mast".
+
+preview: https://dalby-price-rite-hire-dalby--wattle-previews.netlify.app
