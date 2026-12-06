@@ -1131,7 +1131,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: pest-control:lithgow-nsw | swept 2026-12-06
 
 ### Andrew Gallagher Cabinet Maker Pty Ltd — Warragul, VIC 3820
-- status: to check
+- status: lead saved
 - dated score: 4 (no viewport (not mobile), no © year, no https, gen: All in One SEO (AIOSEO) 4.8.3.2)
 - site: http://agcabinets.com.au
 - email: reception@agcabinets.com.au (on http://agcabinets.com.au/contact-us/)
