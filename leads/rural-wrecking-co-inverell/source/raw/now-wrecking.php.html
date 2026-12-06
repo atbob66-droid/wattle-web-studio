@@ -1,0 +1,931 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<!--
+Design by Free CSS Templates
+http://www.freecsstemplates.org
+Released for free under a Creative Commons Attribution 2.5 License
+
+Name       : Blogsmith
+Description: A two-column, fixed-width blog design.
+Version    : 1.0
+Released   : 20071001
+
+-->
+<html xmlns="http://www.w3.org/1999/xhtml">
+	<head>
+		<meta http-equiv="content-type" content="text/html; charset=utf-8" />
+
+
+<title>Rural Wrecking Co Pty Ltd</title>
+
+
+
+<meta name="description" content="" />
+<meta name="keywords" content="" />
+
+
+
+
+  <style type="text/css" id="styleCSS">
+    /*
+Design by Free CSS Templates
+http://www.freecsstemplates.org
+Released for free under a Creative Commons Attribution 2.5 License
+*/
+
+body {
+	margin: 0;
+	padding: 0;
+	background: #333333 url(templates/BlogSmith/resources/common/images/img01.gif) repeat-x;
+	font-family: "Trebuchet MS", Arial, Helvetica, sans-serif;
+	font-size: 13px;
+	color: #666666;
+        text-align:center;
+}
+
+div.page-wrapper{
+    width:778px;
+    margin:0 auto;
+    text-align:left;
+}
+
+h1, h2, h3 {
+	margin-top: 0;
+}
+
+h1 {
+	font-size: 2em;
+}
+
+h2 {
+	font-size: 1.6em;
+}
+
+h3 {
+	font-size: 1em;
+}
+
+ul {
+	list-style-image: url(templates/BlogSmith/resources/common/images/img07.gif);
+}
+
+a {
+	color: #333333;
+}
+
+a:hover {
+	text-decoration: none;
+	color: #000000;
+}
+
+a img{border:none;}
+
+img.left {
+	float: left;
+	margin: 0 20px 0 0;
+}
+
+img.right {
+	float: right;
+	margin: 0 0 0 20px;
+}
+
+/* Header */
+
+#logo {
+	width: 750px;
+	margin: 0 auto;
+}
+
+#logo h1, #logo p {
+	margin: 0;
+        padding:0 0 5px 0;
+	color: #FFFFFF;
+}
+
+#logo h1 {
+	float: left;
+	padding-top: 30px;
+}
+
+#logo p {
+	float: right;
+	padding-top: 39px;
+	font-size: 1.2em;
+}
+
+#logo a {
+	text-decoration: none;
+	color: #FFFFFF;
+}
+
+/* Menu */
+
+#menu {
+    width:100%;
+	background: #F6F6F6 url(templates/BlogSmith/resources/common/images/img02.gif) repeat-y;
+}
+
+#menu ul {
+	margin: 0;
+	padding: 5px 0 0 14px;
+	list-style: none;
+}
+
+#menu li {
+	display: inline;
+}
+
+#menu a {
+	display: block;
+	float: left;
+	height: 29px;
+	padding: 11px 30px 0 30px;
+	text-decoration: none;
+	font-weight: bold;
+	color: #333333;
+}
+
+#menu a:hover {
+	text-decoration: underline;
+	color: #000000;
+}
+
+#menu .selected a {
+	background: url(templates/BlogSmith/resources/common/images/img06.gif) repeat-x;
+}
+
+/* Page */
+
+#page {
+	width:100%;
+	background: url(templates/BlogSmith/resources/common/images/img05.gif) top left repeat-y;
+}
+
+#page-bg {
+	padding: 11px 24px;
+	/* background: url(templates/BlogSmith/resources/common/images/img07.gif) no-repeat; */
+}
+
+/* Latest Post */
+
+#latest-post {
+	padding: 20px;
+	border: 1px solid #E7E7E7;
+}
+
+/* Content */
+
+#content {
+	float: left;
+	width: 420px;
+	padding: 20px 0 0 20px;
+}
+
+.post {
+	margin-bottom: 20px;
+	padding-bottom: 15px;
+	border-bottom: 1px solid #E7E7E7;
+}
+
+.title {
+	margin: 0;
+}
+
+.title a {
+	text-decoration: none;
+}
+
+.title a:hover {
+	border-bottom: 1px dotted #999999;
+}
+
+.byline {
+	margin: 0 0 20px 0;
+}
+
+.entry {
+}
+
+.links {
+	padding-top: 10px;
+	text-align: right;
+	font-weight: bold;
+}
+
+/* Sidebar */
+
+#sidebar {
+	float: right;
+	width: 230px;
+	padding-right: 20px;
+}
+
+#sidebar ul {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+#sidebar li {
+}
+
+#sidebar li ul {
+	margin-bottom: 10px;
+	padding-bottom: 10px;
+}
+
+#sidebar li li {
+	padding: 5px 20px 5px 35px;
+	background: url(templates/BlogSmith/resources/common/images/img07.gif) no-repeat 20px 50%;
+	border-bottom: 1px solid #F3F3F3;
+}
+
+#sidebar h2 {
+	margin: 0;
+	padding: 24px 0 3px 20px;
+	border-bottom: 1px solid #E7E7E7;
+	letter-spacing: -1px;
+	font-size: 1.2em;
+	font-weight: bold;
+}
+
+#sidebar a {
+	text-decoration: none;
+}
+
+#sidebar a:hover {
+	text-decoration: underline;
+}
+
+/* Footer */
+
+.sys_footer {
+    width:100%;
+    padding: 20px 0 5px 0;
+    background: url(templates/BlogSmith/resources/common/images/img08.gif) 14px 0 no-repeat;
+    text-align:center;
+    font-size: smaller;
+    color: #666666;
+}
+
+#sys_designerfooter {
+    border: none;
+    margin:0 auto;
+    padding: 0;
+    background: none;
+}
+
+
+.sys_footer a {
+	color: #666666;
+}
+			
+.sys_txt{
+	margin: 0;
+	padding: 0;
+	font-family: "Trebuchet MS", Arial, Helvetica, sans-serif;
+	font-size: 13px;
+	color: #666666;
+}
+
+a{color:#333333;}
+
+.sys_txt a{
+	color: #333333;
+
+}
+
+
+.sys_txt a:hover{
+
+	text-decoration: none;
+	color: #000000
+}
+
+
+.sys_txt h1, 
+.sys_txt h2, 
+.sys_txt h3, 
+.sys_txt h4,
+.sys_txt h5,
+.sys_txt h6,
+.sys_txt p{ 
+	
+	font-weight: normal;
+	
+}
+
+.sys_txt h1{
+	
+	font-size      	: 2em;
+	color			: #666666;	
+	letter-spacing	: -2px;
+}
+
+.sys_txt h2{
+	
+	font-size		: 1.6em;
+	color			: #666666; 
+	padding			: 0 0 7px 0;
+	letter-spacing	: -1px;
+
+}
+
+.sys_txt h3{
+	
+	font-size		: 1em;
+	color			: ; 
+	padding			: 0 0 7px 0;
+}
+
+.sys_txt h4{
+	
+	font-size      	: 1em;
+	color			: #666666; 
+	padding			: 0;
+}
+
+.sys_txt h5{
+	
+	font-size	: 1em;
+	color		: #666666; 
+	padding		: 0;
+}
+
+.sys_txt h6{
+	
+	font-size	: 1em;
+	color		: #666666; 
+	padding		: 0;
+}
+
+.sys_txt p, 
+.sys_txt blockquote, 
+.sys_txt ul,
+.sys_txt ol {
+	margin-bottom: 1.5em;
+	line-height: 1.8em;
+	padding-left :1em;
+}
+
+ 
+.sys_txt p{
+		
+	
+	
+}
+
+.sys_txt blockquote {
+	
+	font-style		: italic;
+	border-style	: none;
+	margin-left		: 2em;
+	
+}
+
+.sys_txt ul,
+.sys_txt ol{
+	font-family:Tahoma,Arial,Helvetica,sans-serif;
+	font-size:small;
+	font-size-adjust:none;
+	font-style:normal;
+	font-variant:normal;
+	font-weight:normal;
+	line-height:normal;
+	margin-left: 5em;
+}	
+			
+.sys_txt ul{
+
+	
+	list-style: square;
+
+}
+
+.sys_txt ol{
+	list-style: lower-roman;
+}
+
+.sys_txt ul li{
+
+	
+}
+
+
+  </style>
+
+
+<script src="//ajax.googleapis.com/ajax/libs/webfont/1.4.2/webfont.js" type="text/javascript"></script>
+
+  
+  <style type="text/css" id="styleOverrides">
+    /* ======================
+*
+*  Site Style Settings
+*
+=========================*/
+/* Paragraph text (p) */
+
+.content p, #content p, .HTML_Default p, .Text_Default p, .sys_txt p, .sys_txt a, .sys_layout p, .sys_txt, .sys_layout  {
+    
+    
+    
+    
+    
+    
+    
+}
+
+/* Navigation */
+.sys_navigation a, .ys_menu_2, div#menu ul, div#menu ul li a, ul.sys_navigation li a, div.sys_navigation ul li.selected a, div.sys_navigation ul li a, #navigation li a, div.ys_menu ul a:link, div.ys_menu ul a:visited, div.ys_nav ul li a, #sys_banner ul li a {
+    
+    
+    
+    
+    
+    
+    
+    
+}
+
+
+/* Navigation:selected */
+div.sys_navigation ul li.selected a, div#menu ul li.selected a, #navigation li.selected a, div.ys_menu ul li.selected a:link, div.ys_menu ul li.selected a:visited, div.ys_nav ul li.selected a, #sys_banner ul li.selected a {
+    
+}
+
+/* Navigation:hover */
+div.sys_navigation ul li a:hover, div#menu ul li a:hover, #navigation li a:hover, div.ys_menu ul a:hover, div.ys_nav ul li a:hover, div.ys_menu ul li a:hover, #sys_banner ul li a:hover {
+    
+}
+
+/* Site Title */
+#sys_heading, a#sys_heading, #sys_banner h1 a, #header h1 a, div#heading h1 a {
+    
+    
+    
+    
+    
+    
+    
+    
+}
+
+/* Hyperlinks (a, a:hover, a:visited) */
+
+
+
+
+
+
+/* Headings (h2, h3, h4, h5, h6) */
+.sys_layout h2, .sys_txt h2 {
+    
+    
+    
+    
+    
+    
+    
+    
+}
+
+.sys_layout h2 a, .sys_layout h2 a:link, .sys_layout h2 a:hover, .sys_layout h2 a:visited {
+    
+    
+    
+    
+    
+    
+    
+}
+
+.sys_layout h3, .sys_txt h3 {
+    
+    
+    
+    
+    
+    
+    
+    
+}
+
+.sys_layout h3 a, .sys_layout h3 a:link, .sys_layout h3 a:hover, .sys_layout h3 a:visited {
+    
+    
+    
+    
+    
+    
+    
+}
+
+.sys_layout h4, .sys_txt h4 {
+    
+    
+    
+    
+    
+    
+    
+    
+}
+
+.sys_layout h4 a, .sys_layout h4 a:link, .sys_layout h4 a:hover, .sys_layout h4 a:visited {
+    
+    
+    
+    
+    
+    
+    
+}
+
+.sys_layout h5, .sys_txt h5 {
+    
+    
+    
+    
+    
+    
+    
+    
+}
+
+.sys_layout h5 a, .sys_layout h5 a:link, .sys_layout h5 a:hover, .sys_layout h5 a:visited {
+    
+    
+    
+    
+    
+    
+    
+}
+
+.sys_layout h6, .sys_txt h6 {
+    
+    
+    
+    
+    
+    
+    
+    
+}
+
+.sys_layout h6 a, .sys_layout h6 a:link, .sys_layout h6 a:hover, .sys_layout h6 a:visited {
+    
+    
+    
+    
+    
+    
+    
+}
+
+/*button widget*/
+.sys_layout .sys_button a, .sys_layout .sys_button a:link, .sys_layout .sys_button a:visited {
+    display:inline-block;
+    text-decoration: none;
+}
+.sys_layout .sys_button a:link, .sys_layout .sys_button a:visited {
+    cursor:pointer;
+}
+.sys_layout .sys_button a {
+    cursor:default;
+}
+
+.sys_layout .sys_button.square a, .sys_layout .sys_button.square a:link {
+    border-radius:0px;
+}
+.sys_layout .sys_button.rounded a, .sys_layout .sys_button.rounded a:link {
+    border-radius:3px;
+}
+.sys_layout .sys_button.pill a, .sys_layout .sys_button.pill a:link {
+    border-radius:90px;
+}
+
+/*button sizes*/
+.sys_layout .sys_button.small a, .sys_layout .sys_button.small a:link, .sys_layout .sys_button.small a:visited {font-size: 12px;padding-top:10px;padding-bottom:10px;padding-left:25px;padding-right:25px;}
+.sys_layout .sys_button.medium a, .sys_layout .sys_button.medium a:link, .sys_layout .sys_button.medium a:visited {font-size: 15px;padding-top:15px;padding-bottom:15px;padding-left:37px;padding-right:37px;}
+.sys_layout .sys_button.large a, .sys_layout .sys_button.large a:link, .sys_layout .sys_button.large a:visited {font-size: 20px;padding-top:20px;padding-bottom:20px;padding-left:50px;padding-right:50px;}
+
+/*button styles:small*/
+.sys_layout .sys_button.small.outline a, .sys_layout .sys_button.small.outline a:link {
+    border-color:#333333;
+    color: #333333;
+    border-style: solid;
+    border-width: 2px;
+}
+.sys_layout .sys_button.small.outline a:visited {
+    color: #333333;
+}
+.sys_layout .sys_button.small.solid a, .sys_layout .sys_button.small.solid a:link {
+    	background-color: #333333;
+
+    color: #ffffff;
+    border-color:#333333;
+    border-style: solid;
+    border-width: 2px;
+}
+.sys_layout .sys_button.small.solid a:visited {
+    color: #ffffff;
+}
+.sys_layout .sys_button.small.outline a:hover {
+    background-color: #333333;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+/*button styles:medium*/
+.sys_layout .sys_button.medium.outline a, .sys_layout .sys_button.medium.outline a:link {
+    border-color:#333333;
+    color: #333333;
+    border-style: solid;
+    border-width: 2px;
+}
+.sys_layout .sys_button.medium.outline a:visited {
+    color: #333333;
+}
+.sys_layout .sys_button.medium.solid a, .sys_layout .sys_button.medium.solid a:link {
+    	background-color: #333333;
+
+    color: #ffffff;
+    border-color:#333333;
+    border-style: solid;
+    border-width: 2px;
+}
+.sys_layout .sys_button.medium.solid a:visited {
+    color: #ffffff;
+}
+.sys_layout .sys_button.medium.outline a:hover {
+    background-color: #333333;
+    color: #ffffff;
+    text-decoration: none;
+}
+/*button styles:large*/
+.sys_layout .sys_button.large.outline a, .sys_layout .sys_button.large.outline a:link {
+    border-color:#333333;
+    color: #333333;
+    border-style: solid;
+    border-width: 2px;
+}
+.sys_layout .sys_button.large.outline a:visited {
+    color: #333333;
+}
+.sys_layout .sys_button.large.solid a, .sys_layout .sys_button.large.solid a:link {
+    	background-color: #333333;
+
+    color: #ffffff;
+    border-color:#333333;
+    border-style: solid;
+    border-width: 2px;
+}
+.sys_layout .sys_button.large.solid a:visited {
+    color: #ffffff;
+}
+.sys_layout .sys_button.large.outline a:hover {
+    background-color: #333333;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.sys_layout .sys_button.solid a:hover {
+    text-decoration: none;
+    opacity: .8;
+}  </style>
+
+  
+
+
+
+<script type="text/javascript" src="//ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
+<script type="text/javascript">window.jQuery || document.write('<script src="/components/bower_components/jquery/dist/jquery.js"><\/script>')</script>
+<link rel="stylesheet" type="text/css" href="classes/commons/resources/flyoutmenu/flyoutmenu.css?1001107" />
+<script type="text/javascript" src="classes/commons/resources/flyoutmenu/flyoutmenu.js?1001107"></script>
+<link rel="stylesheet" type="text/css" href="classes/commons/resources/global/global.css?1001107" />
+
+
+<script type="text/javascript">
+  var swRegisterManager = {
+    goals: [],
+    add: function(swGoalRegister) {
+      this.goals.push(swGoalRegister);
+    },
+    registerGoals: function() {
+      while(this.goals.length) {
+        this.goals.shift().call();
+      }
+    }
+  };
+
+  window.swPostRegister = swRegisterManager.registerGoals.bind(swRegisterManager);
+</script>
+
+  
+  
+  
+  
+	
+	</head>
+
+	<body id="sys_background">
+            <div class="page-wrapper">
+            <!-- start header -->
+		<div id="logo">
+			 <h1><a id="sys_heading" href="./">Rural Wrecking Co Pty Ltd</a></h1>
+		</div>
+		<div style="clear:both;"></div>
+		<div id="menu">
+			<ul class='sys_navigation'>
+			<li id="ys_menu_0" class="first"><a href="./" title="Home">Home</a></li>
+			<li id="ys_menu_1"><a href="video-tour.php" title="Video Tour">Video Tour</a></li>
+			<li id="ys_menu_2" class="selected"><a href="now-wrecking.php" title="Now Wrecking">Now Wrecking</a></li>
+			<li id="ys_menu_3"><a href="how-to-find-us.php" title="How To Find Us">How To Find Us</a></li>
+			<li id="ys_menu_4"><a href="tractor-photos.php" title="Tractor Photo&#039;s">Tractor Photo&#039;s</a></li>
+			<li id="ys_menu_5"><a href="wrecking-yard-photos.php" title="Wrecking Yard Photos">Wrecking Yard Photos</a></li>
+			<li id="ys_menu_6" class="last"><a href="toms-museum.php" title="Tom&#039;s Museum">Tom&#039;s Museum</a></li>
+			</ul>
+<script>$(document).ready(function() { flyoutMenu.initFlyoutMenu([{"href": "./","title": "Home","name": "Home","children": []},{"href": "video-tour.php","title": "Video Tour","name": "Video Tour","children": []},{"href": "now-wrecking.php","title": "Now Wrecking","name": "Now Wrecking","children": []},{"href": "how-to-find-us.php","title": "How To Find Us","name": "How To Find Us","children": []},{"href": "tractor-photos.php","title": "Tractor Photo&#039;s","name": "Tractor Photo&#039;s","children": []},{"href": "wrecking-yard-photos.php","title": "Wrecking Yard Photos","name": "Wrecking Yard Photos","children": []},{"href": "toms-museum.php","title": "Tom&#039;s Museum","name": "Tom&#039;s Museum","children": []}], "flyover");});</script>
+			<div style="clear:both;"></div>
+		</div>
+		<div style="clear:both;" ></div>
+		<!-- end header -->
+		<!-- start page -->
+		<div id="page">
+			<div id="page-bg">
+                            <style media="screen">
+  .layout_1-over-2 {
+    width: 100%;
+    padding: 0;
+    margin: 0;
+    border-collapse: separate;
+    -moz-box-sizing: border-box;
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+  }
+
+  .layout_1-over-2:after {
+    content: "";
+    display: table;
+    clear: both;
+  }
+
+  .zone_top, .zone_left, .zone_right {
+    margin: 0;
+    vertical-align: top;
+    line-height: normal;
+    min-width: 100px;
+    float: left;
+    -moz-box-sizing: border-box;
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+  }
+
+
+  .zone_top {
+    padding-bottom: 5px;
+    width: 100%;
+  }
+
+  .zone_left {
+    padding-right: 2.5px;
+    width: 50%;
+  }
+
+  .zone_right {
+    padding-left: 2.5px;
+    width: 50%;
+  }
+
+
+  @media only screen and (max-width: 736px) {
+    .zone_left, .zone_right {
+      width: 100%;
+      padding: 2.5px 0;
+    }
+
+    .zone_top {
+      padding-bottom: 2.5px;
+    }
+  }
+</style>
+
+<div class="layout_1-over-2 sys_layout">
+    <div class="zone_top">
+        <div id="sys_region_1" ><div id="Ib69f06f1167b415db85b2937021d99cd" style="display:block;clear: both;" class="Text_2_Default"><style type="text/css">
+    div.sys_text_widget img.float-left{float:left;margin:10px 15px 10px 0;}
+    div.sys_text_widget img.float-right{position:relative;margin:10px 0 10px 15px;}
+    div.sys_text_widget img{margin:4px;}
+    div.sys_text_widget {
+        overflow: hidden;
+        margin: 0;
+        padding: 0;
+        color: ;
+        font: ;
+        background-color: ;
+    }
+</style>
+
+<div id="Ib69f06f1167b415db85b2937021d99cd_sys_txt" systemElement="true" class="sys_txt sys_text_widget new-text-widget"><h2 style="text-align: center;"><strong style="color: #131413;">Currently Wrecking</strong></h2>
+<p style="text-align: center;"><strong style="color: #131413;">SPECIALIZING IN MAJOR MAKES AND MODELS INCLUDING JOHN DEERE, CASE, NEW HOLLAND, CASE IH, CATERPILLAR, FORD, INTERNATIONAL, STEIGER AND VERSATILE... </strong></p>
+<p style="text-align: center;"><strong style="color: #131413;">Also wrecking some models of Chamberlain, Duetz-Fahr, Fiat, JCB, Lamborghini, Massey Ferguson, McCormick and Same - call us to enquire</strong></p></div></div></div>
+    </div>
+
+    <div class="zone_left">
+        <div id="sys_region_2" ><div id="Ibc7717aa84fa4882aee554f0adedc6cf" style="display:block;clear: both;" class="Layout1_Default"><style>.column_Ibc7717aa84fa4882aee554f0adedc6cf {width: 100%;-moz-box-sizing:border-box;-webkit-box-sizing: border-box;box-sizing:border-box;}.column_Ibc7717aa84fa4882aee554f0adedc6cf:after {content: "";display: table;clear: both;}.column_Ibc7717aa84fa4882aee554f0adedc6cf .left {text-align: left;vertical-align: top;width: 45.27777777777778%;padding: 0 15px 0 0;float: left;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;box-sizing:border-box;}.column_Ibc7717aa84fa4882aee554f0adedc6cf .right {vertical-align: top;width: 54.72222222222222%;padding: 0 0 0 15px;float: left;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;box-sizing: border-box;}</style><div class="column_Ibc7717aa84fa4882aee554f0adedc6cf column_divider" ><div id="Left_Ibc7717aa84fa4882aee554f0adedc6cf" class="left" ><div id="Id49a21e22d0643a8b2fd0143b649fa43" style="display:block;clear: both;" class="Text_2_Default"><style type="text/css">
+    div.sys_text_widget img.float-left{float:left;margin:10px 15px 10px 0;}
+    div.sys_text_widget img.float-right{position:relative;margin:10px 0 10px 15px;}
+    div.sys_text_widget img{margin:4px;}
+    div.sys_text_widget {
+        overflow: hidden;
+        margin: 0;
+        padding: 0;
+        color: ;
+        font: ;
+        background-color: ;
+    }
+</style>
+
+<div id="Id49a21e22d0643a8b2fd0143b649fa43_sys_txt" systemElement="true" class="sys_txt sys_text_widget new-text-widget"><p><strong>CASE</strong> <br>Case 585<br>Case 595<br>Case 685<br>Case 695<br>Case 800<br>Case 830<br>Case 832<br>Case 870<br>Case 885<br>Case 895<br>Case 900<br>Case 930<br>Case 932<br>Case 956<br>Case 970<br>Case 1032<br>Case 1032<br>Case 1070<br>Case 1194<br>Case 1270<br>Case 1370<br>Case 1390<br>Case 1394<br>Case 1594<br>Case 1690<br>Case 2090<br>Case 2094<br>Case 2096<br>Case 2290<br>Case 2294<br>Case 2390<br>Case 2394<br>Case 2470<br>Case 2590<br>Case 2594<br>Case 2670<br>Case 2870<br>Case 3394<br>Case 3594<br>Case 4230<br>Case 4496<br>Case 4694<br>Case 4994<br>Case 7110<br>Case 7210<br>Case CVX170<br>Case CX60<br>Case MAGNUM 275<br>Case MAGNUM 290<br>Case MAGNUM 305<br>Case MX80C<br>Case MX255<br>Case MX285<br>Case PUMA<br>Case STX 375 QUADTRACK<br>Case STX 425<br>Case STX 440 QUADTRACK<br>Case STX 450<br>Case STX 485<br>Case STX 500</p>
+<p><strong>CASE IH</strong> <br>Case IH 1896<br>Case IH 4690<br>Case IH 4890<br>Case IH 4984<br>Case IH 5120<br>Case IH 5130<br>Case IH 5140<br>Case IH 5150<br>Case IH 7120<br>Case IH 7130<br>Case IH 7140<br>Case IH 7150<br>Case IH 7220<br>Case IH 7230<br>Case IH 7240<br>Case IH 7250<br>Case IH 8910<br>Case IH 8920<br>Case IH 8930<br>Case IH 8940<br>Case IH 8950<br>Case IH 9130<br>Case IH 9150<br>Case IH 9170<br>Case IH 9180<br>Case IH 9250<br>Case IH 9260<br>Case IH 9280<br>Case IH 9350<br>Case IH 9370 QUADTRACK<br>Case IH 9380 QUADTRACK<br>Case IH 9390<br>Case IH MX90<br>Case IH MX130<br>Case IH MX135<br>Case IH MX150<br>Case IH MX200<br>Case IH MX220<br>Case IH MX230<br>Case IH MX240<br>Case IH MX270<br>Case IH MXM175<br>Case IH MXM190<br>Case IH STX 375<br>Case IH STX 440<br>Case IH STX 480</p></div></div></div><div id="Right_Ibc7717aa84fa4882aee554f0adedc6cf" class="right" ><div id="I774a14bb701a485280fb269336c656aa" style="display:block;clear: both;" class="Text_2_Default"><style type="text/css">
+    div.sys_text_widget img.float-left{float:left;margin:10px 15px 10px 0;}
+    div.sys_text_widget img.float-right{position:relative;margin:10px 0 10px 15px;}
+    div.sys_text_widget img{margin:4px;}
+    div.sys_text_widget {
+        overflow: hidden;
+        margin: 0;
+        padding: 0;
+        color: ;
+        font: ;
+        background-color: ;
+    }
+</style>
+
+<div id="I774a14bb701a485280fb269336c656aa_sys_txt" systemElement="true" class="sys_txt sys_text_widget new-text-widget"><p><strong>CATERPILLAR</strong> <br>CAT CHALLENGER 35<br>CAT CHALLENGER 45<br>CAT CHALLENGER 55<br>CAT CHALLENGER 65<br>CAT CHALLENGER 65C<br>CAT CHALLENGER 65E <br>CAT CHALLENGER 75<br>CAT CHALLENGER 75C<br>CAT CHALLENGER 75E<br>CAT CHALLENGER 85C<br>CAT CHALLENGER 85D<br>CAT CHALLENGER 95E<br>CAT CHALLENGER 65E <br>CATERPILLAR MT765C<br>CATERPILLAR MT765D<br>CATERPILLAR MT865C</p>
+<p><strong>FORD</strong> <br>FORD 3000<br>FORD 3610<br>FORD 4000<br>FORD 4600<br>FORD 4610<br>FORD 5000<br>FORD 5610<br>FORD 5640<br>FORD 6000<br>FORD 6600<br>FORD 6610<br>FORD 6700<br>FORD 6810<br>FORD 7000<br>FORD 7600<br>FORD 7700<br>FORD 7710<br>FORD 7840<br>FORD 8000<br>FORD 8210<br>FORD 8230<br>FORD 8340<br>FORD 8401<br>FORD 8600<br>FORD 8700<br>FORD 9000<br>FORD 9600<br>FORD 9700<br>FORD TW5<br>FORD TW10<br>FORD TW15<br>FORD TW20<br>FORD TW25<br>FORD TW30<br>INTERNATIONAL <br>INTERNATIONAL 385<br>INTERNATIONAL 414<br>INTERNATIONAL 434<br>INTERNATIONAL 444<br>INTERNATIONAL 484<br>INTERNATIONAL 514<br>INTERNATIONAL 554<br>INTERNATIONAL 564<br>INTERNATIONAL 574<br>INTERNATIONAL 585<br>INTERNATIONAL 624<br>INTERNATIONAL 660<br>INTERNATIONAL 674<br>INTERNATIONAL 686<br>INTERNATIONAL 696<br>INTERNATIONAL 706<br>INTERNATIONAL 756<br>INTERNATIONAL 766<br>INTERNATIONAL 786<br>INTERNATIONAL 856<br>INTERNATIONAL 866<br>INTERNATIONAL 885<br>INTERNATIONAL 886<br>INTERNATIONAL 956<br>INTERNATIONAL 976<br>INTERNATIONAL 986<br>INTERNATIONAL 1056<br>INTERNATIONAL 1066<br>INTERNATIONAL 1086<br>INTERNATIONAL 1256<br>INTERNATIONAL 1466<br>INTERNATIONAL 1468<br>INTERNATIONAL 1486<br>INTERNATIONAL 1566<br>INTERNATIONAL 1568<br>INTERNATIONAL 1586<br>INTERNATIONAL 3288<br>INTERNATIONAL 3388<br>INTERNATIONAL 3588<br>INTERNATIONAL 3688<br>INTERNATIONAL 3788<br>INTERNATIONAL 4166<br>INTERNATIONAL 4186<br>INTERNATIONAL 4366<br>INTERNATIONAL 4386<br>INTERNATIONAL 4568<br>INTERNATIONAL 4586<br>INTERNATIONAL 4786<br>INTERNATIONAL 5088<br>INTERNATIONAL 5288<br>INTERNATIONAL 5488<br>INTERNATIONAL 6388<br>INTERNATIONAL 6588<br>INTERNATIONAL 6788<br>INTERNATIONAL 844S<br>INTERNATIONAL AW6<br>INTERNATIONAL AW7<br>INTERNATIONAL AWD6<br>INTERNATIONAL AWD7<br>INTERNATIONAL B250<br>INTERNATIONAL B275<br>INTERNATIONAL W6<br>INTERNATIONAL W7</p></div></div></div></div></div></div>
+    </div>
+    <div class="zone_right">
+        <div id="sys_region_3" ><div id="I7de2f2c088ec4e11a4a4be8e921b6bdd" style="display:block;clear: both;" class="Layout1_Default"><style>.column_I7de2f2c088ec4e11a4a4be8e921b6bdd {width: 100%;-moz-box-sizing:border-box;-webkit-box-sizing: border-box;box-sizing:border-box;}.column_I7de2f2c088ec4e11a4a4be8e921b6bdd:after {content: "";display: table;clear: both;}.column_I7de2f2c088ec4e11a4a4be8e921b6bdd .left {text-align: left;vertical-align: top;width: 48.05555555555556%;padding: 0 15px 0 0;float: left;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;box-sizing:border-box;}.column_I7de2f2c088ec4e11a4a4be8e921b6bdd .right {vertical-align: top;width: 51.94444444444444%;padding: 0 0 0 15px;float: left;-moz-box-sizing: border-box;-webkit-box-sizing: border-box;box-sizing: border-box;}</style><div class="column_I7de2f2c088ec4e11a4a4be8e921b6bdd column_divider" ><div id="Left_I7de2f2c088ec4e11a4a4be8e921b6bdd" class="left" ><div id="I18ff9ccbf2224e6a83df2259b2117f2c" style="display:block;clear: both;" class="Text_2_Default"><style type="text/css">
+    div.sys_text_widget img.float-left{float:left;margin:10px 15px 10px 0;}
+    div.sys_text_widget img.float-right{position:relative;margin:10px 0 10px 15px;}
+    div.sys_text_widget img{margin:4px;}
+    div.sys_text_widget {
+        overflow: hidden;
+        margin: 0;
+        padding: 0;
+        color: ;
+        font: ;
+        background-color: ;
+    }
+</style>
+
+<div id="I18ff9ccbf2224e6a83df2259b2117f2c_sys_txt" systemElement="true" class="sys_txt sys_text_widget new-text-widget"><p><strong>JOHN DEERE</strong> <br>JOHN DEERE 950<br>JOHN DEERE 1050<br>JOHN DEERE 1130<br>JOHN DEERE 1140<br>JOHN DEERE 1640<br>JOHN DEERE 1750<br>JOHN DEERE 2010<br>JOHN DEERE 2020<br>JOHN DEERE 2030<br>JOHN DEERE 2040<br>JOHN DEERE 2120<br>JOHN DEERE 2130<br>JOHN DEERE 2140<br>JOHN DEERE 2250<br>JOHN DEERE 2450<br>JOHN DEERE 2650<br>JOHN DEERE 2850<br>JOHN DEERE 3010<br>JOHN DEERE 3020<br>JOHN DEERE 3120<br>JOHN DEERE 3130<br>JOHN DEERE 3140<br>JOHN DEERE 3350<br>JOHN DEERE 3640<br>JOHN DEERE 3650<br>JOHN DEERE 4010<br>JOHN DEERE 4020<br>JOHN DEERE 4030<br>JOHN DEERE 4040<br>JOHN DEERE 4050<br>JOHN DEERE 4055<br>JOHN DEERE 4230<br>JOHN DEERE 4240<br>JOHN DEERE 4250<br>JOHN DEERE 4255<br>JOHN DEERE 4430<br>JOHN DEERE 4440<br>JOHN DEERE 4450<br>JOHN DEERE 4455<br>JOHN DEERE 4555<br>JOHN DEERE 4560<br>JOHN DEERE 4620<br>JOHN DEERE 4630<br>JOHN DEERE 4640<br>JOHN DEERE 4650<br>JOHN DEERE 4755<br>JOHN DEERE 4760<br>JOHN DEERE 4840<br>JOHN DEERE 4850<br>JOHN DEERE 4955<br>JOHN DEERE 4960<br>JOHN DEERE 5010<br>JOHN DEERE 5020<br>JOHN DEERE 5310<br>JOHN DEERE 5515<br>JOHN DEERE 5300<br>JOHN DEERE 6030<br>JOHN DEERE 6110<br>JOHN DEERE 6170R<br>JOHN DEERE 6200<br>JOHN DEERE 6220<br>JOHN DEERE 6300<br>JOHN DEERE 6310<br>JOHN DEERE 6320<br>JOHN DEERE 6330<br>JOHN DEERE 6400<br>JOHN DEERE 6410<br>JOHN DEERE 6620<br>JOHN DEERE 6630 PREM<br>JOHN DEERE 6810<br>JOHN DEERE 6820<br>JOHN DEERE 7210<br>JOHN DEERE 7330<br>JOHN DEERE 7510<br>JOHN DEERE 7520<br>JOHN DEERE 7600<br>JOHN DEERE 7610<br>JOHN DEERE 7700<br>JOHN DEERE 7800<br>JOHN DEERE 7810<br>JOHN DEERE 7920<br>JOHN DEERE 7930<br>JOHN DEERE 8100<br>JOHN DEERE 8200<br>JOHN DEERE 8285R<br>JOHN DEERE 8300<br>JOHN DEERE 8310<br>JOHN DEERE 8330 JOHN<span style="color: rgb(255, 255, 255);">.</span>DEERE 8340<br>JOHN DEERE 8345RT<br>JOHN DEERE 8360RT JOHN DEERE 8370RT<br>JOHN DEERE 8400<br>JOHN DEERE 8400 TRACK <br>JOHN DEERE 8410 TRACK JOHN DEERE 8410<br>JOHN DEERE 8340<br>JOHN DEERE 8440<br>JOHN DEERE 8450<br>JOHN DEERE 8520<br>JOHN DEERE 8520T<br>JOHN DEERE 8530<br>JOHN DEERE 8630<br>JOHN DEERE 8640<br>JOHN DEERE 8650<br>JOHN DEERE 8760<br>JOHN DEERE 8770<br>JOHN DEERE 8850<br>JOHN DEERE 8960<br>JOHN DEERE 8970<br>JOHN DEERE 9400<br>JOHN DEERE 9410R<br>JOHN DEERE 9420T<br>JOHN DEERE 9430T</p></div></div></div><div id="Right_I7de2f2c088ec4e11a4a4be8e921b6bdd" class="right" ><div id="Icc727860e7504b20929dc03a9938f943" style="display:block;clear: both;" class="Text_2_Default"><style type="text/css">
+    div.sys_text_widget img.float-left{float:left;margin:10px 15px 10px 0;}
+    div.sys_text_widget img.float-right{position:relative;margin:10px 0 10px 15px;}
+    div.sys_text_widget img{margin:4px;}
+    div.sys_text_widget {
+        overflow: hidden;
+        margin: 0;
+        padding: 0;
+        color: ;
+        font: ;
+        background-color: ;
+    }
+</style>
+
+<div id="Icc727860e7504b20929dc03a9938f943_sys_txt" systemElement="true" class="sys_txt sys_text_widget new-text-widget"><p><strong>NEW HOLLAND</strong> <br>NEW HOLLAND 7840<br>NEW HOLLAND 8430<br>NEW HOLLAND 8560<br>NEW HOLLAND 8870<br>NEW HOLLAND 8970<br>NEW HOLLAND 9482<br>NEW HOLLAND 9682<br>NEW HOLLAND 9860<br>NEW HOLLAND 9880<br>NEW HOLLAND 9882<br>NEW HOLLAND 9482<br>NEW HOLLAND 9484<br>NEW HOLLAND G210<br>NEW HOLLAND G240<br>NEW HOLLAND L85<br>NEW HOLLAND L95<br>NEW HOLLAND T6020<br>NEW HOLLAND T7030<br>NEW HOLLAND T9060<br>NEW HOLLAND TG230<br>NEW HOLLAND TG235<br>NEW HOLLAND TG255<br>NEW HOLLAND TG285<br>NEW HOLLAND TJ375<br>NEW HOLLAND TJ425<br>NEW HOLLAND TJ450<br>NEW HOLLAND TL70<br>NEW HOLLAND TL90<br>NEW HOLLAND TM125<br>NEW HOLLAND TM135<br>NEW HOLLAND TM195<br>NEW HOLLAND TN55D<br>NEW HOLLAND TN95F<br>NEW HOLLAND TS100<br>NEW HOLLAND TS100A<br>NEW HOLLAND TS110A<br>NEW HOLLAND TS125A</p>
+<p><strong>STEIGER</strong> <br>STEIGER KP525<br>STEIGER KP1350<br>STEIGER KP1325<br>STEIGER KP1400<br>STEIGER BEARCAT 3<br>STEIGER BEARCAT 4<br>STEIGER COUGAR 2 CM250<br>STEIGER COUGAR 4 CM250<br>STEIGER PANTHER 2 CM250<br>STEIGER PANTHER 3 ST310<br>STEIGER PANTHER 3 ST325<br>STEIGER PANTHER 4 CM325<br>STEIGER TIGER ST470</p>
+<p><strong>VERSATILE</strong> <br>VERSATILE 500<br>VERSATILE 700<br>VERSATILE 800<br>VERSATILE 835<br>VERSATILE 836<br>VERSATILE 855<br>VERSATILE 875<br>VERSATILE 895<br>VERSATILE 900<br>VERSATILE 935<br>VERSATILE 945<br>VERSATILE 946<br>VERSATILE 950<br>VERSATILE 956<br>VERSATILE 975<br>VERSATILE 976<br>VERSATILE 1150<br>VERSATILE 1156</p></div></div></div></div></div></div>
+    </div>
+</div>
+                            <div style="clear: both;">&nbsp;</div>
+			</div>
+		</div>
+		<!-- end page -->
+		<div id='sys_footer' class='sys_footer'></div>
+	
+<script type="text/javascript" id="site_analytics_tracking" data-id="8a49866a2416d4100124223838a2286a" data-user="8a49866b2416d3770124223217ed7f0a" data-partner="YOLA" data-url="//analytics.yolacdn.net/tracking.js">
+  var _yts = _yts || [];
+  var tracking_tag = document.getElementById('site_analytics_tracking');
+  _yts.push(["_siteId", tracking_tag.getAttribute('data-id')]);
+  _yts.push(["_userId", tracking_tag.getAttribute('data-user')]);
+  _yts.push(["_partnerId", tracking_tag.getAttribute('data-partner')]);
+  _yts.push(["_trackPageview"]);
+  (function() {
+    var yts = document.createElement("script");
+    yts.type = "text/javascript";
+    yts.async = true;
+    yts.src = document.getElementById('site_analytics_tracking').getAttribute('data-url');
+    (document.getElementsByTagName("head")[0] || document.getElementsByTagName("body")[0]).appendChild(yts);
+  })();
+</script>
+
+
+<!-- template: BlogSmith  -->
+
+            </div>
+        </body>
+
+</html>
