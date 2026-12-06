@@ -1049,3 +1049,67 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: info@clhauke-painting.com.au (on http://www.clhauke-painting.com.au/contact-us/)
 - YP: https://www.yellowpages.com.au/golden-gully-vic/bpp/c-hauke-painting-contractors-580524760 | phone 0408 303 632 | years 21 | hours: Mon - Fri 7:30 am - 5:30 pm
 - search: painters-decorators:kyneton-vic | swept 2026-12-06
+
+### Central West Gates & Fencing — Dubbo, NSW 2830
+- status: to check
+- dated score: 7 (no viewport (not mobile), no © year, no https, table layout, font/center/frames)
+- site: http://www.centwestgates.com.au
+- email: sales@cwgf.com.au (on http://www.centwestgates.com.au/contact_us.htm)
+- YP: https://www.yellowpages.com.au/dubbo-nsw/bpp/central-west-gates-fencing-580539406 | phone (02) 6884 0056 | years 30 | hours: Mon - Fri 8:00 am - 4:30 pm; Sat - Sun Closed
+- search: fencing-contractors:mudgee-nsw | swept 2026-12-06
+
+### S & J Automotive — Edwardstown, SA 5039
+- status: to check
+- dated score: 5 (© 2010, font/center/frames)
+- site: https://www.sjautomotive.com.au/
+- email: dan@sjautomotive.com.au (on https://www.sjautomotive.com.au/contact-S-and-J-Automotive.htm)
+- YP: https://www.yellowpages.com.au/edwardstown-sa/bpp/s-j-automotive-579130603 | phone (08) 8277 2222 | years 31 | hours: Mon - Fri 7:00 am - 5:00 pm; Sat 7:00 am - 12:00 pm; Sun Closed
+- search: motor-mechanics:victor-harbor-sa | swept 2026-12-06
+
+### D&C Powerline Constructions — Gulgong, NSW 2852
+- status: to check
+- dated score: 4 (© 2024, font/center/frames, jquery 1.8, weebly)
+- site: https://www.dcpowerlines.com.au/
+- email: dave@dcpowerlines.com.au (on https://www.dcpowerlines.com.au/contact-us.html)
+- YP: https://www.yellowpages.com.au/gulgong-nsw/bpp/d-c-powerline-constructions-580716860 | phone 0418 439 533 | years ? | hours: none on YP
+- search: electricians-electrical-contractors:dubbo-nsw | swept 2026-12-06
+
+### Southern Radiators & Airconditioning — Lonsdale, SA 5160
+- status: to check
+- dated score: 4 (no viewport (not mobile), no © year, no https)
+- site: http://www.southernradiators.com.au
+- email: sales@southernradiators.com.au (on http://www.southernradiators.com.au/page/contact_us.html)
+- YP: https://www.yellowpages.com.au/lonsdale-sa/bpp/southern-radiators-airconditioning-579735479 | phone (08) 8382 2052 | years 56 | hours: Mon - Thu 7:30 am - 5:00 pm; Fri 7:30 am - 4:00 pm; Sat - Sun Closed
+- search: motor-mechanics:victor-harbor-sa | swept 2026-12-06
+
+### Australian Pest Controllers Association Inc. — singleton-nsw
+- status: to check
+- dated score: 3 (no © year, table layout, font/center/frames, few photos)
+- site: https://www.pestcontrol.org.au/
+- email: apca@pestcontrol.org.au (on https://www.pestcontrol.org.au/)
+- YP: https://www.yellowpages.com.au/singleton-nsw/bpp/australian-pest-controllers-association-inc-580846553 | phone 1300 660 200 | years 39 | hours: none on YP
+- search: pest-control:singleton-nsw | swept 2026-12-06
+
+### Hunter & Coast Pest Control — New Lambton Heights, NSW 2305
+- status: to check
+- dated score: 3 (© 2012, gen: All in One SEO Pro (AIOSEO) 5.0.6.2)
+- site: https://hcpest.com.au/
+- email: contact@hcpest.com.au (on https://hcpest.com.au/)
+- YP: https://www.yellowpages.com.au/new-lambton-heights-nsw/bpp/hunter-coast-pest-control-580950296 | phone (02) 4956 3169 | years ? | hours: Mon - Sun 7:00 am - 10:00 pm
+- search: pest-control:singleton-nsw | swept 2026-12-06
+
+### MBC Constructions — Warwick, QLD 4370
+- status: to check
+- dated score: 3 (no viewport (not mobile), © 2026, no https)
+- site: http://www.mbcconstructions.com.au/contact
+- email: admin@mbcconstructions.com.au (on http://www.mbcconstructions.com.au/contact)
+- YP: https://www.yellowpages.com.au/warwick-qld/bpp/mbc-constructions-580569831 | phone (07) 4661 3288 | years ? | hours: none on YP
+- search: builders-building-contractors:stanthorpe-qld | swept 2026-12-06
+
+### Zulu Graphics — New Lambton, NSW 2305
+- status: to check
+- dated score: 3 (© 2020, no https, jquery 1.8, gen: 2018.0.0.379)
+- site: http://www.zulugraphics.com.au
+- email: mail@zulugraphics.com.au (on http://www.zulugraphics.com.au)
+- YP: https://www.yellowpages.com.au/new-lambton-nsw/bpp/zulu-graphics-580567845 | phone (02) 4955 0550 | years ? | hours: Mon - Fri 8:30 am - 5:00 pm
+- search: screen-printers:cessnock-nsw | swept 2026-12-06
