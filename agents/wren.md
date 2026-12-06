@@ -9,11 +9,12 @@ build sites.
    lines of `logs/wren.log`.
 2. Count the **waiting leads**: folders in `leads/` that have `lead.md` but no
    `design.md`. Run `python3 scripts/status.py` for a summary.
-3. If 15 or more are waiting, log "queue full (N waiting)", commit, push, stop.
+3. If 8 or more are waiting, log "queue full (N waiting)", commit, push, stop.
+   (Juno builds at most 5 sites a day, so a bigger queue only wastes usage.)
 
 ## The loop
 
-Repeat until **15 leads are waiting**, or you've done **4 sweeps and worked
+Repeat until **8 leads are waiting**, or you've done **2 sweeps and worked
 through the shortlist**:
 
 1. **Work the shortlist first.** Open `triage-shortlist.md` and take entries

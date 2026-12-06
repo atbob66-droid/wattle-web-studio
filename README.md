@@ -6,9 +6,9 @@ can be off. You manage everything from your phone: Gmail drafts to approve,
 
 | Agent | Job | When (Sydney) | Model |
 |---|---|---|---|
-| **Wren** — scout | Finds and checks leads → `leads/<slug>/lead.md` | every hour, 6:25am–10:25pm | Sonnet |
-| **Juno** — designer | Builds a complete site + private preview on Netlify | every hour 8am–11pm | Opus |
-| **Ola** — outreach | Gmail **drafts** of pitches, replies, follow-ups; records; opt-outs | every 2 h 8am–8pm | Sonnet |
+| **Wren** — scout | Finds and checks leads → `leads/<slug>/lead.md` (stops at 8 waiting) | 5×/day: 6:25, 9:25, 12:25, 3:25, 6:25pm | Sonnet |
+| **Juno** — designer | Builds one complete site + preview per run (max 5 a day) | 5×/day: 7:57, 10:57am, 1:57, 4:57, 7:57pm | Opus |
+| **Ola** — outreach | Gmail **drafts** of pitches, replies, follow-ups; records; opt-outs | 5×/day: 8:50, 11:50am, 2:50, 5:50, 8:50pm | Sonnet |
 
 - `studio.md` — every rule (the agents read it each run).
 - `agents/wren.md`, `agents/juno.md`, `agents/ola.md` — each agent's instructions.
