@@ -947,7 +947,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: electricians-electrical-contractors:bega-nsw | swept 2026-12-06
 
 ### Karamfiles Builders — Manjimup, WA 6258
-- status: to check
+- status: lead saved
 - dated score: 8 (no viewport (not mobile), © 2008, no https, jquery 1.2)
 - site: http://www.kbhomes.com.au
 - email: info@kbhomes.com.au (on http://www.kbhomes.com.au/contact)
