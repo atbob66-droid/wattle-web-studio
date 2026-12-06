@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.goumas.com.au/sitemap.xml
