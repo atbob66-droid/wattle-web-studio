@@ -681,3 +681,67 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: sales@ultrasigns.com.au (on http://ultrasigns.com.au/)
 - YP: https://www.yellowpages.com.au/hallam-vic/bpp/ultrasigns-580461890 | phone 1800 646 562 | years 39 | hours: none on YP
 - search: signwriters:leongatha-vic | swept 2026-12-06
+
+### Custom Industries — Thomastown, VIC 3074
+- status: to check
+- dated score: 8 (no viewport (not mobile), © 2011, no https, jquery 1.4)
+- site: http://www.customindustries.com.au
+- email: info@customindustries.com.au (on http://www.customindustries.com.au)
+- YP: https://www.yellowpages.com.au/thomastown-vic/bpp/custom-industries-580295017 | phone (03) 9465 8144 | years ? | hours: none on YP
+- search: screen-printers:warragul-vic | swept 2026-12-06
+
+### Signs On Para — Salisbury, SA 5108
+- status: to check
+- dated score: 8 (no viewport (not mobile), no © year, table layout, font/center/frames, jquery 1.8, weebly)
+- site: https://www.signsonpara.com/
+- email: signsonpara@hotmail.com (on https://www.signsonpara.com/contact-us.html)
+- YP: https://www.yellowpages.com.au/salisbury-sa/bpp/signs-on-para-574403322 | phone 0402 809 252 | years ? | hours: Mon - Fri 9:00 am - 5:00 pm; Sat 9:00 am - 12:00 pm; Sun Closed
+- search: signwriters:victor-harbor-sa | swept 2026-12-06
+
+### Signrite — Glenorchy, TAS 7010
+- status: to check
+- dated score: 6 (© 2018, font/center/frames, generator: WordPress 4.2.38)
+- site: https://www.signrite.net.au/
+- email: sales@signrite.net.au (on https://www.signrite.net.au/contact/)
+- YP: https://www.yellowpages.com.au/glenorchy-tas/bpp/signrite-580771987 | phone 0409 708 856 | years ? | hours: none on YP
+- search: engravers:kingston-tas | swept 2026-12-06
+
+### Cleanway Xtra Cleaning Services — Davenport, WA 6230
+- status: to check
+- dated score: 5 (no viewport (not mobile), no © year, font/center/frames)
+- site: https://www.cleanwayxtra.com.au/
+- email: admin@cleanwayxtra.com.au (on https://www.cleanwayxtra.com.au/)
+- YP: https://www.yellowpages.com.au/davenport-wa/bpp/cleanway-xtra-cleaning-services-580741787 | phone (08) 9701 9031 | years ? | hours: Mon - Fri 8:00 am - 5:00 pm; Sat - Sun Closed
+- search: carpet-cleaning:margaret-river-wa | swept 2026-12-06
+
+### Leichts Country Industries Australia — Goombungee, QLD 4354
+- status: to check
+- dated score: 4 (© 2014, jquery 1.7)
+- site: https://www.leichtscia.com.au/
+- email: sales@leichtscia.com.au (on https://www.leichtscia.com.au/)
+- YP: https://www.yellowpages.com.au/goombungee-qld/bpp/leichts-country-industries-australia-580290495 | phone (07) 4696 5200 | years 42 | hours: Mon - Thu 8:00 am - 4:30 pm; Fri 8:00 am - 4:00 pm; Sat - Sun Closed
+- search: steel-fabricators:dalby-qld | swept 2026-12-06
+
+### Australian Independent Glass — Pooraka, SA 5095
+- status: to check
+- dated score: 3 (© 2018, no https, few photos)
+- site: http://www.independentglass.com.au
+- email: sales@independentglass.com.au (on http://www.independentglass.com.au/contact-us.html)
+- YP: https://www.yellowpages.com.au/pooraka-sa/bpp/australian-independent-glass-580766291 | phone (08) 8162 5196 | years ? | hours: none on YP
+- search: glaziers:victor-harbor-sa | swept 2026-12-06
+
+### North East Hardwoods — grafton-nsw
+- status: to check
+- dated score: 3 (no © year, no https, generator: Microsoft FrontPage 5.0)
+- site: http://www.northeasthardwoods.net
+- email: northeasthardwoods@bigpond.com (on http://www.northeasthardwoods.net)
+- YP: https://www.yellowpages.com.au/tyndale-nsw/bpp/north-east-hardwoods-580505428 | phone 0439 664 743 | years ? | hours: none on YP
+- search: joinery:grafton-nsw | swept 2026-12-06
+
+### The Signhouse — Moana, SA 5169
+- status: to check
+- dated score: 3 (© 2014)
+- site: https://thesignhouse.com.au/
+- email: ben@thesignhouse.com.au (on https://thesignhouse.com.au/)
+- YP: https://www.yellowpages.com.au/moana-sa/bpp/the-signhouse-580887245 | phone 0412 966 516 | years ? | hours: none on YP
+- search: signwriters:victor-harbor-sa | swept 2026-12-06
