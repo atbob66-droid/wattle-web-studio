@@ -1033,3 +1033,19 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: enquiries@cdkitchens.com.au (on https://www.cdkitchens.com.au/)
 - YP: https://www.yellowpages.com.au/nambucca-heads-nsw/bpp/coastal-designer-kitchens-580543048 | phone (02) 6568 7808 | years ? | hours: Mon - Fri 7:30 am - 4:30 pm; Sat - Sun Closed
 - search: joinery:kempsey-nsw | swept 2026-12-06
+
+### Greenvalley Mowers — Greensborough, VIC 3088
+- status: to check
+- dated score: 9 (no viewport (not mobile), © 2012, no https, flash)
+- site: http://www.greenvalleymowers.com.au
+- email: hello@greenvalleymowers.com.au (on http://www.greenvalleymowers.com.au)
+- YP: https://www.yellowpages.com.au/greensborough-vic/bpp/greenvalley-mowers-577883884 | phone (03) 9435 1002 | years 47 | hours: Mon - Fri 8:30 am - 5:00 pm; Sat 8:30 am - 1:00 pm; Sun Closed
+- search: lawn-mowers:warragul-vic | swept 2026-12-06
+
+### C Hauke Painting Contractors — Golden Gully, VIC 3555
+- status: to check
+- dated score: 3 (no viewport (not mobile), © 2026, no https, gen: SilverStripe - http://silverstripe.org)
+- site: http://www.clhauke-painting.com.au
+- email: info@clhauke-painting.com.au (on http://www.clhauke-painting.com.au/contact-us/)
+- YP: https://www.yellowpages.com.au/golden-gully-vic/bpp/c-hauke-painting-contractors-580524760 | phone 0408 303 632 | years 21 | hours: Mon - Fri 7:30 am - 5:30 pm
+- search: painters-decorators:kyneton-vic | swept 2026-12-06
