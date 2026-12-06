@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://adelaidenorthernfencing.com.au/sitemap.xml
