@@ -995,7 +995,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: joinery:nowra-nsw | swept 2026-12-06
 
 ### Smithfield Group Pty Ltd — broome-wa
-- status: to check
+- status: rejected: site blocks curl (Mod_Security)
 - dated score: 7 (no viewport (not mobile), © 2011, no https)
 - site: http://www.smithfieldgroup.com.au
 - email: smithfieldelectrical@bigpond.com (on http://www.smithfieldgroup.com.au)
@@ -1003,7 +1003,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: electricians-electrical-contractors:broome-wa | swept 2026-12-06
 
 ### All Tyre & Wheel Service — Bairnsdale, VIC 3875
-- status: to check
+- status: rejected: 3 thin pages, email JS-hidden
 - dated score: 6 (no viewport (not mobile), © 2015, gen: YMedia)
 - site: https://www.alltyreandwheelservice.com.au/
 - email: sales@alltyreandwheelservice.com.au (on https://www.alltyreandwheelservice.com.au/contact.html)
@@ -1019,7 +1019,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: joinery:inverell-nsw | swept 2026-12-06
 
 ### McDonald Electrical Contracting — Warrnambool, VIC 3280
-- status: to check
+- status: rejected: modern responsive Weebly
 - dated score: 4 (no © year, font/center/frames, jquery 1.8, weebly, few photos)
 - site: https://www.mcdonaldelectrical.com.au/
 - email: mcdonaldelectrical@yahoo.com (on https://www.mcdonaldelectrical.com.au/contact.html)
@@ -1027,7 +1027,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: electricians-electrical-contractors:hamilton-vic | swept 2026-12-06
 
 ### Coastal Designer Kitchens — Nambucca Heads, NSW 2448
-- status: to check
+- status: rejected: responsive with mobile menu, not dated
 - dated score: 3 (no © year, font/center/frames, jquery 1.8, few photos)
 - site: https://www.cdkitchens.com.au/
 - email: enquiries@cdkitchens.com.au (on https://www.cdkitchens.com.au/)
