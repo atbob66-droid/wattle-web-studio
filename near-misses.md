@@ -66,6 +66,15 @@ Approved section; `no` entries move to Rejected and are never suggested again.
 - found: 2026-12-06
 - decision: ?
 
+### Signs At The Bay — Fingal Bay, NSW
+- website: https://signsatthebay.com.au/
+- email: david@signsatthebay.com.au (published on https://signsatthebay.com.au/contact-us/)
+- trade: signwriting, vehicle wraps, signage   score if built: 4
+- fails only: still trading — ABN 49 165 139 600 (Thorne, David W; trading name "Port Stephens Signs") is Active from 2000, but the ABR entry's link to the "Signs at the Bay" name/Fingal Bay postcode isn't confirmed, no opening hours anywhere (own site, Yellow Pages), no dated reviews/posts found (last dated blog post is 26 Mar 2013; footer © 2019)
+- passes: 2013-era fixed-width WordPress theme with water-texture background, not mobile friendly (desktop layout shrunk on phone), glossy drop shadows, © 2019; real content (30 years experience, full list of sign types, services, David Thorne contact, Our Work gallery)
+- found: 2026-12-06
+- decision: ?
+
 ## Approved (turned into leads)
 
 ## Rejected

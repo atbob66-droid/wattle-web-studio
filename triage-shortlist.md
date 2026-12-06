@@ -611,7 +611,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: signwriters:singleton-nsw | swept 2026-12-06
 
 ### Aloha Joinery — Rosebud, VIC 3939
-- status: to check
+- status: rejected: bot-blocked (Mod_Security), cannot verify
 - dated score: 5 (© 2018, no https, generator: WordPress 4.9.26)
 - site: http://alohajoinery.com.au/
 - email: info@alohajoinery.com.au (on http://alohajoinery.com.au/)
@@ -619,7 +619,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: joinery:leongatha-vic | swept 2026-12-06
 
 ### Signs At The Bay — Fingal Bay, NSW 2315
-- status: to check
+- status: near-miss (trading proof not confirmed)
 - dated score: 5 (no viewport (not mobile), © 2019, gen: WordPress 7.1.5)
 - site: https://signsatthebay.com.au/
 - email: david@signsatthebay.com.au (on https://signsatthebay.com.au/)
@@ -627,7 +627,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: signwriters:singleton-nsw | swept 2026-12-06
 
 ### Ky Exhaust & Automotive Repairs — Kyabram, VIC 3620
-- status: to check
+- status: rejected: site is Jeffs Shed camper shop (Magento), not the YP business
 - dated score: 4 (no viewport (not mobile), no © year, jquery 1.2)
 - site: https://www.jeffsshed.net.au/site/
 - email: info@jeffsshed.net.au (on https://www.jeffsshed.net.au/site/)
@@ -635,7 +635,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: motor-mechanics:kyabram-vic | swept 2026-12-06
 
 ### D -Line Smash Repairs — Warragul, VIC 3820
-- status: to check
+- status: rejected: site hacked (casino spam)
 - dated score: 3 (© 2017, jquery 1.3, gen: DotNetNuke )
 - site: https://www.dlinesmash.com.au/
 - email: dlinesmash@bigpond.com (on https://www.dlinesmash.com.au/)
