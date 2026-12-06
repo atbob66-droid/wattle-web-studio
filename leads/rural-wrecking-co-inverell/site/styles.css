@@ -30,7 +30,7 @@ a:hover { color: var(--navy-l); }
 :focus-visible { outline: 3px solid var(--yellow); outline-offset: 3px; box-shadow: 0 0 0 6px var(--navy); border-radius: 2px; }
 h1, h2, h3 { line-height: 1.1; margin: 0 0 var(--s2); text-wrap: balance; color: var(--navy); }
 h1, h2 { font-family: var(--display); font-weight: 400; letter-spacing: .005em; }
-h1 { font-size: clamp(2.05rem, 1.25rem + 3.4vw, 3.9rem); }
+h1 { font-size: clamp(1.9rem, 1.25rem + 3.4vw, 3.9rem); }
 h2 { font-size: clamp(1.65rem, 1.2rem + 1.8vw, 2.55rem); }
 h3, .h3 { font: 700 1.25rem/1.2 var(--text); }
 p { margin: 0 0 var(--s2); }
@@ -81,7 +81,7 @@ a.tag:hover { background: #ffd34d; color: var(--navy-d); transform: translateX(2
 .tag-sm { --h: 1.9rem; font-size: .85rem; letter-spacing: .04em; text-transform: uppercase; }
 .tag-lg { --h: 3.5rem; padding: .6rem 1.2rem .6rem 2.1rem; flex-direction: column; align-items: flex-start; gap: 0; width: 100%; }
 .tag-lg::before { left: .85rem; width: .6rem; height: .6rem; margin-top: -.3rem; }
-.tag-name { font-family: var(--display); font-weight: 400; font-size: 1.2rem; letter-spacing: .01em; }
+.tag-name { font-family: var(--display); font-weight: 400; font-size: clamp(1rem, .85rem + .6vw, 1.2rem); letter-spacing: .01em; }
 .tag-count { font-size: .85rem; font-weight: 600; color: #3a3f55; }
 
 .eyebrow { font: 700 .85rem/1.2 var(--text); letter-spacing: .12em; text-transform: uppercase; color: var(--navy-l); margin-bottom: .75rem; display: flex; align-items: center; gap: .6rem; }
@@ -95,7 +95,7 @@ a.tag:hover { background: #ffd34d; color: var(--navy-d); transform: translateX(2
 .site-head::after { content: ""; display: block; height: 6px; background: var(--stripe); background-size: 40px 40px; }
 .head-in { display: flex; align-items: center; gap: 1rem; min-height: 68px; }
 .brand { display: block; margin-right: auto; padding: .4rem 0; }
-.brand img { width: clamp(170px, 30vw, 240px); height: auto; }
+.brand img { width: clamp(190px, 34vw, 290px); height: auto; }
 .menu-btn {
   display: inline-flex; align-items: center; gap: .45rem; min-height: 44px; padding: .5rem .85rem;
   border: 2px solid var(--navy); border-radius: var(--r); background: var(--white); color: var(--navy);
@@ -156,7 +156,7 @@ figcaption { font-size: .88rem; font-weight: 600; color: var(--muted); margin-to
 .ratio-43 img { aspect-ratio: 4 / 3; object-fit: cover; }
 
 /* makes */
-.tag-cloud { list-style: none; margin: 0; padding: 0; display: grid; gap: .75rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 210px), 1fr)); }
+.tag-cloud { list-style: none; margin: 0; padding: 0; display: grid; gap: .75rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 150px), 1fr)); }
 .also { margin-top: var(--s3); color: var(--muted); font-size: .98rem; max-width: 70ch; }
 
 /* split */
@@ -289,7 +289,11 @@ figcaption { font-size: .88rem; font-weight: 600; color: var(--muted); margin-to
 /* ---------- phone call bar ---------- */
 .callbar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; background: var(--navy-d); padding: .5rem .75rem calc(.5rem + env(safe-area-inset-bottom)); border-top: 4px solid var(--yellow); }
 .callbar a { display: flex; align-items: center; justify-content: center; gap: .6rem; min-height: 50px; background: var(--yellow); color: var(--navy-d); font-weight: 700; font-size: 1.1rem; text-decoration: none; border-radius: var(--r); }
-body { padding-bottom: 78px; }
-@media (min-width: 760px) { .callbar { display: none; } body { padding-bottom: 0; } }
+.site-foot { padding-bottom: calc(var(--s3) + 78px); }
+@media (min-width: 760px) { .callbar { display: none; } .site-foot { padding-bottom: var(--s3); } }
 
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; scroll-behavior: auto !important; } }
+@media (min-width: 900px) { .tag-cloud { grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); } }
+.nw { white-space: nowrap; }
+.models li { padding: .6rem .75rem; }
+.nf-in img { background: var(--white); border-radius: var(--r); padding: 1.25rem; box-shadow: var(--shadow); }

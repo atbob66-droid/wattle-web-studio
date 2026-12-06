@@ -88,7 +88,7 @@ def page(fname, title, desc, body, h_extra=""):
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-head">
   <div class="wrap head-in">
-    <a class="brand" href="index.html"><img src="images/rural-wrecking-logo.png" alt="Rural Wrecking Co home" width="480" height="101"></a>
+    <a class="brand" href="index.html"><img src="images/rural-wrecking-logo.png" alt="Rural Wrecking Co home" width="480" height="70"></a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">{ic('menu')}<span>Menu</span></button>
     <nav id="nav" class="nav" aria-label="Main"><ul>{nav}</ul></nav>
     <a class="btn btn-yellow head-call" href="{TEL}">{ic('phone')}<span>{PHONE}</span></a>
@@ -168,7 +168,7 @@ index = f'''
       <div class="hero-copy">
         <p class="kicker"><span class="tag tag-sm">Oakwood Road, Inverell NSW</span></p>
         <h1>Tractor dismantlers &amp; spare parts specialists</h1>
-        <p class="lede">Wrecking most major makes and models. A family owned and operated yard near Inverell in Northern NSW — we buy tractors, dismantle them, and sell the parts.</p>
+        <p class="lede">Wrecking most major makes and models. Family owned and operated near Inverell, Northern NSW.</p>
         <div class="btns">
           <a class="btn btn-yellow btn-lg" href="{TEL}">{ic('phone')}Call {PHONE}</a>
           <a class="btn btn-ghost btn-lg" href="now-wrecking.html">{ic('search')}Search what we’re wrecking</a>
@@ -261,7 +261,7 @@ index = f'''
 jump = "".join(f'<li><a class="tag" href="#{slug(b)}">{b}</a></li>' for b in BRANDS)
 sections = ""
 for b in BRANDS:
-    lis = "".join(f'<li>{b} <b>{m}</b></li>' for m in MODELS[b])
+    lis = "".join(f'<li><span class="sr">{b} </span><b>{m}</b></li>' for m in MODELS[b])
     sections += f'''<section class="make" id="{slug(b)}" data-make>
       <h2><span>{b}</span><small>{len(MODELS[b])} models</small></h2>
       <ul class="models">{lis}</ul>
@@ -280,7 +280,7 @@ wrecking = f'''
     <div class="finder">
       <div class="finder-box">
         <label for="q">Search for your model</label>
-        <div class="search">{ic('search')}<input id="q" type="search" placeholder="e.g. 4040, Magnum, Challenger" autocomplete="off"></div>
+        <div class="search">{ic('search')}<input id="q" type="search" placeholder="e.g. 4040 or Magnum" autocomplete="off"></div>
         <p class="finder-out" id="q-out" aria-live="polite"></p>
       </div>
       <nav aria-label="Jump to a make"><ul class="jump">{jump}</ul></nav>
@@ -310,15 +310,14 @@ gal = [
  ('john-deere-5515.jpg', 'A green John Deere 5515 tractor', 'John Deere 5515'),
  ('john-deere-4wd.jpg', 'A green John Deere four-wheel-drive tractor with dual wheels', 'John Deere 4WD'),
  ('john-deere-track-tractor.jpg', 'A green John Deere track tractor', 'John Deere track tractor'),
- ('john-deere-row-crop-tractors.jpg', 'Two John Deere tractors in a paddock', 'John Deere tractors'),
  ('ford-6610.jpg', 'A blue Ford 6610 tractor', 'Ford 6610'),
  ('new-holland-articulated.jpg', 'A blue New Holland articulated tractor', 'New Holland'),
  ('new-holland-tractor-yard.jpg', 'A blue New Holland tractor in the yard with its bonnet open', 'New Holland'),
  ('steiger-panther-st325.jpg', 'A green Steiger Panther ST325 tractor', 'Steiger Panther ST325'),
  ('cat-challenger-on-float.jpg', 'A Caterpillar Challenger track tractor on a float', 'Caterpillar Challenger'),
- ('versatile-tractors-on-float.jpg', 'Two blue tractors loaded on a float', 'Arriving on the float'),
+ ('versatile-tractors-on-float.jpg', 'Two blue tractors loaded on a float', 'Loaded up on the float'),
  ('john-deere-on-float.jpg', 'A green John Deere tractor on a float', 'John Deere'),
- ('steiger-on-float.jpg', 'A red Steiger articulated tractor on a float with tyres', 'Steiger'),
+ ('steiger-on-float.jpg', 'A red articulated tractor on a float with tyres', 'Arriving on the float'),
  ('john-deere-track-tractor-on-float.jpg', 'A John Deere track tractor loaded on a float', 'John Deere track tractor'),
  ('restored-john-deere-display.jpg', 'A vintage John Deere tractor painted green with yellow steel wheels', 'Vintage John Deere'),
 ]
@@ -336,7 +335,7 @@ yard = f'''
   <div class="wrap">
     <div class="video">
       <a class="video-link" href="{YT}" data-yt="oWG6EfeRH0k">
-        <img src="images/yard-tour-video.jpg" alt="Rural Wrecking Co yard tour video on YouTube">
+        <img src="images/yard-tour-video.jpg" alt="A John Deere tractor on a road train float at the Rural Wrecking Co yard">
         <span class="play">{ic('play')}<span>Play the yard tour</span></span>
       </a>
     </div>
@@ -408,7 +407,7 @@ contact = f'''
   <div class="wrap dir-grid">
     <div>
       <p class="eyebrow eyebrow-y">How to find us</p>
-      <h2>19 km north-west of Inverell</h2>
+      <h2>19 km <span class="nw">north-west</span> of Inverell</h2>
       <div class="route">
         <h3>From Inverell</h3>
         <p>Travel out Yetman (Bannockburn) Road 15 km, turn left onto Oakwood Road, travel another 4 km and you’ll find us on the left (with the tractor mailbox).</p>
@@ -439,7 +438,7 @@ thanks = f'''
 notfound = f'''
 <section class="band band-paper nf">
   <div class="wrap nf-in">
-    <img src="images/rural-wrecking-mascot.png" alt="The Rural Wrecking Co cartoon mascot holding a spanner, with two old tractors">
+    <img src="images/rural-wrecking-mascot.jpg" alt="The Rural Wrecking Co cartoon mascot holding a spanner, with two old tractors">
     <div>
       <p class="eyebrow">Error 404</p>
       <h1>This page has been wrecked</h1>
