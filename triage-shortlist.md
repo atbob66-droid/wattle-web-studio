@@ -945,3 +945,35 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: rythompson4@gmail.com (on https://thompsonandsonelectrical.weebly.com/contact.html)
 - YP: https://www.yellowpages.com.au/mossy-point-nsw/bpp/thompson-son-electrical-580976541 | phone 0456 247 070 | years ? | hours: none on YP
 - search: electricians-electrical-contractors:bega-nsw | swept 2026-12-06
+
+### Karamfiles Builders — Manjimup, WA 6258
+- status: to check
+- dated score: 8 (no viewport (not mobile), © 2008, no https, jquery 1.2)
+- site: http://www.kbhomes.com.au
+- email: info@kbhomes.com.au (on http://www.kbhomes.com.au/contact)
+- YP: https://www.yellowpages.com.au/manjimup-wa/bpp/karamfiles-builders-580347721 | phone (03) 9777 1900 | years 78 | hours: Mon - Fri 9:00 am - 5:00 pm; Sat - Sun Closed
+- search: builders-building-contractors:collie-wa | swept 2026-12-06
+
+### AG&D Automatic Gate & Door Service — Templestowe Lower, VIC 3107
+- status: to check
+- dated score: 4 (© 2015, no https)
+- site: http://www.agdautomaticgatedoor.com.au
+- email: neil.fitt@bigpond.com (on http://www.agdautomaticgatedoor.com.au/contact-neil/)
+- YP: https://www.yellowpages.com.au/templestowe-lower-vic/bpp/ag-d-automatic-gate-door-service-579717060 | phone (03) 9850 1695 | years ? | hours: none on YP
+- search: joinery:warragul-vic | swept 2026-12-06
+
+### Graphic Engraving (Vic) Pty Ltd — Knoxfield, VIC 3180
+- status: to check
+- dated score: 4 (no viewport (not mobile), no © year, no https, few photos)
+- site: http://www.graphicengraving.com.au
+- email: sales@graphicengraving.com.au (on http://www.graphicengraving.com.au)
+- YP: https://www.yellowpages.com.au/knoxfield-vic/bpp/graphic-engraving-vic-pty-ltd-580410487 | phone (03) 9764 0144 | years 38 | hours: Mon - Fri 8:00 am - 4:30 pm
+- search: engravers:seymour-vic | swept 2026-12-06
+
+### Playsafe Fencing Pty Ltd — Minto, NSW 2566
+- status: to check
+- dated score: 4 (no viewport (not mobile), no © year, table layout, gen: Web Presence Builder 18.0.69)
+- site: https://www.playsafefencing.com.au/
+- email: info@playsafefencing.com.au (on https://www.playsafefencing.com.au/)
+- YP: https://www.yellowpages.com.au/minto-nsw/bpp/playsafe-fencing-pty-ltd-580282736 | phone (02) 9820 1200 | years 44 | hours: Mon - Fri 6:30 am - 4:30 pm; Sat 8:00 am - 12:00 pm; Sun Closed
+- search: fencing-contractors:lithgow-nsw | swept 2026-12-06
