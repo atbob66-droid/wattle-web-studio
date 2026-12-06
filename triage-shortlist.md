@@ -979,7 +979,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: fencing-contractors:lithgow-nsw | swept 2026-12-06
 
 ### New England Wood Turning Supplies — Gilgai, NSW 2360
-- status: to check
+- status: rejected: site blocks curl (Mod_Security), could not verify
 - dated score: 9 (no viewport (not mobile), © 2019, no https, table layout, font/center/frames, gen: Namo WebEditor v5.0)
 - site: http://www.newagemultimedia.com/woodwork/
 - email: newts@newagemultimedia.com (on http://www.newagemultimedia.com/woodwork/)
@@ -987,7 +987,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: joinery:inverell-nsw | swept 2026-12-06
 
 ### Oceanside Kitchens & Joinery — Gerringong, NSW 2534
-- status: to check
+- status: lead saved
 - dated score: 7 (no viewport (not mobile), no © year, font/center/frames, generator: WordPress 3.4.1)
 - site: https://oceansidekitchens.com.au/
 - email: oceansidekitchens@outlook.com.au (on https://oceansidekitchens.com.au/contact/)
@@ -1011,7 +1011,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: agricultural-machinery:sale-vic | swept 2026-12-06
 
 ### Dick Burey Country Kitchens — Guyra, NSW 2365
-- status: to check
+- status: rejected: site blocks curl (Mod_Security), could not verify
 - dated score: 4 (no viewport (not mobile), © 2020)
 - site: https://dbcountrykitchens.com.au/
 - email: richard@dbcountrykitchens.com.au (on https://dbcountrykitchens.com.au/)
