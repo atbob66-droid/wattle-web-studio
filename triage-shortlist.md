@@ -683,7 +683,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: signwriters:leongatha-vic | swept 2026-12-06
 
 ### Custom Industries — Thomastown, VIC 3074
-- status: to check
+- status: rejected: e-commerce catalogue shop, no hours or dated trading proof
 - dated score: 8 (no viewport (not mobile), © 2011, no https, jquery 1.4)
 - site: http://www.customindustries.com.au
 - email: info@customindustries.com.au (on http://www.customindustries.com.au)
@@ -691,7 +691,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: screen-printers:warragul-vic | swept 2026-12-06
 
 ### Signs On Para — Salisbury, SA 5108
-- status: to check
+- status: rejected: thin 3-page Weebly, no ABN match, content undated
 - dated score: 8 (no viewport (not mobile), no © year, table layout, font/center/frames, jquery 1.8, weebly)
 - site: https://www.signsonpara.com/
 - email: signsonpara@hotmail.com (on https://www.signsonpara.com/contact-us.html)
@@ -699,7 +699,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: signwriters:victor-harbor-sa | swept 2026-12-06
 
 ### Signrite — Glenorchy, TAS 7010
-- status: to check
+- status: rejected: responsive, only 1 weak problem (broken slider)
 - dated score: 6 (© 2018, font/center/frames, generator: WordPress 4.2.38)
 - site: https://www.signrite.net.au/
 - email: sales@signrite.net.au (on https://www.signrite.net.au/contact/)
@@ -707,7 +707,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: engravers:kingston-tas | swept 2026-12-06
 
 ### Cleanway Xtra Cleaning Services — Davenport, WA 6230
-- status: to check
+- status: rejected: bot-blocked (Mod_Security)
 - dated score: 5 (no viewport (not mobile), no © year, font/center/frames)
 - site: https://www.cleanwayxtra.com.au/
 - email: admin@cleanwayxtra.com.au (on https://www.cleanwayxtra.com.au/)
@@ -715,7 +715,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: carpet-cleaning:margaret-river-wa | swept 2026-12-06
 
 ### Leichts Country Industries Australia — Goombungee, QLD 4354
-- status: to check
+- status: rejected: bot-blocked (Mod_Security)
 - dated score: 4 (© 2014, jquery 1.7)
 - site: https://www.leichtscia.com.au/
 - email: sales@leichtscia.com.au (on https://www.leichtscia.com.au/)
@@ -723,7 +723,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: steel-fabricators:dalby-qld | swept 2026-12-06
 
 ### Australian Independent Glass — Pooraka, SA 5095
-- status: to check
+- status: rejected: tiny 3-page responsive bootstrap site, no hours
 - dated score: 3 (© 2018, no https, few photos)
 - site: http://www.independentglass.com.au
 - email: sales@independentglass.com.au (on http://www.independentglass.com.au/contact-us.html)
@@ -731,7 +731,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: glaziers:victor-harbor-sa | swept 2026-12-06
 
 ### North East Hardwoods — grafton-nsw
-- status: to check
+- status: rejected: bot-blocked (Mod_Security)
 - dated score: 3 (no © year, no https, generator: Microsoft FrontPage 5.0)
 - site: http://www.northeasthardwoods.net
 - email: northeasthardwoods@bigpond.com (on http://www.northeasthardwoods.net)
@@ -739,7 +739,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: joinery:grafton-nsw | swept 2026-12-06
 
 ### The Signhouse — Moana, SA 5169
-- status: to check
+- status: rejected: responsive, modern-looking Joomla/UIkit
 - dated score: 3 (© 2014)
 - site: https://thesignhouse.com.au/
 - email: ben@thesignhouse.com.au (on https://thesignhouse.com.au/)
