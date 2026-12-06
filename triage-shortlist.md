@@ -857,3 +857,27 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: info@dynamixsigns.com.au (on http://www.dynamixsigns.com.au)
 - YP: https://www.yellowpages.com.au/gawler-south-sa/bpp/dynamix-signs-579718160?lid=1002195542279 | phone (08) 8523 4244 | years 30 | hours: Mon - Fri 8:30 am - 5:00 pm; Sat - Sun Closed
 - search: engravers:gawler-sa | swept 2026-12-06
+
+### Gippsland Power Equipment. — Drouin, VIC 3818
+- status: rejected: no matching ABN and no second proof
+- dated score: 6 (no viewport (not mobile), © 2012)
+- site: https://www.zeroturns.com.au
+- email: sales@gpe.net.au (on https://www.zeroturns.com.au/contact/)
+- YP: https://www.yellowpages.com.au/drouin-vic/bpp/gippsland-power-equipment-580282177 | phone (03) 5625 1079 | years ? | hours: Mon - Fri 6:00 am - 6:00 pm; Sat 6:00 am - 12:00 pm; Sun Closed
+- search: lawn-mowers:wonthaggi-vic | swept 2026-12-06
+
+### Jamie Roach Joinery Pty Ltd — Glenorchy, TAS 7010
+- status: lead saved
+- dated score: 4 (no viewport (not mobile), © 2026, no https, jquery 1.5)
+- site: http://www.jamieroachjoinery.com.au
+- email: info@jamieroachjoinery.com.au (on http://www.jamieroachjoinery.com.au/contact.php)
+- YP: https://www.yellowpages.com.au/glenorchy-tas/bpp/jamie-roach-joinery-pty-ltd-580382308 | phone (03) 6272 1466 | years 26 | hours: Mon - Fri 8:00 am - 5:00 pm
+- search: joinery:kingston-tas | swept 2026-12-06
+
+### Acclaim Kitchens & Cabinets — Derwent Park, TAS 7009
+- status: rejected: modern site
+- dated score: 3 (no viewport (not mobile), no © year)
+- site: https://www.acclaimkitchens.com.au
+- email: kane@acclaimkitchens.com.au (on https://www.acclaimkitchens.com.au/contact/)
+- YP: https://www.yellowpages.com.au/derwent-park-tas/bpp/acclaim-kitchens-cabinets-580264883 | phone (03) 6273 3011 | years 19 | hours: Mon - Fri 8:00 am - 4:00 pm; Sat - Sun Closed
+- search: joinery:kingston-tas | swept 2026-12-06
