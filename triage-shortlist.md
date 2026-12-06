@@ -641,3 +641,43 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: dlinesmash@bigpond.com (on https://www.dlinesmash.com.au/)
 - YP: https://www.yellowpages.com.au/warragul-vic/bpp/d-line-smash-repairs-580292518?lid=1002195816071 | phone (03) 5660 8027 | years 28 | hours: Mon - Thu 8:00 am - 5:00 pm; Fri 8:00 am - 4:00 pm; Sat - Sun Closed
 - search: panel-beaters:warragul-vic | swept 2026-12-06
+
+### Proserpine Machinery Service — Proserpine, QLD 4800
+- status: to check
+- dated score: 5 (no © year, table layout, font/center/frames, jquery 1.8, weebly)
+- site: https://www.prosmachinery.com.au/contact.html
+- email: sales@prosmachinery.com.au (on https://www.prosmachinery.com.au/contact.html)
+- YP: https://www.yellowpages.com.au/proserpine-qld/bpp/proserpine-machinery-service-580319320 | phone (07) 4945 1388 | years ? | hours: none on YP
+- search: agricultural-machinery:bowen-qld | swept 2026-12-06
+
+### Canberra Gungahlin Glass — Palmerston, ACT 2913
+- status: to check
+- dated score: 3 (no viewport (not mobile), no © year, few photos)
+- site: https://www.canberragungahlinglass.com/
+- email: cgglass@mail.com (on https://www.canberragungahlinglass.com/)
+- YP: https://www.yellowpages.com.au/palmerston-act/bpp/canberra-gungahlin-glass-580534374 | phone (02) 6241 8439 | years ? | hours: none on YP
+- search: glaziers:mitchell-act | swept 2026-12-06
+
+### John King Signs — Berwick, VIC 3806
+- status: to check
+- dated score: 3 (© 2017, gen: WordPress 7.1.4, weebly)
+- site: https://www.beautomotive.com.au/
+- email: stuart@beautomotive.com.au (on https://www.beautomotive.com.au/)
+- YP: https://www.yellowpages.com.au/berwick-vic/bpp/john-king-signs-579698681 | phone (03) 5822 2457 | years ? | hours: Mon - Fri 7:00 am - 3:30 pm; Sat - Sun Closed
+- search: signwriters:leongatha-vic | swept 2026-12-06
+
+### R & TL Tatnell Pty Ltd — Hobart, TAS 7000
+- status: to check
+- dated score: 3 (no viewport (not mobile), no © year, few photos)
+- site: https://tatnellpainters.com.au/
+- email: info@tatnellpainters.com.au (on https://tatnellpainters.com.au/)
+- YP: https://www.yellowpages.com.au/hobart-tas/bpp/r-tl-tatnell-pty-ltd-580344194 | phone (03) 6231 3577 | years 26 | hours: Mon - Fri 9:00 am - 4:00 pm; Sat - Sun Closed
+- search: painters-decorators:sorell-tas | swept 2026-12-06
+
+### Ultrasigns — Hallam, VIC 3803
+- status: to check
+- dated score: 3 (© 2019, no https, gen: WP Rocket 3.21.3)
+- site: http://ultrasigns.com.au/
+- email: sales@ultrasigns.com.au (on http://ultrasigns.com.au/)
+- YP: https://www.yellowpages.com.au/hallam-vic/bpp/ultrasigns-580461890 | phone 1800 646 562 | years 39 | hours: none on YP
+- search: signwriters:leongatha-vic | swept 2026-12-06
