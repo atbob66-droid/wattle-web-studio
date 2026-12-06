@@ -1,4 +1,4 @@
-**Today's safe sending number (2026-12-06): 8 new emails — week 1 of warm-up, 5 sent + 3 scheduled, 5 drafts waiting (J. Anderson, Rusden Europro, Adelaide Northern Fencing, Goumas, Rural Wrecking) — already at 8 today, send the rest tomorrow.**
+**Today's safe sending number (2026-12-06): 8 new emails — week 1 of warm-up; already 10 sent + 3 scheduled (over the guide; no new drafts waiting), pause further sends today and keep ~8/day tomorrow.**
 # TODO — things only Robert can do
 
 Tick a box (`[x]`) when done; agents read this file. Newest items at the top.

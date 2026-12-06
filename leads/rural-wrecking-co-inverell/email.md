@@ -1,4 +1,4 @@
-- status: drafted
+- status: scheduled by Robert
 - to: parts@ruralwrecking.com.au
 - drafted: 2026-12-06
 - draft id: r-4421918197373028665

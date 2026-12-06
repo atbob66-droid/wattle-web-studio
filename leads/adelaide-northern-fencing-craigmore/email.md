@@ -1,4 +1,4 @@
-- status: drafted
+- status: scheduled by Robert
 - to: anfencing@yahoo.com
 - drafted: 2026-12-06
 - draft id: r-8808519401709438816

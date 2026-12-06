@@ -1,4 +1,4 @@
-- status: drafted
+- status: scheduled by Robert
 - to: mail@goumas.com.au
 - drafted: 2026-12-06
 - draft id: r7349257876777366590
