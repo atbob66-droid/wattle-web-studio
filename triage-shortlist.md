@@ -801,3 +801,59 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: admin@warrnamboollocksmiths.com.au (on https://www.warrnamboollocksmiths.com.au/contact-us)
 - YP: https://www.yellowpages.com.au/warrnambool-vic/bpp/warrnambool-locksmiths-580280846 | phone (03) 5561 2973 | years 37 | hours: Mon - Fri 8:30 am - 5:30 pm; Sat - Sun Closed
 - search: joinery:warrnambool-vic | swept 2026-12-06
+
+### Creative Colours — Mindarie, WA 6030
+- status: to check
+- dated score: 8 (no viewport (not mobile), © 2008, no https, table layout)
+- site: http://www.creativecolours.com.au
+- email: creativecolours@iinet.net.au (on http://www.creativecolours.com.au)
+- YP: https://www.yellowpages.com.au/mindarie-wa/bpp/creative-colours-580279787 | phone 0419 925 739 | years 34 | hours: none on YP
+- search: painters-decorators:northam-wa | swept 2026-12-06
+
+### Greaves Memorials & Stone Masonry — Goulburn, NSW 2580
+- status: to check
+- dated score: 6 (no viewport (not mobile), no © year, no https, font/center/frames)
+- site: http://www.greavesmemorials.bravehost.com
+- email: greavesmemorial@bigpond.com (on http://www.greavesmemorials.bravehost.com/Contact.html)
+- YP: https://www.yellowpages.com.au/goulburn-nsw/bpp/greaves-memorials-stone-masonry-580270114 | phone 0408 627 782 | years ? | hours: none on YP
+- search: engravers:ulladulla-nsw | swept 2026-12-06
+
+### Sew Neat Upholstery — St Ives, NSW 2075
+- status: to check
+- dated score: 5 (no viewport (not mobile), no © year, no https, table layout)
+- site: http://www.sewneat.com.au
+- email: peter@sewneat.com.au (on http://www.sewneat.com.au)
+- YP: https://www.yellowpages.com.au/st-ives-nsw/bpp/sew-neat-upholstery-580481437 | phone 0408 881 590 | years ? | hours: none on YP
+- search: upholsterers:lithgow-nsw | swept 2026-12-06
+
+### Bathurst Air Conditioning — bathurst-nsw
+- status: to check
+- dated score: 4 (no viewport (not mobile), no © year, no https)
+- site: http://www.bathurstairconditioning.com.au
+- email: brett@bathurstairconditioning.com.au (on http://www.bathurstairconditioning.com.au/contact.html)
+- YP: https://www.yellowpages.com.au/kelso-nsw/bpp/bathurst-air-conditioning-580552045 | phone 0417 403 021 | years ? | hours: Mon - Fri 7:00 am - 5:00 pm; Sat 8:00 am - 1:00 pm
+- search: electricians-electrical-contractors:bathurst-nsw | swept 2026-12-06
+
+### Underground Designs — St Agnes, SA 5097
+- status: to check
+- dated score: 4 (no viewport (not mobile), no © year, no https)
+- site: http://www.undergrounddesigns.com.au
+- email: signs@undergrounddesigns.com.au (on http://www.undergrounddesigns.com.au)
+- YP: https://www.yellowpages.com.au/st-agnes-sa/bpp/underground-designs-580401362 | phone 0417 860 916 | years ? | hours: none on YP
+- search: engravers:gawler-sa | swept 2026-12-06
+
+### Bircham Kitchens and Cabinetry Pty Ltd — Salisbury, SA 5108
+- status: to check
+- dated score: 3 (© 2015)
+- site: https://birchamkitchens.mystrikingly.com/
+- email: birchamkitchens@gmail.com (on https://birchamkitchens.mystrikingly.com/)
+- YP: https://www.yellowpages.com.au/salisbury-sa/bpp/bircham-kitchens-and-cabinetry-pty-ltd-581114649 | phone 0431 180 366 | years ? | hours: none on YP
+- search: engravers:gawler-sa | swept 2026-12-06
+
+### Dynamix Signs — Gawler South, SA 5118
+- status: to check
+- dated score: 3 (© 2017, no https, gen: Powered by LayerSlider 5.6.9 - Multi-Purpose, Responsive, Parallax, Mobile-Friendly Slider Plugin for WordPress.)
+- site: http://www.dynamixsigns.com.au
+- email: info@dynamixsigns.com.au (on http://www.dynamixsigns.com.au)
+- YP: https://www.yellowpages.com.au/gawler-south-sa/bpp/dynamix-signs-579718160?lid=1002195542279 | phone (08) 8523 4244 | years 30 | hours: Mon - Fri 8:30 am - 5:00 pm; Sat - Sun Closed
+- search: engravers:gawler-sa | swept 2026-12-06
