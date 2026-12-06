@@ -12,5 +12,6 @@ Warm-up for robert@wattlewebstudio.com. Counts come from the Gmail Sent folder
 | date | pitches sent | follow-ups sent | bounces | notes |
 |---|---|---|---|---|
 | 2026-12-05 | 6 | 0 | 0 | All six sent: Charm City, IGM (08:00), Metcalfe (12:21), Gayle's, Wilson (14:09), Chambers (15:00) Sydney |
+| 2026-12-06 | 2 (so far) | 0 | 0 | Grayce, Waack's sent 11:24 Sydney |
 
 ## Bounces / spam reports

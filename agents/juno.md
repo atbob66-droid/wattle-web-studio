@@ -223,12 +223,14 @@ Commit and push **now** (`juno: site <slug>`), before deploying.
   building — the next run will deploy it.
 Commit and push (`juno: preview <slug>`).
 
-Then, if the run has room, go back to "Start of run" step 3/4 for the next lead.
+**One site per run** (Juno runs 5 times a day, so at most 5 sites a day, to
+preserve usage). After the preview is live, finish the run (End of run) —
+don't start a second site.
 
 ## When nothing is waiting: polish older sites
 
 If there are no launches, no half-built sites and no waiting leads, upgrade up
-to **2 finished sites per run** that have a `preview:` line but no
+to **1 finished site per run** that have a `preview:` line but no
 `polished:` line in design.md, newest first. Skip any whose `contacted.csv`
 status is opted out / said no / no reply, or whose design.md says
 `preview removed`. For each: steps 3b (speed), the art-director critique in

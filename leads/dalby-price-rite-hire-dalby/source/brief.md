@@ -1,0 +1,8 @@
+# Design brief: Dalby Price-Rite Hire
+
+- **Who visits, what they want in 10 seconds:** a builder, farmer, gas-field contractor or weekend DIYer around Dalby, usually on a phone, wanting to know: do they have the machine I need (skid steer, mini excavator, Dingo, tipper, roller, forklift, data sign), what does it cost per day, and the number to ring.
+- **Main action:** call 0429 44 88 03 (mobile). Yellow button top right on desktop, in the first screen on phones, plus a sticky Call / Rates bar on phones. Second action: see daily rates.
+- **Direction: "hire yard, hi-vis".** Palette straight from their logo: safety yellow #FFC20E + near-black #141414, warm off-white paper #F6F3EA and greys. Fonts: Barlow Condensed 800 (heavy, plant-yard signage) for display; Barlow 400/600 for text. 
+- **Signature detail:** the yellow/black hazard chevron stripe (as on plant and road barriers) used as thin section edges, and a "hire tag" rate label (tag shape with punched hole) showing the published daily rate on every machine card. Their own slogan "Save time and money, do it yourself!" as the hero line.
+- **Photos:** mostly small 2012 manufacturer-style cut-outs on white (225–600px). So: never full width. The fleet line-up (frontimage.jpg, on black) is the hero, on a black panel where it blends in; machine cut-outs sit on light "spec card" panels at ≤ 300px; the Dingo-on-trailer and roller-in-use shots appear small. Strong type, colour and tags carry the design.
+- **Pages:** index, equipment (all machines + attachments, anchors per machine), rates (table), mechanical-services (Dalby Heavy Diesel), about, contact, thanks, 404.

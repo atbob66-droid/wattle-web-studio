@@ -12,6 +12,60 @@ Approved section; `no` entries move to Rejected and are never suggested again.
 
 ## Waiting for Robert
 
+### Australian Furniture Repairs — Maribyrnong, VIC
+- website: http://www.australianfurniturerepairs.com.au
+- email: info@australianfurniturerepairs.com.au (published on http://www.australianfurniturerepairs.com.au/contact.htm)
+- trade: furniture repair and restoration   score if built: 4
+- fails only: still trading — Active business-name ABN 48 648 411 758 (3032 VIC, checked 2026-12-06) but no hours or dated reviews found
+- passes: 5-page 1990s-style table site, no viewport, no https, no © year, font/center tags
+- found: 2026-12-06
+- decision: ?
+
+### Sew Neat Upholstery — Mount Ku-ring-gai, NSW
+- website: http://www.sewneat.com.au
+- email: peter@sewneat.com.au (published on http://www.sewneat.com.au/ , mailto in footer)
+- trade: upholsterer   score if built: 3
+- fails only: still trading — Active ABN 34 458 179 205 (2080 NSW, checked 2026-12-06) but no hours or dated reviews found anywhere
+- passes: dated 1990s-style table site, no viewport, no https
+- found: 2026-12-06
+- decision: ?
+
+### Greaves Memorials & Stonemasonry — Goulburn, NSW
+- website: http://www.greavesmemorials.bravehost.com
+- email: greavesmemorial@bigpond.com (published on http://www.greavesmemorials.bravehost.com/Contact.html)
+- trade: monumental mason / stonemason   score if built: 4
+- fails only: still trading — Active ABN 60 571 575 649 (2580 NSW, checked 2026-12-06) but no hours on YP or site
+- passes: © 2007 Razamataz Designs, no viewport, no https, 9-page site
+- found: 2026-12-06
+- decision: ?
+
+### Alex's Shoe Repair — Hampton, VIC
+- website: http://www.alexsshoerepair.com.au
+- email: alex@alexsshoerepair.com.au (mailto on http://www.alexsshoerepair.com.au; page text also shows alexshurik@hotmail.com)
+- trade: shoe repair, key cutting, engraving, dry cleaning   score if built: 3
+- fails only: enough content — a one-page site (services, products, hours, address 8 Railway Walk, Nth Hampton), no about text, no photos
+- passes: © 2009, no viewport (not mobile), no HTTPS, table layout, black background with gold/red Georgia text; Active ABN 61 399 068 787 (Alex Sapozhnik, VIC 3188, checked 2026-12-06) and hours on site (Mon–Fri 9–6, Sat 9–1)
+- found: 2026-12-06
+- decision: ?
+
+### Franks Gourmet Meats — Fremantle, WA
+- website: http://www.franksgourmetmeats.com.au
+- email: franksgourmetmeats@gmail.com (published on http://www.franksgourmetmeats.com.au/contact)
+- trade: butcher   score if built: 4
+- fails only: still trading — hours on own site and Yellow Pages (Mon–Fri 7–6, Sat 7–5, checked 2026-12-06) but no ABN matched (ABN Lookup name hits are in postcode 6150, not 6160) and no dated reviews/posts found
+- passes: unprofessional design: huge red serif title overlapping the hero photo, clashing menu, © 2017 Daniti Designs, no HTTPS; plenty of real content (meat categories, sausages made on premises, about the butcher)
+- found: 2026-12-06
+- decision: ?
+
+### Possum Solutions SA — Highbury, SA
+- website: https://www.possumsolutions.com.au/
+- email: david@possumsolutions.com.au (published on https://www.possumsolutions.com.au/contact.html)
+- trade: pest control (possum removal)   score if built: 4
+- fails only: still trading — Active ABN 38 209 671 638 (David & Joanne Bennett, trading name Possum Solutions SA, SA 5089, checked 2026-12-05), but no opening hours published anywhere (YP none) and no dated reviews/posts found
+- passes: Adobe Muse site with no viewport meta (not mobile friendly) and a separate /phone/ redirect, contact form errors ("The server encountered an error"), dated design, Adobe webfont script failing; real content (possums, cockroaches, rodents, spiders/ants, wasps; contact, downloads; licence 2016-84441; phone 0419 834 748)
+- found: 2026-12-05
+- decision: ?
+
 ### Bizibrush Painters — Warrnambool, VIC
 - website: http://www.bizibrush.com.au
 - email: paint@bizibrush.com.au (published on http://www.bizibrush.com.au/contact_us.html)
@@ -28,6 +82,24 @@ Approved section; `no` entries move to Rejected and are never suggested again.
 - fails only: still trading — ABN not found on ABN Lookup (ACN 149 817 434 / licence 2011340 on site, no ABN match), no published hours, no dated reviews/posts found
 - passes: old WP "Simplicity" theme, no viewport meta (not mobile friendly), http assets mixed in, dated design; real content (about with director bio, Our Way, portfolio of ~10 projects, contact, phone 0400 387 635)
 - found: 2026-12-05
+- decision: ?
+
+### Bearings and Seals Australia — Colac East, VIC
+- website: http://www.bearingsandseals.com.au
+- email: sales@bearingsandseals.com.au (published on http://www.bearingsandseals.com.au/contact.htm)
+- trade: bearings, seals, belts and chains supplier   score if built: 4
+- fails only: still trading — Yellow Pages hours Mon–Fri 8:30–5 (checked 2026-12-06), but the only ABN Lookup match for the trading name "Bearings & Seals Australia" (ABN 53 560 465 976) is postcode 3337 VIC, not Colac 3250, so it is ambiguous; no dated reviews/posts found
+- passes: Ozbizz table-layout site, no viewport (not mobile), no HTTPS, dated design with background image and nbsp spacing; real content (about by founder Patrick Bradford, product range lists, contact, mobile 0415 846 906)
+- found: 2026-12-06
+- decision: ?
+
+### Signs At The Bay — Fingal Bay, NSW
+- website: https://signsatthebay.com.au/
+- email: david@signsatthebay.com.au (published on https://signsatthebay.com.au/contact-us/)
+- trade: signwriting, vehicle wraps, signage   score if built: 4
+- fails only: still trading — ABN 49 165 139 600 (Thorne, David W; trading name "Port Stephens Signs") is Active from 2000, but the ABR entry's link to the "Signs at the Bay" name/Fingal Bay postcode isn't confirmed, no opening hours anywhere (own site, Yellow Pages), no dated reviews/posts found (last dated blog post is 26 Mar 2013; footer © 2019)
+- passes: 2013-era fixed-width WordPress theme with water-texture background, not mobile friendly (desktop layout shrunk on phone), glossy drop shadows, © 2019; real content (30 years experience, full list of sign types, services, David Thorne contact, Our Work gallery)
+- found: 2026-12-06
 - decision: ?
 
 ## Approved (turned into leads)

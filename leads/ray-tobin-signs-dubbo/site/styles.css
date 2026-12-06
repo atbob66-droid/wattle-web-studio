@@ -13,7 +13,7 @@
   --radius:10px;
   --shadow:0 10px 30px rgba(26,23,20,.12);
   --head:"Barlow Condensed",system-ui,sans-serif;
-    --body:"Barlow",system-ui,sans-serif;
+  --body:"Barlow",system-ui,sans-serif;
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
@@ -36,7 +36,7 @@ p{margin:0 0 1em}
 /* Header */
 .topbar{background:var(--ink);color:#e8eef9;font-size:.92rem}
 .topbar .wrap{display:flex;flex-wrap:wrap;gap:.3rem 1.4rem;justify-content:flex-end;padding:.4rem 0}
-.topbar a{color:#fff;text-decoration:none;font-weight:600}
+.topbar a{color:#fff;text-decoration:none;font-weight:700}
 .topbar a:hover{text-decoration:underline;color:var(--gold)}
 .topbar span{color:#c9d3e6}
 .site-header{background:var(--red);color:#fff;position:sticky;top:0;z-index:50;border-bottom:6px solid var(--orange)}
@@ -47,7 +47,7 @@ p{margin:0 0 1em}
 .brand-text{display:flex;flex-direction:column;line-height:.95}
 .brand-main{font-family:var(--head);font-weight:800;font-size:1.65rem;letter-spacing:.01em;text-transform:uppercase}
 .brand-main span{color:var(--gold)}
-.brand-sub{font-family:var(--head);font-weight:600;font-size:.8rem;letter-spacing:.28em;text-transform:uppercase;color:#c9d3e6}
+.brand-sub{font-family:var(--head);font-weight:700;font-size:.8rem;letter-spacing:.28em;text-transform:uppercase;color:#c9d3e6}
 @media (min-width:960px){.brand img{width:54px}.brand-main{font-size:2rem}}
 .menu-btn{display:inline-flex;align-items:center;gap:.5rem;background:transparent;color:#fff;border:2px solid rgba(255,255,255,.7);border-radius:8px;padding:.45rem .8rem;font:700 1rem var(--body);cursor:pointer}
 .bars,.bars::before,.bars::after{display:block;width:20px;height:2px;background:#fff;position:relative}
@@ -190,7 +190,7 @@ dialog.lightbox button{position:absolute;top:.3rem;right:.3rem;background:var(--
 .contact-list .icon{width:42px;height:42px;margin:0;flex:none}
 .contact-list .icon svg{width:22px;height:22px}
 .contact-list strong{display:block;font-family:var(--head)}
-.contact-list a{font-weight:600;word-break:break-word}
+.contact-list a{font-weight:700;word-break:break-word}
 .map{border:0;width:100%;height:300px;border-radius:10px;background:var(--paper-2)}
 .form{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.5rem;box-shadow:var(--shadow)}
 .field{margin-bottom:1rem}
@@ -221,16 +221,21 @@ dialog.lightbox button{position:absolute;top:.3rem;right:.3rem;background:var(--
 .section-dark .photo-card .more{color:var(--red-dark)}
 @media (min-width:760px){.cards-3{grid-template-columns:repeat(2,1fr)}}
 @media (min-width:1000px){.cards-3{grid-template-columns:repeat(3,1fr)}}
-.findus{background:var(--ink);color:#fff;border-radius:14px;padding:1.6rem;border-left:8px solid var(--red);background-image:repeating-linear-gradient(-45deg,rgba(255,255,255,.03) 0 14px,transparent 14px 28px)}
-.findus-addr{font-family:var(--head);font-weight:800;font-size:1.5rem;line-height:1.25;margin-bottom:1.1rem}
-.section-dark .photo-card,.section-dark .photo-card:hover{color:var(--ink)}
-.section-dark .photo-card .more{color:var(--red-dark)}
-@media (min-width:760px){.cards-3{grid-template-columns:repeat(2,1fr)}}
-@media (min-width:1000px){.cards-3{grid-template-columns:repeat(3,1fr)}}
 .findus{background:var(--ink);color:#fff;border-radius:14px;padding:1.6rem;border-left:8px solid var(--gold)}
 .findus-addr{font-family:var(--head);font-weight:800;font-size:1.7rem;line-height:1.15;margin-bottom:1.1rem}
 .hero-giraffe{position:absolute;right:-10px;bottom:10px;width:150px;opacity:.12;pointer-events:none}
 .stats{display:flex;flex-wrap:wrap;gap:.6rem;margin:0 0 1.2rem;padding:0;list-style:none}
-.stats li{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:.3rem .8rem;font-weight:600;font-size:.95rem}
+.stats li{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:.3rem .8rem;font-weight:700;font-size:.95rem}
 .icon{background:var(--red-dark)}
 .section-dark .btn-primary{color:var(--ink)}
+
+/* Phone call bar */
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:grid;grid-template-columns:1.4fr 1fr;background:var(--ink);border-top:4px solid var(--orange);box-shadow:0 -6px 20px rgba(11,22,48,.25)}
+.callbar a{display:flex;align-items:center;justify-content:center;gap:.5rem;min-height:56px;font-family:var(--head);font-weight:800;font-size:1.1rem;text-decoration:none;text-transform:uppercase;letter-spacing:.03em}
+.callbar a:first-child{background:var(--orange);color:var(--ink)}
+.callbar a:last-child{color:#fff}
+.callbar a:hover,.callbar a:focus-visible{text-decoration:underline}
+.callbar svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+body{padding-bottom:60px}
+@media (min-width:960px){.callbar{display:none}body{padding-bottom:0}}
+@media (max-width:600px){.stats{gap:.4rem}.stats li{font-size:.85rem;padding:.25rem .65rem}.hero .lead{font-size:1.1rem}.hero .wrap{padding-top:2rem}}

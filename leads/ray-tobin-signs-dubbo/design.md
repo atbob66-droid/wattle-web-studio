@@ -19,6 +19,12 @@ $50 setup + $29/month (promo until 31 December): they'll want new job photos add
 - A high-resolution copy of their logo (the online one is 284px; the site uses the giraffe plus a text wordmark)
 - Team names/photos if they'd like an "Our team" section
 
+## Self-review (1–5 after fixes, polish 2026-12-06)
+- first impression 4, phone first screen 5, typography 4, photos 3 (their only photos are 428px wide; kept at card/gallery size, never full-bleed), rhythm 4, distinctive 4, better than current 5
+- Lighthouse (phone, site/): performance 98–100, accessibility 100, best practices 100, SEO 100
+- Polish changes: WebP images with srcset/lazy loading, hero photo loads first (fixed layout shift 0.265 → 0), self-hosted fonts cut to 4 weights, sticky "Call / Ask for a quote" bar on phones, About page headings in order, duplicate CSS removed. No facts or wording changed.
+- Note: site/ HTML is now edited directly; source/build.py is out of date and must not be re-run.
+
 ## Robert, please check
 - Hours (Mon–Fri 8:00am–5:30pm, after hours by appointment) come from their Yellow Pages listing, not their own site.
 - "Signs built & erected" and installation wording comes from their own home page ("produce and install"); the Yellow Pages FAQ also mentions installing signs made by others, which is NOT on the site.
@@ -28,3 +34,4 @@ $50 setup + $29/month (promo until 31 December): they'll want new job photos add
 - "More than 30 years" kept as they word it (est. 1984).
 
 preview: https://ray-tobin-signs-dubbo--wattle-previews.netlify.app
+polished: 2026-12-06 (Lighthouse phone: perf 98 / a11y 100 / bp 100 / seo 100)
