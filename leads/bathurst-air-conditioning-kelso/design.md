@@ -28,3 +28,5 @@ $299 + $29/month (currently $50 setup until 31 December): a one-man trade busine
 - Opening hours (Mon–Fri 7–5, Sat 8–1) come from Yellow Pages, not their own site.
 - No street address is published, so the site says "Kelso NSW 2795" and the service area only (no directions link).
 - Their electrical licence is printed as "130906c"; shown as 130906C.
+
+preview: https://bathurst-air-conditioning-kelso--wattle-previews.netlify.app
