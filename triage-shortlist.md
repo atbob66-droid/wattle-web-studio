@@ -747,7 +747,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: signwriters:victor-harbor-sa | swept 2026-12-06
 
 ### Twin Cities Glass & Aluminium — Garbutt, QLD 4814
-- status: to check
+- status: rejected: responsive Weebly (viewport), multi-branch, no hours/dated proof
 - dated score: 5 (no © year, table layout, font/center/frames, jquery 1.8, weebly)
 - site: https://www.twincities.com.au
 - email: sales@twincities.com.au (on https://www.twincities.com.au)
@@ -755,7 +755,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: glaziers:ayr-qld | swept 2026-12-06
 
 ### Orange Precision Metalcraft Pty Ltd — orange-nsw
-- status: to check
+- status: rejected: bot-check page, cannot verify
 - dated score: 4 (© 2016, no https)
 - site: http://www.orangeprecisionmetalcraft.com
 - email: sales@o-p-m.com.au (on http://www.orangeprecisionmetalcraft.com/contact.html)
@@ -771,7 +771,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: electricians-electrical-contractors:orange-nsw | swept 2026-12-06
 
 ### Boat Sales Tasmania — Hobart, TAS 7000
-- status: to check
+- status: rejected: modern, responsive-style site, not a trophy shop
 - dated score: 3 (no viewport (not mobile), no © year)
 - site: https://boatsalestas.com.au/
 - email: matthew@boatsalestas.com.au (on https://boatsalestas.com.au/about/)
@@ -779,7 +779,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: trophies:huonville-tas | swept 2026-12-06
 
 ### JRW Electrical & Communications — orange-nsw
-- status: to check
+- status: rejected: modern bootstrap one-page template
 - dated score: 3 (© 2017, no https)
 - site: http://jrwelec.com
 - email: joe@jrwelec.com (on http://jrwelec.com)
@@ -787,7 +787,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: electricians-electrical-contractors:orange-nsw | swept 2026-12-06
 
 ### Mower Pro — Bathurst, NSW 2795
-- status: to check
+- status: rejected: modern WordPress.com theme, responsive
 - dated score: 3 (© 2016, gen: WordPress.com)
 - site: https://mower-pro.com
 - email: mowerpro@aapt.net.au (on https://mower-pro.com/about/)
@@ -795,7 +795,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: lawn-mowers:orange-nsw | swept 2026-12-06
 
 ### Warrnambool Locksmiths — Warrnambool, VIC 3280
-- status: to check
+- status: rejected: modern responsive site
 - dated score: 3 (© 2016)
 - site: https://www.warrnamboollocksmiths.com.au
 - email: admin@warrnamboollocksmiths.com.au (on https://www.warrnamboollocksmiths.com.au/contact-us)
