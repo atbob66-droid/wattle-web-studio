@@ -1,10 +1,10 @@
-**Today's safe sending number (2026-12-06): 8 new emails — week 1 of warm-up, 2 sent so far today, 8 drafts waiting (Ray Tobin, Burgess, Schier, Simply Cabinets, Dalby Price-Rite, Finglinna, J. Anderson, Rusden Europro) — send up to 6 more.**
+**Today's safe sending number (2026-12-06): 8 new emails — week 1 of warm-up, 5 sent + 3 scheduled, 5 drafts waiting (J. Anderson, Rusden Europro, Adelaide Northern Fencing, Goumas, Rural Wrecking) — already at 8 today, send the rest tomorrow.**
 # TODO — things only Robert can do
 
 Tick a box (`[x]`) when done; agents read this file. Newest items at the top.
 Agents add items here and also send a `[Studio to-do]` draft to robert@wattlewebstudio.com.
 
-**Today's safe sending number (2026-12-06): 8 new emails — week 1 of warm-up, 2 sent so far today, 8 drafts waiting (Ray Tobin, Burgess, Schier, Simply Cabinets, Dalby Price-Rite, Finglinna, J. Anderson, Rusden Europro) — send up to 6 more.**
+**Today's safe sending number (2026-12-06): 8 new emails — week 1 of warm-up, 5 sent + 3 scheduled, 5 drafts waiting (J. Anderson, Rusden Europro, Adelaide Northern Fencing, Goumas, Rural Wrecking) — already at 8 today, send the rest tomorrow.**
 
 **Sites per day:** (filled in after the first few days of runs)
 

@@ -1,4 +1,4 @@
-- status: drafted
+- status: scheduled by Robert
 - to: admin@simplycabinets.com.au
 - drafted: 2026-12-06
 - draft id: r2592708814574624449

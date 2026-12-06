@@ -1,4 +1,4 @@
-- status: drafted
+- status: scheduled by Robert
 - to: reception@schier.com.au
 - drafted: 2026-12-06
 - draft id: r6673702167157833098

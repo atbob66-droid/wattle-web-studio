@@ -1,4 +1,4 @@
-- status: drafted
+- status: scheduled by Robert
 - to: paddy@finglinna.com
 - drafted: 2026-12-06
 - draft id: r1998018080453520617
