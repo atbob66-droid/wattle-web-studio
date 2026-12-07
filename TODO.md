@@ -1,4 +1,4 @@
-**Today's safe sending number (2026-12-07): 8 new emails — week 1 of warm-up; 9 sent today (already over), 1 draft waiting (Playsafe) — hold it until tomorrow.**
+**Today's safe sending number (2026-12-07): 8 new emails — week 1 of warm-up; 9 sent today (already over), 2 drafts waiting (Playsafe, Southern Radiators) — hold both until tomorrow.**
 # TODO — things only Robert can do
 
 Tick a box (`[x]`) when done; agents read this file. Newest items at the top.
