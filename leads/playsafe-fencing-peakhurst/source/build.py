@@ -152,7 +152,7 @@ home = head("index.html",
 home += f'''<section class="hero">
   <div class="wrap hero-in">
     <div>
-      <p class="eyebrow">Fencing manufacturer &amp; installer &middot; Sydney</p>
+      <p class="eyebrow">Fencing manufacturer &middot; Sydney</p>
       <h1>Safety, security <span>and service.</span></h1>
       <p class="lead">We manufacture, sell and install a large range of fencing products for households, industrial, commercial, government and infrastructure projects, at competitive prices.</p>
       <div class="btn-row">
@@ -195,21 +195,20 @@ home += f'''<section class="hero">
   </div>
 </section>
 <section class="section dark">
-  <div class="wrap split-f">
-    <div>
-      <p class="eyebrow">What we do</p>
-      <h2>We make it, sell it, install it and hire it.</h2>
-      <p>Playsafe Fencing manufactures, sells, installs and hires fences and fencing materials across the Sydney metropolitan area and the greater Sydney region, and has installed major projects in other states of Australia.</p>
-      <div class="verbs mt">
-        <div class="verb"><h3>Made to order</h3><p>Chainwire, tubular steel and aluminium panels, all types of gates, posts and rails, hand rails and balustrading, made to your specifications.</p></div>
-        <div class="verb"><h3>Supply</h3><p>Our staff advise, recommend and supply fencing for your domestic or commercial DIY project, and can recommend licensed fencing contractors in your area.</p></div>
-        <div class="verb"><h3>Installation</h3><p>Industrial, commercial and sports projects: a free site consultation and safety inspection, then a quote. Specialists in chainwire and tubular security fencing.</p></div>
-        <div class="verb"><h3>Hire</h3><p>Temporary fencing panels by the week, month or year, with delivery, installation and pickup included in the quote.</p></div>
+  <div class="wrap">
+    <div class="split-f">
+      <div>
+        <p class="eyebrow">What we do</p>
+        <h2>We make it, sell it, install it and hire it.</h2>
+        <p class="lead" style="color:#d5dbdb">Playsafe Fencing manufactures, sells, installs and hires fences and fencing materials across the Sydney metropolitan area and the greater Sydney region, and has installed major projects in other states of Australia.</p>
       </div>
+      <figure class="pic"><span class="tag" style="--c:#1d1e1f">BS-CB &middot; Satin Black</span><img src="images/tubular-arched-spear-sliding-gate.jpg" alt="Satin black arched spear-top sliding gate across a home driveway"></figure>
     </div>
-    <div class="pair">
-      <img src="images/tubular-arched-spear-sliding-gate.jpg" alt="Satin black arched spear-top sliding gate across a home driveway">
-      <img src="images/chainwire-galvanised-knuckled-end.jpg" alt="Close-up of rolled galvanised chainwire with knuckled ends">
+    <div class="verbs mt">
+      <div class="verb"><h3>Made to order</h3><p>Chainwire, tubular steel and aluminium panels, all types of gates, posts and rails, hand rails and balustrading, made to your specifications.</p></div>
+      <div class="verb"><h3>Supply</h3><p>Our staff advise, recommend and supply fencing for your domestic or commercial DIY project, and can recommend licensed fencing contractors in your area.</p></div>
+      <div class="verb"><h3>Installation</h3><p>Industrial, commercial and sports projects: a free site consultation and safety inspection, then a quote. Specialists in chainwire and tubular security fencing.</p></div>
+      <div class="verb"><h3>Hire</h3><p>Temporary fencing panels by the week, month or year, with delivery, installation and pickup included in the quote.</p></div>
     </div>
   </div>
 </section>
@@ -250,11 +249,7 @@ home += f'''<section class="hero">
       <li><b>Ku-ring-gai Municipal Council</b><span>Turramurra Golf &amp; Golden Jubilee Park baseball sport barrier screens</span></li>
     </ul>
     <p class="mt"><a class="btn btn-line" href="projects.html">All clients and project photos {ic("arrow")}</a></p>
-  </div>
-</section>
-<section class="section green">
-  <div class="wrap">
-    <figure class="quote">
+    <figure class="quote light">
       <blockquote>We completed installing the fence yesterday, there were zero issues with the installation, all materials were there and as per the specifications. Very happy with the quality of the product, will definitely be using Playsafe Fencing again for our next site.</blockquote>
       <figcaption>&mdash; VT, by email to Terry at Playsafe Fencing</figcaption>
     </figure>
@@ -496,24 +491,31 @@ P += gal("Tubular &amp; aluminium", "fencing.html#tubular", [
   ("aluminium-horizontal-slats-satin-black","Satin black aluminium horizontal slats with a garden plant","Horizontal slats, satin black"),
   ("utility-screen-slats-gull-grey","Gull grey utility screen slats around equipment","Utility screen slats, Gull Grey"),
   ("aluminium-horizontal-slats","Charcoal aluminium horizontal slat gate between rendered piers","Aluminium horizontal slats"),
-  ("tubular-looptop-gate","Black loop top tubular gate at a station entry","Loop top gate")])
+  ("tubular-looptop-gate","Black loop top tubular gate at a station entry","Loop top gate"),
+  ("tubular-arched-double-gate","Satin black arched tubular double gate","Arched double gate"),
+  ("aluminium-gate-panel-domain","Cream aluminium gate and panel beside a timber cottage","Aluminium gate and panel, Domain")])
 P += gal("Security &amp; schools", "fencing.html#security", [
   ("security-fencing-rail-corridor","Black tubular security fence on a brick wall along a rail corridor footpath","Security fencing, rail corridor"),
   ("security-crimped-spear","Black crimped spear security fence beside a building","Crimped spear"),
   ("security-gate-perforated-mesh","Black security gate with perforated mesh and electronic lock","Single gate with perforated mesh"),
-  ("security-sliding-double-gates","Black security fence with sliding double gates","Sliding double gates")])
+  ("security-sliding-double-gates","Black security fence with sliding double gates","Sliding double gates"),
+  ("security-heavy-duty-rail","Green crimped spear security fence with heavy duty rail","Crimped spear, heavy duty rail")])
 P += gal("Chainwire &amp; infrastructure", "fencing.html#chainwire", [
   ("chainwire-fence-fauna-barrier","Galvanised chainwire fence with fauna barrier along a verge","1500 high, top rail, fauna barrier"),
   ("chainwire-fence-galv-boundary","Galvanised chainwire boundary fence down a slope","Galvanised boundary fence"),
   ("chainwire-fence-black-rails","Black chainwire fence with top and bottom rails beside a car park","Black, top and bottom rails"),
-  ("gate-chainwire-sliding","Galvanised chainwire sliding gate across a driveway","Chainwire sliding gate")])
+  ("gate-chainwire-sliding","Galvanised chainwire sliding gate across a driveway","Chainwire sliding gate"),
+  ("chainwire-fence-insulation-panel","Galvanised chainwire fence with an insulation panel beside rail lines","Insulation panel")])
 P += gal("Sport", "fencing.html#sporting", [
   ("cricket-batting-cage","Fully enclosed galvanised chainwire cricket batting cage","Cricket batting cage, fully enclosed"),
   ("tennis-courts","Tennis courts with tall chainwire fencing","Tennis courts"),
   ("cricket-field-enclosure","White picket cricket field enclosure","Cricket field enclosure"),
   ("baseball-dugout","Baseball dugout with chainwire front","Baseball dugout"),
   ("baseball-screens","Tall black chainwire baseball screens","Baseball screens"),
-  ("futsal-courts","Futsal courts with black chainwire fencing","Futsal courts")])
+  ("futsal-courts","Futsal courts with black chainwire fencing","Futsal courts"),
+  ("baseball-dugout-and-screen","Baseball dugout with roof and black chainwire screen","Baseball dugout and screen"),
+  ("cricket-practice-nets","Green PVC chainwire cricket practice nets","Cricket practice nets"),
+  ("timber-arris-fence","Timber arris rail fence along a park path","Timber arris fence")])
 P += gal("Enclosures, mesh &amp; temporary", "fencing.html#enclosures", [
   ("enclosure-fire-hydrant","Black chainwire fire hydrant enclosure","Fire hydrant enclosure"),
   ("enclosure-storage-cage","Chainwire storage cage inside a warehouse","Chainwire storage cage"),
@@ -549,10 +551,7 @@ A += f'''<section class="section">
         <li><b>Today</b><p>Our Caringbah (2018) and Minto (2025) sites have merged into our Peakhurst branch at 41 Lorraine Street.</p></li>
       </ol>
     </div>
-    <div class="pair">
-      <img src="images/chainwire-black-pvc-manufacture.jpg" alt="Black PVC chainwire being woven">
-      <img src="images/gate-welded-mesh.jpg" alt="Welded mesh gate at a sports ground entry">
-    </div>
+    <figure class="pic tall sticky"><img src="images/chainwire-black-pvc-manufacture.jpg" alt="Black PVC chainwire being woven on a Playsafe machine"><figcaption class="muted">Chainwire has been part of the business since Scottwire&rsquo;s first rolls in 1902.</figcaption></figure>
   </div>
 </section>
 <section class="section zinc">
@@ -585,14 +584,6 @@ A += f'''<section class="section">
       <h3 class="mt">Business ethics</h3>
       <p>Our employees and contractors are committed to working ethically: carrying out their work in a lawful and ethical manner, and treating our customers fairly and courteously.</p>
     </div>
-  </div>
-</section>
-<section class="section green">
-  <div class="wrap">
-    <figure class="quote">
-      <blockquote>Very happy with the quality of the product, will definitely be using Playsafe Fencing again for our next site.</blockquote>
-      <figcaption>&mdash; VT, by email to Terry at Playsafe Fencing</figcaption>
-    </figure>
   </div>
 </section>
 ''' + cta() + foot()

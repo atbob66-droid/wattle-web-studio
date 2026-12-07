@@ -58,7 +58,7 @@ ul{padding-left:1.2em}
 .mark{width:40px;height:40px;flex:none}
 .brand-txt{display:flex;flex-direction:column;line-height:1}
 .brand-name{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-style:italic;font-size:1.35rem;letter-spacing:-.02em}
-.brand-sub{font-size:.68rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-top:.28rem}
+.brand-sub{font-size:.72rem;font-weight:700;letter-spacing:.08em;white-space:nowrap;text-transform:uppercase;color:var(--muted);margin-top:.28rem}
 .menu-btn{display:inline-flex;align-items:center;gap:.4rem;min-height:44px;padding:.5rem .8rem;border:1.5px solid var(--ink);background:none;border-radius:var(--r);font:700 .95rem Karla,sans-serif;color:var(--ink);cursor:pointer}
 .site-nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--paper);border-bottom:1px solid var(--line);box-shadow:var(--shadow)}
 .site-nav.open{display:block}
@@ -90,13 +90,13 @@ ul{padding-left:1.2em}
 .hero-inset img{aspect-ratio:1/1;object-fit:cover;border-radius:3px}
 .hero-inset figcaption{font-size:.78rem;font-weight:700;padding:.4rem .2rem .1rem;line-height:1.3}
 .stamp{position:absolute;right:-.5rem;top:-1rem;width:104px;height:104px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-content:center;text-align:center;font-weight:700;line-height:1;box-shadow:var(--shadow);transform:rotate(-8deg);border:3px solid #fff;outline:1.5px dashed rgba(255,255,255,.6);outline-offset:-10px}
-.stamp small{font-size:.66rem;letter-spacing:.14em;text-transform:uppercase}
+.stamp small{font-size:.75rem;letter-spacing:.14em;text-transform:uppercase}
 .stamp b{font-family:"Bricolage Grotesque",sans-serif;font-size:1.9rem;font-weight:800;margin-top:.15rem}
 @media (min-width:900px){
   .hero-in{grid-template-columns:1.05fr 1fr;gap:3.5rem}
   .hero-inset{left:-2.5rem;width:38%}
 }
-@media (max-width:899px){.hero::before{width:100%;height:42%;inset:auto 0 0 0}}
+@media (max-width:899px){.hero::before{width:100%;height:26%;inset:auto 0 0 0}}
 
 /* page hero (inner pages) */
 .page-hero{position:relative;background:var(--ink) var(--mesh);color:#fff;padding:clamp(2.5rem,1.5rem + 4vw,5rem) 0}
@@ -109,7 +109,7 @@ ul{padding-left:1.2em}
 
 /* trust strip */
 .trust{background:var(--ink) var(--mesh);color:#fff}
-.trust ul{list-style:none;margin:0;padding:1.4rem 0;display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem 1.5rem}
+.trust ul{list-style:none;margin:0 auto;padding:1.4rem 0;display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem 1.5rem}
 .trust li{display:flex;flex-direction:column;gap:.15rem;font-size:.92rem;color:#cfd5d5;line-height:1.35}
 .trust b{font-family:"Bricolage Grotesque",sans-serif;font-size:1.25rem;color:#fff;font-weight:800}
 @media (min-width:900px){.trust ul{grid-template-columns:repeat(4,1fr);padding:1.8rem 0}}
@@ -141,17 +141,18 @@ ul{padding-left:1.2em}
 /* four verbs */
 .verbs{display:grid;gap:0;counter-reset:v;border-top:1px solid rgba(255,255,255,.18)}
 .verb{padding:1.6rem 0;border-bottom:1px solid rgba(255,255,255,.18);display:grid;gap:.4rem}
-.verb h3{display:flex;align-items:baseline;gap:.8rem;margin:0;font-size:clamp(1.5rem,1.2rem + 1.2vw,2.1rem)}
+.verb h3{display:flex;align-items:baseline;gap:.7rem;margin:0;font-size:clamp(1.4rem,1.2rem + .7vw,1.75rem)}
 .verb h3::before{counter-increment:v;content:"0" counter(v);font-size:.9rem;color:#9fd0b2;font-family:Karla,sans-serif;font-weight:700;letter-spacing:.1em}
 .verb p{margin:0;color:#cfd5d5;max-width:60ch}
-@media (min-width:900px){.verbs{grid-template-columns:repeat(2,1fr);column-gap:3rem}}
+@media (min-width:700px){.verbs{grid-template-columns:repeat(2,1fr);column-gap:2.5rem}}
+@media (min-width:1100px){.verbs{grid-template-columns:repeat(4,1fr)}.verb{border-bottom:0;padding-bottom:0}}
 
 /* split feature */
 .split-f{display:grid;gap:2.5rem;align-items:center}
 @media (min-width:900px){.split-f{grid-template-columns:1fr 1fr;gap:4rem}.split-f.rev>:first-child{order:2}}
 .pic{margin:0;position:relative}
 .pic img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r)}
-.pic.tall img{aspect-ratio:4/5}
+.pic.tall img{aspect-ratio:4/5;object-position:center 25%}
 .pic figcaption{margin-top:.6rem}
 .pair{display:grid;grid-template-columns:1.3fr 1fr;gap:.75rem;align-items:end}
 .pair img{border-radius:var(--r);width:100%;object-fit:cover}
@@ -163,7 +164,7 @@ ul{padding-left:1.2em}
 .tag::before{content:"";width:14px;height:14px;border-radius:2px;background:var(--c,#1b1d1e);box-shadow:inset 0 0 0 1px rgba(0,0,0,.15)}
 .pic .tag{position:absolute;left:.75rem;top:.75rem}
 .swatches{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.25rem 0 1.5rem;padding:0;list-style:none}
-.swatches li{display:flex;flex-direction:column;width:88px;font-size:.74rem;line-height:1.25;font-weight:700;color:var(--ink-2)}
+.swatches li{display:flex;flex-direction:column;width:92px;font-size:.78rem;line-height:1.25;font-weight:700;color:var(--ink-2)}
 .swatches li::before{content:"";height:56px;border-radius:4px 4px 0 0;background:var(--c);box-shadow:inset 0 0 0 1px rgba(0,0,0,.12);margin-bottom:.35rem}
 .swatches span{font-weight:400;color:var(--muted)}
 
@@ -315,3 +316,16 @@ table.tbl{width:100%;border-collapse:collapse;font-size:.97rem}
 .mt{margin-top:var(--s4)}
 .err-num{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:clamp(5rem,3rem + 8vw,9rem);line-height:1;color:var(--green);margin:0}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.quote.light{margin-top:var(--s5);padding-top:var(--s4);border-top:1px solid var(--line)}
+.quote.light blockquote{color:var(--ink)}
+.quote.light blockquote::before{color:var(--green)}
+.quote.light figcaption{color:var(--muted)}
+.mosaic .tag{position:absolute;left:.6rem;top:.6rem;z-index:1}
+.tbl td:first-child{white-space:nowrap}
+@media (max-width:600px){.tbl th,.tbl td{padding:.55rem .6rem}}
+.gal .big{grid-row:span 2}
+.gal .big figure{height:100%;display:flex;flex-direction:column}
+.gal .big img{flex:1;min-height:0;height:100%;aspect-ratio:auto}
+@media (max-width:699px){.gal .big{grid-row:auto}.gal .big img{aspect-ratio:16/10.5;height:auto}}
+@media (min-width:900px){.pic.sticky{position:sticky;top:110px}}
+.split-f:has(.sticky){align-items:start}
