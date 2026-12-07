@@ -51,7 +51,8 @@ p { margin: 0 0 var(--s2); }
 .head-in { display: flex; align-items: center; gap: var(--s3); min-height: 4.5rem; }
 .brand { display: flex; align-items: center; gap: .8rem; text-decoration: none; color: var(--ink); margin-right: auto; padding: .4rem 0; }
 .brand-txt { font-family: var(--display); font-weight: 500; text-transform: uppercase; letter-spacing: .04em; line-height: 1; font-size: 1.12rem; }
-.brand-txt small { font-size: .62em; letter-spacing: .08em; color: var(--grey); margin-left: .15em; }
+.brand-txt small { font-size: .62em; letter-spacing: .08em; color: var(--grey); margin-left: .5em; }
+.nw { white-space: nowrap; }
 .nav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: .25rem; }
 .nav a { display: block; padding: .65rem .8rem; text-decoration: none; color: var(--ink); font-weight: 600; font-size: .98rem; border-bottom: 2px solid transparent; }
 .nav a:hover { color: var(--copper-dk); }
@@ -220,6 +221,9 @@ p { margin: 0 0 var(--s2); }
   .nav a { padding: .85rem 0; border-bottom: 1px solid var(--line); }
   .nav a[aria-current="page"] { border-bottom-color: var(--line); box-shadow: inset 3px 0 0 var(--copper); padding-left: .8rem; }
   .brand-txt small { display: block; margin: .3rem 0 0; }
+  .dim { letter-spacing: .11em; font-size: .8rem; gap: .6rem; }
+  .dim::before { flex-basis: 1.4rem; }
+  .hero { padding-top: var(--s4); }
 }
 @media (max-width: 420px) {
   .mark { width: 3rem; }

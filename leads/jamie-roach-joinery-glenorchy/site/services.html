@@ -15,7 +15,8 @@
 <meta name="theme-color" content="#231F20">
 <link rel="icon" href="favicon.png" sizes="32x32">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@500&family=Source+Sans+3:wght@400;600&display=swap">
+<link rel="preload" href="fonts/jost-500-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts.css">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -39,7 +40,7 @@
 
 <section class="sec">
   <div class="wrap split">
-    <div class="media"><div class="crop"><img src="images/kitchen-white-bench-grey-pantry.jpg" alt="Kitchen with a white bench top and double sink in front of tall grey cabinets and a stainless fridge"></div></div>
+    <div class="media"><div class="crop"><img decoding="async" fetchpriority="high" width="912" height="684" srcset="images/kitchen-white-bench-grey-pantry-800.webp 800w, images/kitchen-white-bench-grey-pantry.webp 912w" sizes="(max-width: 900px) 100vw, 900px" src="images/kitchen-white-bench-grey-pantry.webp" alt="Kitchen with a white bench top and double sink in front of tall grey cabinets and a stainless fridge"></div></div>
     <div class="body">
       <p class="dim">Kitchens</p>
       <h2>Full kitchen fit-outs</h2>
@@ -74,7 +75,7 @@
 
 <section class="sec sec-paper">
   <div class="wrap split flip">
-    <div class="media"><div class="crop"><img src="images/3d-plan-07.jpg" alt="3D plan of a white U-shaped kitchen with a timber-look floating shelf and a stainless rangehood"></div></div>
+    <div class="media"><div class="crop"><img decoding="async" loading="lazy" width="979" height="696" srcset="images/3d-plan-07-800.webp 800w, images/3d-plan-07.webp 979w" sizes="(max-width: 900px) 100vw, 900px" src="images/3d-plan-07.webp" alt="3D plan of a white U-shaped kitchen with a timber-look floating shelf and a stainless rangehood"></div></div>
     <div class="body">
       <p class="dim">Plans</p>
       <h2>Line drawings and 3D plans</h2>

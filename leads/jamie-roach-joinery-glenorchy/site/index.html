@@ -15,7 +15,8 @@
 <meta name="theme-color" content="#231F20">
 <link rel="icon" href="favicon.png" sizes="32x32">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@500&family=Source+Sans+3:wght@400;600&display=swap">
+<link rel="preload" href="fonts/jost-500-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts.css">
 <link rel="stylesheet" href="styles.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "HomeAndConstructionBusiness", "name": "Jamie Roach Joinery", "legalName": "Jamie Roach Joinery Pty Ltd", "url": "https://www.jamieroachjoinery.com.au/", "image": "https://www.jamieroachjoinery.com.au/images/kitchen-stainless-island-timber.jpg", "logo": "https://www.jamieroachjoinery.com.au/apple-touch-icon.png", "description": "Custom kitchen design and joinery in Glenorchy, Tasmania: full kitchen fit-outs, vanities, wardrobes, stairs, custom-built furniture, stone bench tops and bathrooms.", "telephone": "+61 408 120 878", "email": "info@jamieroachjoinery.com.au", "foundingDate": "2000", "address": {"@type": "PostalAddress", "streetAddress": "28 Hull St", "addressLocality": "Glenorchy", "addressRegion": "TAS", "postalCode": "7010", "addressCountry": "AU"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "08:00", "closes": "17:00"}], "award": "HIA-CSR Tasmanian Housing Award Winner 2009"}</script>
 </head>
@@ -34,7 +35,7 @@
   <div class="wrap hero-in">
     <div>
       <p class="dim">Glenorchy, Tasmania &middot; since 2000</p>
-      <h1>Designers of unique, <span>custom-made kitchens.</span></h1>
+      <h1>Designers of unique, <span><span class="nw">custom-made</span> kitchens.</span></h1>
       <p class="lede">From traditional to ultra-modern, we design kitchens to suit the space in your home, then organise the complete renovation, whatever the size of the project.</p>
       <div class="hero-actions">
         <a class="btn btn-copper" href="contact.html#quote"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="m13.5 6.5 4 4"/></svg>Get a free quote</a>
@@ -45,13 +46,13 @@
         <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17 17 3l4 4L7 21z"/><path d="m7 13 2 2M10 10l2 2M13 7l2 2"/></svg>3D plans before we build</li>
       </ul>
     </div>
-    <div class="crop"><img src="images/kitchen-stainless-island-timber.jpg" alt="Kitchen by Jamie Roach Joinery with a long stainless-steel island, dark timber cabinetry and a pendant-lit dining area"></div>
+    <div class="crop"><img decoding="async" fetchpriority="high" width="800" height="600" src="images/kitchen-stainless-island-timber.webp" alt="Kitchen by Jamie Roach Joinery with a long stainless-steel island, dark timber cabinetry and a pendant-lit dining area"></div>
   </div>
 </section>
 
 <section class="sec">
   <div class="wrap split">
-    <div class="media"><div class="crop"><img src="images/kitchen-white-island-grey-gloss.jpg" alt="White island bench with stools in front of a wall of grey gloss cabinets and a wide rangehood"></div></div>
+    <div class="media"><div class="crop"><img decoding="async" loading="lazy" width="730" height="519" src="images/kitchen-white-island-grey-gloss.webp" alt="White island bench with stools in front of a wall of grey gloss cabinets and a wide rangehood"></div></div>
     <div class="body">
       <p class="dim">Our work</p>
       <h2>Not daunted by new products or adventurous designs</h2>
@@ -66,9 +67,9 @@
   <div class="wrap">
     <div class="sec-head center"><div class="narrow"><p class="dim">How a kitchen comes together</p><h2>Drawn first, then built</h2><p>You see your new kitchen before a single cabinet is made.</p></div></div>
     <ol class="process" role="list" style="list-style:none;padding:0;margin:0">
-      <li class="step"><figure><img src="images/line-drawing-kitchen.png" alt="Line drawing of a kitchen layout with an island bench and three stools"></figure><div class="txt"><h3>Free quote and line drawings</h3><p>Tell us about your space. Quotes are free, and we start with line drawings of the layout.</p></div></li>
-      <li class="step"><figure><img src="images/3d-plan-01.jpg" alt="3D plan of a white kitchen with a red splashback and an island with three red stools"></figure><div class="txt"><h3>3D plans to visualise it</h3><p>We draw your design in 3D so you can see the finished room and fine-tune it before it&rsquo;s made.</p></div></li>
-      <li class="step"><figure><img src="images/kitchen-floating-cabinets-timber.jpg" alt="Finished kitchen with white floating drawers, timber-look tall cabinets and white bench tops"></figure><div class="txt"><h3>Built and fitted, start to finish</h3><p>We organise the complete renovation, supply all the trades you need and guarantee our workmanship.</p></div></li>
+      <li class="step"><figure><img decoding="async" loading="lazy" width="702" height="469" src="images/line-drawing-kitchen.webp" alt="Line drawing of a kitchen layout with an island bench and three stools"></figure><div class="txt"><h3>Free quote and line drawings</h3><p>Tell us about your space. Quotes are free, and we start with line drawings of the layout.</p></div></li>
+      <li class="step"><figure><img decoding="async" loading="lazy" width="979" height="696" srcset="images/3d-plan-01-800.webp 800w, images/3d-plan-01.webp 979w" sizes="(max-width: 900px) 100vw, 900px" src="images/3d-plan-01.webp" alt="3D plan of a white kitchen with a red splashback and an island with three red stools"></figure><div class="txt"><h3>3D plans to visualise it</h3><p>We draw your design in 3D so you can see the finished room and fine-tune it before it&rsquo;s made.</p></div></li>
+      <li class="step"><figure><img decoding="async" loading="lazy" width="900" height="678" src="images/kitchen-floating-cabinets-timber.webp" alt="Finished kitchen with white floating drawers, timber-look tall cabinets and white bench tops"></figure><div class="txt"><h3>Built and fitted, start to finish</h3><p>We organise the complete renovation, supply all the trades you need and guarantee our workmanship.</p></div></li>
     </ol>
   </div>
 </section>
@@ -89,11 +90,11 @@
   <div class="wrap">
     <div class="sec-head"><p class="dim">Recent kitchens</p><h2>A few of our finished kitchens</h2></div>
     <div class="mosaic">
-      <div class="wide"><img src="images/kitchen-island-dining-grey-gloss.jpg" alt="Open-plan kitchen with a white island, stainless rangehood and grey gloss wall cabinets beside a dining table"></div>
-      <div><img src="images/kitchen-traditional-cream.jpg" alt="Traditional cream kitchen with a tiled arch over the cooktop, black bench tops and glass-front cabinets"></div>
-      <div><img src="images/kitchen-island-timber-benchtop.jpg" alt="Kitchen island with a grey base and a timber breakfast bar under a stainless rangehood"></div>
-      <div><img src="images/kitchen-glass-splashback.jpg" alt="Grey and white kitchen with a pale green glass splashback and stainless oven"></div>
-      <div><img src="images/kitchen-grey-pantry-sink.jpg" alt="White bench with an undermount sink in front of tall grey cabinets and a double-door fridge"></div>
+      <div class="wide"><img decoding="async" loading="lazy" width="774" height="518" src="images/kitchen-island-dining-grey-gloss.webp" alt="Open-plan kitchen with a white island, stainless rangehood and grey gloss wall cabinets beside a dining table"></div>
+      <div><img decoding="async" loading="lazy" width="894" height="648" src="images/kitchen-traditional-cream.webp" alt="Traditional cream kitchen with a tiled arch over the cooktop, black bench tops and glass-front cabinets"></div>
+      <div><img decoding="async" loading="lazy" width="768" height="576" src="images/kitchen-island-timber-benchtop.webp" alt="Kitchen island with a grey base and a timber breakfast bar under a stainless rangehood"></div>
+      <div><img decoding="async" loading="lazy" width="912" height="684" srcset="images/kitchen-glass-splashback-800.webp 800w, images/kitchen-glass-splashback.webp 912w" sizes="(max-width: 900px) 100vw, 900px" src="images/kitchen-glass-splashback.webp" alt="Grey and white kitchen with a pale green glass splashback and stainless oven"></div>
+      <div><img decoding="async" loading="lazy" width="730" height="548" src="images/kitchen-grey-pantry-sink.webp" alt="White bench with an undermount sink in front of tall grey cabinets and a double-door fridge"></div>
     </div>
     <p style="margin-top:var(--s3)"><a href="gallery.html">See all kitchens and 3D plans</a></p>
   </div>
@@ -101,7 +102,7 @@
 
 <section class="sec sec-paper">
   <div class="wrap split flip">
-    <div class="media"><div class="crop"><img src="images/kitchen-light-timber-overheads.jpg" alt="Kitchen with light timber tall cabinets, glass-front overheads and a white bench top"></div></div>
+    <div class="media"><div class="crop"><img decoding="async" loading="lazy" width="787" height="580" src="images/kitchen-light-timber-overheads.webp" alt="Kitchen with light timber tall cabinets, glass-front overheads and a white bench top"></div></div>
     <div class="body">
       <p class="dim">About us</p>
       <h2>A Glenorchy joinery business since 2000</h2>
