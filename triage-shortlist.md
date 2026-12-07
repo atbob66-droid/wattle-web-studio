@@ -1177,3 +1177,51 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: info@pioneerpestcontrol.com.au (on https://pioneerpestcontrol.com.au/)
 - YP: https://www.yellowpages.com.au/st-clair-nsw/bpp/st-clair-pest-control-580414168 | phone (02) 9670 1640 | years 42 | hours: Mon - Sun Open 24 Hours
 - search: pest-control:lithgow-nsw | swept 2026-12-06
+
+### S & L Cochrane Timber Joinery — Junee, NSW 2663
+- status: to check
+- dated score: 6 (no viewport (not mobile), no © year, no https, font/center/frames, few photos)
+- site: http://www.slcochrane.com.au/index.htm
+- email: steven@slcochrane.com.au (on http://www.slcochrane.com.au/index.htm)
+- YP: https://www.yellowpages.com.au/junee-nsw/bpp/s-l-cochrane-timber-joinery-580779796 | phone 0458 228 005 | years 13 | hours: Mon - Fri 8:00 am - 4:00 pm; Sat - Sun Closed
+- search: joinery:young-nsw | swept 2026-12-07
+
+### Turning Heads — Rosebud, VIC 3939
+- status: to check
+- dated score: 6 (no viewport (not mobile), no © year, table layout, font/center/frames)
+- site: https://www.turningheadshair.com.au/
+- email: info@turningheadshair.com.au (on https://www.turningheadshair.com.au/a/Contact_Turning_Heads_Hair_and_Beauty)
+- YP: https://www.yellowpages.com.au/rosebud-vic/bpp/turning-heads-574543540 | phone (03) 5982 0414 | years ? | hours: Mon Closed; Tue - Wed 9:00 am - 5:00 pm; Thu 9:00 am - 8:00 pm; Fri 9:00 am - 6:00 pm; Sat 8:00 am - 3:00 pm; Sun Closed
+- search: hairdressers:warragul-vic | swept 2026-12-07
+
+### Unanderra Auto Excellence — Unanderra, NSW 2526
+- status: to check
+- dated score: 5 (© 2016, generator: WordPress 4.5.32)
+- site: https://www.kelryan.com
+- email: sales@kelryan.com (on https://www.kelryan.com)
+- YP: https://www.yellowpages.com.au/unanderra-nsw/bpp/unanderra-auto-excellence-581374657 | phone (02) 4202 9944 | years ? | hours: Mon - Fri 8:00 am - 6:00 pm; Sat - Sun Closed
+- search: motor-mechanics:nowra-nsw | swept 2026-12-07
+
+### Coach House Kennels & Cattery — Broadford, VIC 3658
+- status: to check
+- dated score: 4 (© 2021, no https, generator: WordPress 4.0.38)
+- site: http://coachhousekennels.com.au/
+- email: info@coachhousekennels.com.au (on http://coachhousekennels.com.au/)
+- YP: https://www.yellowpages.com.au/broadford-vic/bpp/coach-house-kennels-cattery-580405387 | phone (03) 5784 3222 | years 22 | hours: none on YP
+- search: pet-grooming:shepparton-vic | swept 2026-12-07
+
+### Design Spec Joinery & Kitchens — Lismore, NSW 2480
+- status: to check
+- dated score: 4 (no © year, font/center/frames, jquery 1.8, weebly)
+- site: https://www.designspec.net.au/
+- email: sales@dsjk.com.au (on https://www.designspec.net.au/contact.html)
+- YP: https://www.yellowpages.com.au/lismore-nsw/bpp/design-spec-joinery-kitchens-580269029 | phone (02) 6621 2274 | years 122 | hours: Mon - Thu 7:00 am - 4:00 pm; Fri 7:00 am - 2:30 pm; Sat - Sun Closed
+- search: joinery:casino-nsw | swept 2026-12-07
+
+### G H Constructions (ACT) Pty Ltd — Fyshwick, ACT 2609
+- status: to check
+- dated score: 3 (© 2018, jquery 1.10, gen: WordPress 7.0.9)
+- site: https://ghconstructions.com.au/
+- email: admin@ghconstructions.com.au (on https://ghconstructions.com.au/)
+- YP: https://www.yellowpages.com.au/fyshwick-act/bpp/g-h-constructions-act-pty-ltd-580894024 | phone (02) 6280 8863 | years 29 | hours: Sat - Sun Closed
+- search: builders-building-contractors:fyshwick-act | swept 2026-12-07
