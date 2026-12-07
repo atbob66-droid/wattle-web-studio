@@ -13,6 +13,6 @@ Warm-up for robert@wattlewebstudio.com. Counts come from the Gmail Sent folder
 |---|---|---|---|---|
 | 2026-12-05 | 6 | 0 | 0 | All six sent: Charm City, IGM (08:00), Metcalfe (12:21), Gayle's, Wilson (14:09), Chambers (15:00) Sydney |
 | 2026-12-06 | 10 (+3 scheduled by Robert) | 0 | 0 | Grayce, Waack's, Dalby, Burgess, Ray Tobin, Schier, Simply Cabinets, Finglinna, J. Anderson, Rusden sent; Adelaide Northern Fencing, Rural Wrecking, Goumas scheduled |
-| 2026-12-07 | 5 | 0 | 0 | Bathurst Air Conditioning, The Vinyl Tree, Adelaide Northern Fencing, Rural Wrecking, Goumas sent 08:00 Sydney |
+| 2026-12-07 | 7 | 0 | 0 | Bathurst Air Conditioning, The Vinyl Tree, Adelaide Northern Fencing, Rural Wrecking, Goumas sent 08:00 Sydney; RJM Communications, Jamie Roach Joinery sent 14:28 Sydney |
 
 ## Bounces / spam reports

@@ -1,10 +1,10 @@
-**Today's safe sending number (2026-12-07): 8 new emails — week 1 of warm-up; 5 sent today (08:00), 2 drafts waiting (RJM Communications & Electrical, Jamie Roach Joinery), so about 1 more today.**
+**Today's safe sending number (2026-12-07): 8 new emails — week 1 of warm-up; 7 sent today, 0 drafts waiting, so about 1 more today (no new leads with a preview are ready).**
 # TODO — things only Robert can do
 
 Tick a box (`[x]`) when done; agents read this file. Newest items at the top.
 Agents add items here and also send a `[Studio to-do]` draft to robert@wattlewebstudio.com.
 
-**Today's safe sending number (2026-12-07): 8 new emails — week 1 of warm-up; 5 sent today (08:00), 1 draft waiting (RJM Communications & Electrical), so about 2 more today.**
+**Today's safe sending number (2026-12-07): 8 new emails — week 1 of warm-up; 7 sent today, 0 drafts waiting, so about 1 more today (no new leads with a preview are ready).**
 
 **Sites per day:** (filled in after the first few days of runs)
 
