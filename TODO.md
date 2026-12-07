@@ -1,4 +1,4 @@
-**Today's safe sending number (2026-12-07): 8 new emails — week 1 of warm-up; 5 sent today (08:00), 1 draft waiting (RJM Communications & Electrical), so about 2 more today.**
+**Today's safe sending number (2026-12-07): 8 new emails — week 1 of warm-up; 5 sent today (08:00), 2 drafts waiting (RJM Communications & Electrical, Jamie Roach Joinery), so about 1 more today.**
 # TODO — things only Robert can do
 
 Tick a box (`[x]`) when done; agents read this file. Newest items at the top.
