@@ -30,3 +30,5 @@ $299 + $29/month (currently $50 setup until 31 December): an established builder
 ## Ask them for
 - Larger/original versions of their project photos and photos of recent builds (the newest on the old site are around 2012).
 - Any awards since 2012, and whether they still supply/build Highline sheds.
+
+preview: https://karamfiles-builders-manjimup--wattle-previews.netlify.app
