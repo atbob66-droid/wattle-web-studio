@@ -325,7 +325,7 @@ table.tbl{width:100%;border-collapse:collapse;font-size:.97rem}
 @media (max-width:600px){.tbl th,.tbl td{padding:.55rem .6rem}}
 .gal .big{grid-row:span 2}
 .gal .big figure{height:100%;display:flex;flex-direction:column}
-.gal .big img{flex:1;min-height:0;height:100%;aspect-ratio:auto}
+.gal .big img{flex:1 1 0;min-height:0;height:0;aspect-ratio:auto}
 @media (max-width:699px){.gal .big{grid-row:auto}.gal .big img{aspect-ratio:16/10.5;height:auto}}
 @media (min-width:900px){.pic.sticky{position:sticky;top:110px}}
 .split-f:has(.sticky){align-items:start}
