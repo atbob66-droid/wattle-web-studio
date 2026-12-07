@@ -1225,3 +1225,27 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: admin@ghconstructions.com.au (on https://ghconstructions.com.au/)
 - YP: https://www.yellowpages.com.au/fyshwick-act/bpp/g-h-constructions-act-pty-ltd-580894024 | phone (02) 6280 8863 | years 29 | hours: Sat - Sun Closed
 - search: builders-building-contractors:fyshwick-act | swept 2026-12-07
+
+### GSM Electrical — Acton Park, TAS 7170
+- status: to check
+- dated score: 10 (no viewport (not mobile), © 2011, flash, generator: WordPress 4.3.34)
+- site: https://gsmelectrical.com.au/
+- email: mulcahy41@netspace.net.au (on https://gsmelectrical.com.au/contact-us/)
+- YP: https://www.yellowpages.com.au/acton-park-tas/bpp/gsm-electrical-580866725 | phone 0409 427 544 | years ? | hours: none on YP
+- search: electricians-electrical-contractors:sorell-tas | swept 2026-12-07
+
+### Richardson Devine Marine Constructions — Goodwood, TAS 7010
+- status: to check
+- dated score: 5 (© 2016, generator: WordPress 4.9.22)
+- site: https://www.rdm.com.au/
+- email: craig@rdm.com.au (on https://www.rdm.com.au/contact/)
+- YP: https://www.yellowpages.com.au/goodwood-tas/bpp/richardson-devine-marine-constructions-580301636 | phone (03) 6272 7800 | years 37 | hours: none on YP
+- search: marine-mechanics:sorell-tas | swept 2026-12-07
+
+### A S Farr Pty Ltd — North Hobart, TAS 7000
+- status: to check
+- dated score: 3 (no viewport (not mobile), no © year, few photos)
+- site: https://farrelectrical.au/
+- email: admin@farrelectrical.com.au (on https://farrelectrical.au/contact/)
+- YP: https://www.yellowpages.com.au/north-hobart-tas/bpp/a-s-farr-pty-ltd-580776461 | phone (03) 6231 0275 | years 42 | hours: Mon - Fri 8:00 am - 5:00 pm
+- search: electricians-electrical-contractors:sorell-tas | swept 2026-12-07
