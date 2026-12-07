@@ -1227,7 +1227,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: builders-building-contractors:fyshwick-act | swept 2026-12-07
 
 ### GSM Electrical — Acton Park, TAS 7170
-- status: to check
+- status: near-miss (only fails trading: no hours published, ABN not confirmed)
 - dated score: 10 (no viewport (not mobile), © 2011, flash, generator: WordPress 4.3.34)
 - site: https://gsmelectrical.com.au/
 - email: mulcahy41@netspace.net.au (on https://gsmelectrical.com.au/contact-us/)
@@ -1235,7 +1235,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: electricians-electrical-contractors:sorell-tas | swept 2026-12-07
 
 ### Richardson Devine Marine Constructions — Goodwood, TAS 7010
-- status: to check
+- status: rejected: bot-blocked (Mod_Security), cannot verify
 - dated score: 5 (© 2016, generator: WordPress 4.9.22)
 - site: https://www.rdm.com.au/
 - email: craig@rdm.com.au (on https://www.rdm.com.au/contact/)
@@ -1243,7 +1243,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: marine-mechanics:sorell-tas | swept 2026-12-07
 
 ### A S Farr Pty Ltd — North Hobart, TAS 7000
-- status: to check
+- status: rejected: site looks modern with viewport; no cleanup case
 - dated score: 3 (no viewport (not mobile), no © year, few photos)
 - site: https://farrelectrical.au/
 - email: admin@farrelectrical.com.au (on https://farrelectrical.au/contact/)

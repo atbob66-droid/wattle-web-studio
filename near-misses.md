@@ -114,3 +114,12 @@ Approved section; `no` entries move to Rejected and are never suggested again.
 ## Approved (turned into leads)
 
 ## Rejected
+
+### GSM Electrical — Acton Park, TAS
+- website: https://gsmelectrical.com.au/
+- email: mulcahy41@netspace.net.au (published on https://gsmelectrical.com.au/contact-us/)
+- trade: electrician (solar)   score if built: 4
+- fails only: still trading — no hours published anywhere, ABN not confirmed (ABN search ambiguous); only undated directory listings
+- passes: 2011 WordPress 4.3 site with Flash slider, no mobile viewport, 2011 copyright
+- found: 2026-12-07
+- decision: ?
