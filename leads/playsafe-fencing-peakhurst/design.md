@@ -26,3 +26,5 @@ $299 + $29/month (currently $50 setup until 31 December): a supply business with
 - **Testimonial:** their only one is an email from "VT" (December 2015) to "Terry"; quoted word for word with that attribution, without the date.
 - "Hansen Yunken" on their client list is spelt "Hansen Yuncken" (the builder's real name); colour swatches on the home page are approximate screen colours, with their own "screen colours vary" note on the colour list.
 - Domain kept as https://www.playsafefencing.com.au/ for canonical/sitemap; old deep URLs (e.g. /information/chainwire/) would need redirects at launch.
+
+preview: https://playsafe-fencing-peakhurst--wattle-previews.netlify.app
