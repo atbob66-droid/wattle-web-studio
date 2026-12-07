@@ -48,10 +48,15 @@ NAV = [("index.html", "Home"), ("projects.html", "Projects"), ("services.html", 
        ("about.html", "About"), ("contact.html", "Contact")]
 
 
+def f(name):
+    """images/<name>.jpg before the speed pass, the .webp after it (originals get removed)."""
+    return f"{name}.jpg" if (SITE / "images" / f"{name}.jpg").exists() else f"{name}.webp"
+
+
 def img(name, cls="", eager=False, w=None):
     c = f' class="{cls}"' if cls else ""
     lz = "" if eager else ' loading="lazy"'
-    return f'<img src="images/{name}.jpg" alt="{ALT[name]}"{c}{lz}>'
+    return f'<img src="images/{f(name)}" alt="{ALT[name]}"{c}{lz}>'
 
 
 def head(file, title, desc, extra=""):
@@ -101,7 +106,7 @@ def header(active):
 def cta_band():
     return f"""
 <section class="cta-band">
-  <svg class="cta-waves" viewBox="0 0 600 200" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 150C100 150 150 40 250 40s150 110 250 110 100-60 100-60"/><path d="M0 175C100 175 150 65 250 65s150 110 250 110 100-60 100-60"/><path d="M0 125C100 125 150 15 250 15s150 110 250 110 100-60 100-60"/></svg>
+  <svg class="cta-waves" viewBox="0 0 600 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><path d="M0 150C100 150 150 40 250 40s150 110 250 110 100-60 100-60"/><path d="M0 175C100 175 150 65 250 65s150 110 250 110 100-60 100-60"/><path d="M0 125C100 125 150 15 250 15s150 110 250 110 100-60 100-60"/></svg>
   <div class="wrap cta-in">
     <div>
       <p class="eyebrow light">Concept &middot; Design &middot; Create</p>
@@ -149,7 +154,7 @@ def footer():
   <div class="wrap foot-base"><p>&copy; 2026 {NAME.replace("&", "&amp;")}, Gerringong NSW</p></div>
 </footer>
 <div class="callbar"><a href="tel:{PHONE_T}">{I_PHONE}Call</a><a href="contact.html#enquire">{I_MAIL}Enquire</a></div>
-<dialog class="lightbox" aria-label="Photo viewer"><figure><img alt=""><figcaption></figcaption></figure><button type="button" class="lb-close">Close</button></dialog>
+<dialog class="lightbox" aria-label="Photo viewer"><figure><figcaption></figcaption></figure><button type="button" class="lb-close">Close</button></dialog>
 <script src="script.js" defer></script>
 </body>
 </html>
@@ -164,7 +169,7 @@ def zoom(name, cls="", label=None):
     """A photo that opens bigger in the lightbox (falls back to the image file)."""
     cap = label or ALT[name]
     c = f' {cls}' if cls else ""
-    return (f'<figure class="ph{c}"><a class="zoom" href="images/{name}.jpg" data-cap="{cap}">'
+    return (f'<figure class="ph{c}"><a class="zoom" href="images/{f(name)}" data-cap="{cap}">'
             f'{img(name)}<span class="sr">View larger</span></a></figure>')
 
 
@@ -210,7 +215,7 @@ home = f"""
     </div>
     <figure class="hero-photo">
       <div class="dim" aria-hidden="true"><span>Willow Vale</span></div>
-      <img src="images/willow-vale-open-plan-kitchen.jpg" alt="{ALT['willow-vale-open-plan-kitchen']}" class="hero-img">
+      <img src="images/{f('willow-vale-open-plan-kitchen')}" alt="{ALT['willow-vale-open-plan-kitchen']}" class="hero-img">
     </figure>
   </div>
 </section>
@@ -220,7 +225,7 @@ home = f"""
     <li>{I_TEAM}<span><strong>Over 20 years</strong> in the detailed joinery industry</span></li>
     <li>{I_CUBE}<span><strong>Free design service</strong> with 3D drawings of your joinery</span></li>
     <li>{I_SAW}<span><strong>Made to order</strong> in our own factory</span></li>
-    <li>{I_CHECK}<span><strong>Trade-qualified staff</strong>, supervised throughout</span></li>
+    <li>{I_CHECK}<span><strong>Trade-qualified staff</strong> supervised throughout every job</span></li>
   </ul>
 </section>
 
@@ -238,7 +243,7 @@ home = f"""
     </ol>
     <div class="plan-pair">
       <figure class="plan">{img('3d-drawing-u-shaped-kitchen')}<figcaption><span class="tag">Design</span>One of our 3D drawings</figcaption></figure>
-      <figure class="plan done">{img('bele-place-charcoal-kitchen')}<figcaption><span class="tag">Create</span>Finished kitchen, Bele Place</figcaption></figure>
+      <figure class="plan done">{img('broughton-vale-gloss-kitchen')}<figcaption><span class="tag">Create</span>Finished kitchen, Broughton Vale</figcaption></figure>
     </div>
   </div>
 </section>
@@ -261,7 +266,7 @@ home = f"""
     <div class="sec-head">
       <p class="eyebrow light">{WAVE}Before &amp; after</p>
       <h2>From green laminate to handle-less white</h2>
-      <p class="sec-lede">One renovation from start to finish: we removed the old kitchen, rebuilt the room&rsquo;s layout and installed a new handle-less kitchen with a waterfall island.</p>
+      <p class="sec-lede">One renovation from start to finish: we removed the old kitchen, stripped the room back and installed a new handle-less kitchen with a waterfall island.</p>
     </div>
     <ol class="ba-row">
       <li><figure>{img('handleless-before-1')}<figcaption><span class="tag">Before</span></figcaption></figure></li>
@@ -313,10 +318,10 @@ page("index.html", "Oceanside Kitchens & Joinery | Kitchens & renovations, Gerri
 # =========================== PROJECTS =======================================
 PROJECTS = [
     ("willow-vale", "Willow Vale", "willow", "Open-plan white kitchen with a long island, recycled-brick splashback and enamel pendants, plus a double-vanity bathroom."),
-    ("bele-place", "Bele Place", "bele", "Charcoal handle-less kitchen with timber-grain panels and open shelving, a matching vanity and laundry."),
-    ("tingira-crescent", "Tingira Crescent", "tingira", "Timber-veneer island, wall of display shelving, double vanity, textured drawer fronts and a media room unit."),
-    ("millewa-avenue", "Millewa Avenue", "millewa", "White kitchen with a thick timber benchtop island, appliance cupboard, pantry drawers and a floating entertainment unit."),
-    ("koraaga-road", "Koraaga Road", "koraaga", "Classic white kitchen with a basket-shelf island, plus vanities and a laundry with a tilt-out hamper."),
+    ("bele-place", "Bele Place", "bele", "Charcoal handle-less kitchen with timber-grain panels and open shelving, and a matching timber-grain vanity."),
+    ("tingira-crescent", "Tingira Crescent", "tingira", "Timber-veneer island, display shelving beside the fridge, a double vanity and textured drawer fronts."),
+    ("millewa-avenue", "Millewa Avenue", "millewa", "White kitchen with a thick timber benchtop island, timber floating shelves, an appliance cupboard and pantry drawers."),
+    ("koraaga-road", "Koraaga Road", "koraaga", "Classic white kitchen with a basket-shelf island, plus a double vanity."),
     ("broughton-vale", "Broughton Vale", "broughton", "Gloss white kitchen with black stone benchtops, twin island ovens, a window seat and a bathroom vanity."),
     ("burra-street", "Burra Street", "burra", "Timber-look overheads and a waterfall island inside, and a full outdoor kitchen on the alfresco."),
     ("saxonia-road", "Saxonia Road", "saxonia", "White kitchen with a dark glass splashback, island sink and full-extension pantry drawers."),
@@ -327,7 +332,7 @@ chips = "".join(f'<li><a href="#{a}">{t}</a></li>' for a, t, _, _ in PROJECTS) +
 proj_html = ""
 for i, (anchor, title, key, blurb) in enumerate(PROJECTS):
     names = [n for _, k, n, _ in IMAGES if k == key]
-    lead, rest = names[0], names[1:]
+    lead, rest = names[0], names[1:5]
     flip = " flip" if i % 2 else ""
     small = "".join(f"<li>{zoom(n)}</li>" for n in rest)
     proj_html += f"""

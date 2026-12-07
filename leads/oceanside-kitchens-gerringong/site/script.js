@@ -16,7 +16,7 @@
   // Photo viewer: links still open the image on their own if <dialog> isn't supported.
   var box = document.querySelector('.lightbox');
   if (!box || typeof box.showModal !== 'function') return;
-  var big = box.querySelector('img'), cap = box.querySelector('figcaption'), last = null;
+  var big = document.createElement('img'), cap = box.querySelector('figcaption'), last = null;
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a.zoom');
     if (!a) return;
@@ -24,11 +24,12 @@
     last = a;
     var small = a.querySelector('img');
     big.src = a.getAttribute('href');
+    if (!big.parentNode) box.querySelector('figure').insertBefore(big, cap);
     big.alt = small ? small.alt : '';
     cap.textContent = a.getAttribute('data-cap') || '';
     box.showModal();
   });
   box.querySelector('.lb-close').addEventListener('click', function () { box.close(); });
   box.addEventListener('click', function (e) { if (e.target === box) box.close(); });
-  box.addEventListener('close', function () { big.removeAttribute('src'); if (last) last.focus(); });
+  box.addEventListener('close', function () { if (big.parentNode) big.parentNode.removeChild(big); if (last) last.focus(); });
 })();
