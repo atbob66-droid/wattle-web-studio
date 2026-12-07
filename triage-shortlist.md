@@ -1115,7 +1115,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: screen-printers:cessnock-nsw | swept 2026-12-06
 
 ### Clifton Automotive — Port Macquarie, NSW 2444
-- status: to check
+- status: rejected: modern mobile-friendly 2024 Weebly site, no cleanup need
 - dated score: 7 (© 2018, table layout, font/center/frames, jquery 1.8, weebly)
 - site: https://www.cliftonauto.com.au
 - email: cliftonauto@westnet.com.au (on https://www.cliftonauto.com.au/contact.html)
@@ -1123,7 +1123,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: motor-mechanics:kempsey-nsw | swept 2026-12-06
 
 ### FUMAPEST Termite & Pest Control Sydney — Bankstown, NSW 2200
-- status: to check
+- status: rejected: thin council-page site, email only on deep page
 - dated score: 6 (© 1995, table layout, font/center/frames, gen: Mozilla/4.03 [en] (win95/98; I) [Netscape])
 - site: https://www.fumapest.com.au/pest-control/council.aspx?council=City+of+Sydney
 - email: service@fumapest.com.au (on https://www.fumapest.com.au/pest-control/council.aspx?council=City+of+Sydney)
@@ -1139,7 +1139,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: cabinet-makers:sale-vic | swept 2026-12-06
 
 ### Can Do Kitchens — Chinchilla, QLD 4413
-- status: to check
+- status: lead saved
 - dated score: 4 (no viewport (not mobile), no © year, weebly, few photos)
 - site: https://candokitchens.weebly.com/
 - email: pk_west@hotmail.com (on https://candokitchens.weebly.com/contact.html)
@@ -1147,7 +1147,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: joinery:dalby-qld | swept 2026-12-06
 
 ### Cushion Corner — Burwood East, VIC 3151
-- status: to check
+- status: rejected: ABN postcode mismatch (3799 vs 3151), no hours
 - dated score: 4 (no viewport (not mobile), no © year, no https)
 - site: http://www.cushioncorner.com.au
 - email: accounts@cushioncorner.com.au (on http://www.cushioncorner.com.au)
@@ -1155,7 +1155,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: upholsterers:leongatha-vic | swept 2026-12-06
 
 ### Walker Cypress Mills Pty Ltd — Cecil Plains, QLD 4407
-- status: to check
+- status: rejected: thin 3-page site, no hours
 - dated score: 4 (no viewport (not mobile), © 2026, table layout, jquery 1.10)
 - site: https://www.cypressmills.com.au/
 - email: office@cypressmills.com.au (on https://www.cypressmills.com.au/)
@@ -1171,7 +1171,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: steel-fabricators:victor-harbor-sa | swept 2026-12-06
 
 ### St Clair Pest Control — St Clair, NSW 2759
-- status: to check
+- status: rejected: modern bootstrap/WordPress site, mobile friendly
 - dated score: 3 (© 2020, generator: WordPress 4.9.26)
 - site: https://pioneerpestcontrol.com.au/
 - email: info@pioneerpestcontrol.com.au (on https://pioneerpestcontrol.com.au/)
