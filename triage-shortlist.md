@@ -1163,7 +1163,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: joinery:dalby-qld | swept 2026-12-06
 
 ### Punch Manufacturing — Gepps Cross, SA 5094
-- status: to check
+- status: lead saved
 - dated score: 3 (no © year, no https, generator: WordPress 3.9.40)
 - site: http://punchmanufacturing.com.au
 - email: info@punchmanufacturing.com.au (on http://punchmanufacturing.com.au)
