@@ -1,4 +1,4 @@
-**Today's safe sending number (2026-12-07): 8 new emails — week 1 of warm-up; 7 sent today, 2 drafts waiting (Karamfiles, Oceanside) — send at most 1 more today, the other tomorrow.**
+**Today's safe sending number (2026-12-07): 8 new emails — week 1 of warm-up; 9 sent today (already over), 1 draft waiting (Playsafe) — hold it until tomorrow.**
 # TODO — things only Robert can do
 
 Tick a box (`[x]`) when done; agents read this file. Newest items at the top.
