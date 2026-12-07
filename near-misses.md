@@ -12,6 +12,15 @@ Approved section; `no` entries move to Rejected and are never suggested again.
 
 ## Waiting for Robert
 
+### Coach House Boarding Kennels & Cattery — Broadford, VIC
+- website: http://coachhousekennels.com.au/
+- email: info@coachhousekennels.com.au (published on http://coachhousekennels.com.au/)
+- trade: boarding kennels & cattery   score if built: 3
+- fails only: still trading — Active ABN 25 107 277 967 (checked 2026-12-08), but only drop-off/pick-up times published (no opening hours), no dated reviews/posts found
+- passes: dated Enfold 3.0.2 WordPress theme, no HTTPS by default (http loads), dated layout
+- found: 2026-12-08
+- decision: ?
+
 ### Australian Furniture Repairs — Maribyrnong, VIC
 - website: http://www.australianfurniturerepairs.com.au
 - email: info@australianfurniturerepairs.com.au (published on http://www.australianfurniturerepairs.com.au/contact.htm)

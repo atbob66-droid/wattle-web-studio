@@ -1179,7 +1179,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: pest-control:lithgow-nsw | swept 2026-12-06
 
 ### S & L Cochrane Timber Joinery — Junee, NSW 2663
-- status: to check
+- status: rejected: one-page thin site, not enough content
 - dated score: 6 (no viewport (not mobile), no © year, no https, font/center/frames, few photos)
 - site: http://www.slcochrane.com.au/index.htm
 - email: steven@slcochrane.com.au (on http://www.slcochrane.com.au/index.htm)
@@ -1187,7 +1187,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: joinery:young-nsw | swept 2026-12-07
 
 ### Turning Heads — Rosebud, VIC 3939
-- status: to check
+- status: rejected: hairdresser (not checked, queue priority) - unverified
 - dated score: 6 (no viewport (not mobile), no © year, table layout, font/center/frames)
 - site: https://www.turningheadshair.com.au/
 - email: info@turningheadshair.com.au (on https://www.turningheadshair.com.au/a/Contact_Turning_Heads_Hair_and_Beauty)
@@ -1195,7 +1195,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: hairdressers:warragul-vic | swept 2026-12-07
 
 ### Unanderra Auto Excellence — Unanderra, NSW 2526
-- status: to check
+- status: rejected: bot-blocked (Mod_Security), cannot verify
 - dated score: 5 (© 2016, generator: WordPress 4.5.32)
 - site: https://www.kelryan.com
 - email: sales@kelryan.com (on https://www.kelryan.com)
@@ -1203,7 +1203,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: motor-mechanics:nowra-nsw | swept 2026-12-07
 
 ### Coach House Kennels & Cattery — Broadford, VIC 3658
-- status: to check
+- status: near-miss
 - dated score: 4 (© 2021, no https, generator: WordPress 4.0.38)
 - site: http://coachhousekennels.com.au/
 - email: info@coachhousekennels.com.au (on http://coachhousekennels.com.au/)
@@ -1211,7 +1211,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: pet-grooming:shepparton-vic | swept 2026-12-07
 
 ### Design Spec Joinery & Kitchens — Lismore, NSW 2480
-- status: to check
+- status: rejected: clean mobile-friendly Weebly site, not enough problems
 - dated score: 4 (no © year, font/center/frames, jquery 1.8, weebly)
 - site: https://www.designspec.net.au/
 - email: sales@dsjk.com.au (on https://www.designspec.net.au/contact.html)
@@ -1219,7 +1219,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: joinery:casino-nsw | swept 2026-12-07
 
 ### G H Constructions (ACT) Pty Ltd — Fyshwick, ACT 2609
-- status: to check
+- status: rejected: modern WordPress, not enough problems
 - dated score: 3 (© 2018, jquery 1.10, gen: WordPress 7.0.9)
 - site: https://ghconstructions.com.au/
 - email: admin@ghconstructions.com.au (on https://ghconstructions.com.au/)
