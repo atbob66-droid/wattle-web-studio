@@ -7,7 +7,7 @@
 ## Improvements over their current site (plain English, 3–5)
 - Works properly on phones (the 2011 site has no mobile layout), with a Call / Get a quote bar always at hand
 - The home page now says who they are and what they make (the old one was just a slider with no words), with the family story, process and showroom details up front
-- All 56 of their own photos organised into clear pages with captions, plus the DIY flat-pack offer explained as a simple checklist
+- Over 50 of their own photos organised into clear pages with captions, plus the DIY flat-pack offer explained as a simple checklist
 - Phone, email, address, hours and a quote form on every page's reach; HTTPS-ready, fast (Lighthouse 96–99 on phones) and set up for Google
 - Old leftover template pages (brakes/engine parts/transmission) and the right-click blocker are gone
 
@@ -29,3 +29,5 @@ $299 + $29/month (promo $50 setup until 31 December): a busy workshop with a 201
 - The original logo file (vector or large PNG)
 - Newer and larger photos of recent kitchens and commercial jobs (current ones are from the 2011 site, 472px wide)
 - A photo of the showroom or workshop, and of Charles and Adrian if they're happy to be pictured
+
+preview: https://acs-interiors-airport-west--wattle-previews.netlify.app
