@@ -1513,3 +1513,27 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: info@reedsigns.com.au (on https://www.reedsigns.com.au/)
 - YP: https://www.yellowpages.com.au/allansford-vic/bpp/reed-signs-581127032 | phone 0415 303 763 | years ? | hours: none on YP
 - search: engravers:hamilton-vic | swept 2026-12-08
+
+### Grrr ind Concrete Polishing — Torquay, VIC 3228
+- status: to check
+- dated score: 8 (no viewport (not mobile), no © year, table layout, font/center/frames, jquery 1.8, weebly)
+- site: https://www.grrrind.com.au/
+- email: grrrind1@gmail.com (on https://www.grrrind.com.au/contact.html)
+- YP: https://www.yellowpages.com.au/torquay-vic/bpp/grrr-ind-concrete-polishing-580895192 | phone 0418 338 194 | years ? | hours: none on YP
+- search: concrete-contractors:colac-vic | swept 2026-12-08
+
+### hngreatsteel — Warragamba, NSW 2752
+- status: to check
+- dated score: 8 (no viewport (not mobile), © 2012, no https, jquery 1.4)
+- site: http://www.steel-pipelines.com
+- email: info@steel-pipelines.com (on http://www.steel-pipelines.com)
+- YP: https://www.yellowpages.com.au/warragamba-nsw/bpp/hngreatsteel-580799443 | phone (02) 8114 6234 | years ? | hours: none on YP
+- search: steel-fabricators:lithgow-nsw | swept 2026-12-08
+
+### Gold City Steering & Suspension — Gympie, QLD 4570
+- status: to check
+- dated score: 5 (© 2017, jquery 1.11, generator: WordPress 4.9.8)
+- site: https://goldcitysteering.com.au
+- email: goldcitysteering@yahoo.com.au (on https://goldcitysteering.com.au)
+- YP: https://www.yellowpages.com.au/gympie-qld/bpp/gold-city-steering-suspension-579696169?lid=1002194762730 | phone (07) 5321 3076 | years 32 | hours: Mon - Fri 8:00 am - 5:00 pm; Sat - Sun Closed
+- search: panel-beaters:gympie-qld | swept 2026-12-08
