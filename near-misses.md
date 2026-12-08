@@ -138,6 +138,15 @@ Approved section; `no` entries move to Rejected and are never suggested again.
 - found: 2026-12-08
 - decision: ?
 
+### Grrr ind Concrete Polishing — Torquay, VIC
+- website: https://www.grrrind.com.au/
+- email: grrrind1@gmail.com (published on https://www.grrrind.com.au/contact.html, Cloudflare-protected, decoded)
+- trade: concrete grinding & polishing   score if built: 4
+- fails only: still trading — Active ABN 72 870 454 704 (Julian Kirk, active from 23 Aug 2014, checked 2026-12-09) but no hours published anywhere, no dated reviews/posts visible (Instagram grrr_ind_concrete_polishing has posts but no readable dates; blog last post 2015)
+- passes: Weebly site with no viewport/not mobile friendly, broken image on home page, centred text with stacks of &nbsp; spacing, walls of tiny text on phone; 12 pages of real content (process, finishes, care guides, T&Cs)
+- found: 2026-12-09
+- decision: ?
+
 ## Approved (turned into leads)
 
 ## Rejected

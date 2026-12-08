@@ -1515,7 +1515,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: engravers:hamilton-vic | swept 2026-12-08
 
 ### Grrr ind Concrete Polishing — Torquay, VIC 3228
-- status: to check
+- status: near-miss (fails only: still trading)
 - dated score: 8 (no viewport (not mobile), no © year, table layout, font/center/frames, jquery 1.8, weebly)
 - site: https://www.grrrind.com.au/
 - email: grrrind1@gmail.com (on https://www.grrrind.com.au/contact.html)
@@ -1523,7 +1523,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: concrete-contractors:colac-vic | swept 2026-12-08
 
 ### hngreatsteel — Warragamba, NSW 2752
-- status: to check
+- status: rejected: overseas Chinese steel pipe company, not a local trader
 - dated score: 8 (no viewport (not mobile), © 2012, no https, jquery 1.4)
 - site: http://www.steel-pipelines.com
 - email: info@steel-pipelines.com (on http://www.steel-pipelines.com)
@@ -1531,7 +1531,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: steel-fabricators:lithgow-nsw | swept 2026-12-08
 
 ### Gold City Steering & Suspension — Gympie, QLD 4570
-- status: to check
+- status: rejected: modern responsive WordPress site, no 2 specific problems
 - dated score: 5 (© 2017, jquery 1.11, generator: WordPress 4.9.8)
 - site: https://goldcitysteering.com.au
 - email: goldcitysteering@yahoo.com.au (on https://goldcitysteering.com.au)
