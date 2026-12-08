@@ -1251,7 +1251,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: electricians-electrical-contractors:sorell-tas | swept 2026-12-07
 
 ### The Famous Australian Sign Co. — albury-nsw
-- status: to check
+- status: lead saved
 - dated score: 6 (no viewport (not mobile), © 2026, no https, table layout, font/center/frames)
 - site: http://www.famousaustraliansigns.websyte.com.au
 - email: allan@famoussigns.com.au (on http://www.famousaustraliansigns.websyte.com.au)
