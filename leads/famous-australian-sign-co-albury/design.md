@@ -15,7 +15,7 @@ $299 + $29/month (currently $50 setup until 31 December) — they have no hostin
 
 ## Self-review (1–5 after fixes)
 - first impression 4, phone first screen 5, typography 5, photos 4 (only 300px originals exist; shown at native size, never stretched), rhythm 4, distinctive 4, better than current 5
-- Lighthouse (phone, site/): LH_PLACEHOLDER
+- Lighthouse (phone, site/): performance 99–100, accessibility 100, best practices 100, SEO 100
 
 ## Ask them for
 - Recent photos of their work at full size (every photo on the old site is only 300px wide, and some date from around 2006) — especially vehicle signage, illuminated and neon signs.
