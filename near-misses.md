@@ -111,6 +111,15 @@ Approved section; `no` entries move to Rejected and are never suggested again.
 - found: 2026-12-06
 - decision: ?
 
+### Letragrafic Signs — Belgrave Heights, VIC
+- website: https://www.letragrafic.com.au/
+- email: info@letragrafic.com.au (published on https://www.letragrafic.com.au/contact-us/)
+- trade: signwriter / signage   score if built: 4
+- fails only: still trading — Active ABN (Letragrafic Group Pty Ltd, 3160 VIC) but no opening hours published on site or Yellow Pages
+- passes: no viewport (not mobile), © 2021 footer, dated 2012-era theme with IE7 skin, cluttered menu/keyword text
+- found: 2026-12-08
+- decision: ?
+
 ## Approved (turned into leads)
 
 ## Rejected

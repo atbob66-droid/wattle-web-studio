@@ -1259,7 +1259,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: signwriters:albury-nsw | swept 2026-12-08
 
 ### Chris Rowlands & Associates — Goulburn, NSW 2580
-- status: to check
+- status: rejected: responsive Joomla site, only one weak problem, no hours
 - dated score: 3 (© 2013, gen: Joomla! - Open Source Content Management)
 - site: https://chrisrowlandslandscaping.com.au
 - email: info@chrisrowlandslandscaping.com.au (on https://chrisrowlandslandscaping.com.au)
@@ -1267,7 +1267,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: landscape-gardeners:yass-nsw | swept 2026-12-08
 
 ### Letragrafic Signs — Belgrave Heights, VIC 3160
-- status: to check
+- status: near-miss
 - dated score: 3 (no viewport (not mobile), no © year, gen: WordPress 7.1.5)
 - site: https://www.letragrafic.com.au/
 - email: info@letragrafic.com.au (on https://www.letragrafic.com.au/)
@@ -1275,7 +1275,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: signwriters:warragul-vic | swept 2026-12-08
 
 ### Maurice; Grasso Motors — Innisfail, QLD 4860
-- status: to check
+- status: rejected: WordPress/Bootstrap responsive, only © 2019
 - dated score: 3 (© 2019, jquery 1.7, gen: WordPress 7.1)
 - site: https://mgm4x4.com.au/
 - email: mauricegrassomotors@gmail.com (on https://mgm4x4.com.au/about/)
