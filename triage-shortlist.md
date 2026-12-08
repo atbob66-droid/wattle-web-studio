@@ -1363,7 +1363,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: marine-mechanics:ayr-qld | swept 2026-12-08
 
 ### ACS Interiors Pty Ltd — Airport West, VIC 3042
-- status: to check
+- status: lead saved
 - dated score: 7 (no viewport (not mobile), © 2011, no https)
 - site: http://www.acsinteriors.com.au
 - email: enquires@acsinteriors.com.au (on http://www.acsinteriors.com.au/contact-us.html)
