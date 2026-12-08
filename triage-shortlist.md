@@ -1339,7 +1339,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: picture-framers:cooma-nsw | swept 2026-12-08
 
 ### Camden Haven P.A.H. & I Society — Kendall, NSW 2439
-- status: to check
+- status: rejected: community show society (non-profit), not a business
 - dated score: 5 (no © year, table layout, font/center/frames, jquery 1.8, weebly)
 - site: https://www.camdenhavenshow.org.au/
 - email: kendallshowground@bigpond.com (on https://www.camdenhavenshow.org.au/)
@@ -1347,7 +1347,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: saddlery:kempsey-nsw | swept 2026-12-08
 
 ### Economy Mowers — North Richmond, NSW 2754
-- status: to check
+- status: lead saved
 - dated score: 5 (© 2016, generator: WordPress 4.8.25)
 - site: https://www.economymowers.com.au/
 - email: sales@economymowers.com.au (on https://www.economymowers.com.au/)
