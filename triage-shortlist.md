@@ -1497,3 +1497,19 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: info@royalmailhoteljerilderie.com.au (on https://royalmailhoteljerilderie.com.au/)
 - YP: https://www.yellowpages.com.au/jerilderie-nsw/bpp/royal-mail-hotel-581103328 | phone (03) 5886 0066 | years ? | hours: none on YP
 - search: hairdressers:deniliquin-nsw | swept 2026-12-08
+
+### St Matthews Homes Incorporated — Kensington, SA 5068
+- status: to check
+- dated score: 4 (no viewport (not mobile), no © year, no https)
+- site: http://www.stmatthewshomes.com.au
+- email: s.m.h.1@bigpond.net.au (on http://www.stmatthewshomes.com.au/contact.html)
+- YP: https://www.yellowpages.com.au/kensington-sa/bpp/st-matthews-homes-incorporated-580333550 | phone (08) 8364 1847 | years ? | hours: none on YP
+- search: hairdressers:gawler-sa | swept 2026-12-08
+
+### Reed Signs — Allansford, VIC 3277
+- status: to check
+- dated score: 3 (© 2014, gen: WordPress 5.4.26)
+- site: https://www.reedsigns.com.au/
+- email: info@reedsigns.com.au (on https://www.reedsigns.com.au/)
+- YP: https://www.yellowpages.com.au/allansford-vic/bpp/reed-signs-581127032 | phone 0415 303 763 | years ? | hours: none on YP
+- search: engravers:hamilton-vic | swept 2026-12-08
