@@ -122,7 +122,7 @@ def pr(img, title, sub="", w=300, h=225, cls="", alt=None):
     alt = alt or title
     c = f' class="print {cls}"' if cls else ' class="print"'
     s = f'<span>{sub}</span>' if sub else ''
-    return f'<figure{c}><img src="images/work/{img}" alt="{alt}" width="{w}" height="{h}"><figcaption><b>{title}</b>{s}</figcaption></figure>'
+    return f'<figure{c}><img src="images/work/{img.replace('.jpg', '.webp')}" alt="{alt}" width="{w}" height="{h}" loading="lazy" decoding="async"><figcaption><b>{title}</b>{s}</figcaption></figure>'
 
 def cta(title="Need a sign? Talk to Allan.", text=f"Call the workshop on {TEL}, or send us an email and we&rsquo;ll get back to you."):
     return f'''<section class="cta">
@@ -191,9 +191,9 @@ idx += f'''<section class="hero">
         <span class="b-top">The Famous</span>
         <span class="b-name">Australian Sign&nbsp;Co</span>
         <span class="b-tel">Phone {TEL}</span>
-        <span class="co co-r co1">Cast vinyl lettering</span>
-        <span class="co co-l co2">Digital print panel</span>
-        <span class="co co-r co3">Phone big &amp; clear</span>
+        <span class="co co1">Cast vinyl lettering</span>
+        <span class="co co2">Digital print panel</span>
+        <span class="co co3">Phone big &amp; clear</span>
       </div>
       <div class="posts"><i></i><i></i></div>
     </div>
