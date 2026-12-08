@@ -1355,7 +1355,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: lawn-mowers:lithgow-nsw | swept 2026-12-08
 
 ### Townsville Slipways — South Townsville, QLD 4810
-- status: to check
+- status: rejected: boat brokerage with dynamic listings database (static rebuild impractical), email JS-cloaked, bot-blocking server
 - dated score: 4 (no viewport (not mobile), no © year, table layout, gen: Joomla! - Open Source Content Management)
 - site: https://www.nqboats.com.au/
 - email: sales@nqboats.com.au (on https://www.nqboats.com.au/)
