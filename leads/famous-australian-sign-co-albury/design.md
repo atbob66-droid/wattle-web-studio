@@ -27,3 +27,5 @@ $299 + $29/month (currently $50 setup until 31 December) — they have no hostin
 - Portfolio photos are old and small (filenames suggest 2006-era jobs); captions only use the names in their own filenames ("KFC West End", "Lavington Panthers sign"). The six vehicle photos on their Vehicles page are hosted on communityguide.com.au, which no longer resolves, so they're not used.
 - "Over 20 years" is their own wording (ABN active since 2000).
 - Their captcha contact form is replaced by a Netlify form (enquiries go by email once live); the fax number is kept on the contact page only.
+
+preview: https://famous-australian-sign-co-albury--wattle-previews.netlify.app
