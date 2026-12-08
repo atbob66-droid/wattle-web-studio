@@ -1371,7 +1371,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: joinery:seymour-vic | swept 2026-12-08
 
 ### Cabworx Kitchens — Warrnambool, VIC 3280
-- status: to check
+- status: rejected: current mobile-friendly Weebly site, updated 2026
 - dated score: 6 (© 2021, table layout, font/center/frames, jquery 1.8, weebly)
 - site: https://www.cabworxkitchens.com.au/
 - email: info@cabworxkitchens.com.au (on https://www.cabworxkitchens.com.au/contact.html)
@@ -1379,7 +1379,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: cabinet-makers:warrnambool-vic | swept 2026-12-08
 
 ### Stattons Plumbing Company — Portsmith, QLD 4870
-- status: to check
+- status: rejected: single thin page, not enough content
 - dated score: 5 (no viewport (not mobile), no © year, no https, table layout)
 - site: http://www.stattonsplumbingcompany.com.au
 - email: theoffice@stattonsplumbingcompany.com.au (on http://www.stattonsplumbingcompany.com.au)
@@ -1387,7 +1387,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: plumbers-gasfitters:mareeba-qld | swept 2026-12-08
 
 ### Aussie Plumbing Services — Chisholm, ACT 2905
-- status: to check
+- status: rejected: responsive Bootstrap site, not dated enough
 - dated score: 4 (© 2016, no https)
 - site: http://www.aussieplumbingservices.com.au
 - email: sam@aussieplumbingservices.com.au (on http://www.aussieplumbingservices.com.au)
@@ -1395,7 +1395,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: plumbers-gasfitters:fyshwick-act | swept 2026-12-08
 
 ### Habib Bros Truck and Car Smash Repairs — Austral, NSW 2179
-- status: to check
+- status: rejected: tiny site, thin content, © 2023
 - dated score: 4 (no viewport (not mobile), © 2023, no https)
 - site: http://www.habib-bros.com.au
 - email: repair@habib-bros.com.au (on http://www.habib-bros.com.au)
