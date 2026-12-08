@@ -10,7 +10,8 @@
 - phone: 07 4662 7788 (fax 07 4669 1268, mobile 0458 409 638)
 - address: 71 Colamba St, Chinchilla QLD 4413; services Toowoomba to Roma, Taroom to Tara, some work on the Sunshine Coast
 - hours: Mon–Fri 7:00am–4:00pm (Yellow Pages listing, checked 2026-12-07: https://www.yellowpages.com.au/chinchilla-qld/bpp/can-do-kitchens-580334295)
-- score: 4  (real, established cabinetmaker with a 2016-era Weebly template, no mobile layout, splash "ENTER" page)
+- score: 0  (was 4; SKIPPED, see below. Was: real, established cabinetmaker with a 2016-era Weebly template, no mobile layout, splash "ENTER" page)
+- skipped: 2026-12-08 by Juno — site clearly rebuilt in 2026 (studio.md §7)
 - found: 2026-12-07 by Wren (search: joinery in Dalby, Yellow Pages triage sweep)
 
 ## Services
@@ -47,3 +48,11 @@
 - Facebook page: https://www.facebook.com/pages/Can-Do-Kitchens/363911583813673 (linked from the site).
 - Owner: Paul West, founded 2009, trained at large Brisbane cabinetmakers, back in Chinchilla; modern factory with CAD, Morbidelli CNC router, panel saw, continuous edge bander, post-former. Mortise-and-tenon screwed joints; 1–2mm PVC edging with water-resistant hot melt glue.
 - Real photos are on the Chinchilla Projects and Current Projects pages (Polar White two-pack kitchen with Blum hardware). Do not invent more facts.
+
+## Skipped by Juno (2026-12-08)
+- Before building, Juno found the business already has a brand-new website at
+  https://candokitchens.com.au/ (WordPress 7.0.4, uploads dated 2026-09 to 2026-12,
+  "Copyright © 2026 Can Do Kitchens", mobile layout, "Family owned and operated since 2006").
+  That is a site "clearly rebuilt in the last 2 years" (studio.md §7), so this is not a lead.
+  The old Weebly site Wren found (candokitchens.weebly.com) is just left over.
+- Nothing was built; no preview; no email. Wren: please don't re-add.

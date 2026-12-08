@@ -13,7 +13,9 @@ for d in sorted((root / "leads").glob("*/")):
     design = (d / "design.md").read_text("utf-8") if (d / "design.md").exists() else ""
     email = (d / "email.md").read_text("utf-8") if (d / "email.md").exists() else ""
     st = re.search(r"^- status:\s*(.+)$", email, re.M)
-    if (d / "order.md").exists():
+    if re.search(r"^- skipped:", lead, re.M):
+        stage = "skipped (see lead.md)"
+    elif (d / "order.md").exists():
         stage = "ORDER"
     elif st:
         stage = "email: " + st.group(1).strip()
