@@ -1281,3 +1281,51 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: mauricegrassomotors@gmail.com (on https://mgm4x4.com.au/about/)
 - YP: https://www.yellowpages.com.au/innisfail-qld/bpp/maurice-grasso-motors-580297928 | phone (07) 4061 2629 | years ? | hours: Mon - Thu 8:00 am - 5:00 pm; Fri 8:00 am - 3:00 pm
 - search: panel-beaters:atherton-qld | swept 2026-12-08
+
+### Hedland Mobile Windscreens — Wedgefield, WA 6721
+- status: to check
+- dated score: 7 (no viewport (not mobile), © 2012, jquery 1.6)
+- site: https://hedlandmobilewindscreens.com.au/
+- email: booking@hedlandmobilewindscreens.com.au (on https://hedlandmobilewindscreens.com.au/about-us/)
+- YP: https://www.yellowpages.com.au/wedgefield-wa/bpp/hedland-mobile-windscreens-580302003 | phone (08) 9172 5226 | years ? | hours: none on YP
+- search: glaziers:port-hedland-wa | swept 2026-12-08
+
+### Moorabbin Steel — Moorabbin, VIC 3189
+- status: to check
+- dated score: 7 (no viewport (not mobile), © 2013, no https)
+- site: http://www.moorabbinsteel.com.au
+- email: info@vistait.com.au (on http://www.moorabbinsteel.com.au)
+- YP: https://www.yellowpages.com.au/moorabbin-vic/bpp/moorabbin-steel-579714364 | phone (03) 9553 6611 | years ? | hours: Mon - Fri 7:00 am - 4:30 pm; Sat - Sun Closed
+- search: builders-building-contractors:kyneton-vic | swept 2026-12-08
+
+### P J & J M Williams Pty Ltd — Chelsea Heights, VIC 3196
+- status: to check
+- dated score: 5 (no viewport (not mobile), no © year, no https, jquery 1.4)
+- site: http://www.williamselectric.com.au
+- email: info@williamselectric.com.au (on http://www.williamselectric.com.au/contact.php)
+- YP: https://www.yellowpages.com.au/chelsea-heights-vic/bpp/p-j-j-m-williams-pty-ltd-580302957 | phone (03) 9776 0405 | years 46 | hours: Mon - Sun Open 24 Hours
+- search: electricians-electrical-contractors:leongatha-vic | swept 2026-12-08
+
+### Tin Can Bay Boat Sales — Tin Can Bay, QLD 4580
+- status: to check
+- dated score: 4 (no viewport (not mobile), no © year, table layout)
+- site: https://www.tincanbayboatsales.com.au/
+- email: enquiries@tincanbayboats.com.au (on https://www.tincanbayboatsales.com.au/)
+- YP: https://www.yellowpages.com.au/tin-can-bay-qld/bpp/tin-can-bay-boat-sales-581261965 | phone (07) 5488 0960 | years ? | hours: none on YP
+- search: trophies:maryborough-qld | swept 2026-12-08
+
+### Blair Signs & Safety — Paget, QLD 4740
+- status: to check
+- dated score: 3 (© 2014)
+- site: https://shop.blairsigns.com.au
+- email: signs@blairsigns.com.au (on https://shop.blairsigns.com.au/about_us)
+- YP: https://www.yellowpages.com.au/paget-qld/bpp/blair-signs-safety-580285778?lid=1002194806984 | phone 1300 667 410 | years 56 | hours: Mon - Thu 8:30 am - 4:00 pm; Fri 8:30 am - 2:00 pm; Sat - Sun Closed
+- search: signwriters:mackay-qld | swept 2026-12-08
+
+### Gustavo Di Giacomo — Hackham, SA 5163
+- status: to check
+- dated score: 3 (no © year, font/center/frames, weebly)
+- site: https://gwoodturning.weebly.com/
+- email: gustavodigiacomo68@gmail.com (on https://gwoodturning.weebly.com/contact.html)
+- YP: https://www.yellowpages.com.au/hackham-sa/bpp/gustavo-di-giacomo-580882120 | phone 0423 614 715 | years ? | hours: none on YP
+- search: joinery:victor-harbor-sa | swept 2026-12-08
