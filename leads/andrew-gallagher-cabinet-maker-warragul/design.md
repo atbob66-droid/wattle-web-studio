@@ -24,3 +24,5 @@ $299 + $29/month (currently $50 setup until 31 December) — they're busy makers
 - The process step descriptions (first meeting → quoting → drafting → build → installation) are tidied from their services/about text; no new promises added.
 - Gallery labels for the "Other photos" group (laundries, robes, studies, living/bars) were sorted by eye from the photos; a couple of utility rooms could be kitchenettes.
 - Supplier links were updated to https versions of the same sites.
+
+preview: https://andrew-gallagher-cabinet-maker-warragul--wattle-previews.netlify.app
