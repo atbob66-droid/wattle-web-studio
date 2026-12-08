@@ -1499,7 +1499,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: hairdressers:deniliquin-nsw | swept 2026-12-08
 
 ### St Matthews Homes Incorporated — Kensington, SA 5068
-- status: to check
+- status: rejected: charity/housing organisation, not a trading business
 - dated score: 4 (no viewport (not mobile), no © year, no https)
 - site: http://www.stmatthewshomes.com.au
 - email: s.m.h.1@bigpond.net.au (on http://www.stmatthewshomes.com.au/contact.html)
@@ -1507,7 +1507,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: hairdressers:gawler-sa | swept 2026-12-08
 
 ### Reed Signs — Allansford, VIC 3277
-- status: to check
+- status: rejected: modern responsive design, no 2 specific problems
 - dated score: 3 (© 2014, gen: WordPress 5.4.26)
 - site: https://www.reedsigns.com.au/
 - email: info@reedsigns.com.au (on https://www.reedsigns.com.au/)
