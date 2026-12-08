@@ -30,3 +30,5 @@ $299 + $29/month (currently $50 setup until 31 December) — a small family shop
 - Yellow Pages also lists canvas printing, photo restoration and art reproduction — not on their own site, so not used.
 - The gallery photos are their own published portfolio (incl. children's portraits); alt text describes each one generically.
 - A Netlify contact form was added (their old site has none); the fax number is kept on the contact page only.
+
+preview: https://schoos-studio-cooma--wattle-previews.netlify.app
