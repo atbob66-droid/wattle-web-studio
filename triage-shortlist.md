@@ -1249,3 +1249,35 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: admin@farrelectrical.com.au (on https://farrelectrical.au/contact/)
 - YP: https://www.yellowpages.com.au/north-hobart-tas/bpp/a-s-farr-pty-ltd-580776461 | phone (03) 6231 0275 | years 42 | hours: Mon - Fri 8:00 am - 5:00 pm
 - search: electricians-electrical-contractors:sorell-tas | swept 2026-12-07
+
+### The Famous Australian Sign Co. — albury-nsw
+- status: to check
+- dated score: 6 (no viewport (not mobile), © 2026, no https, table layout, font/center/frames)
+- site: http://www.famousaustraliansigns.websyte.com.au
+- email: allan@famoussigns.com.au (on http://www.famousaustraliansigns.websyte.com.au)
+- YP: https://www.yellowpages.com.au/north-albury-nsw/bpp/the-famous-australian-sign-co-580383710 | phone (02) 6040 5225 | years ? | hours: Mon - Fri 8:30 am - 5:00 pm
+- search: signwriters:albury-nsw | swept 2026-12-08
+
+### Chris Rowlands & Associates — Goulburn, NSW 2580
+- status: to check
+- dated score: 3 (© 2013, gen: Joomla! - Open Source Content Management)
+- site: https://chrisrowlandslandscaping.com.au
+- email: info@chrisrowlandslandscaping.com.au (on https://chrisrowlandslandscaping.com.au)
+- YP: https://www.yellowpages.com.au/goulburn-nsw/bpp/chris-rowlands-associates-580314707 | phone (02) 4822 3073 | years ? | hours: none on YP
+- search: landscape-gardeners:yass-nsw | swept 2026-12-08
+
+### Letragrafic Signs — Belgrave Heights, VIC 3160
+- status: to check
+- dated score: 3 (no viewport (not mobile), no © year, gen: WordPress 7.1.5)
+- site: https://www.letragrafic.com.au/
+- email: info@letragrafic.com.au (on https://www.letragrafic.com.au/)
+- YP: https://www.yellowpages.com.au/belgrave-heights-vic/bpp/letragrafic-signs-580735161 | phone (03) 9754 4205 | years ? | hours: none on YP
+- search: signwriters:warragul-vic | swept 2026-12-08
+
+### Maurice; Grasso Motors — Innisfail, QLD 4860
+- status: to check
+- dated score: 3 (© 2019, jquery 1.7, gen: WordPress 7.1)
+- site: https://mgm4x4.com.au/
+- email: mauricegrassomotors@gmail.com (on https://mgm4x4.com.au/about/)
+- YP: https://www.yellowpages.com.au/innisfail-qld/bpp/maurice-grasso-motors-580297928 | phone (07) 4061 2629 | years ? | hours: Mon - Thu 8:00 am - 5:00 pm; Fri 8:00 am - 3:00 pm
+- search: panel-beaters:atherton-qld | swept 2026-12-08
