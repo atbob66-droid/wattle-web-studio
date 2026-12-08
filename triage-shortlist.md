@@ -1329,3 +1329,35 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: gustavodigiacomo68@gmail.com (on https://gwoodturning.weebly.com/contact.html)
 - YP: https://www.yellowpages.com.au/hackham-sa/bpp/gustavo-di-giacomo-580882120 | phone 0423 614 715 | years ? | hours: none on YP
 - search: joinery:victor-harbor-sa | swept 2026-12-08
+
+### Schoo's Studio — cooma-nsw
+- status: lead saved
+- dated score: 8 (no viewport (not mobile), © 2003, no https, table layout)
+- site: http://www.schoosstudio.com.au
+- email: theo@schoosstudio.com.au (on http://www.schoosstudio.com.au)
+- YP: https://www.yellowpages.com.au/nationwide/bpp/schoos-studio-580281720?lid=1002195975891 | phone (02) 7272 5638 | years 69 | hours: Mon - Fri 9:00 am - 5:30 pm; Sat 9:00 am - 12:00 pm; Sun Closed
+- search: picture-framers:cooma-nsw | swept 2026-12-08
+
+### Camden Haven P.A.H. & I Society — Kendall, NSW 2439
+- status: to check
+- dated score: 5 (no © year, table layout, font/center/frames, jquery 1.8, weebly)
+- site: https://www.camdenhavenshow.org.au/
+- email: kendallshowground@bigpond.com (on https://www.camdenhavenshow.org.au/)
+- YP: https://www.yellowpages.com.au/kendall-nsw/bpp/camden-haven-p-a-h-i-society-580943124 | phone (02) 6559 4463 | years ? | hours: none on YP
+- search: saddlery:kempsey-nsw | swept 2026-12-08
+
+### Economy Mowers — North Richmond, NSW 2754
+- status: to check
+- dated score: 5 (© 2016, generator: WordPress 4.8.25)
+- site: https://www.economymowers.com.au/
+- email: sales@economymowers.com.au (on https://www.economymowers.com.au/)
+- YP: https://www.yellowpages.com.au/north-richmond-nsw/bpp/economy-mowers-580271696 | phone (02) 4571 2295 | years 34 | hours: Mon - Fri 9:00 am - 5:00 pm; Sat 9:00 am - 4:00 pm; Sun 9:00 am - 2:00 pm
+- search: lawn-mowers:lithgow-nsw | swept 2026-12-08
+
+### Townsville Slipways — South Townsville, QLD 4810
+- status: to check
+- dated score: 4 (no viewport (not mobile), no © year, table layout, gen: Joomla! - Open Source Content Management)
+- site: https://www.nqboats.com.au/
+- email: sales@nqboats.com.au (on https://www.nqboats.com.au/)
+- YP: https://www.yellowpages.com.au/south-townsville-qld/bpp/townsville-slipways-580320880 | phone (07) 4721 4472 | years ? | hours: none on YP
+- search: marine-mechanics:ayr-qld | swept 2026-12-08
