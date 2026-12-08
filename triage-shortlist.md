@@ -1361,3 +1361,43 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: sales@nqboats.com.au (on https://www.nqboats.com.au/)
 - YP: https://www.yellowpages.com.au/south-townsville-qld/bpp/townsville-slipways-580320880 | phone (07) 4721 4472 | years ? | hours: none on YP
 - search: marine-mechanics:ayr-qld | swept 2026-12-08
+
+### ACS Interiors Pty Ltd — Airport West, VIC 3042
+- status: to check
+- dated score: 7 (no viewport (not mobile), © 2011, no https)
+- site: http://www.acsinteriors.com.au
+- email: enquires@acsinteriors.com.au (on http://www.acsinteriors.com.au/contact-us.html)
+- YP: https://www.yellowpages.com.au/airport-west-vic/bpp/acs-interiors-pty-ltd-580276227 | phone (03) 9338 4398 | years ? | hours: Mon - Fri 8:00 am - 5:00 pm; Sat - Sun Closed
+- search: joinery:seymour-vic | swept 2026-12-08
+
+### Cabworx Kitchens — Warrnambool, VIC 3280
+- status: to check
+- dated score: 6 (© 2021, table layout, font/center/frames, jquery 1.8, weebly)
+- site: https://www.cabworxkitchens.com.au/
+- email: info@cabworxkitchens.com.au (on https://www.cabworxkitchens.com.au/contact.html)
+- YP: https://www.yellowpages.com.au/warrnambool-vic/bpp/cabworx-kitchens-580980551 | phone 0406 495 762 | years 12 | hours: Mon - Fri 8:00 am - 5:00 pm
+- search: cabinet-makers:warrnambool-vic | swept 2026-12-08
+
+### Stattons Plumbing Company — Portsmith, QLD 4870
+- status: to check
+- dated score: 5 (no viewport (not mobile), no © year, no https, table layout)
+- site: http://www.stattonsplumbingcompany.com.au
+- email: theoffice@stattonsplumbingcompany.com.au (on http://www.stattonsplumbingcompany.com.au)
+- YP: https://www.yellowpages.com.au/portsmith-qld/bpp/stattons-plumbing-company-580667280 | phone (07) 4035 5425 | years ? | hours: none on YP
+- search: plumbers-gasfitters:mareeba-qld | swept 2026-12-08
+
+### Aussie Plumbing Services — Chisholm, ACT 2905
+- status: to check
+- dated score: 4 (© 2016, no https)
+- site: http://www.aussieplumbingservices.com.au
+- email: sam@aussieplumbingservices.com.au (on http://www.aussieplumbingservices.com.au)
+- YP: https://www.yellowpages.com.au/chisholm-act/bpp/aussie-plumbing-services-574517463 | phone 0411 115 118 | years 34 | hours: Mon - Sun Open 24 Hours
+- search: plumbers-gasfitters:fyshwick-act | swept 2026-12-08
+
+### Habib Bros Truck and Car Smash Repairs — Austral, NSW 2179
+- status: to check
+- dated score: 4 (no viewport (not mobile), © 2023, no https)
+- site: http://www.habib-bros.com.au
+- email: repair@habib-bros.com.au (on http://www.habib-bros.com.au)
+- YP: https://www.yellowpages.com.au/austral-nsw/bpp/habib-bros-truck-and-car-smash-repairs-579719524 | phone (02) 9606 0664 | years 51 | hours: Mon - Fri 8:00 am - 4:30 pm; Sat - Sun Closed
+- search: panel-beaters:lithgow-nsw | swept 2026-12-08
