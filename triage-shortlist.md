@@ -1457,3 +1457,43 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: dominic@lismoretrophies.com.au (on http://www.lismoretrophies.com/contact.html)
 - YP: https://www.yellowpages.com.au/south-lismore-nsw/bpp/lismore-trophies-580519818 | phone 0493 116 444 | years ? | hours: none on YP
 - search: engravers:casino-nsw | swept 2026-12-08
+
+### Mopar Motors — Thomastown, VIC 3074
+- status: to check
+- dated score: 11 (no viewport (not mobile), © 2007, table layout, font/center/frames, flash)
+- site: https://www.moparmotors.com.au/
+- email: sam@moparmotors.com.au (on https://www.moparmotors.com.au/)
+- YP: https://www.yellowpages.com.au/thomastown-vic/bpp/mopar-motors-580449358 | phone (03) 9464 1177 | years 42 | hours: Mon - Fri 8:00 am - 5:00 pm; Sat - Sun Closed
+- search: motor-mechanics:seymour-vic | swept 2026-12-08
+
+### A Class Plumbing — North Rocks, NSW 2151
+- status: lead saved
+- dated score: 6 (no viewport (not mobile), no © year, table layout, font/center/frames)
+- site: https://www.aclassplumbing.com.au
+- email: info@aclassplumbing.com.au (on https://www.aclassplumbing.com.au/contacts.htm)
+- YP: https://www.yellowpages.com.au/north-rocks-nsw/bpp/a-class-plumbing-579713772 | phone (02) 9683 1233 | years 55 | hours: Mon - Sun Open 24 Hours
+- search: plumbers-gasfitters:lithgow-nsw | swept 2026-12-08
+
+### Plumbing Detectives — Yagoona, NSW 2199
+- status: to check
+- dated score: 4 (© 2016, jquery 1.11, gen: Powered by WPBakery Page Builder - drag and drop page builder for WordPress.)
+- site: https://www.plumbingdetectives.com.au/
+- email: info@plumbingdetectives.com.au (on https://www.plumbingdetectives.com.au/contact/)
+- YP: https://www.yellowpages.com.au/yagoona-nsw/bpp/plumbing-detectives-580648459 | phone 1300 352 559 | years ? | hours: none on YP
+- search: plumbers-gasfitters:lithgow-nsw | swept 2026-12-08
+
+### irepair tools — Armstrong Creek, VIC 3217
+- status: to check
+- dated score: 4 (no © year, font/center/frames, jquery 1.8, weebly, few photos)
+- site: https://www.irepairtools.com.au
+- email: irepairtools@gmail.com (on https://www.irepairtools.com.au/contact.html)
+- YP: https://www.yellowpages.com.au/armstrong-creek-vic/bpp/irepair-tools-580959228 | phone 0428 158 185 | years ? | hours: none on YP
+- search: engravers:colac-vic | swept 2026-12-08
+
+### Royal Mail Hotel — Jerilderie, NSW 2716
+- status: to check
+- dated score: 3 (no viewport (not mobile), no © year, gen: WordPress 7.1.5)
+- site: https://royalmailhoteljerilderie.com.au/
+- email: info@royalmailhoteljerilderie.com.au (on https://royalmailhoteljerilderie.com.au/)
+- YP: https://www.yellowpages.com.au/jerilderie-nsw/bpp/royal-mail-hotel-581103328 | phone (03) 5886 0066 | years ? | hours: none on YP
+- search: hairdressers:deniliquin-nsw | swept 2026-12-08
