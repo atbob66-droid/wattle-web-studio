@@ -1403,7 +1403,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: panel-beaters:lithgow-nsw | swept 2026-12-08
 
 ### Gothic Cleaning Services — Nuriootpa, SA 5355
-- status: to check
+- status: near-miss (Active ABN only, no hours/dated proof)
 - dated score: 9 (no viewport (not mobile), © 2008, no https, flash)
 - site: http://www.gothiccleaning.com.au
 - email: corrie@gothiccleaning.com.au (on http://www.gothiccleaning.com.au/contact.html)
@@ -1411,7 +1411,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: carpet-cleaning:mount-barker-sa | swept 2026-12-08
 
 ### Dolphin Carpet Services — Maroochydore, QLD 4558
-- status: to check
+- status: rejected: not deep-checked, ABN postcode 4553 ambiguous, no hours
 - dated score: 5 (© 2017, no https, generator: WordPress 4.9.5)
 - site: http://dolphincarpetservices.com.au
 - email: dolphincarpetandpest@gmail.com (on http://dolphincarpetservices.com.au)
@@ -1419,7 +1419,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: carpet-cleaning:gympie-qld | swept 2026-12-08
 
 ### Rochester Electrical Pty Ltd — Rochester, VIC 3561
-- status: to check
+- status: rejected: site bot-blocks curl, no dated trading evidence found (only 2023 review)
 - dated score: 5 (no viewport (not mobile), no © year, no https, jquery 1.6)
 - site: http://www.rochesterelectrical.com.au
 - email: shane@rochesterelectrical.com.au (on http://www.rochesterelectrical.com.au)
@@ -1427,7 +1427,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: electricians-electrical-contractors:echuca-vic | swept 2026-12-08
 
 ### Western District Agricentre — Warrnambool, VIC 3280
-- status: to check
+- status: rejected: site looks modern, current content
 - dated score: 5 (no © year, table layout, font/center/frames, jquery 1.8, weebly)
 - site: https://www.westerndistrictagricentre.com.au/
 - email: admin@wda.net.au (on https://www.westerndistrictagricentre.com.au/contact.html)
@@ -1435,7 +1435,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: agricultural-machinery:warrnambool-vic | swept 2026-12-08
 
 ### Bright-Aire Carpet Cleaners — Buderim, QLD 4556
-- status: to check
+- status: rejected: site bot-blocks curl, ABN match unclear, no hours
 - dated score: 4 (© 2019, no https, jquery 1.12)
 - site: http://www.brightaire.com.au
 - email: info@brightaire.com.au (on http://www.brightaire.com.au)
@@ -1443,7 +1443,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: carpet-cleaning:gympie-qld | swept 2026-12-08
 
 ### Caneland Engineering Pty Ltd — Svensson Heights, QLD 4670
-- status: to check
+- status: rejected: https, modern-looking WordPress, not deep-checked
 - dated score: 3 (© 2015)
 - site: https://caneland.com.au/
 - email: admin@caneland.com.au (on https://caneland.com.au/)

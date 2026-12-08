@@ -129,6 +129,15 @@ Approved section; `no` entries move to Rejected and are never suggested again.
 - found: 2026-12-08
 - decision: ?
 
+### Gothic Cleaning Services — Nuriootpa, SA
+- website: http://www.gothiccleaning.com.au
+- email: corrie@gothiccleaning.com.au (published on http://www.gothiccleaning.com.au/contact.html)
+- trade: commercial/domestic cleaning   score if built: 4
+- fails only: still trading — Active ABN (Gothic Cleaning Services Pty Ltd, 95 600 345 499, SA 5355, ABR 2026-12-08) but no hours on YP or their site, no dated reviews/posts found
+- passes: no viewport (not mobile), no https, © 2008, Flash plugins fail to load, dated pastel layout; 8 pages of real content
+- found: 2026-12-08
+- decision: ?
+
 ## Approved (turned into leads)
 
 ## Rejected
