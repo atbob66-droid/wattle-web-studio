@@ -120,6 +120,15 @@ Approved section; `no` entries move to Rejected and are never suggested again.
 - found: 2026-12-08
 - decision: ?
 
+### P J & J M Williams Pty Ltd — Chelsea Heights, VIC
+- website: http://www.williamselectric.com.au
+- email: info@williamselectric.com.au (published on http://www.williamselectric.com.au/contact.php)
+- trade: electrician   score if built: 4
+- fails only: still trading — Active ABN (P.J. & J.M. Williams Pty Ltd, VIC 3196, ABR 2026-12-08) but the only hours anywhere are Yellow Pages "Mon–Sun Open 24 Hours", none on their site, no dated posts
+- passes: no viewport (not mobile), no https, jquery 1.4 era, no © year, plain dated layout
+- found: 2026-12-08
+- decision: ?
+
 ## Approved (turned into leads)
 
 ## Rejected

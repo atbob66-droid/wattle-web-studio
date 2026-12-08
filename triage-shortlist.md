@@ -1283,7 +1283,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: panel-beaters:atherton-qld | swept 2026-12-08
 
 ### Hedland Mobile Windscreens — Wedgefield, WA 6721
-- status: to check
+- status: rejected: email not found on own pages by curl, no hours
 - dated score: 7 (no viewport (not mobile), © 2012, jquery 1.6)
 - site: https://hedlandmobilewindscreens.com.au/
 - email: booking@hedlandmobilewindscreens.com.au (on https://hedlandmobilewindscreens.com.au/about-us/)
@@ -1291,7 +1291,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: glaziers:port-hedland-wa | swept 2026-12-08
 
 ### Moorabbin Steel — Moorabbin, VIC 3189
-- status: to check
+- status: rejected: email is web developer (vistait.com.au), not theirs
 - dated score: 7 (no viewport (not mobile), © 2013, no https)
 - site: http://www.moorabbinsteel.com.au
 - email: info@vistait.com.au (on http://www.moorabbinsteel.com.au)
@@ -1299,7 +1299,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: builders-building-contractors:kyneton-vic | swept 2026-12-08
 
 ### P J & J M Williams Pty Ltd — Chelsea Heights, VIC 3196
-- status: to check
+- status: near-miss
 - dated score: 5 (no viewport (not mobile), no © year, no https, jquery 1.4)
 - site: http://www.williamselectric.com.au
 - email: info@williamselectric.com.au (on http://www.williamselectric.com.au/contact.php)
@@ -1307,7 +1307,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: electricians-electrical-contractors:leongatha-vic | swept 2026-12-08
 
 ### Tin Can Bay Boat Sales — Tin Can Bay, QLD 4580
-- status: to check
+- status: rejected: bot-blocked (Mod_Security), cannot verify
 - dated score: 4 (no viewport (not mobile), no © year, table layout)
 - site: https://www.tincanbayboatsales.com.au/
 - email: enquiries@tincanbayboats.com.au (on https://www.tincanbayboatsales.com.au/)
@@ -1315,7 +1315,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: trophies:maryborough-qld | swept 2026-12-08
 
 ### Blair Signs & Safety — Paget, QLD 4740
-- status: to check
+- status: rejected: shop subdomain, modern ecommerce
 - dated score: 3 (© 2014)
 - site: https://shop.blairsigns.com.au
 - email: signs@blairsigns.com.au (on https://shop.blairsigns.com.au/about_us)
@@ -1323,7 +1323,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: signwriters:mackay-qld | swept 2026-12-08
 
 ### Gustavo Di Giacomo — Hackham, SA 5163
-- status: to check
+- status: rejected: hobby Weebly site, gmail, no trading evidence
 - dated score: 3 (no © year, font/center/frames, weebly)
 - site: https://gwoodturning.weebly.com/
 - email: gustavodigiacomo68@gmail.com (on https://gwoodturning.weebly.com/contact.html)
