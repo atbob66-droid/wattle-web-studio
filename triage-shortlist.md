@@ -1449,3 +1449,11 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: admin@caneland.com.au (on https://caneland.com.au/)
 - YP: https://www.yellowpages.com.au/svensson-heights-qld/bpp/caneland-engineering-pty-ltd-580469674 | phone (07) 4151 5129 | years ? | hours: none on YP
 - search: steel-fabricators:maryborough-qld | swept 2026-12-08
+
+### Lismore Trophies — South Lismore, NSW 2480
+- status: rejected: no dated trading evidence (no hours on site or YP, no reviews, ABN search ambiguous)
+- dated score: 5 (no viewport (not mobile), no © year, no https, table layout, gen: EZGenerator 4.4.0.4 (cascula-v1[6]))
+- site: http://www.lismoretrophies.com
+- email: dominic@lismoretrophies.com.au (on http://www.lismoretrophies.com/contact.html)
+- YP: https://www.yellowpages.com.au/south-lismore-nsw/bpp/lismore-trophies-580519818 | phone 0493 116 444 | years ? | hours: none on YP
+- search: engravers:casino-nsw | swept 2026-12-08
