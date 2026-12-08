@@ -1459,7 +1459,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: engravers:casino-nsw | swept 2026-12-08
 
 ### Mopar Motors — Thomastown, VIC 3074
-- status: to check
+- status: rejected: one-page site, thin content, no trading evidence found
 - dated score: 11 (no viewport (not mobile), © 2007, table layout, font/center/frames, flash)
 - site: https://www.moparmotors.com.au/
 - email: sam@moparmotors.com.au (on https://www.moparmotors.com.au/)
@@ -1475,7 +1475,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: plumbers-gasfitters:lithgow-nsw | swept 2026-12-08
 
 ### Plumbing Detectives — Yagoona, NSW 2199
-- status: to check
+- status: rejected: bot-blocks curl (Mod_Security), cannot verify
 - dated score: 4 (© 2016, jquery 1.11, gen: Powered by WPBakery Page Builder - drag and drop page builder for WordPress.)
 - site: https://www.plumbingdetectives.com.au/
 - email: info@plumbingdetectives.com.au (on https://www.plumbingdetectives.com.au/contact/)
@@ -1483,7 +1483,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: plumbers-gasfitters:lithgow-nsw | swept 2026-12-08
 
 ### irepair tools — Armstrong Creek, VIC 3217
-- status: to check
+- status: rejected: tiny Weebly shop site, thin content
 - dated score: 4 (no © year, font/center/frames, jquery 1.8, weebly, few photos)
 - site: https://www.irepairtools.com.au
 - email: irepairtools@gmail.com (on https://www.irepairtools.com.au/contact.html)
@@ -1491,7 +1491,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: engravers:colac-vic | swept 2026-12-08
 
 ### Royal Mail Hotel — Jerilderie, NSW 2716
-- status: to check
+- status: rejected: pub/hotel not a trade, modern WordPress
 - dated score: 3 (no viewport (not mobile), no © year, gen: WordPress 7.1.5)
 - site: https://royalmailhoteljerilderie.com.au/
 - email: info@royalmailhoteljerilderie.com.au (on https://royalmailhoteljerilderie.com.au/)
