@@ -1,4 +1,4 @@
-**Today's safe sending number (2026-12-08): 8 new emails — week 1 of warm-up; 0 sent so far today, 3 drafts waiting (Playsafe, Southern Radiators, Andrew Gallagher).**
+**Today's safe sending number (2026-12-08): 8 new emails — week 1 of warm-up; 3 sent so far today (Playsafe, Southern Radiators, Andrew Gallagher), 1 draft waiting (Famous Australian Sign Co), 5 more safe to send.**
 # TODO — things only Robert can do
 
 Tick a box (`[x]`) when done; agents read this file. Newest items at the top.
