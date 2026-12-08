@@ -1401,3 +1401,51 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: repair@habib-bros.com.au (on http://www.habib-bros.com.au)
 - YP: https://www.yellowpages.com.au/austral-nsw/bpp/habib-bros-truck-and-car-smash-repairs-579719524 | phone (02) 9606 0664 | years 51 | hours: Mon - Fri 8:00 am - 4:30 pm; Sat - Sun Closed
 - search: panel-beaters:lithgow-nsw | swept 2026-12-08
+
+### Gothic Cleaning Services — Nuriootpa, SA 5355
+- status: to check
+- dated score: 9 (no viewport (not mobile), © 2008, no https, flash)
+- site: http://www.gothiccleaning.com.au
+- email: corrie@gothiccleaning.com.au (on http://www.gothiccleaning.com.au/contact.html)
+- YP: https://www.yellowpages.com.au/nuriootpa-sa/bpp/gothic-cleaning-services-579723390 | phone (08) 8562 3521 | years 24 | hours: none on YP
+- search: carpet-cleaning:mount-barker-sa | swept 2026-12-08
+
+### Dolphin Carpet Services — Maroochydore, QLD 4558
+- status: to check
+- dated score: 5 (© 2017, no https, generator: WordPress 4.9.5)
+- site: http://dolphincarpetservices.com.au
+- email: dolphincarpetandpest@gmail.com (on http://dolphincarpetservices.com.au)
+- YP: https://www.yellowpages.com.au/maroochydore-qld/bpp/dolphin-carpet-services-580432459 | phone 0417 796 525 | years 33 | hours: none on YP
+- search: carpet-cleaning:gympie-qld | swept 2026-12-08
+
+### Rochester Electrical Pty Ltd — Rochester, VIC 3561
+- status: to check
+- dated score: 5 (no viewport (not mobile), no © year, no https, jquery 1.6)
+- site: http://www.rochesterelectrical.com.au
+- email: shane@rochesterelectrical.com.au (on http://www.rochesterelectrical.com.au)
+- YP: https://www.yellowpages.com.au/rochester-vic/bpp/rochester-electrical-pty-ltd-580879169 | phone 0427 857 799 | years ? | hours: none on YP
+- search: electricians-electrical-contractors:echuca-vic | swept 2026-12-08
+
+### Western District Agricentre — Warrnambool, VIC 3280
+- status: to check
+- dated score: 5 (no © year, table layout, font/center/frames, jquery 1.8, weebly)
+- site: https://www.westerndistrictagricentre.com.au/
+- email: admin@wda.net.au (on https://www.westerndistrictagricentre.com.au/contact.html)
+- YP: https://www.yellowpages.com.au/warrnambool-vic/bpp/western-district-agricentre-580491829 | phone (03) 5562 1744 | years ? | hours: Mon - Fri 8:00 am - 5:30 pm; Sat 9:00 am - 12:00 pm; Sun Closed
+- search: agricultural-machinery:warrnambool-vic | swept 2026-12-08
+
+### Bright-Aire Carpet Cleaners — Buderim, QLD 4556
+- status: to check
+- dated score: 4 (© 2019, no https, jquery 1.12)
+- site: http://www.brightaire.com.au
+- email: info@brightaire.com.au (on http://www.brightaire.com.au)
+- YP: https://www.yellowpages.com.au/buderim-qld/bpp/bright-aire-carpet-cleaners-580539267 | phone 0418 710 407 | years 47 | hours: none on YP
+- search: carpet-cleaning:gympie-qld | swept 2026-12-08
+
+### Caneland Engineering Pty Ltd — Svensson Heights, QLD 4670
+- status: to check
+- dated score: 3 (© 2015)
+- site: https://caneland.com.au/
+- email: admin@caneland.com.au (on https://caneland.com.au/)
+- YP: https://www.yellowpages.com.au/svensson-heights-qld/bpp/caneland-engineering-pty-ltd-580469674 | phone (07) 4151 5129 | years ? | hours: none on YP
+- search: steel-fabricators:maryborough-qld | swept 2026-12-08
