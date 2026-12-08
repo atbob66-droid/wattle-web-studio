@@ -171,7 +171,7 @@ def page_hero(kicker, h1, lead, img=None, alt=""):
 
 def gallery(items, label):
     figs = "".join(
-        f'<li><figure><img src="images/{f}.jpg" alt="{a}"><figcaption>{a}</figcaption></figure></li>'
+        f'<li><figure><img src="images/{f}.jpg" alt=""><figcaption>{a}</figcaption></figure></li>'
         for f, a in items
     )
     return f'<ul class="gallery" aria-label="{label}">{figs}</ul>'
@@ -333,7 +333,7 @@ write("kitchens.html", head("kitchens.html", "Custom Kitchens Melbourne | ACS In
       + header("kitchens.html")
       + page_hero("Kitchens", "Kitchens made for the way you cook and live",
                   "Designed, manufactured and installed by second-generation cabinet makers. A selection of our kitchens: islands and waterfall benchtops, gloss white and dark finishes, timber veneers and classic raised panel doors.",
-                  "kitchen-waterfall-island-dark", "A white kitchen with a dark island under a white waterfall benchtop")
+                  "kitchen-stone-waterfall-dark", "A stone waterfall island bench in front of dark tall cabinetry")
       + f'<section class="section"><div class="wrap"><div class="sec-head"><h2>Recent kitchens</h2><p>Every kitchen is made to measure, so no two are the same.</p></div>{gallery(K, "Kitchen photos")}</div></section>'
       + cta("Planning a new kitchen?") + related("kitchens.html") + footer())
 
