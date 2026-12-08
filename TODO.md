@@ -1,4 +1,4 @@
-**Today's safe sending number (2026-12-08): 8 new emails — week 1 of warm-up; 4 sent so far today, 1 draft waiting (Schoo's Studio), 4 more safe to send.**
+**Today's safe sending number (2026-12-08): 8 new emails — week 1 of warm-up; 5 sent today, 1 draft waiting (Economy Mowers), 3 more safe to send.**
 # TODO — things only Robert can do
 
 Tick a box (`[x]`) when done; agents read this file. Newest items at the top.
