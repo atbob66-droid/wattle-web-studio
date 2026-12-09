@@ -12,6 +12,15 @@ Approved section; `no` entries move to Rejected and are never suggested again.
 
 ## Waiting for Robert
 
+### Bunbury Industrial Controls — Davenport, WA
+- website: http://www.bic.com.au
+- email: bic@bic.com.au (published on http://www.bic.com.au and http://www.bic.com.au/contact-us.php)
+- trade: industrial automation / electrical controls   score if built: 5
+- fails only: still trading — ABN Lookup lists an active "Bunbury Industrial Controls Pty Ltd" (match not confirmed to Davenport), a Jan 2026 Manufacturers' Monthly article mentions BIC, but no opening hours or dated reviews/posts published
+- passes: © 2015, no HTTPS, news page last updated March 2016, PHP/bootstrap-2 era layout, 2015 PDF profile
+- found: 2026-12-09
+- decision: ?
+
 ### Loader Constructions — Moss Vale, NSW
 - website: http://loaderconstructions.com.au/
 - email: terry@loaderconstructions.com.au (published on http://loaderconstructions.com.au/)

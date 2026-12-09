@@ -1675,7 +1675,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: builders-building-contractors:bundaberg-qld | swept 2026-12-09
 
 ### Bunbury Industrial Controls Pty Ltd — Davenport, WA 6230
-- status: to check
+- status: near-miss (no hours published; only Jan 2026 trade-press mention)
 - dated score: 5 (© 2015, no https, jquery 1.11)
 - site: http://www.bic.com.au
 - email: bic@bic.com.au (on http://www.bic.com.au)
@@ -1683,7 +1683,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: electricians-electrical-contractors:collie-wa | swept 2026-12-09
 
 ### Gawler South Bakery — Gawler South, SA 5118
-- status: to check
+- status: rejected: one-page site, thin content, no hours or dated trading proof
 - dated score: 5 (no viewport (not mobile), no © year, font/center/frames)
 - site: https://gawlersouthbakery.com.au
 - email: admin@gawlersouthbakery.com.au (on https://gawlersouthbakery.com.au)
@@ -1699,7 +1699,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: caravan-repairs:lithgow-nsw | swept 2026-12-09
 
 ### BakerST — Williamstown, SA 5351
-- status: to check
+- status: rejected: no hours or dated trading proof, thin one-page site
 - dated score: 3 (no viewport (not mobile), no © year, few photos)
 - site: https://www.bakerst.biz/
 - email: bisfor@bakerst.com.au (on https://www.bakerst.biz/)
