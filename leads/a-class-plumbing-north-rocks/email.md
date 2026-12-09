@@ -1,9 +1,9 @@
-- status: drafted
+- status: sent
 - to: info@aclassplumbing.com.au
 - drafted: 2026-12-09
 - draft id: r-3646169306093876795
 - subject: We built A Class Plumbing a new website (free to look at)
-- sent: (filled in when Robert sends it)
+- sent: 2026-12-09 (message id 1a2592423ea580f3, thread 1a25848a0a2d230d)
 - follow-up: (date drafted / sent)
 
 Pitch drafted (promotion price paragraph); email re-checked on contacts.htm 2026-12-09; preview 200 with label.

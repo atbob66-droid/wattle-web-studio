@@ -1,4 +1,4 @@
-**Today's safe sending number (2026-12-09): 4 new emails (halved after the 2026-12-08 Economy Mowers bounce) — week 1 of warm-up; 0 sent so far, 3 drafts waiting (ACS Interiors, A Class Plumbing, Gold Medal Meats).**
+**Today's safe sending number (2026-12-09): 4 new emails (halved after the 2026-12-08 Economy Mowers bounce) — week 1 of warm-up; 3 sent so far today, 0 drafts waiting, so about 1 more if you have a lead ready (none has a preview waiting).**
 # TODO — things only Robert can do
 
 Tick a box (`[x]`) when done; agents read this file. Newest items at the top.
