@@ -156,6 +156,15 @@ Approved section; `no` entries move to Rejected and are never suggested again.
 - found: 2026-12-09
 - decision: ?
 
+### G R Ford Constructions — Tamworth, NSW
+- website: http://www.grfordconstructions.com.au
+- email: glen@grfordconstructions.com.au (published on http://www.grfordconstructions.com.au/contact.html)
+- trade: builder (commercial/residential)   score if built: 4
+- fails only: still trading — Active ABN (trading name, 2340 NSW, checked 2026-12-09), but no hours published anywhere and no dated reviews/posts found
+- passes: no viewport, no HTTPS, table layout, dated design; established 1998, awards, projects pages (note: site returned 503 on a re-check)
+- found: 2026-12-09
+- decision: ?
+
 ## Approved (turned into leads)
 
 ## Rejected

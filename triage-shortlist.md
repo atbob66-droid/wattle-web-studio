@@ -1625,3 +1625,11 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: leemhuis@optusnet.com.au (on http://beyondthecuttingline.com.au/Contact.html)
 - YP: https://www.yellowpages.com.au/melba-act/bpp/beyond-the-cutting-line-580326834 | phone (02) 6258 0303 | years ? | hours: Mon Closed; Tue 9:00 am - 8:00 pm; Wed 9:00 am - 5:30 pm; Thu 9:00 am - 8:00 pm; Fri 9:00 am - 5:30 pm; Sat 8:00 am - 1:00 pm; Sun Closed
 - search: hairdressers:belconnen-act | swept 2026-12-09
+
+### G R Ford Constructions — Hillvue, NSW 2340
+- status: near-miss (Active ABN, no published hours or dated evidence)
+- dated score: 6 (no viewport (not mobile), © 2021, no https, table layout)
+- site: http://www.grfordconstructions.com.au
+- email: glen@grfordconstructions.com.au (on http://www.grfordconstructions.com.au/contact.html)
+- YP: https://www.yellowpages.com.au/hillvue-nsw/bpp/g-r-ford-constructions-580828204 | phone 0407 014 018 | years ? | hours: none on YP
+- search: carpet-cleaning:tamworth-nsw | swept 2026-12-09
