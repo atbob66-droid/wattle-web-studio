@@ -1673,3 +1673,35 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: meechconstructions@bigpond.com (on http://www.meechconstructions.com.au)
 - YP: https://www.yellowpages.com.au/millbank-qld/bpp/meech-a-j-580308282 | phone (07) 4154 3134 | years 23 | hours: none on YP
 - search: builders-building-contractors:bundaberg-qld | swept 2026-12-09
+
+### Bunbury Industrial Controls Pty Ltd — Davenport, WA 6230
+- status: to check
+- dated score: 5 (© 2015, no https, jquery 1.11)
+- site: http://www.bic.com.au
+- email: bic@bic.com.au (on http://www.bic.com.au)
+- YP: https://www.yellowpages.com.au/davenport-wa/bpp/bunbury-industrial-controls-pty-ltd-580829989 | phone (08) 9725 4050 | years ? | hours: none on YP
+- search: electricians-electrical-contractors:collie-wa | swept 2026-12-09
+
+### Gawler South Bakery — Gawler South, SA 5118
+- status: to check
+- dated score: 5 (no viewport (not mobile), no © year, font/center/frames)
+- site: https://gawlersouthbakery.com.au
+- email: admin@gawlersouthbakery.com.au (on https://gawlersouthbakery.com.au)
+- YP: https://www.yellowpages.com.au/gawler-south-sa/bpp/gawler-south-bakery-580400572 | phone (08) 8522 2398 | years ? | hours: none on YP
+- search: bakeries:gawler-sa | swept 2026-12-09
+
+### Paul Tall & Co — Londonderry, NSW 2753
+- status: to check
+- dated score: 4 (no viewport (not mobile), © 2026, generator: WordPress 4.9.26)
+- site: https://www.paultall.com.au/
+- email: paul.tall@bigpond.com (on https://www.paultall.com.au/contact/)
+- YP: https://www.yellowpages.com.au/londonderry-nsw/bpp/paul-tall-co-580642912 | phone (02) 4777 5344 | years ? | hours: Mon - Fri 8:00 am - 5:00 pm
+- search: caravan-repairs:lithgow-nsw | swept 2026-12-09
+
+### BakerST — Williamstown, SA 5351
+- status: to check
+- dated score: 3 (no viewport (not mobile), no © year, few photos)
+- site: https://www.bakerst.biz/
+- email: bisfor@bakerst.com.au (on https://www.bakerst.biz/)
+- YP: https://www.yellowpages.com.au/williamstown-sa/bpp/bakerst-580852252 | phone (08) 8524 6246 | years ? | hours: none on YP
+- search: bakeries:gawler-sa | swept 2026-12-09
