@@ -214,3 +214,4 @@ Format: `- YYYY-MM-DD | trade | town | STATE | candidates checked | leads saved`
 - 2026-12-09 | triage sweep (40 pairs) | various | all | 120 sites checked | 0 leads saved so far
 - 2026-12-09 | sweep 2 result | 3 shortlisted (Grrr ind near-miss; hngreatsteel, Gold City rejected) | 0 leads saved
 - 2026-12-09 | triage sweep (40 pairs) | various | all | 105 | 0
+- 2026-12-09 | triage sweep (40 pairs) | various | all | 69 | 0
