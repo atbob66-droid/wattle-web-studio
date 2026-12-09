@@ -1691,7 +1691,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: bakeries:gawler-sa | swept 2026-12-09
 
 ### Paul Tall & Co — Londonderry, NSW 2753
-- status: to check
+- status: lead saved
 - dated score: 4 (no viewport (not mobile), © 2026, generator: WordPress 4.9.26)
 - site: https://www.paultall.com.au/
 - email: paul.tall@bigpond.com (on https://www.paultall.com.au/contact/)
