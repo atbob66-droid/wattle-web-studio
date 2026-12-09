@@ -1619,7 +1619,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: carpet-cleaning:fyshwick-act | swept 2026-12-09
 
 ### Beyond The Cutting Line — Melba, ACT 2615
-- status: to check
+- status: rejected: site blocks automated access (Mod_Security), content/trading could not be verified
 - dated score: 5 (no viewport (not mobile), no © year, no https, jquery 1.5)
 - site: http://beyondthecuttingline.com.au
 - email: leemhuis@optusnet.com.au (on http://beyondthecuttingline.com.au/Contact.html)
