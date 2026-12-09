@@ -1617,3 +1617,11 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: onecall@onecallproperty.com.au (on https://onecallproperty.com.au/)
 - YP: https://www.yellowpages.com.au/wanniassa-act/bpp/one-call-property-services-network-pty-ltd-580731178 | phone (02) 6162 3340 | years 27 | hours: Mon - Fri 9:00 am - 5:00 pm
 - search: carpet-cleaning:fyshwick-act | swept 2026-12-09
+
+### Beyond The Cutting Line — Melba, ACT 2615
+- status: to check
+- dated score: 5 (no viewport (not mobile), no © year, no https, jquery 1.5)
+- site: http://beyondthecuttingline.com.au
+- email: leemhuis@optusnet.com.au (on http://beyondthecuttingline.com.au/Contact.html)
+- YP: https://www.yellowpages.com.au/melba-act/bpp/beyond-the-cutting-line-580326834 | phone (02) 6258 0303 | years ? | hours: Mon Closed; Tue 9:00 am - 8:00 pm; Wed 9:00 am - 5:30 pm; Thu 9:00 am - 8:00 pm; Fri 9:00 am - 5:30 pm; Sat 8:00 am - 1:00 pm; Sun Closed
+- search: hairdressers:belconnen-act | swept 2026-12-09

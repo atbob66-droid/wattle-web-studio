@@ -216,3 +216,4 @@ Format: `- YYYY-MM-DD | trade | town | STATE | candidates checked | leads saved`
 - 2026-12-09 | triage sweep (40 pairs) | various | all | 105 | 0
 - 2026-12-09 | triage sweep (40 pairs) | various | all | 69 | 0
 - 2026-12-09 | triage sweep (40 pairs) | various | all | 136 sites checked | 0 leads saved
+- 2026-12-09 | triage sweep (40 pairs) | various | all | 85 sites checked | 0 leads saved
