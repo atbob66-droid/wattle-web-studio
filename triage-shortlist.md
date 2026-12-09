@@ -1569,3 +1569,51 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: sales@studiocraftframeworks.com (on https://www.studiocraftframeworks.com.au/)
 - YP: https://www.yellowpages.com.au/braeside-vic/bpp/studio-craft-frameworks-of-mordialloc-580846869 | phone (03) 9588 0096 | years ? | hours: Mon - Fri 10:00 am - 5:30 pm; Sat - Sun 10:00 am - 4:00 pm
 - search: picture-framers:leongatha-vic | swept 2026-12-09
+
+### Anchor Point Retirement Village — Warrnambool, VIC 3280
+- status: to check
+- dated score: 7 (no viewport (not mobile), © 2010, no https, gen: Pegboard)
+- site: http://www.endeavourliving.com.au
+- email: tscarborough@endeavourliving.com.au (on http://www.endeavourliving.com.au/contactus.aspx)
+- YP: https://www.yellowpages.com.au/warrnambool-vic/bpp/anchor-point-retirement-village-580271814?lid=1002195813307 | phone (03) 5564 4512 | years ? | hours: Mon - Fri 9:00 am - 5:00 pm; Sat - Sun Closed
+- search: hairdressers:warrnambool-vic | swept 2026-12-09
+
+### Cooloola Coast Cabinets — Scrubby Creek, QLD 4570
+- status: to check
+- dated score: 7 (no viewport (not mobile), no © year, font/center/frames, jquery 1.8, weebly)
+- site: https://www.cooloolacoastcabinets.com/
+- email: cc_cabinets@bigpond.com (on https://www.cooloolacoastcabinets.com/contact-us.html)
+- YP: https://www.yellowpages.com.au/scrubby-creek-qld/bpp/cooloola-coast-cabinets-580280148 | phone 0412 207 269 | years 20 | hours: Mon - Fri 7:00 am - 5:00 pm; Sat - Sun Closed
+- search: joinery:gympie-qld | swept 2026-12-09
+
+### Loader Constructions — Moss Vale, NSW 2577
+- status: to check
+- dated score: 5 (© 2014, no https, jquery 1.9, gen: WordPress 5.1.19)
+- site: http://loaderconstructions.com.au/
+- email: terry@loaderconstructions.com.au (on http://loaderconstructions.com.au/)
+- YP: https://www.yellowpages.com.au/moss-vale-nsw/bpp/loader-constructions-580854271 | phone (02) 4869 1800 | years ? | hours: none on YP
+- search: builders-building-contractors:goulburn-nsw | swept 2026-12-09
+
+### Metro Carpet Cleaning Services — Doreen, VIC 3754
+- status: to check
+- dated score: 5 (© 2015, generator: WordPress 3.9.40)
+- site: https://metrocleaningservices.com.au/
+- email: nirojay@metrocleaningservices.com.au (on https://metrocleaningservices.com.au/contact-us)
+- YP: https://www.yellowpages.com.au/doreen-vic/bpp/metro-carpet-cleaning-services-580851638 | phone (03) 9717 3491 | years ? | hours: none on YP
+- search: carpet-cleaning:seymour-vic | swept 2026-12-09
+
+### Aussie Duo Cleaning Service — Belconnen, ACT 2617
+- status: to check
+- dated score: 3 (© 2013)
+- site: https://aussieduocleaningservice.com.au
+- email: info@aussieduocleaningservice.com.au (on https://aussieduocleaningservice.com.au)
+- YP: https://www.yellowpages.com.au/belconnen-act/bpp/aussie-duo-cleaning-service-582232527 | phone 0467 238 431 | years ? | hours: Mon - Sat 7:00 am - 7:00 pm; Sun Closed
+- search: carpet-cleaning:fyshwick-act | swept 2026-12-09
+
+### One Call Property Services Network Pty Ltd — Wanniassa, ACT 2903
+- status: to check
+- dated score: 3 (© 2015)
+- site: https://onecallproperty.com.au/
+- email: onecall@onecallproperty.com.au (on https://onecallproperty.com.au/)
+- YP: https://www.yellowpages.com.au/wanniassa-act/bpp/one-call-property-services-network-pty-ltd-580731178 | phone (02) 6162 3340 | years 27 | hours: Mon - Fri 9:00 am - 5:00 pm
+- search: carpet-cleaning:fyshwick-act | swept 2026-12-09
