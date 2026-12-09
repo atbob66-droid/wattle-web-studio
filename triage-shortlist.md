@@ -1665,3 +1665,11 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: austuv@austuv.com.au (on https://www.austuv.com.au)
 - YP: https://www.yellowpages.com.au/cheltenham-vic/bpp/uvs-ultra-violet-pty-ltd-577889865 | phone (03) 9553 5000 | years ? | hours: Mon - Fri 9:00 am - 5:00 pm; Sat - Sun Closed
 - search: carpet-cleaning:warragul-vic | swept 2026-12-09
+
+### Meech A J — Millbank, QLD 4670
+- status: to check
+- dated score: 3 (no © year, no https, generator: WordPress 4.9.26, few photos)
+- site: http://www.meechconstructions.com.au
+- email: meechconstructions@bigpond.com (on http://www.meechconstructions.com.au)
+- YP: https://www.yellowpages.com.au/millbank-qld/bpp/meech-a-j-580308282 | phone (07) 4154 3134 | years 23 | hours: none on YP
+- search: builders-building-contractors:bundaberg-qld | swept 2026-12-09
