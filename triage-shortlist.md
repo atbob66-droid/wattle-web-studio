@@ -1667,7 +1667,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: carpet-cleaning:warragul-vic | swept 2026-12-09
 
 ### Meech A J — Millbank, QLD 4670
-- status: to check
+- status: rejected: site looks clean and reasonably modern (4 pages, only no-https), no hours published anywhere found
 - dated score: 3 (no © year, no https, generator: WordPress 4.9.26, few photos)
 - site: http://www.meechconstructions.com.au
 - email: meechconstructions@bigpond.com (on http://www.meechconstructions.com.au)
