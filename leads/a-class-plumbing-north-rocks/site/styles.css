@@ -76,7 +76,7 @@ p { margin: 0 0 var(--s2); }
 /* header */
 .site-head { position: sticky; top: 0; z-index: 50; background: var(--navy); color: #fff; box-shadow: 0 2px 0 var(--blue); }
 .head-in { display: flex; align-items: center; gap: var(--s3); min-height: 74px; }
-.brand { display: inline-flex; align-items: center; gap: .65rem; color: #fff; text-decoration: none; margin-right: auto; }
+.brand { min-width: 0; display: inline-flex; align-items: center; gap: .65rem; color: #fff; text-decoration: none; margin-right: auto; }
 .brand:hover { color: #fff; }
 .drop-logo { width: 34px; height: 41px; flex: none; }
 .brand-t { display: flex; flex-direction: column; line-height: 1.1; }
@@ -181,7 +181,8 @@ p { margin: 0 0 var(--s2); }
 .svc-list strong { display: block; font-family: var(--f-d); color: var(--ink); font-size: 1.15rem; }
 .svc-list li span:last-child { color: var(--muted); }
 .framed { display: flex; gap: var(--s2); margin: var(--s4) 0 0; align-items: flex-end; flex-wrap: wrap; }
-.framed img { border-radius: 8px; border: 6px solid #fff; box-shadow: var(--shadow); max-height: 263px; width: auto; }
+.framed { flex-wrap: nowrap; }
+.framed img { border-radius: 8px; border: 6px solid #fff; box-shadow: var(--shadow); height: 220px; width: auto; min-width: 0; object-fit: cover; }
 .dom-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; }
 .dom-grid li { display: flex; align-items: center; gap: .8rem; background: rgba(255, 255, 255, .07); border: 1px solid rgba(255, 255, 255, .14); border-radius: 8px; padding: 1rem; color: #fff; font-weight: 600; }
 .dom-grid .i { color: var(--blue-l); width: 1.5rem; height: 1.5rem; }
@@ -327,6 +328,16 @@ input:focus, select:focus, textarea:focus { border-color: var(--blue-t); outline
   .form-card { padding: var(--s3) 1.1rem; }
   .bc-n { font-size: 1.7rem; }
   .cta-band .btns .btn { width: 100%; }
-  .framed img { max-height: 200px; }
+  .framed { gap: .6rem; }
+  .framed img { height: 150px; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+.docket-top span { white-space: nowrap; }
+@media (max-width: 480px) {
+  .brand-s { display: none; }
+  .head-in { flex-wrap: wrap; }
+  .menu-btn { margin-left: auto; }
+  .docket-top { font-size: .68rem; letter-spacing: .08em; padding-inline: 1rem; }
+  .docket-img, .docket-rows { margin-inline: 1rem; padding-inline: 0; }
+  .docket-rows dt { font-size: .9rem; }
+}
