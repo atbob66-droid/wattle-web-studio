@@ -1537,3 +1537,35 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: goldcitysteering@yahoo.com.au (on https://goldcitysteering.com.au)
 - YP: https://www.yellowpages.com.au/gympie-qld/bpp/gold-city-steering-suspension-579696169?lid=1002194762730 | phone (07) 5321 3076 | years 32 | hours: Mon - Fri 8:00 am - 5:00 pm; Sat - Sun Closed
 - search: panel-beaters:gympie-qld | swept 2026-12-08
+
+### Plumber Bendigo — Bendigo, VIC 3550
+- status: to check
+- dated score: 6 (© 2021, table layout, font/center/frames, jquery 1.8, weebly)
+- site: https://www.plumbingbendigo.com.au/
+- email: info@plumbingbendigo.com.au (on https://www.plumbingbendigo.com.au/)
+- YP: https://www.yellowpages.com.au/bendigo-vic/bpp/plumber-bendigo-581083755 | phone (03) 7018 4529 | years ? | hours: none on YP
+- search: plumbers-gasfitters:castlemaine-vic | swept 2026-12-09
+
+### HMJ Electrical — Golden Grove, SA 5125
+- status: to check
+- dated score: 3 (no © year, font/center/frames, weebly)
+- site: https://hmjelectrical.weebly.com/
+- email: danny@hmjelectrical.com.au (on https://hmjelectrical.weebly.com/contact.html)
+- YP: https://www.yellowpages.com.au/golden-grove-sa/bpp/hmj-electrical-580956819 | phone 0481 859 045 | years ? | hours: Mon - Fri 7:00 am - 5:00 pm; Sat 8:00 am - 1:30 pm; Sun Closed
+- search: electricians-electrical-contractors:gawler-sa | swept 2026-12-09
+
+### Sandhurst Air Conditioning & Plumbing — Bendigo, VIC 3550
+- status: to check
+- dated score: 3 (no viewport (not mobile), no © year)
+- site: https://sandhurstair.com.au
+- email: sandhurstair@bigpond.com (on https://sandhurstair.com.au/contactus.html)
+- YP: https://www.yellowpages.com.au/bendigo-vic/bpp/sandhurst-air-conditioning-plumbing-576471821 | phone (03) 5443 8377 | years 38 | hours: Mon - Fri 8:00 am - 5:30 pm; Sat - Sun Closed
+- search: plumbers-gasfitters:castlemaine-vic | swept 2026-12-09
+
+### Studio Craft Frameworks of Mordialloc — Braeside, VIC 3195
+- status: to check
+- dated score: 3 (no viewport (not mobile), © 2026, table layout)
+- site: https://www.studiocraftframeworks.com.au/
+- email: sales@studiocraftframeworks.com (on https://www.studiocraftframeworks.com.au/)
+- YP: https://www.yellowpages.com.au/braeside-vic/bpp/studio-craft-frameworks-of-mordialloc-580846869 | phone (03) 9588 0096 | years ? | hours: Mon - Fri 10:00 am - 5:30 pm; Sat - Sun 10:00 am - 4:00 pm
+- search: picture-framers:leongatha-vic | swept 2026-12-09
