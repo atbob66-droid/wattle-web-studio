@@ -1571,7 +1571,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: picture-framers:leongatha-vic | swept 2026-12-09
 
 ### Anchor Point Retirement Village — Warrnambool, VIC 3280
-- status: to check
+- status: rejected: retirement village (Endeavour Living, charity/aged care, skip list)
 - dated score: 7 (no viewport (not mobile), © 2010, no https, gen: Pegboard)
 - site: http://www.endeavourliving.com.au
 - email: tscarborough@endeavourliving.com.au (on http://www.endeavourliving.com.au/contactus.aspx)
@@ -1579,7 +1579,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: hairdressers:warrnambool-vic | swept 2026-12-09
 
 ### Cooloola Coast Cabinets — Scrubby Creek, QLD 4570
-- status: to check
+- status: rejected: ABN not found on site/ambiguous in ABN Lookup, hours only "by appointment" - no 2 dated trading proofs
 - dated score: 7 (no viewport (not mobile), no © year, font/center/frames, jquery 1.8, weebly)
 - site: https://www.cooloolacoastcabinets.com/
 - email: cc_cabinets@bigpond.com (on https://www.cooloolacoastcabinets.com/contact-us.html)
@@ -1587,7 +1587,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: joinery:gympie-qld | swept 2026-12-09
 
 ### Loader Constructions — Moss Vale, NSW 2577
-- status: to check
+- status: near-miss (trading: Active ABN 2026-12-09, no hours or dated evidence)
 - dated score: 5 (© 2014, no https, jquery 1.9, gen: WordPress 5.1.19)
 - site: http://loaderconstructions.com.au/
 - email: terry@loaderconstructions.com.au (on http://loaderconstructions.com.au/)
@@ -1595,7 +1595,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: builders-building-contractors:goulburn-nsw | swept 2026-12-09
 
 ### Metro Carpet Cleaning Services — Doreen, VIC 3754
-- status: to check
+- status: rejected: no ABN/hours/dated evidence, trading not provable
 - dated score: 5 (© 2015, generator: WordPress 3.9.40)
 - site: https://metrocleaningservices.com.au/
 - email: nirojay@metrocleaningservices.com.au (on https://metrocleaningservices.com.au/contact-us)
@@ -1603,7 +1603,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: carpet-cleaning:seymour-vic | swept 2026-12-09
 
 ### Aussie Duo Cleaning Service — Belconnen, ACT 2617
-- status: to check
+- status: rejected: modern Next.js site
 - dated score: 3 (© 2013)
 - site: https://aussieduocleaningservice.com.au
 - email: info@aussieduocleaningservice.com.au (on https://aussieduocleaningservice.com.au)
@@ -1611,7 +1611,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: carpet-cleaning:fyshwick-act | swept 2026-12-09
 
 ### One Call Property Services Network Pty Ltd — Wanniassa, ACT 2903
-- status: to check
+- status: rejected: modern-enough B2B network site, only one problem
 - dated score: 3 (© 2015)
 - site: https://onecallproperty.com.au/
 - email: onecall@onecallproperty.com.au (on https://onecallproperty.com.au/)

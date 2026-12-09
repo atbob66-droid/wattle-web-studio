@@ -12,6 +12,15 @@ Approved section; `no` entries move to Rejected and are never suggested again.
 
 ## Waiting for Robert
 
+### Loader Constructions — Moss Vale, NSW
+- website: http://loaderconstructions.com.au/
+- email: terry@loaderconstructions.com.au (published on http://loaderconstructions.com.au/)
+- trade: builder (residential & commercial)   score if built: 4
+- fails only: still trading — Active ABN 17 003 757 426 (checked 2026-12-09), but no opening hours or dated reviews/posts found anywhere
+- passes: © 2014 WordPress 5.1 theme, no HTTPS, dated layout, galleries and company details available (since 1985, licence R97409)
+- found: 2026-12-09
+- decision: ?
+
 ### Coach House Boarding Kennels & Cattery — Broadford, VIC
 - website: http://coachhousekennels.com.au/
 - email: info@coachhousekennels.com.au (published on http://coachhousekennels.com.au/)
