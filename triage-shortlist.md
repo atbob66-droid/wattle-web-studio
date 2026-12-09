@@ -1633,3 +1633,35 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: glen@grfordconstructions.com.au (on http://www.grfordconstructions.com.au/contact.html)
 - YP: https://www.yellowpages.com.au/hillvue-nsw/bpp/g-r-ford-constructions-580828204 | phone 0407 014 018 | years ? | hours: none on YP
 - search: carpet-cleaning:tamworth-nsw | swept 2026-12-09
+
+### Fusion Solar & Electrical — Railway Estate, QLD 4810
+- status: rejected: ABN cancelled 2017 (trust), no dated trading evidence
+- dated score: 7 (no viewport (not mobile), © 2012, no https)
+- site: http://www.fusionsolar.net/index.php
+- email: info@fusionsolar.net (on http://www.fusionsolar.net/index.php)
+- YP: https://www.yellowpages.com.au/railway-estate-qld/bpp/fusion-solar-electrical-580701458 | phone 0413 254 834 | years 15 | hours: Mon - Fri 8:00 am - 5:00 pm; Sat - Sun Closed
+- search: electricians-electrical-contractors:ayr-qld | swept 2026-12-09
+
+### 3 x Davidson Pty Ltd — St Andrews Beach, VIC 3941
+- status: rejected: no dated trading evidence, thin content
+- dated score: 6 (© 2016, no https, generator: WordPress 4.6.1)
+- site: http://www.acleanerpeninsula.com.au
+- email: office@acleanerpeninsula.com.au (on http://www.acleanerpeninsula.com.au)
+- YP: https://www.yellowpages.com.au/st-andrews-beach-vic/bpp/3-x-davidson-pty-ltd-580393289 | phone (03) 5988 6820 | years ? | hours: Mon - Sun 8:00 am - 5:00 pm
+- search: carpet-cleaning:warragul-vic | swept 2026-12-09
+
+### Lardner Bros. — Ararat, VIC 3377
+- status: rejected: bot-blocked (JS challenge), site unreadable
+- dated score: 4 (no viewport (not mobile), no © year, no https)
+- site: http://www.lardnerbros.com.au
+- email: ararat@lardnerbros.com.au (on http://www.lardnerbros.com.au)
+- YP: https://www.yellowpages.com.au/ararat-vic/bpp/lardner-bros-579707137 | phone (03) 5352 1074 | years ? | hours: Mon - Fri 9:00 am - 5:30 pm; Sat 9:00 am - 12:00 pm; Sun Closed
+- search: locksmiths:horsham-vic | swept 2026-12-09
+
+### UVS Ultra Violet Pty Ltd — Cheltenham, VIC 3192
+- status: rejected: manufacturer incl. phototherapy equipment, no trading evidence checked
+- dated score: 4 (no viewport (not mobile), no © year, jquery 1.4, gen: WYSIWYG Web Builder - http://www.wysiwygwebbuilder.com)
+- site: https://www.austuv.com.au
+- email: austuv@austuv.com.au (on https://www.austuv.com.au)
+- YP: https://www.yellowpages.com.au/cheltenham-vic/bpp/uvs-ultra-violet-pty-ltd-577889865 | phone (03) 9553 5000 | years ? | hours: Mon - Fri 9:00 am - 5:00 pm; Sat - Sun Closed
+- search: carpet-cleaning:warragul-vic | swept 2026-12-09
