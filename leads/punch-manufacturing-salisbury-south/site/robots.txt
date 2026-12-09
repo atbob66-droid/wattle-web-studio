@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.punchmanufacturing.com.au/sitemap.xml
