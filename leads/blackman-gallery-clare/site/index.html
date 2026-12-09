@@ -14,9 +14,8 @@
 <meta name="theme-color" content="#f7f4ef">
 <link rel="icon" href="favicon.png" sizes="32x32">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&amp;family=Figtree:wght@400;600&amp;display=swap">
+<link rel="preload" href="fonts/figtree-400-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts.css">
 <link rel="stylesheet" href="styles.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ArtGallery","name":"Blackman Gallery","description":"Family-owned custom picture framers since 1995, with a gallery, giclée and fine-art printing, high-resolution art reproductions and photo restoration in Clare, South Australia.","url":"https://www.blackmangallery.com.au/","telephone":"+61 8 8842 1444","email":"info@blackmangallery.com.au","image":"https://www.blackmangallery.com.au/images/og-image.jpg","logo":"https://www.blackmangallery.com.au/apple-touch-icon.png","address":{"@type":"PostalAddress","streetAddress":"130A Main North Road","addressLocality":"Clare","addressRegion":"SA","postalCode":"5453","addressCountry":"AU"},"founder":[{"@type":"Person","name":"Lyell Blackman"},{"@type":"Person","name":"Julie Blackman"}]}</script>
 </head>
@@ -24,7 +23,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-head">
   <div class="wrap head-in">
-    <a class="brand" href="index.html"><img src="images/blackman-logo.png" width="234" height="244" alt=""><span class="brand-t"><span class="brand-n">blackman <span>gallery</span></span><span class="brand-s">Framing &middot; Printing &middot; Clare SA</span></span><span class="sr">, home</span></a>
+    <a class="brand" href="index.html"><img decoding="async" src="images/blackman-mark.webp" width="136" height="206" alt=""><span class="brand-t"><span class="brand-n">blackman <span>gallery</span></span><span class="brand-s">Framing &middot; Printing &middot; Clare SA</span></span><span class="sr">, home</span></a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><span class="bars" aria-hidden="true"></span>Menu</button>
     <nav id="site-nav" class="nav" aria-label="Main"><ul><li><a href="index.html" aria-current="page">Home</a></li><li><a href="framing.html">Framing</a></li><li><a href="printing.html">Printing</a></li><li><a href="artists.html">Artists</a></li><li><a href="photographers.html">Photographers</a></li><li><a href="restorations.html">Restorations</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
     <a class="btn btn-pink head-phone" href="tel:+61888421444"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span>(08) 8842 1444</span></a>
@@ -40,7 +39,7 @@
       <div class="btns"><a class="btn btn-pink btn-lg" href="tel:+61888421444"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span>Call (08) 8842 1444</span></a><a class="btn btn-line btn-lg" href="https://www.google.com/maps/search/?api=1&amp;query=Blackman+Gallery+130A+Main+North+Road+Clare+SA+5453"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>Get directions</span></a></div>
     </div>
     <figure class="work hero-work">
-      <div class="frame"><div class="mat"><img src="images/gallery-interior.jpg" alt="Inside Blackman Gallery: framed paintings on white walls, glassware on plinths and a polished timber floor"></div></div>
+      <div class="frame"><div class="mat"><img decoding="async" fetchpriority="high" width="958" height="356" srcset="images/gallery-interior-800.webp 800w, images/gallery-interior.webp 958w" sizes="(max-width: 900px) 100vw, 900px" src="images/gallery-interior.webp" alt="Inside Blackman Gallery: framed paintings on white walls, glassware on plinths and a polished timber floor"></div></div>
       <figcaption class="label"><span class="label-t">The gallery</span><span class="label-m">130A Main North Road, Clare &middot; photograph, Blackman Gallery</span></figcaption>
     </figure>
   </div>
@@ -68,11 +67,11 @@
     </div>
     <div class="split-media pair">
       <figure class="work tall">
-  <div class="frame"><div class="mat"><img src="images/gallery-gate.jpg" alt="The front gate and path leading to Blackman Gallery"></div></div>
+  <div class="frame"><div class="mat"><img decoding="async" loading="lazy" width="300" height="450" src="images/gallery-gate.webp" alt="The front gate and path leading to Blackman Gallery"></div></div>
   <figcaption class="label"><span class="label-t">The front gate</span><span class="label-m">Main North Road, Clare</span></figcaption>
 </figure>
       <figure class="work tall">
-  <div class="frame"><div class="mat"><img src="images/frame-mouldings.jpg" alt="Close-up of mitred frame moulding samples in timber, black and gold"></div></div>
+  <div class="frame"><div class="mat"><img decoding="async" loading="lazy" width="300" height="450" src="images/frame-mouldings.webp" alt="Close-up of mitred frame moulding samples in timber, black and gold"></div></div>
   <figcaption class="label"><span class="label-t">Mouldings</span><span class="label-m">a few of our frame samples</span></figcaption>
 </figure>
     </div>
@@ -104,27 +103,27 @@
     </div>
     <div class="hang">
       <figure class="work ">
-  <div class="frame"><div class="mat"><img src="images/framed-colourful-buildings.jpg" alt="Framed painting of colourful buildings on a black background"></div></div>
+  <div class="frame"><div class="mat"><img decoding="async" loading="lazy" width="400" height="397" src="images/framed-colourful-buildings.webp" alt="Framed painting of colourful buildings on a black background"></div></div>
   <figcaption class="label"><span class="label-t">Colourful buildings</span><span class="label-m">framed artwork</span></figcaption>
 </figure>
       <figure class="work ">
-  <div class="frame"><div class="mat"><img src="images/framed-orange-daisies.jpg" alt="Framed textured painting of white daisies on burnt orange"></div></div>
+  <div class="frame"><div class="mat"><img decoding="async" loading="lazy" width="400" height="398" src="images/framed-orange-daisies.webp" alt="Framed textured painting of white daisies on burnt orange"></div></div>
   <figcaption class="label"><span class="label-t">Orange daisies</span><span class="label-m">framed artwork</span></figcaption>
 </figure>
       <figure class="work ">
-  <div class="frame"><div class="mat"><img src="images/framed-seagulls.jpg" alt="Framed painting of seagulls in flight on blue"></div></div>
+  <div class="frame"><div class="mat"><img decoding="async" loading="lazy" width="400" height="398" src="images/framed-seagulls.webp" alt="Framed painting of seagulls in flight on blue"></div></div>
   <figcaption class="label"><span class="label-t">Seagulls</span><span class="label-m">framed artwork</span></figcaption>
 </figure>
       <figure class="work ">
-  <div class="frame"><div class="mat"><img src="images/framed-opera-house.jpg" alt="Framed naive painting of the Sydney Opera House with vintage cars"></div></div>
+  <div class="frame"><div class="mat"><img decoding="async" loading="lazy" width="400" height="377" src="images/framed-opera-house.webp" alt="Framed naive painting of the Sydney Opera House with vintage cars"></div></div>
   <figcaption class="label"><span class="label-t">Sydney Opera House</span><span class="label-m">framed artwork</span></figcaption>
 </figure>
       <figure class="work ">
-  <div class="frame"><div class="mat"><img src="images/framed-purple-red-green.jpg" alt="Framed abstract painting in purple, red and green"></div></div>
+  <div class="frame"><div class="mat"><img decoding="async" loading="lazy" width="400" height="399" src="images/framed-purple-red-green.webp" alt="Framed abstract painting in purple, red and green"></div></div>
   <figcaption class="label"><span class="label-t">Purple, red, green</span><span class="label-m">framed artwork</span></figcaption>
 </figure>
       <figure class="work ">
-  <div class="frame"><div class="mat"><img src="images/framed-yellow-olive-purple.jpg" alt="Framed abstract painting in yellow, olive and purple"></div></div>
+  <div class="frame"><div class="mat"><img decoding="async" loading="lazy" width="400" height="395" src="images/framed-yellow-olive-purple.webp" alt="Framed abstract painting in yellow, olive and purple"></div></div>
   <figcaption class="label"><span class="label-t">Yellow, olive, purple</span><span class="label-m">framed artwork</span></figcaption>
 </figure>
     </div>
@@ -140,8 +139,8 @@
       <p><a class="more more-light" href="restorations.html">See before and after <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
     </div>
     <div class="ba">
-      <figure><img src="images/restore-portrait-before.jpg" alt="Faded, stained studio portrait of a little girl in a red dress, before restoration"><figcaption>Before</figcaption></figure>
-      <figure><img src="images/restore-portrait-after.jpg" alt="The same portrait after restoration, with clean colour and no stains"><figcaption>After</figcaption></figure>
+      <figure><img decoding="async" loading="lazy" width="900" height="693" src="images/restore-portrait-before.webp" alt="Faded, stained studio portrait of a little girl in a red dress, before restoration"><figcaption>Before</figcaption></figure>
+      <figure><img decoding="async" loading="lazy" width="900" height="694" src="images/restore-portrait-after.webp" alt="The same portrait after restoration, with clean colour and no stains"><figcaption>After</figcaption></figure>
     </div>
   </div>
 </section>
@@ -149,7 +148,7 @@
 <section class="section">
   <div class="wrap visit">
     <figure class="work visit-work">
-      <div class="frame"><div class="mat"><img src="images/gallery-shopfront.jpg" alt="Blackman Gallery's modern building and forecourt on Main North Road, Clare"></div></div>
+      <div class="frame"><div class="mat"><img decoding="async" loading="lazy" width="600" height="194" src="images/gallery-shopfront.webp" alt="Blackman Gallery's modern building and forecourt on Main North Road, Clare"></div></div>
       <figcaption class="label"><span class="label-t">Find us</span><span class="label-m">130A Main North Road, Clare SA 5453</span></figcaption>
     </figure>
     <div class="visit-text">

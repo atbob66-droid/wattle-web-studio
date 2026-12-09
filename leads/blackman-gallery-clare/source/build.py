@@ -61,7 +61,7 @@ def header(file):
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-head">
   <div class="wrap head-in">
-    <a class="brand" href="index.html"><img src="images/blackman-logo.png" width="234" height="244" alt=""><span class="brand-t"><span class="brand-n">blackman <span>gallery</span></span><span class="brand-s">Framing &middot; Printing &middot; Clare SA</span></span><span class="sr">, home</span></a>
+    <a class="brand" href="index.html"><img src="images/blackman-mark.png" width="136" height="206" alt=""><span class="brand-t"><span class="brand-n">blackman <span>gallery</span></span><span class="brand-s">Framing &middot; Printing &middot; Clare SA</span></span><span class="sr">, home</span></a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><span class="bars" aria-hidden="true"></span>Menu</button>
     <nav id="site-nav" class="nav" aria-label="Main"><ul>{items}</ul></nav>
     <a class="btn btn-pink head-phone" href="{TEL}">{ICON_PHONE}<span>{PHONE}</span></a>
@@ -468,10 +468,10 @@ page_hero("Photo restoration", "Your old photos, rebuilt and renewed",
   <div class="wrap">
     <div class="sec-head"><p class="kicker">Before and after</p><h2>Some of our restorations</h2></div>
     <div class="ba-list">
+      {ba("street", "Faded, scratched panorama of an early country street", "The country street panorama restored", "Early country street", "wide")}
       {ba("portrait", "Studio portrait of a little girl, faded and stained", "The same portrait restored with clean, even colour", "Studio portrait")}
       {ba("wedding", "Wedding portrait badly flaked and damaged", "The wedding portrait fully restored", "Wedding portrait")}
       {ba("train", "Faded old photograph of a steam train at a station", "The steam train photograph restored with clear contrast", "Steam train at the station")}
-      {ba("street", "Faded, scratched panorama of an early country street", "The country street panorama restored", "Early country street", "wide")}
     </div>
   </div>
 </section>
