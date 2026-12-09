@@ -165,6 +165,10 @@ ul{padding-left:1.2em}
 @media (min-width:62em){.gallery{columns:4}}
 .gallery figure{break-inside:avoid;margin:0 0 .9rem;background:#fff;border:1px solid var(--line);padding:6px;border-radius:var(--r)}
 .gallery img{width:100%;border-radius:2px}
+.gallery-even{columns:auto;display:grid;grid-template-columns:repeat(2,1fr);gap:.75rem}
+@media (min-width:62em){.gallery-even{grid-template-columns:repeat(4,1fr)}}
+.gallery-even figure{margin:0}
+.gallery-even img{aspect-ratio:1/1;height:auto;object-fit:cover}
 .gallery figcaption{font-size:.88rem;line-height:1.35;color:var(--steel);padding:.45rem .15rem .1rem}
 .filter-h{display:flex;align-items:center;gap:1rem;margin:var(--s5) 0 var(--s3)}
 .filter-h:first-child{margin-top:0}

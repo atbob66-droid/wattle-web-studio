@@ -15,7 +15,7 @@
 $299 + $29/month (currently $50 setup until 31 December): a busy workshop with product lists and hours that change; they'd rather we handle updates than run hosting themselves.
 
 ## Self-review (1–5 after fixes)
-- first impression 4, phone first screen 5, typography 5, photos 4, rhythm 4, distinctive 5, better than current 5
+- first impression 4, phone first screen 5, typography 5, photos 4, rhythm 5, distinctive 5, better than current 5
 - Lighthouse (phone, site/): performance 97–100, accessibility 100, best practices 100, SEO 100
 
 ## Robert, please check
@@ -31,3 +31,4 @@ $299 + $29/month (currently $50 setup until 31 December): a busy workshop with p
 - Names or councils of recent installation projects they're happy to list.
 
 preview: https://punch-manufacturing-salisbury-south--wattle-previews.netlify.app
+polished: 2026-12-09 (Lighthouse phone: perf 94-100 / a11y 100 / bp 100 / seo 100; gallery 'General products' changed from ragged masonry to an even square grid)
