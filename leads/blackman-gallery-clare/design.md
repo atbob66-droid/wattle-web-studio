@@ -25,3 +25,5 @@ $299 + $29/month (currently $50 setup until 31 December): a small family gallery
 - Daniel's mobile 0439 403 023 is shown (published on their Artists page). His, Julie's and Lyell's personal emails are hidden by an encoder on their site, so only info@ is used.
 - "Seventeen years" on their home page is stale; the new site says "custom framers since 1995" (from their Framing page).
 - Photos are small (300–1280px, from 2013), so they're shown in frames at modest sizes. Newer, larger photos of the gallery and current exhibitions would lift it further.
+
+preview: https://blackman-gallery-clare--wattle-previews.netlify.app
