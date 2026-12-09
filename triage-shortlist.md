@@ -1539,7 +1539,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: panel-beaters:gympie-qld | swept 2026-12-08
 
 ### Plumber Bendigo — Bendigo, VIC 3550
-- status: to check
+- status: rejected: SEO lead-gen Weebly site (no business identity/ABN/address), responsive, no trading proof
 - dated score: 6 (© 2021, table layout, font/center/frames, jquery 1.8, weebly)
 - site: https://www.plumbingbendigo.com.au/
 - email: info@plumbingbendigo.com.au (on https://www.plumbingbendigo.com.au/)
@@ -1547,7 +1547,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: plumbers-gasfitters:castlemaine-vic | swept 2026-12-09
 
 ### HMJ Electrical — Golden Grove, SA 5125
-- status: to check
+- status: rejected: thin 4-page Weebly site, ABN is a family trust with no matching name (ambiguous), only YP hours as trading proof
 - dated score: 3 (no © year, font/center/frames, weebly)
 - site: https://hmjelectrical.weebly.com/
 - email: danny@hmjelectrical.com.au (on https://hmjelectrical.weebly.com/contact.html)
@@ -1555,7 +1555,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: electricians-electrical-contractors:gawler-sa | swept 2026-12-09
 
 ### Sandhurst Air Conditioning & Plumbing — Bendigo, VIC 3550
-- status: to check
+- status: rejected: 5-page near-empty site with no dated trading evidence beyond YP hours, no ABN published
 - dated score: 3 (no viewport (not mobile), no © year)
 - site: https://sandhurstair.com.au
 - email: sandhurstair@bigpond.com (on https://sandhurstair.com.au/contactus.html)
@@ -1563,7 +1563,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: plumbers-gasfitters:castlemaine-vic | swept 2026-12-09
 
 ### Studio Craft Frameworks of Mordialloc — Braeside, VIC 3195
-- status: to check
+- status: rejected: Cloudflare-blocked, can't verify site or email
 - dated score: 3 (no viewport (not mobile), © 2026, table layout)
 - site: https://www.studiocraftframeworks.com.au/
 - email: sales@studiocraftframeworks.com (on https://www.studiocraftframeworks.com.au/)
