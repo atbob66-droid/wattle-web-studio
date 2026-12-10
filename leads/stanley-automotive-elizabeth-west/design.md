@@ -25,3 +25,5 @@ $299 + $29/month (currently $50 setup until 31 December): a two-brother workshop
 - Address: their site says Elizabeth West; Yellow Pages lists Edinburgh North (same postcode 5113). The site uses their own wording.
 - Their old pages (what.html, dyno-facility.html, contact.php) will need redirects at launch to services.html, dyno.html, contact.html.
 - No privacy page: their old one was generic US boilerplate (COPPA). Can add a short one at launch if wanted.
+
+preview: https://stanley-automotive-elizabeth-west--wattle-previews.netlify.app
