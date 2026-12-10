@@ -1705,3 +1705,35 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: bisfor@bakerst.com.au (on https://www.bakerst.biz/)
 - YP: https://www.yellowpages.com.au/williamstown-sa/bpp/bakerst-580852252 | phone (08) 8524 6246 | years ? | hours: none on YP
 - search: bakeries:gawler-sa | swept 2026-12-09
+
+### C&H Glazing — Beerwah, QLD 4519
+- status: to check
+- dated score: 6 (© 2015, no https, generator: WordPress 4.2.2)
+- site: http://www.chglazing.com.au
+- email: admin@chglazing.com.au (on http://www.chglazing.com.au)
+- YP: https://www.yellowpages.com.au/beerwah-qld/bpp/c-h-glazing-580938267 | phone 0423 108 807 | years ? | hours: none on YP
+- search: glaziers:gympie-qld | swept 2026-12-10
+
+### Ross Bakery — Ross, TAS 7209
+- status: to check
+- dated score: 6 (no viewport (not mobile), no © year, table layout, font/center/frames)
+- site: https://www.rossbakery.com.au/
+- email: enquiries@rossbakery.com.au (on https://www.rossbakery.com.au/enquiries.html)
+- YP: https://www.yellowpages.com.au/ross-tas/bpp/ross-bakery-581376427 | phone (03) 6381 5246 | years ? | hours: Mon - Tue Closed; Wed - Sun 8:30 am - 3:00 pm
+- search: bakeries:launceston-tas | swept 2026-12-10
+
+### Exemplary Energy Partners — Fadden, ACT 2904
+- status: to check
+- dated score: 5 (no viewport (not mobile), no © year, no https, jquery 1.9)
+- site: http://www.exemplary.com.au
+- email: exemplary.energy@exemplary.com.au (on http://www.exemplary.com.au)
+- YP: https://www.yellowpages.com.au/fadden-act/bpp/exemplary-energy-partners-580906642 | phone (02) 6291 3391 | years 37 | hours: Mon - Fri 9:00 am - 5:00 pm; Sat - Sun Closed
+- search: pest-control:belconnen-act | swept 2026-12-10
+
+### ANR Glass — Kuluin, QLD 4558
+- status: to check
+- dated score: 3 (© 2016)
+- site: https://www.anrglass.com.au/
+- email: office@anrglass.com.au (on https://www.anrglass.com.au/)
+- YP: https://www.yellowpages.com.au/kuluin-qld/bpp/anr-glass-580709825 | phone 0414 296 545 | years ? | hours: Mon - Sun Open 24 Hours
+- search: glaziers:gympie-qld | swept 2026-12-10
