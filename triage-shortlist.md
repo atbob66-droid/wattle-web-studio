@@ -1737,3 +1737,11 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: office@anrglass.com.au (on https://www.anrglass.com.au/)
 - YP: https://www.yellowpages.com.au/kuluin-qld/bpp/anr-glass-580709825 | phone 0414 296 545 | years ? | hours: Mon - Sun Open 24 Hours
 - search: glaziers:gympie-qld | swept 2026-12-10
+
+### Stanley Automotive Services — Edinburgh North, SA 5113
+- status: lead saved
+- dated score: 5 (no viewport (not mobile), © 2020, table layout, gen: EditPlus)
+- site: https://www.stanleyautomotive.com.au/
+- email: stanleyauto@bigpond.com (on https://www.stanleyautomotive.com.au/)
+- YP: https://www.yellowpages.com.au/edinburgh-north-sa/bpp/stanley-automotive-services-580282091 | phone (08) 8255 6556 | years 45 | hours: Mon - Fri 7:30 am - 5:00 pm; Sat - Sun Closed
+- search: motor-mechanics:gawler-sa | swept 2026-12-10
