@@ -12,6 +12,15 @@ Approved section; `no` entries move to Rejected and are never suggested again.
 
 ## Waiting for Robert
 
+### Photo Mechanical Products — Edinburgh North, SA
+- website: http://www.photomech.net.au
+- email: photo@photomech.net.au (published on http://www.photomech.net.au/content/contact-us)
+- trade: screen-printed labels, aluminium plates, signage   score if built: 4
+- fails only: still trading — Active ABN (PHOTO MECHANICAL PRODUCTS PTY LTD, SA 5113, checked 2026-12-10), but no opening hours published on the site or Yellow Pages, no dated reviews/posts found
+- passes: © 2009, no viewport (not mobile), no HTTPS, dated layout; 30+ years claim, product ranges, address and contact details available
+- found: 2026-12-10
+- decision: ?
+
 ### Bunbury Industrial Controls — Davenport, WA
 - website: http://www.bic.com.au
 - email: bic@bic.com.au (published on http://www.bic.com.au and http://www.bic.com.au/contact-us.php)
