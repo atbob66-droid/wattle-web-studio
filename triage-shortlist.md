@@ -1795,7 +1795,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: screen-printers:victor-harbor-sa | swept 2026-12-10
 
 ### Bridgetown Country Cottages — Bridgetown, WA 6255
-- status: to check
+- status: rejected: no published hours, trading proof only aggregator snippets, ABN unmatched; bootstrap responsive site
 - dated score: 4 (© 2014, no https)
 - site: http://www.countrycottagesofbridgetown.com.au
 - email: enquiries@countrycottagesofbridgetown.com.au (on http://www.countrycottagesofbridgetown.com.au)
@@ -1811,7 +1811,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: builders-building-contractors:kadina-sa | swept 2026-12-10
 
 ### Tweed Cottage — Bridgetown, WA 6255
-- status: to check
+- status: rejected: page hosted on another business's domain (winthropdc.com), email not on own site
 - dated score: 4 (no © year, table layout, font/center/frames, jquery 1.11)
 - site: https://winthropdc.com/TweedCottage/
 - email: tweedcottage@winthropdc.com (on https://winthropdc.com/TweedCottage/)
