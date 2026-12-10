@@ -1817,3 +1817,27 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: tweedcottage@winthropdc.com (on https://winthropdc.com/TweedCottage/)
 - YP: https://www.yellowpages.com.au/bridgetown-wa/bpp/tweed-cottage-581079568 | phone 0410 499 464 | years ? | hours: Mon - Sun 8:00 am - 8:00 pm
 - search: hairdressers:manjimup-wa | swept 2026-12-10
+
+### 1300 4 Jumpstarts — Belgrave South, VIC 3160
+- status: rejected: no hours/dated trading evidence found, hotmail contact only
+- dated score: 7 (no viewport (not mobile), no © year, no https, table layout, font/center/frames)
+- site: http://www.roadside-assistance.com.au
+- email: roadsideassistance@hotmail.com (on http://www.roadside-assistance.com.au/a/Contact)
+- YP: https://www.yellowpages.com.au/belgrave-south-vic/bpp/1300-4-jumpstarts-580571083 | phone 1300 458 677 | years ? | hours: none on YP
+- search: auto-electricians:warragul-vic | swept 2026-12-10
+
+### Jervis Bay And Basin Locksmith — Falls Creek, NSW 2540
+- status: rejected: responsive-viewport site with little content; not enough cleanup evidence
+- dated score: 5 (© 2014, no https, jquery 1.11)
+- site: http://jervisbaylocksmith.com.au
+- email: info@jervisbaylocksmith.com.au (on http://jervisbaylocksmith.com.au)
+- YP: https://www.yellowpages.com.au/falls-creek-nsw/bpp/jervis-bay-and-basin-locksmith-581007930 | phone 0412 929 197 | years 28 | hours: Mon - Fri 8:00 am - 4:30 pm; Sat 8:00 am - 12:00 pm
+- search: locksmiths:goulburn-nsw | swept 2026-12-10
+
+### Cleavers Tyres — Taree, NSW 2430
+- status: rejected: modern responsive WordPress site
+- dated score: 3 (© 2015)
+- site: https://cleaverstyres.com.au/
+- email: sales@cleaverstyres.com.au (on https://cleaverstyres.com.au/contact/)
+- YP: https://www.yellowpages.com.au/taree-nsw/bpp/cleavers-tyres-580542619 | phone (02) 6552 3266 | years ? | hours: none on YP
+- search: agricultural-machinery:taree-nsw | swept 2026-12-10
