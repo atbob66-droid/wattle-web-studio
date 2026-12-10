@@ -1779,7 +1779,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: pest-control:cessnock-nsw | swept 2026-12-10
 
 ### Printing Edge The — Lonsdale, SA 5160
-- status: to check
+- status: lead saved
 - dated score: 8 (no viewport (not mobile), © 2012, no https, jquery 1.2)
 - site: http://www.theprintingedge.com.au
 - email: sales@theprintingedge.com.au (on http://www.theprintingedge.com.au)
@@ -1787,7 +1787,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: screen-printers:victor-harbor-sa | swept 2026-12-10
 
 ### Photo Mechanical Products — Edinburgh North, SA 5113
-- status: to check
+- status: rejected: Active ABN only, no hours published anywhere (trading proof short; cleanup ok) - not near-miss-worthy score
 - dated score: 7 (no viewport (not mobile), © 2009, no https)
 - site: http://www.photomech.net.au
 - email: photo@photomech.net.au (on http://www.photomech.net.au/content/contact-us)
@@ -1803,7 +1803,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: hairdressers:manjimup-wa | swept 2026-12-10
 
 ### Griffiths D J & H J — Riverton, SA 5412
-- status: to check
+- status: rejected: site is a one-line under-construction page, not enough content
 - dated score: 4 (no viewport (not mobile), no © year, no https, few photos)
 - site: http://www.griffithsplumbers.com.au
 - email: griffithsbuilders@bigpond.com (on http://www.griffithsplumbers.com.au)
