@@ -25,4 +25,7 @@ $299 + $29/month (currently $50 setup until 31 December): an established 8-perso
 - "Our warranty repair work is totally guaranteed for the whole life of your purchase" is their own wording from the About page, kept as published.
 - The gallery's "in the workshop / back on the road" pairs are not claimed to be the same van.
 
+- Polish 2026-12-10: accreditation logos sit in one row of three on phones (were stacked, a full screen of white space); service-card "More" links wrap neatly with their arrow; footer navy now runs to the bottom under the phone call bar (was a white strip).
+
+polished: 2026-12-10 (Lighthouse phone: perf 98-100 / a11y 100 / bp 100 / seo 100)
 preview: https://paul-tall-co-londonderry--wattle-previews.netlify.app
