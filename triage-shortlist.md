@@ -1899,7 +1899,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: landscape-gardeners:leongatha-vic | swept 2026-12-10
 
 ### Hillside Abattoirs — Hillside, WA 6312
-- status: to check
+- status: rejected: large export meat processor, responsive modern theme, no hours or dated trading evidence
 - dated score: 4 (© 2021, no https, font/center/frames)
 - site: http://hillsidemeats.com.au/
 - email: info@hillsidemeats.com.au (on https://hillsidemeats.com.au/contact/locations/)
