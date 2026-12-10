@@ -24,3 +24,5 @@ $299 + $29/month (currently $50 setup until 31 December): an established 8-perso
 - Hours (Mon–Fri 8am–5pm) come from their About page and Yellow Pages; weekends shown as closed because neither lists weekend hours.
 - "Our warranty repair work is totally guaranteed for the whole life of your purchase" is their own wording from the About page, kept as published.
 - The gallery's "in the workshop / back on the road" pairs are not claimed to be the same van.
+
+preview: https://paul-tall-co-londonderry--wattle-previews.netlify.app
