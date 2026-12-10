@@ -1841,3 +1841,59 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: sales@cleaverstyres.com.au (on https://cleaverstyres.com.au/contact/)
 - YP: https://www.yellowpages.com.au/taree-nsw/bpp/cleavers-tyres-580542619 | phone (02) 6552 3266 | years ? | hours: none on YP
 - search: agricultural-machinery:taree-nsw | swept 2026-12-10
+
+### Bernina Sewing Centre — Cannington, WA 6107
+- status: to check
+- dated score: 6 (© 2016, no https, generator: WordPress 4.5.33)
+- site: http://burnells.com.au/
+- email: sales@burnells.com.au (on http://burnells.com.au/)
+- YP: https://www.yellowpages.com.au/cannington-wa/bpp/bernina-sewing-centre-580273096 | phone (08) 9451 1055 | years ? | hours: Mon - Fri 9:00 am - 5:00 pm; Sat 9:00 am - 2:00 pm; Sun Closed
+- search: sewing-machine-repairs:northam-wa | swept 2026-12-10
+
+### Fruit Doctors Pty Ltd — Loxton, SA 5333
+- status: to check
+- dated score: 6 (© 2014, no https, font/center/frames)
+- site: http://fruitdoctors.com.au
+- email: info@fruitdoctors.com.au (on https://fruitdoctors.com.au/contact/)
+- YP: https://www.yellowpages.com.au/loxton-sa/bpp/fruit-doctors-pty-ltd-581308358 | phone (08) 8584 6977 | years ? | hours: none on YP
+- search: pest-control:berri-sa | swept 2026-12-10
+
+### Homeslice Pizza — Richmond, VIC 3121
+- status: to check
+- dated score: 5 (© 2018, no https, generator: WordPress 4.3.34)
+- site: http://www.homeslice.pizza
+- email: pizza@homeslice.pizza (on http://www.homeslice.pizza)
+- YP: https://www.yellowpages.com.au/richmond-vic/bpp/homeslice-pizza-580915136 | phone (03) 9429 3009 | years ? | hours: none on YP
+- search: bakeries:kyneton-vic | swept 2026-12-10
+
+### Adrian Hopman - Sewing Machines & Repairs — Morley, WA 6062
+- status: to check
+- dated score: 3 (no viewport (not mobile), no © year, gen: WP Rocket 3.24.3)
+- site: https://adrianhopman.com.au/
+- email: adrianhopman@bigpond.com (on https://adrianhopman.com.au/)
+- YP: https://www.yellowpages.com.au/morley-wa/bpp/adrian-hopman-sewing-machines-repairs-579717179 | phone 0409 236 586 | years 33 | hours: Mon - Fri Open 24 Hours
+- search: sewing-machine-repairs:northam-wa | swept 2026-12-10
+
+### Australian Engraving — Seaford, VIC 3198
+- status: to check
+- dated score: 3 (no © year, no https, generator: WordPress 4.9.9)
+- site: http://www.australianengraving.com.au
+- email: info@australianengraving.com.au (on http://www.australianengraving.com.au)
+- YP: https://www.yellowpages.com.au/seaford-vic/bpp/australian-engraving-580747216 | phone 0431 119 430 | years ? | hours: none on YP
+- search: engravers:wonthaggi-vic | swept 2026-12-10
+
+### Burke Homes — Wonthaggi, VIC 3995
+- status: to check
+- dated score: 3 (© 2020, generator: WordPress 4.4.33)
+- site: https://burkehomes.com.au/
+- email: michael@burkehomes.com.au (on https://burkehomes.com.au/contact-us/)
+- YP: https://www.yellowpages.com.au/wonthaggi-vic/bpp/burke-homes-580837407 | phone 0409 742 304 | years 27 | hours: none on YP
+- search: builders-building-contractors:wonthaggi-vic | swept 2026-12-10
+
+### Garden & Stone Craft — Corinella, VIC 3984
+- status: to check
+- dated score: 3 (no © year, font/center/frames, jquery 1.8)
+- site: https://gardenstonecraft.com
+- email: info@gardenstonecraft.com (on https://gardenstonecraft.com)
+- YP: https://www.yellowpages.com.au/corinella-vic/bpp/garden-stone-craft-579715104 | phone 0448 288 892 | years ? | hours: none on YP
+- search: landscape-gardeners:leongatha-vic | swept 2026-12-10
