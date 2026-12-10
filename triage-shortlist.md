@@ -1707,7 +1707,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: bakeries:gawler-sa | swept 2026-12-09
 
 ### C&H Glazing — Beerwah, QLD 4519
-- status: to check
+- status: rejected: site bot-blocked, can't verify
 - dated score: 6 (© 2015, no https, generator: WordPress 4.2.2)
 - site: http://www.chglazing.com.au
 - email: admin@chglazing.com.au (on http://www.chglazing.com.au)
@@ -1715,7 +1715,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: glaziers:gympie-qld | swept 2026-12-10
 
 ### Ross Bakery — Ross, TAS 7209
-- status: to check
+- status: rejected: no dated trading evidence (ABN ambiguous, stale 2024 notice)
 - dated score: 6 (no viewport (not mobile), no © year, table layout, font/center/frames)
 - site: https://www.rossbakery.com.au/
 - email: enquiries@rossbakery.com.au (on https://www.rossbakery.com.au/enquiries.html)
@@ -1723,7 +1723,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: bakeries:launceston-tas | swept 2026-12-10
 
 ### Exemplary Energy Partners — Fadden, ACT 2904
-- status: to check
+- status: rejected: energy consultancy, no ABN/dated trading evidence
 - dated score: 5 (no viewport (not mobile), no © year, no https, jquery 1.9)
 - site: http://www.exemplary.com.au
 - email: exemplary.energy@exemplary.com.au (on http://www.exemplary.com.au)
@@ -1731,7 +1731,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: pest-control:belconnen-act | swept 2026-12-10
 
 ### ANR Glass — Kuluin, QLD 4558
-- status: to check
+- status: rejected: site bot-blocked, can't verify
 - dated score: 3 (© 2016)
 - site: https://www.anrglass.com.au/
 - email: office@anrglass.com.au (on https://www.anrglass.com.au/)
