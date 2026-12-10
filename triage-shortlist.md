@@ -1777,3 +1777,43 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: books@dialabook.com.au (on http://www.dialabook.com.au)
 - YP: https://www.yellowpages.com.au/narrabeen-nsw/bpp/dial-a-book-580285020 | phone (02) 9979 8477 | years 52 | hours: Mon - Fri 9:00 am - 5:00 pm; Sat 9:00 am - 3:00 pm; Sun Closed
 - search: pest-control:cessnock-nsw | swept 2026-12-10
+
+### Printing Edge The — Lonsdale, SA 5160
+- status: to check
+- dated score: 8 (no viewport (not mobile), © 2012, no https, jquery 1.2)
+- site: http://www.theprintingedge.com.au
+- email: sales@theprintingedge.com.au (on http://www.theprintingedge.com.au)
+- YP: https://www.yellowpages.com.au/lonsdale-sa/bpp/printing-edge-the-580485570 | phone (08) 8326 1244 | years ? | hours: none on YP
+- search: screen-printers:victor-harbor-sa | swept 2026-12-10
+
+### Photo Mechanical Products — Edinburgh North, SA 5113
+- status: to check
+- dated score: 7 (no viewport (not mobile), © 2009, no https)
+- site: http://www.photomech.net.au
+- email: photo@photomech.net.au (on http://www.photomech.net.au/content/contact-us)
+- YP: https://www.yellowpages.com.au/edinburgh-north-sa/bpp/photo-mechanical-products-580664801 | phone (08) 8256 3600 | years ? | hours: none on YP
+- search: screen-printers:victor-harbor-sa | swept 2026-12-10
+
+### Bridgetown Country Cottages — Bridgetown, WA 6255
+- status: to check
+- dated score: 4 (© 2014, no https)
+- site: http://www.countrycottagesofbridgetown.com.au
+- email: enquiries@countrycottagesofbridgetown.com.au (on http://www.countrycottagesofbridgetown.com.au)
+- YP: https://www.yellowpages.com.au/bridgetown-wa/bpp/bridgetown-country-cottages-580485153 | phone (08) 9761 1370 | years ? | hours: none on YP
+- search: hairdressers:manjimup-wa | swept 2026-12-10
+
+### Griffiths D J & H J — Riverton, SA 5412
+- status: to check
+- dated score: 4 (no viewport (not mobile), no © year, no https, few photos)
+- site: http://www.griffithsplumbers.com.au
+- email: griffithsbuilders@bigpond.com (on http://www.griffithsplumbers.com.au)
+- YP: https://www.yellowpages.com.au/riverton-sa/bpp/griffiths-d-j-h-j-580721455 | phone (08) 8847 2003 | years ? | hours: Mon - Sun Open 24 Hours
+- search: builders-building-contractors:kadina-sa | swept 2026-12-10
+
+### Tweed Cottage — Bridgetown, WA 6255
+- status: to check
+- dated score: 4 (no © year, table layout, font/center/frames, jquery 1.11)
+- site: https://winthropdc.com/TweedCottage/
+- email: tweedcottage@winthropdc.com (on https://winthropdc.com/TweedCottage/)
+- YP: https://www.yellowpages.com.au/bridgetown-wa/bpp/tweed-cottage-581079568 | phone 0410 499 464 | years ? | hours: Mon - Sun 8:00 am - 8:00 pm
+- search: hairdressers:manjimup-wa | swept 2026-12-10
