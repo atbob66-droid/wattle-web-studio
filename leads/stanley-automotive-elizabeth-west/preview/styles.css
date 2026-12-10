@@ -115,6 +115,7 @@ p{margin:0 0 var(--s2)}
 .sec-head{max-width:46rem;margin-bottom:var(--s5)}
 .sec-head p{color:var(--muted);font-size:1.1rem}
 .sec-dark .sec-head p{color:#c9cdd3}
+.sec-head p.tag,.sec-dark .sec-head p.tag{color:var(--ink);font-size:1rem}
 .prose{max-width:40rem}
 .prose p,.prose li{color:var(--text)}
 .split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4.5rem);align-items:center}
@@ -177,7 +178,7 @@ p{margin:0 0 var(--s2)}
 .quote-band{background:var(--red);color:#fff;padding-block:clamp(3rem,6vw,4.5rem);position:relative;overflow:hidden}
 .quote-band::after{content:"";position:absolute;right:-40px;top:0;bottom:0;width:240px;background:conic-gradient(rgba(0,0,0,.18) 25%,transparent 0 50%,rgba(0,0,0,.18) 0 75%,transparent 0) 0 0/40px 40px;transform:skewX(-14deg)}
 .quote-band blockquote{margin:0;position:relative;z-index:1;max-width:52rem}
-.quote-band p{font-family:var(--f-d);font-weight:800;text-transform:uppercase;font-size:clamp(2rem,1.3rem + 3vw,3.6rem);line-height:1.02;margin:0 0 .8rem}
+.quote-band p{font-family:var(--f-d);font-weight:800;text-transform:uppercase;font-size:clamp(2rem,1.3rem + 3vw,3.6rem);line-height:1.02;margin:0 0 .8rem;text-wrap:balance}
 .quote-band footer{font-size:1.02rem;color:#ffe3e4}
 
 /* champion feature */

@@ -16,7 +16,7 @@ $299 + $29/month (currently $50 setup until 31 December): a two-brother workshop
 
 ## Self-review (1–5 after fixes)
 - first impression 5, phone first screen 5, typography 4, photos 4, rhythm 4, distinctive 5, better than current 5
-- Lighthouse (phone, site/): performance 95–99, accessibility 100, best practices 100, SEO 100
+- Lighthouse (phone, site/): performance 98–100, accessibility 100, best practices 100, SEO 100 (after polish)
 - Fixed after first look: desktop nav and header phone were wrapping (shortened nav to "Dyno tuning", no-wrap), Trevor's portrait crop cut him out (4:5 crop, aligned right), time slip line wrapping, a duplicate call-to-action section on the dyno page.
 
 ## Robert, please check
@@ -26,4 +26,10 @@ $299 + $29/month (currently $50 setup until 31 December): a two-brother workshop
 - Their old pages (what.html, dyno-facility.html, contact.php) will need redirects at launch to services.html, dyno.html, contact.html.
 - No privacy page: their old one was generic US boilerplate (COPPA). Can add a short one at launch if wanted.
 
+## Polish (2026-12-10)
+- Variable fonts were downloaded twice under two names: merged into one file per family and preloaded the heading face (home LCP 2.9 s → 2.4 s, page weight down ~70 KB).
+- "Experience" and "Stanley Racing Engines" sign-panel labels on dark sections were rendering grey-on-steel (low contrast): now ink like every other label.
+- Red quote band headline balanced so "FINISH." no longer sits alone on a line.
+
 preview: https://stanley-automotive-elizabeth-west--wattle-previews.netlify.app
+polished: 2026-12-10 (Lighthouse phone: perf 98-100 / a11y 100 / bp 100 / seo 100)
