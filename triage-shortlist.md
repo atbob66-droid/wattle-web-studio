@@ -1747,7 +1747,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: motor-mechanics:gawler-sa | swept 2026-12-10
 
 ### Armidale Locksmiths — Armidale, NSW 2350
-- status: to check
+- status: rejected: Jaycar reseller (franchise-like)
 - dated score: 8 (no viewport (not mobile), © 2014, no https, jquery 1.4)
 - site: http://armidalelocksmiths.com.au/
 - email: armloc@armidalelocksmiths.com.au (on http://armidalelocksmiths.com.au/contact-us/)
@@ -1755,7 +1755,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: locksmiths:glen-innes-nsw | swept 2026-12-10
 
 ### Advanced Basics — Terrigal, NSW 2260
-- status: to check
+- status: rejected: ABN postcode mismatch (2259 vs Terrigal), 4 offices
 - dated score: 7 (no viewport (not mobile), © 2011, table layout)
 - site: https://www.advancedbasics.com.au
 - email: info@advancedbasics.com.au (on https://www.advancedbasics.com.au/contact.php)
@@ -1763,7 +1763,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: pest-control:cessnock-nsw | swept 2026-12-10
 
 ### Catalano Kitchens & Cabinets — Glynde, SA 5070
-- status: to check
+- status: rejected: only one dated-site signal, no hours published
 - dated score: 3 (© 2015)
 - site: https://www.catalanokitchens.com.au/
 - email: ernest@catalanokitchens.com.au (on https://www.catalanokitchens.com.au/contact.html)
@@ -1771,7 +1771,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: cabinet-makers:gawler-sa | swept 2026-12-10
 
 ### Dial-A-Book — Narrabeen, NSW 2101
-- status: to check
+- status: rejected: not a trade, ABN not tied to site
 - dated score: 3 (no © year, no https, font/center/frames)
 - site: http://www.dialabook.com.au
 - email: books@dialabook.com.au (on http://www.dialabook.com.au)
