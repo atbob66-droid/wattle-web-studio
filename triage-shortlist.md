@@ -1897,3 +1897,11 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: info@gardenstonecraft.com (on https://gardenstonecraft.com)
 - YP: https://www.yellowpages.com.au/corinella-vic/bpp/garden-stone-craft-579715104 | phone 0448 288 892 | years ? | hours: none on YP
 - search: landscape-gardeners:leongatha-vic | swept 2026-12-10
+
+### Hillside Abattoirs — Hillside, WA 6312
+- status: to check
+- dated score: 4 (© 2021, no https, font/center/frames)
+- site: http://hillsidemeats.com.au/
+- email: info@hillsidemeats.com.au (on https://hillsidemeats.com.au/contact/locations/)
+- YP: https://www.yellowpages.com.au/hillside-wa/bpp/hillside-abattoirs-580873375 | phone (08) 9881 1016 | years ? | hours: none on YP
+- search: butchers:narrogin-wa | swept 2026-12-10
