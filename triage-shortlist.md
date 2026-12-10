@@ -1843,7 +1843,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: agricultural-machinery:taree-nsw | swept 2026-12-10
 
 ### Bernina Sewing Centre — Cannington, WA 6107
-- status: to check
+- status: rejected: Burnells is a multi-store retailer (chain-like), responsive site
 - dated score: 6 (© 2016, no https, generator: WordPress 4.5.33)
 - site: http://burnells.com.au/
 - email: sales@burnells.com.au (on http://burnells.com.au/)
@@ -1851,7 +1851,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: sewing-machine-repairs:northam-wa | swept 2026-12-10
 
 ### Fruit Doctors Pty Ltd — Loxton, SA 5333
-- status: to check
+- status: rejected: 4 thin pages, no hours, no dated trading proof
 - dated score: 6 (© 2014, no https, font/center/frames)
 - site: http://fruitdoctors.com.au
 - email: info@fruitdoctors.com.au (on https://fruitdoctors.com.au/contact/)
@@ -1859,7 +1859,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: pest-control:berri-sa | swept 2026-12-10
 
 ### Homeslice Pizza — Richmond, VIC 3121
-- status: to check
+- status: rejected: no dated trading proof beyond hours/no ABN match; restaurant, thin content
 - dated score: 5 (© 2018, no https, generator: WordPress 4.3.34)
 - site: http://www.homeslice.pizza
 - email: pizza@homeslice.pizza (on http://www.homeslice.pizza)
@@ -1867,7 +1867,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: bakeries:kyneton-vic | swept 2026-12-10
 
 ### Adrian Hopman - Sewing Machines & Repairs — Morley, WA 6062
-- status: to check
+- status: rejected: © 2026, site recently maintained, not dated enough
 - dated score: 3 (no viewport (not mobile), no © year, gen: WP Rocket 3.24.3)
 - site: https://adrianhopman.com.au/
 - email: adrianhopman@bigpond.com (on https://adrianhopman.com.au/)
@@ -1875,7 +1875,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: sewing-machine-repairs:northam-wa | swept 2026-12-10
 
 ### Australian Engraving — Seaford, VIC 3198
-- status: to check
+- status: rejected: Elementor responsive site, no 2 concrete problems; ABN ambiguous
 - dated score: 3 (no © year, no https, generator: WordPress 4.9.9)
 - site: http://www.australianengraving.com.au
 - email: info@australianengraving.com.au (on http://www.australianengraving.com.au)
@@ -1883,7 +1883,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: engravers:wonthaggi-vic | swept 2026-12-10
 
 ### Burke Homes — Wonthaggi, VIC 3995
-- status: to check
+- status: rejected: © 2020, no hours, not dated enough
 - dated score: 3 (© 2020, generator: WordPress 4.4.33)
 - site: https://burkehomes.com.au/
 - email: michael@burkehomes.com.au (on https://burkehomes.com.au/contact-us/)
@@ -1891,7 +1891,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: builders-building-contractors:wonthaggi-vic | swept 2026-12-10
 
 ### Garden & Stone Craft — Corinella, VIC 3984
-- status: to check
+- status: near-miss: Active ABN (Corinella 3984) but no hours/dated evidence; logged in near-misses.md
 - dated score: 3 (no © year, font/center/frames, jquery 1.8)
 - site: https://gardenstonecraft.com
 - email: info@gardenstonecraft.com (on https://gardenstonecraft.com)

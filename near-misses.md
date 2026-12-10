@@ -195,3 +195,12 @@ Approved section; `no` entries move to Rejected and are never suggested again.
 - passes: 2011 WordPress 4.3 site with Flash slider, no mobile viewport, 2011 copyright
 - found: 2026-12-07
 - decision: ?
+
+### Garden & Stone Craft — Corinella, VIC
+- website: https://gardenstonecraft.com
+- email: info@gardenstonecraft.com (published on https://gardenstonecraft.com)
+- trade: stone landscaping   score if built: 4
+- fails only: still trading — Active ABN (3984 VIC) but no hours, dated reviews or posts found
+- passes: bootstrap-2 era template, no © year, jquery 1.8, no https signal; 40+ years experience, portfolio and testimonials pages
+- found: 2026-12-10
+- decision: ?
