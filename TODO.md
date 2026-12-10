@@ -1,5 +1,5 @@
 **Today's safe sending number (2026-12-09): 4 new emails (halved after the 2026-12-08 Economy Mowers bounce) — week 1 of warm-up; 3 sent so far today, 2 drafts waiting (Blackman Gallery, Punch Manufacturing): send one today, the other tomorrow.**
-# TODO — things only Robert can do
+**Today's safe sending number (2026-12-10): 4 new emails (halved after the 2026-12-08 Economy Mowers bounce) — week 1 of warm-up; 1 draft waiting (Paul Tall & Co), 2 sent so far today, so 2 more can go.
 **Today's safe sending number (2026-12-10): 4 new emails (halved after the 2026-12-08 Economy Mowers bounce) — week 1 of warm-up; 0 drafts waiting, 2 sent so far today, so about 2 more if new pitches are ready.
 Tick a box (`[x]`) when done; agents read this file. Newest items at the top.
 Agents add items here and also send a `[Studio to-do]` draft to robert@wattlewebstudio.com.
