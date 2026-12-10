@@ -1745,3 +1745,35 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: stanleyauto@bigpond.com (on https://www.stanleyautomotive.com.au/)
 - YP: https://www.yellowpages.com.au/edinburgh-north-sa/bpp/stanley-automotive-services-580282091 | phone (08) 8255 6556 | years 45 | hours: Mon - Fri 7:30 am - 5:00 pm; Sat - Sun Closed
 - search: motor-mechanics:gawler-sa | swept 2026-12-10
+
+### Armidale Locksmiths — Armidale, NSW 2350
+- status: to check
+- dated score: 8 (no viewport (not mobile), © 2014, no https, jquery 1.4)
+- site: http://armidalelocksmiths.com.au/
+- email: armloc@armidalelocksmiths.com.au (on http://armidalelocksmiths.com.au/contact-us/)
+- YP: https://www.yellowpages.com.au/armidale-nsw/bpp/armidale-locksmiths-580304846 | phone (02) 6772 7817 | years 45 | hours: Mon - Fri 8:30 am - 5:00 pm; Sat 8:30 am - 12:00 pm; Sun Closed
+- search: locksmiths:glen-innes-nsw | swept 2026-12-10
+
+### Advanced Basics — Terrigal, NSW 2260
+- status: to check
+- dated score: 7 (no viewport (not mobile), © 2011, table layout)
+- site: https://www.advancedbasics.com.au
+- email: info@advancedbasics.com.au (on https://www.advancedbasics.com.au/contact.php)
+- YP: https://www.yellowpages.com.au/terrigal-nsw/bpp/advanced-basics-579715367 | phone 1300 711 600 | years 34 | hours: Mon - Fri 8:00 am - 5:00 pm
+- search: pest-control:cessnock-nsw | swept 2026-12-10
+
+### Catalano Kitchens & Cabinets — Glynde, SA 5070
+- status: to check
+- dated score: 3 (© 2015)
+- site: https://www.catalanokitchens.com.au/
+- email: ernest@catalanokitchens.com.au (on https://www.catalanokitchens.com.au/contact.html)
+- YP: https://www.yellowpages.com.au/glynde-sa/bpp/catalano-kitchens-cabinets-580614557 | phone 0412 600 819 | years 26 | hours: none on YP
+- search: cabinet-makers:gawler-sa | swept 2026-12-10
+
+### Dial-A-Book — Narrabeen, NSW 2101
+- status: to check
+- dated score: 3 (no © year, no https, font/center/frames)
+- site: http://www.dialabook.com.au
+- email: books@dialabook.com.au (on http://www.dialabook.com.au)
+- YP: https://www.yellowpages.com.au/narrabeen-nsw/bpp/dial-a-book-580285020 | phone (02) 9979 8477 | years 52 | hours: Mon - Fri 9:00 am - 5:00 pm; Sat 9:00 am - 3:00 pm; Sun Closed
+- search: pest-control:cessnock-nsw | swept 2026-12-10
