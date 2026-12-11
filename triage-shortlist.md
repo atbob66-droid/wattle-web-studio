@@ -2009,3 +2009,51 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: info@victorytrophies.com.au (on http://www.victorytrophies.com.au)
 - YP: https://www.yellowpages.com.au/north-geelong-vic/bpp/victory-trophies-580529475 | phone (03) 5278 5595 | years ? | hours: none on YP
 - search: trophies:colac-vic | swept 2026-12-11
+
+### Homebush Boarding Kennels & Cattery — Homebush, QLD 4740
+- status: to check
+- dated score: 12 (no viewport (not mobile), © 2011, no https, table layout, font/center/frames, jquery 1.8, weebly)
+- site: http://homebushboardingkennels.weebly.com
+- email: info@homebushboardingkennels.com.au (on http://homebushboardingkennels.weebly.com/contact-us.html)
+- YP: https://www.yellowpages.com.au/homebush-qld/bpp/homebush-boarding-kennels-cattery-580132806 | phone (07) 4959 7011 | years 21 | hours: Mon - Sun 7:00 am - 11:00 am, 4:00 pm - 6:00 pm
+- search: pet-grooming:mackay-qld | swept 2026-12-11
+
+### Custom Exhaust Specialists — Osborne Park, WA 6017
+- status: to check
+- dated score: 6 (no viewport (not mobile), no © year, font/center/frames, weebly, few photos)
+- site: https://customexhaustspecialists.weebly.com/
+- email: customex@hotmail.com (on https://customexhaustspecialists.weebly.com/contact.html)
+- YP: https://www.yellowpages.com.au/osborne-park-wa/bpp/custom-exhaust-specialists-579721419 | phone (08) 9446 9613 | years 43 | hours: Mon - Thu 8:00 am - 4:30 pm; Fri 8:00 am - 4:00 pm; Sat - Sun Open 24 Hours
+- search: steel-fabricators:northam-wa | swept 2026-12-11
+
+### ABS Fabrications — Bayswater, WA 6053
+- status: to check
+- dated score: 5 (© 2018, no https, generator: WordPress 4.9.26)
+- site: http://absfabrications.com.au
+- email: dcomemo@mail.com (on http://absfabrications.com.au)
+- YP: https://www.yellowpages.com.au/bayswater-wa/bpp/abs-fabrications-580720066 | phone 0432 389 355 | years ? | hours: Mon - Fri 8:00 am - 4:00 pm
+- search: steel-fabricators:northam-wa | swept 2026-12-11
+
+### Limpo's Home Cleaning Services — Bentley Park, QLD 4869
+- status: to check
+- dated score: 5 (no viewport (not mobile), no © year, table layout, weebly)
+- site: https://limposhomecleaning.weebly.com/
+- email: cjlimpus@live.com.au (on https://limposhomecleaning.weebly.com/)
+- YP: https://www.yellowpages.com.au/bentley-park-qld/bpp/limpos-home-cleaning-services-580776164 | phone 0417 780 409 | years ? | hours: none on YP
+- search: carpet-cleaning:innisfail-qld | swept 2026-12-11
+
+### A1 steel & Alloy — Kewdale, WA 6105
+- status: to check
+- dated score: 4 (© 2014, no https, gen: WordPress 7.2)
+- site: http://a1kewdale.com.au/
+- email: mechanics@a1kewdale.com.au (on http://a1kewdale.com.au/contact-us/contact-a1-mechanics-kewdale/)
+- YP: https://www.yellowpages.com.au/kewdale-wa/bpp/a1-steel-alloy-580906149 | phone (08) 9353 1772 | years 22 | hours: none on YP
+- search: steel-fabricators:northam-wa | swept 2026-12-11
+
+### Body Essentials By Cilla — Berri, SA 5343
+- status: to check
+- dated score: 4 (no © year, font/center/frames, jquery 1.8, weebly)
+- site: https://www.bodyessentialsbycilla.com.au
+- email: bodyessentialscilla@bigpond.com (on https://www.bodyessentialsbycilla.com.au)
+- YP: https://www.yellowpages.com.au/berri-sa/bpp/body-essentials-by-cilla-580284910?lid=1002195772126 | phone (08) 7100 1376 | years 29 | hours: Mon 9:00 am - 3:00 pm; Tue - Thu 9:00 am - 5:30 pm; Fri 9:00 am - 9:00 pm; Sat 8:00 am - 1:00 pm; Sun Closed
+- search: hairdressers:berri-sa | swept 2026-12-11
