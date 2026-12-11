@@ -29,3 +29,5 @@ $299 + $29/month (currently $50 setup until 31 December): the catalogue changes 
 - Equipment page: the "Radiator" entry is listed as on his page; its heading (a Cummins/LeTourneau listing) was commented out on his site, so I described it only as "Radiator, make an offer".
 - The ABN is not shown anywhere because he doesn't publish it.
 - Phone number 03 5266 1262 is on his site; Wren noted Yellow Pages lists Mount Moriac, but the site only gives the P.O. Box in Belmont, so the site uses that and never claims a shop.
+
+preview: https://plough-book-sales-mount-moriac--wattle-previews.netlify.app
