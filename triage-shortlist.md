@@ -2091,7 +2091,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: hairdressers:goulburn-nsw | swept 2026-12-11
 
 ### Kevthorn Upholstery — queanbeyan-nsw
-- status: to check
+- status: rejected: ABN cancelled 30 Jun 2023, one trading proof only
 - dated score: 6 (no viewport (not mobile), no © year, no https, font/center/frames)
 - site: http://www.kevthorn.com.au
 - email: sales@kevthorn.com.au (on http://www.kevthorn.com.au)
@@ -2099,7 +2099,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: upholsterers:queanbeyan-nsw | swept 2026-12-11
 
 ### Karratha Village Pty Ltd — Karratha Industrial Estate, WA 6714
-- status: to check
+- status: rejected: not a clear small trade business, no dated trading evidence
 - dated score: 5 (no © year, table layout, font/center/frames, jquery 1.8, weebly)
 - site: https://www.karrathavillage.com.au/
 - email: bookings@karrathavillage.com.au (on https://www.karrathavillage.com.au/)
@@ -2107,7 +2107,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: hairdressers:karratha-wa | swept 2026-12-11
 
 ### Caiazza Constructions — Broadview, SA 5083
-- status: to check
+- status: rejected: trading unconfirmed (ABN match ambiguous, no site hours)
 - dated score: 3 (© 2014, gen: Joomla! - Open Source Content Management)
 - site: https://www.caiazzaconstructions.com/
 - email: bruno@caiazzaconstructions.com (on https://www.caiazzaconstructions.com/contact-us)
