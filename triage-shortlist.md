@@ -1985,3 +1985,27 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: mail@cabinets.net.au (on https://www.cabinets.net.au/contact.html)
 - YP: https://www.yellowpages.com.au/bayswater-wa/bpp/bayswater-cabinets-580573677 | phone (08) 9271 5042 | years 21 | hours: Mon - Thu 8:00 am - 4:00 pm; Fri 8:00 am - 1:00 pm; Sat - Sun Closed
 - search: cabinet-makers:northam-wa | swept 2026-12-11
+
+### Muddy Dogs - Dog Grooming — St Albans, VIC 3021
+- status: to check
+- dated score: 6 (© 2009, no https, generator: Serif WebPlus X7 (15,0,4,38))
+- site: http://www.muddydogs.com.au
+- email: kellie@muddydogs.com.au (on http://www.muddydogs.com.au/dog-grooming-melbourne-west-contact.html)
+- YP: https://www.yellowpages.com.au/st-albans-vic/bpp/muddy-dogs-dog-grooming-580913137 | phone 0425 850 842 | years ? | hours: none on YP
+- search: pet-grooming:kyneton-vic | swept 2026-12-11
+
+### Soda Lime Glass — Lambton, NSW 2299
+- status: to check
+- dated score: 4 (no © year, font/center/frames, jquery 1.8, weebly)
+- site: https://www.sodalimeglass.com.au/
+- email: info@sodalimeglass.com.au (on https://www.sodalimeglass.com.au/)
+- YP: https://www.yellowpages.com.au/lambton-nsw/bpp/soda-lime-glass-580970907 | phone (02) 4957 1202 | years ? | hours: none on YP
+- search: glaziers:singleton-nsw | swept 2026-12-11
+
+### Victory Trophies — North Geelong, VIC 3215
+- status: to check
+- dated score: 4 (no viewport (not mobile), no © year, no https)
+- site: http://www.victorytrophies.com.au
+- email: info@victorytrophies.com.au (on http://www.victorytrophies.com.au)
+- YP: https://www.yellowpages.com.au/north-geelong-vic/bpp/victory-trophies-580529475 | phone (03) 5278 5595 | years ? | hours: none on YP
+- search: trophies:colac-vic | swept 2026-12-11
