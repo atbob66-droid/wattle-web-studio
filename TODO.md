@@ -1,9 +1,7 @@
-**Today's safe sending number (2026-12-11): 4 new emails (halved after the 2026-12-08 Economy Mowers bounce) — week 1 of warm-up; 1 draft waiting (Bayswater Cabinets pitch), 1 sent today (Heaven Scent). First follow-ups due 2026-12-12.**
+**Today's safe sending number (2026-12-11): 4 new emails (halved after the 2026-12-08 Economy Mowers bounce) — week 1 of warm-up; 2 drafts waiting (Bayswater Cabinets, Plough Book Sales), 1 sent today (Heaven Scent). First follow-ups due 2026-12-12.**
 # TODO — things only Robert can do
 Tick a box (`[x]`) when done; agents read this file. Newest items at the top.
-**Today's safe sending number (2026-12-11): 4 new emails (halved after the 2026-12-08 Economy Mowers bounce) — week 1 of warm-up; 2 drafts waiting (Bayswater Cabinets, Plough Book Sales), 1 sent today (Heaven Scent). First follow-ups due 2026-12-12.**
 
-**Today's safe sending number (2026-12-11): 4 new emails (halved after the 2026-12-08 Economy Mowers bounce) — week 1 of warm-up; 2 drafts waiting (Heaven Scent pitch, to-do to you), 0 sent today so far. First follow-ups due 2026-12-12.
 
 **Sites per day:** (filled in after the first few days of runs)
 
