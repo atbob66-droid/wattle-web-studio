@@ -2027,7 +2027,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: steel-fabricators:northam-wa | swept 2026-12-11
 
 ### ABS Fabrications — Bayswater, WA 6053
-- status: to check
+- status: lead saved
 - dated score: 5 (© 2018, no https, generator: WordPress 4.9.26)
 - site: http://absfabrications.com.au
 - email: dcomemo@mail.com (on http://absfabrications.com.au)
@@ -2035,7 +2035,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: steel-fabricators:northam-wa | swept 2026-12-11
 
 ### Limpo's Home Cleaning Services — Bentley Park, QLD 4869
-- status: to check
+- status: rejected: one-page site with a single paragraph, not enough content for a multi-page site
 - dated score: 5 (no viewport (not mobile), no © year, table layout, weebly)
 - site: https://limposhomecleaning.weebly.com/
 - email: cjlimpus@live.com.au (on https://limposhomecleaning.weebly.com/)
@@ -2043,7 +2043,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: carpet-cleaning:innisfail-qld | swept 2026-12-11
 
 ### A1 steel & Alloy — Kewdale, WA 6105
-- status: to check
+- status: rejected: responsive, reasonably current WordPress site, no ABN or second dated trading proof found
 - dated score: 4 (© 2014, no https, gen: WordPress 7.2)
 - site: http://a1kewdale.com.au/
 - email: mechanics@a1kewdale.com.au (on http://a1kewdale.com.au/contact-us/contact-a1-mechanics-kewdale/)
