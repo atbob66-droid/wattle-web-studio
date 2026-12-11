@@ -14,9 +14,8 @@
 <meta name="theme-color" content="#1e2b23">
 <link rel="icon" href="favicon.png" sizes="32x32">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&amp;family=Zilla+Slab:wght@600;700&amp;display=swap">
+<link rel="preload" href="fonts/zilla-slab-700-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/source-sans-3-400-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -33,15 +32,15 @@
 <section class="hero furrow-bg">
   <div class="wrap hero-in">
     <div class="hero-copy">
-      <p class="eyebrow">Mail-order books &middot; Victoria &middot; online since 2001</p>
+      <p class="eyebrow">Mail-order books &middot; online since 2001</p>
       <h1>Books and manuals for tractors, old engines, earthmoving, steam and the workshop</h1>
       <p class="lead">A small part-time business with a big catalogue: books, instruction and parts manuals, sales literature, transfers and decals. Find what you need, then send us your order.</p>
-      <form class="search search-big" action="catalogue.html" method="get" role="search" data-search-form>
+      <div class="search search-big" role="search" data-search data-target="catalogue.html">
   <label for="qb" class="sr">Search the catalogue</label>
   <span class="search-ico"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>
-  <input id="qb" name="q" type="search" placeholder="Model, maker or title, e.g. Lanz Bulldog" autocomplete="off" required>
-  <button class="btn btn-rust" type="submit">Search</button>
-</form>
+  <input id="qb" name="q" type="search" enterkeyhint="search" placeholder="e.g. Lanz Bulldog, D8, lathe" autocomplete="off">
+  <a class="btn btn-rust" href="catalogue.html" data-search-go>Search</a>
+</div>
       <ul class="pop" aria-label="Popular subjects"><li><a href="catalogue/ihc.html">IHC</a></li><li><a href="catalogue/earthmoving-and-construction.html">Earthmoving &amp; Construction</a></li><li><a href="catalogue/miscellaneous.html">Miscellaneous</a></li><li><a href="catalogue/engine.html">Engine</a></li><li><a href="catalogue/tractor.html">Tractor</a></li><li><a href="catalogue/caterpillar.html">Caterpillar</a></li><li><a href="catalogue/workshop.html">Workshop</a></li><li><a href="catalogue/shire.html">Shire</a></li></ul>
     </div>
     <aside class="ledger" aria-label="Catalogue at a glance">
@@ -112,13 +111,13 @@
   <div class="wrap about-split">
     <div class="about-copy">
       <p class="eyebrow">About us</p>
-      <h2 id="about-h">A part-time business run by enthusiasts</h2>
+      <h2 id="about-h">Small, part-time, and at the rallies</h2>
       <p>Plough Book Sales deals in books on tractors, old engines, earthmoving equipment, live scale model making, steam power and metal working. We don&rsquo;t have a shop, but you can make an appointment to call and inspect the books.</p>
       <p>You&rsquo;ll also find us with a stall at some of the vintage machinery rallies and modelling exhibitions around Victoria. Legitimate book retailers can ask about trade discounts.</p>
       <p><a class="more" href="about.html">More about us <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
     </div>
     <div class="snaps">
-      <figure class="snap"><img src="images/mclaren-traction-engine-on-low-loader.jpg" width="448" height="254" alt="A McLaren traction engine on the back of Stephen&rsquo;s low loader" loading="lazy" decoding="async"><figcaption>A McLaren traction engine</figcaption></figure><figure class="snap"><img src="images/three-jelbart-tractors-on-low-loader.jpg" width="640" height="367" alt="Three old Jelbart tractors on the back of Stephen&rsquo;s low loader" loading="lazy" decoding="async"><figcaption>Three old Jelbart tractors</figcaption></figure><figure class="snap"><img src="images/rumely-mcdonald-titan-tractors-on-low-loader.jpg" width="600" height="271" alt="Rumely, McDonald and Titan tractors on the back of Stephen&rsquo;s low loader" loading="lazy" decoding="async"><figcaption>Rumely, McDonald and Titan tractors</figcaption></figure><figure class="snap"><img src="images/steam-locomotive-loaded-on-low-loader.jpg" width="600" height="408" alt="A steam locomotive, loaded on the back of Stephen&rsquo;s low loader" loading="lazy" decoding="async"><figcaption>A steam locomotive, loaded</figcaption></figure>
+      <figure class="snap"><img src="images/mclaren-traction-engine-on-low-loader.webp" width="448" height="254" alt="A McLaren traction engine on the back of Stephen&rsquo;s low loader" loading="lazy" decoding="async"><figcaption>A McLaren traction engine</figcaption></figure><figure class="snap"><img src="images/three-jelbart-tractors-on-low-loader.webp" width="640" height="367" alt="Three old Jelbart tractors on the back of Stephen&rsquo;s low loader" loading="lazy" decoding="async"><figcaption>Three old Jelbart tractors</figcaption></figure><figure class="snap"><img src="images/rumely-mcdonald-titan-tractors-on-low-loader.webp" width="600" height="271" alt="Rumely, McDonald and Titan tractors on the back of Stephen&rsquo;s low loader" loading="lazy" decoding="async"><figcaption>Rumely, McDonald and Titan tractors</figcaption></figure><figure class="snap"><img src="images/steam-locomotive-loaded-on-low-loader.webp" width="600" height="408" alt="A steam locomotive, loaded on the back of Stephen&rsquo;s low loader" loading="lazy" decoding="async"><figcaption>A steam locomotive, loaded</figcaption></figure>
       <p class="snaps-note">Old machinery we&rsquo;ve carted on our low loader. <a href="low-loader.html">Low loader hire</a></p>
     </div>
   </div>

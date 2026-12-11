@@ -71,9 +71,8 @@ def head(path, title, desc, depth=0, og_img="images/og-image.jpg", extra=""):
 <meta name="theme-color" content="#1e2b23">
 <link rel="icon" href="{pre}favicon.png" sizes="32x32">
 <link rel="apple-touch-icon" href="{pre}apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&amp;family=Zilla+Slab:wght@600;700&amp;display=swap">
+<link rel="preload" href="{pre}fonts/zilla-slab-700-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{pre}fonts/source-sans-3-400-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{pre}styles.css">
 {extra}</head>
 """
@@ -243,7 +242,7 @@ def subject_page(p):
   <div class="wrap">
     <p class="crumb"><a href="../catalogue.html">Catalogue</a> <span aria-hidden="true">/</span> {e(p['title'])}</p>
     <h1>{e(p['title'])}</h1>
-    <p class="cat-kw">{e(p['keywords'])}</p>
+    {'<p class="cat-kw">Also covers: ' + e(', '.join(also_kw(p))) + '</p>' if also_kw(p) else ''}
     <p class="cat-facts"><span>{p['count']} items</span><span>Updated {e(p['updated'] or UPDATED)}</span></p>
   </div>
 </section>
@@ -261,6 +260,10 @@ def subject_page(p):
 {pn}
 """
     page(f"catalogue/{p['slug']}.html", f"{p['title']} books & manuals | Plough Book Sales", desc, "catalogue.html", body, depth=1)
+
+
+def also_kw(p):
+    return [k for k in p['keywords'].split(', ') if k.strip() and k.strip() != p['title']]
 
 
 def example_for(p):
@@ -304,12 +307,12 @@ def subject_index(depth=0):
 
 def search_form(big=False, depth=0, autofocus=False):
     pre = "../" * depth
-    return f"""<form class="search{' search-big' if big else ''}" action="{pre}catalogue.html" method="get" role="search" data-search-form>
+    return f"""<div class="search{' search-big' if big else ''}" role="search" data-search data-target="{pre}catalogue.html">
   <label for="q{'b' if big else ''}" class="sr">Search the catalogue</label>
   <span class="search-ico">{ICON['search']}</span>
-  <input id="q{'b' if big else ''}" name="q" type="search" placeholder="Model, maker or title, e.g. Lanz Bulldog" autocomplete="off" required>
-  <button class="btn btn-rust" type="submit">Search</button>
-</form>"""
+  <input id="q{'b' if big else ''}" name="q" type="search" enterkeyhint="search" placeholder="e.g. Lanz Bulldog, D8, lathe" autocomplete="off">
+  <a class="btn btn-rust" href="{pre}catalogue.html" data-search-go>Search</a>
+</div>"""
 
 
 SNAPS = [
@@ -321,7 +324,7 @@ SNAPS = [
 
 
 def snap(name, w, h, cap, cls="snap"):
-    return f'<figure class="{cls}"><img src="images/{name}.jpg" width="{w}" height="{h}" alt="{e(cap)} on the back of Stephen&rsquo;s low loader" loading="lazy" decoding="async"><figcaption>{e(cap)}</figcaption></figure>'
+    return f'<figure class="{cls}"><img src="images/{name}.webp" width="{w}" height="{h}" alt="{e(cap)} on the back of Stephen&rsquo;s low loader" loading="lazy" decoding="async"><figcaption>{e(cap)}</figcaption></figure>'
 
 
 # ---------------------------------------------------------------- pages
@@ -344,7 +347,7 @@ def build_home():
     body = f"""<section class="hero furrow-bg">
   <div class="wrap hero-in">
     <div class="hero-copy">
-      <p class="eyebrow">Mail-order books &middot; Victoria &middot; online since 2001</p>
+      <p class="eyebrow">Mail-order books &middot; online since 2001</p>
       <h1>Books and manuals for tractors, old engines, earthmoving, steam and the workshop</h1>
       <p class="lead">A small part-time business with a big catalogue: books, instruction and parts manuals, sales literature, transfers and decals. Find what you need, then send us your order.</p>
       {search_form(big=True)}
@@ -414,7 +417,7 @@ def build_home():
   <div class="wrap about-split">
     <div class="about-copy">
       <p class="eyebrow">About us</p>
-      <h2 id="about-h">A part-time business run by enthusiasts</h2>
+      <h2 id="about-h">Small, part-time, and at the rallies</h2>
       <p>Plough Book Sales deals in books on tractors, old engines, earthmoving equipment, live scale model making, steam power and metal working. We don&rsquo;t have a shop, but you can make an appointment to call and inspect the books.</p>
       <p>You&rsquo;ll also find us with a stall at some of the vintage machinery rallies and modelling exhibitions around Victoria. Legitimate book retailers can ask about trade discounts.</p>
       <p><a class="more" href="about.html">More about us {ICON['arrow']}</a></p>
@@ -714,7 +717,7 @@ GALLERY = [
 
 def build_lowloader():
     figs = "".join(
-        f'<figure class="snap"><img src="images/{n}.jpg" width="{w}" height="{h}" alt="{e(c)}" loading="lazy" decoding="async"><figcaption>{e(c)}</figcaption></figure>'
+        f'<figure class="snap"><img src="images/{n}.webp" width="{w}" height="{h}" alt="{e(c)}" loading="lazy" decoding="async"><figcaption>{e(c)}</figcaption></figure>'
         for n, w, h, c in GALLERY[1:])
     n0, w0, h0, c0 = GALLERY[0]
     body = f"""<section class="page-hero furrow-bg"><div class="wrap ll-hero">
@@ -724,7 +727,7 @@ def build_lowloader():
     <p class="lead">Apart from running Plough Book Sales, Stephen carts machinery on a low loader: draglines, dozers, excavators, old tractors, steam engines and more.</p>
     <p class="btns"><a class="btn btn-rust btn-lg" href="tel:+61410661356">{ICON['phone']}0410 661 356</a><a class="btn btn-line btn-lg" href="contact.html">Ask for a quote</a></p>
   </div>
-  <figure class="snap snap-hero"><img src="images/{n0}.jpg" width="{w0}" height="{h0}" alt="{e(c0)} on the tri-axle low loader" fetchpriority="high" decoding="async"><figcaption>{e(c0)}</figcaption></figure>
+  <figure class="snap snap-hero"><img src="images/{n0}.webp" width="{w0}" height="{h0}" alt="{e(c0)} on the tri-axle low loader" fetchpriority="high" decoding="async"><figcaption>{e(c0)}</figcaption></figure>
 </div></section>
 
 <section class="sec sec-tight"><div class="wrap ll-split">
@@ -935,7 +938,7 @@ def build_thanks_404():
     hdr = hdr.replace('href="contact.html#order"', 'href="/contact.html#order"')
     ft = footer(0)
     ft = re.sub(r'href="(?!/|https?:|tel:|mailto:|#)([^"]+)"', r'href="/\1"', ft).replace('src="script.js"', 'src="/script.js"')
-    body = body.replace('action="catalogue.html"', 'action="/catalogue.html"')
+    body = body.replace('data-target="catalogue.html"', 'data-target="/catalogue.html"').replace('href="catalogue.html" data-search-go', 'href="/catalogue.html" data-search-go')
     (SITE / "404.html").write_text(out + hdr + body + ft)
 
 

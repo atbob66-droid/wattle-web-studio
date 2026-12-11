@@ -14,9 +14,8 @@
 <meta name="theme-color" content="#1e2b23">
 <link rel="icon" href="favicon.png" sizes="32x32">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&amp;family=Zilla+Slab:wght@600;700&amp;display=swap">
+<link rel="preload" href="fonts/zilla-slab-700-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/source-sans-3-400-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -35,12 +34,12 @@
     <p class="eyebrow">The catalogue</p>
     <h1>Search 14,761 books, manuals and decals</h1>
     <p class="lead">Search by maker, model, title or six-digit code. For model numbers, try with and without a hyphen (W-6 and W6).</p>
-    <form class="search search-big" action="catalogue.html" method="get" role="search" data-search-form>
+    <div class="search search-big" role="search" data-search data-target="catalogue.html">
   <label for="qb" class="sr">Search the catalogue</label>
   <span class="search-ico"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>
-  <input id="qb" name="q" type="search" placeholder="Model, maker or title, e.g. Lanz Bulldog" autocomplete="off" required>
-  <button class="btn btn-rust" type="submit">Search</button>
-</form>
+  <input id="qb" name="q" type="search" enterkeyhint="search" placeholder="e.g. Lanz Bulldog, D8, lathe" autocomplete="off">
+  <a class="btn btn-rust" href="catalogue.html" data-search-go>Search</a>
+</div>
     <p class="muted small">Catalogue last updated 21 November 2026.</p>
   </div>
 </section>

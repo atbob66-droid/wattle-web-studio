@@ -73,7 +73,17 @@
     var q=new URLSearchParams(location.search).get('q');
     if(q&&inp){inp.value=q;run(q);}
     if(inp){inp.addEventListener('input',function(){clearTimeout(tm);tm=setTimeout(function(){run(inp.value);},250);});
-      inp.form.addEventListener('submit',function(e){e.preventDefault();run(inp.value);try{history.replaceState(null,'','?q='+encodeURIComponent(inp.value));}catch(x){}});}
+      var sb=inp.closest('[data-search]');function now(e){e.preventDefault();run(inp.value);try{history.replaceState(null,'','?q='+encodeURIComponent(inp.value));}catch(x){}}
+      sb.querySelector('[data-search-go]').addEventListener('click',now);inp.addEventListener('keydown',function(e){if(e.key==='Enter')now(e);});}
   }
+  /* search boxes: Enter or the button goes to the catalogue search (or searches in place) */
+  d.querySelectorAll('[data-search]').forEach(function(box){
+    var i=box.querySelector('input'),a=box.querySelector('[data-search-go]'),tgt=box.getAttribute('data-target');
+    function go(e){var v=i.value.trim();if(!v){if(e)e.preventDefault();i.focus();return;}
+      if(res&&box.closest('.page-hero')){if(e)e.preventDefault();return;}
+      if(e)e.preventDefault();location.href=tgt+'?q='+encodeURIComponent(v);}
+    a.addEventListener('click',go);
+    i.addEventListener('keydown',function(e){if(e.key==='Enter')go(e);});
+  });
   refresh();
 })();
