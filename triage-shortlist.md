@@ -1947,7 +1947,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: panel-beaters:warrnambool-vic | swept 2026-12-11
 
 ### A G Leech Mitsubishi — Maryborough, VIC 3465
-- status: to check
+- status: rejected: bot-blocked (JS challenge), cannot verify; Mitsubishi dealership
 - dated score: 5 (no viewport (not mobile), no © year, no https, jquery 1.12, gen: Leech)
 - site: http://www.leechs.com.au
 - email: sales@leechs.com.au (on http://www.leechs.com.au)
@@ -1955,7 +1955,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: motor-mechanics:ararat-vic | swept 2026-12-11
 
 ### Balanced Paws — Sale, VIC 3850
-- status: to check
+- status: rejected: clean responsive Weebly site, no dated evidence
 - dated score: 4 (no © year, font/center/frames, jquery 1.8, weebly)
 - site: https://www.balancedpaws.com.au
 - email: balancedpaws@icloud.com (on https://www.balancedpaws.com.au/contact-us.html)
@@ -1963,7 +1963,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: pet-grooming:bairnsdale-vic | swept 2026-12-11
 
 ### FUEL TECH AUTOMOTIVE — Kings Meadows, TAS 7249
-- status: to check
+- status: rejected: ABN trading name only, no hours or dated evidence, trading not provable
 - dated score: 3 (no viewport (not mobile), no © year)
 - site: https://www.fueltech.com.au/
 - email: info@fueltech.com.au (on https://www.fueltech.com.au/auto_contact.html)
