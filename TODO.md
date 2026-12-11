@@ -1,9 +1,9 @@
-**Today's safe sending number (2026-12-11): 4 new emails (halved after the 2026-12-08 Economy Mowers bounce) — week 1 of warm-up; 1 draft waiting (to-do to you), 0 sent today so far. First follow-ups are due 2026-12-12.
+**Today's safe sending number (2026-12-11): 4 new emails (halved after the 2026-12-08 Economy Mowers bounce) — week 1 of warm-up; 2 drafts waiting (Heaven Scent pitch, to-do to you), 0 sent today so far. First follow-ups due 2026-12-12.
 # TODO — things only Robert can do
 Tick a box (`[x]`) when done; agents read this file. Newest items at the top.
 Agents add items here and also send a `[Studio to-do]` draft to robert@wattlewebstudio.com.
 
-**Today's safe sending number (2026-12-07): 8 new emails — week 1 of warm-up; 7 sent today, 0 drafts waiting, so about 1 more today (no new leads with a preview are ready).**
+**Today's safe sending number (2026-12-11): 4 new emails (halved after the 2026-12-08 Economy Mowers bounce) — week 1 of warm-up; 2 drafts waiting (Heaven Scent pitch, to-do to you), 0 sent today so far. First follow-ups due 2026-12-12.
 
 **Sites per day:** (filled in after the first few days of runs)
 
