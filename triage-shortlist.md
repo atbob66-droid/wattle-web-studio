@@ -1969,3 +1969,19 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: info@fueltech.com.au (on https://www.fueltech.com.au/auto_contact.html)
 - YP: https://www.yellowpages.com.au/kings-meadows-tas/bpp/fuel-tech-automotive-580305517 | phone (03) 6343 5907 | years ? | hours: none on YP
 - search: motor-mechanics:scottsdale-tas | swept 2026-12-11
+
+### Centurion Cabinets Pty L — Malaga, WA 6090
+- status: to check
+- dated score: 6 (© 2020, table layout, font/center/frames, jquery 1.8, weebly)
+- site: https://www.centurioncabinets.com.au
+- email: info@centurioncabinets.com (on https://www.centurioncabinets.com.au)
+- YP: https://www.yellowpages.com.au/malaga-wa/bpp/centurion-cabinets-pty-l-580319181 | phone (08) 9249 5170 | years ? | hours: none on YP
+- search: cabinet-makers:northam-wa | swept 2026-12-11
+
+### Bayswater Cabinets — Bayswater, WA 6053
+- status: to check
+- dated score: 4 (no viewport (not mobile), no © year, weebly, few photos)
+- site: https://www.cabinets.net.au/
+- email: mail@cabinets.net.au (on https://www.cabinets.net.au/contact.html)
+- YP: https://www.yellowpages.com.au/bayswater-wa/bpp/bayswater-cabinets-580573677 | phone (08) 9271 5042 | years 21 | hours: Mon - Thu 8:00 am - 4:00 pm; Fri 8:00 am - 1:00 pm; Sat - Sun Closed
+- search: cabinet-makers:northam-wa | swept 2026-12-11
