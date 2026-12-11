@@ -1937,3 +1937,11 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: tammy@dogwashing.com.au (on https://www.dogwashing.com.au/)
 - YP: https://www.yellowpages.com.au/balcatta-wa/bpp/action-tammys-mobile-dog-wash-580429090 | phone 0418 916 613 | years ? | hours: none on YP
 - search: pet-grooming:northam-wa | swept 2026-12-11
+
+### Prosser's Panel Beating & Spray Painting Pty Ltd — Camperdown, VIC 3260
+- status: to check
+- dated score: 4 (© 2017, font/center/frames)
+- site: https://www.prosserspanelandtowing.com.au/contact/
+- email: prosserspanels@westnet.com.au (on https://www.prosserspanelandtowing.com.au/contact/)
+- YP: https://www.yellowpages.com.au/camperdown-vic/bpp/prossers-panel-beating-spray-painting-pty-ltd-580320630 | phone (03) 5593 1863 | years 42 | hours: Mon - Fri 8:00 am - 5:00 pm
+- search: panel-beaters:warrnambool-vic | swept 2026-12-11
