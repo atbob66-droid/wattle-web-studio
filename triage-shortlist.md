@@ -2089,3 +2089,27 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: support@shortcuts.com.au (on https://www.mylocalsalon.com.au/contactus)
 - YP: https://www.yellowpages.com.au/ulladulla-nsw/bpp/beachcomber-hair-salon-580279325 | phone (02) 4455 1199 | years ? | hours: Mon - Fri 9:00 am - 5:00 pm; Sat 9:00 am - 1:00 pm; Sun Closed
 - search: hairdressers:goulburn-nsw | swept 2026-12-11
+
+### Kevthorn Upholstery — queanbeyan-nsw
+- status: to check
+- dated score: 6 (no viewport (not mobile), no © year, no https, font/center/frames)
+- site: http://www.kevthorn.com.au
+- email: sales@kevthorn.com.au (on http://www.kevthorn.com.au)
+- YP: https://www.yellowpages.com.au/queanbeyan-east-nsw/bpp/kevthorn-upholstery-580700332 | phone (02) 6297 4318 | years 54 | hours: Mon Closed; Tue - Fri 9:00 am - 5:00 pm; Sun Closed
+- search: upholsterers:queanbeyan-nsw | swept 2026-12-11
+
+### Karratha Village Pty Ltd — Karratha Industrial Estate, WA 6714
+- status: to check
+- dated score: 5 (no © year, table layout, font/center/frames, jquery 1.8, weebly)
+- site: https://www.karrathavillage.com.au/
+- email: bookings@karrathavillage.com.au (on https://www.karrathavillage.com.au/)
+- YP: https://www.yellowpages.com.au/karratha-industrial-estate-wa/bpp/karratha-village-pty-ltd-580906379 | phone 1300 321 669 | years 18 | hours: none on YP
+- search: hairdressers:karratha-wa | swept 2026-12-11
+
+### Caiazza Constructions — Broadview, SA 5083
+- status: to check
+- dated score: 3 (© 2014, gen: Joomla! - Open Source Content Management)
+- site: https://www.caiazzaconstructions.com/
+- email: bruno@caiazzaconstructions.com (on https://www.caiazzaconstructions.com/contact-us)
+- YP: https://www.yellowpages.com.au/broadview-sa/bpp/caiazza-constructions-579125679 | phone (08) 7501 6000 | years ? | hours: Mon - Fri 9:00 am - 5:00 pm; Sat - Sun Closed
+- search: concrete-contractors:mount-barker-sa | swept 2026-12-11
