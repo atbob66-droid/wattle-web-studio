@@ -237,3 +237,4 @@ Format: `- YYYY-MM-DD | trade | town | STATE | candidates checked | leads saved`
 - 2026-12-11 | shortlist deep-check (Muddy Dogs near-miss, Soda Lime Glass, Victory Trophies rejected) | - | - | 3 | 0
 - 2026-12-11 | triage sweep (40 pairs) | various | all | 108 | 0
 - 2026-12-12 | triage sweep (40 pairs) | various | all | ~85 sites checked | 1 lead saved (shortlist) 
+- 2026-12-12 | triage sweep (40 pairs) | various | all | ~85 sites checked | 0 leads saved

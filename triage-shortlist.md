@@ -2073,3 +2073,19 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: info@suzanquigg.com (on https://www.suzanquigg.com/)
 - YP: https://www.yellowpages.com.au/malanda-qld/bpp/suzan-quigg-landscape-design-579078256 | phone (07) 4095 1017 | years 32 | hours: Mon - Fri 8:00 am - 5:00 pm; Sat - Sun Closed
 - search: landscape-gardeners:atherton-qld | swept 2026-12-11
+
+### Payless Kitchens — Prestons, NSW 2170
+- status: rejected: site blocks automated requests (Mod_Security), could not be verified
+- dated score: 5 (© 2018, no https, generator: WordPress 4.9.8)
+- site: http://paylesskitchens.com.au/home/
+- email: info@paylesskitchens.com.au (on http://paylesskitchens.com.au/home/)
+- YP: https://www.yellowpages.com.au/prestons-nsw/bpp/payless-kitchens-580712723 | phone (02) 9826 9066 | years ? | hours: none on YP
+- search: cabinet-makers:lithgow-nsw | swept 2026-12-11
+
+### Beachcomber Hair Salon — Ulladulla, NSW 2539
+- status: rejected: email is the salon-franchise platform's (support@shortcuts.com.au), not the business's own
+- dated score: 4 (no viewport (not mobile), no © year, table layout)
+- site: https://www.mylocalsalon.com.au/beachcomber-hair-salon.html?fbclid=PAAaY2kJVDiAwa3PDjnlZxPJdeYNkMUz82izPsVO4DrcEMrIFuZWGkwoRKnl4
+- email: support@shortcuts.com.au (on https://www.mylocalsalon.com.au/contactus)
+- YP: https://www.yellowpages.com.au/ulladulla-nsw/bpp/beachcomber-hair-salon-580279325 | phone (02) 4455 1199 | years ? | hours: Mon - Fri 9:00 am - 5:00 pm; Sat 9:00 am - 1:00 pm; Sun Closed
+- search: hairdressers:goulburn-nsw | swept 2026-12-11
