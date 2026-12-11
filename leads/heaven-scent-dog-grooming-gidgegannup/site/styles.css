@@ -62,7 +62,7 @@ p{margin:0 0 1em}
 .nav a{display:block;padding:.75rem .25rem;font-weight:700;text-decoration:none;color:var(--ink);border-bottom:1px solid var(--line)}
 .nav a:hover{color:var(--purple)}
 .nav a[aria-current=page]{color:var(--purple)}
-.head-cta{display:none}
+.site-head .head-cta{display:none}
 @media (min-width:960px){
   .menu-btn{display:none}
   .nav{display:block!important;width:auto;order:0}
@@ -70,7 +70,7 @@ p{margin:0 0 1em}
   .nav a{border:0;padding:.55rem .8rem;border-radius:999px}
   .nav a:hover{background:var(--lilac)}
   .nav a[aria-current=page]{background:var(--lilac);color:var(--purple-d)}
-  .head-cta{display:inline-flex}
+  .site-head .head-cta{display:inline-flex}
 }
 
 /* Buttons */
@@ -117,7 +117,10 @@ p{margin:0 0 1em}
 .trail{display:flex;justify-content:center;gap:clamp(.9rem,3vw,2rem);color:var(--purple);opacity:.85;padding:0;margin:0;list-style:none}
 .trail li:nth-child(odd){transform:translateY(-8px) rotate(-14deg)}
 .trail li:nth-child(even){transform:translateY(8px) rotate(12deg)}
-.trail svg{width:22px;height:22px}
+.trail svg{width:22px;height:22px;fill:currentColor}
+.sec-purple .trail{align-self:center}
+@media (min-width:860px){.sec-purple .trail svg{width:46px;height:46px}.sec-purple .trail{gap:2.2rem}}
+@media (max-width:859px){.sec-purple .trail{display:none}}
 .trail-on-dark{color:var(--yellow)}
 
 /* Service chips strip */
@@ -145,7 +148,7 @@ p{margin:0 0 1em}
 /* Pinned snaps (salon wall photos) */
 .snap{margin:0;background:#fff;padding:10px 10px 12px;border-radius:12px;box-shadow:var(--shadow);position:relative}
 .snap img{border-radius:7px;width:100%;object-fit:cover}
-.snap figcaption{font-family:var(--f-display);font-weight:500;color:var(--purple-d);text-align:center;padding:.6rem .25rem 0;line-height:1.25;font-size:1.02rem}
+.snap figcaption{text-wrap:balance;font-family:var(--f-display);font-weight:500;color:var(--purple-d);text-align:center;padding:.6rem .25rem 0;line-height:1.25;font-size:1.02rem}
 .snap::before{content:"";position:absolute;top:-10px;left:50%;width:74px;height:22px;margin-left:-37px;background:rgba(243,223,74,.85);border-radius:3px;transform:rotate(-3deg);box-shadow:0 1px 2px rgba(0,0,0,.08)}
 .snap.tilt-l{transform:rotate(-1.4deg)}
 .snap.tilt-r{transform:rotate(1.3deg)}
@@ -245,12 +248,11 @@ p{margin:0 0 1em}
 .rules strong{display:block;font-family:var(--f-display);font-weight:600;color:var(--purple-d);font-size:1.15rem;margin-bottom:.2rem}
 
 /* Gallery */
-.gallery{columns:2 160px;column-gap:1.25rem}
-.gallery .snap{break-inside:avoid;margin:0 0 1.9rem;display:inline-block;width:100%}
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:1.9rem 1.2rem;max-width:1000px;margin-inline:auto}
+.gallery .snap img{aspect-ratio:1/1}
 .gallery .snap:nth-child(3n+1){transform:rotate(-1.2deg)}
 .gallery .snap:nth-child(3n+2){transform:rotate(1deg)}
-@media (min-width:700px){.gallery{columns:3}}
-@media (min-width:1000px){.gallery{columns:4}}
+@media (min-width:700px){.gallery{grid-template-columns:repeat(3,1fr)}}
 .before-after{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;max-width:620px}
 .tag{display:inline-block;font-weight:800;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;padding:.2rem .6rem;border-radius:999px;background:var(--purple);color:#fff;margin-bottom:.4rem}
 
@@ -302,3 +304,14 @@ textarea{resize:vertical}
 .callbar .btn{min-height:48px;padding:.6rem .8rem;font-size:1rem}
 @media (max-width:959px){body{padding-bottom:76px}}
 @media (min-width:960px){.callbar{display:none}}
+@media (max-width:480px){
+  .head-in{gap:.6rem;flex-wrap:wrap}
+  .brand{gap:.5rem}
+  .brand-mark{width:40px;height:40px}
+  .brand-mark svg{width:22px;height:22px}
+  .b-name{font-size:1.18rem}
+  .b-sub{font-size:.66rem;letter-spacing:.02em}
+  .menu-btn{padding:.45rem .75rem}
+  .chips{gap:.45rem}
+  .chips li{font-size:.9rem;padding:.45rem .8rem}
+}
