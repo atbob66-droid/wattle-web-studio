@@ -229,4 +229,4 @@ Format: `- YYYY-MM-DD | trade | town | STATE | candidates checked | leads saved`
 - 2026-12-10 | triage sweep (40 pairs) | various | all | ~85 sites checked | 0 leads saved
 - 2026-12-11 | triage sweep (40 pairs) | various | all | 55 sites checked | 0 leads saved
 - 2026-12-11 | triage sweep (40 pairs) | various | all | 84 sites checked | 0 leads saved
-- 2026-12-11 | triage sweep (40 pairs) | various | all | 95 sites checked | 0 leads saved yet
+- 2026-12-11 | triage sweep (40 pairs) | various | all | 95 sites checked | 1 lead saved (Heaven Scent)

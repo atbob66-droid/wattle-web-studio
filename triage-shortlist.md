@@ -1915,7 +1915,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: pest-control:colac-vic | swept 2026-12-11
 
 ### Heaven Scent Dog Grooming — Gidgegannup, WA 6083
-- status: to check
+- status: lead saved
 - dated score: 7 (no viewport (not mobile), no © year, table layout, font/center/frames, weebly)
 - site: https://www.heavenscentdog.com.au/
 - email: tracy-j@bigpond.net.au (on https://www.heavenscentdog.com.au/contact.html)
