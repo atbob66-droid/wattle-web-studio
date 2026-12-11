@@ -17,6 +17,7 @@ Warm-up for robert@wattlewebstudio.com. Counts come from the Gmail Sent folder
 | 2026-12-08 | 6 | 0 | 0 | Playsafe, Southern Radiators, Andrew Gallagher, Famous Australian Sign Co, Schoo's Studio sent (seen in Sent folder); Economy Mowers also sent 10:21 UTC (6th) but bounced |
 | 2026-12-09 | 3 | 0 | 0 | ACS Interiors, A Class Plumbing, Gold Medal Meats sent (seen in Sent folder, ~04:51 UTC) |
 | 2026-12-10 | 5 | 0 | 0 | Blackman Gallery, Punch Manufacturing sent (seen in Sent folder); Paul Tall & Co sent (auto-reply received); Stanley Automotive sent; The Printing Edge sent 12:31 UTC (5th) |
+| 2026-12-11 | 1 | 0 | 0 | Heaven Scent Dog Grooming sent (seen in Sent folder) |
 
 ## Bounces / spam reports
 - 2026-12-08: Economy Mowers (sales@economymowers.com.au) bounced, 550 mailbox full (recipient-side, not a spam/reputation issue). Slow down: today's number halved.
