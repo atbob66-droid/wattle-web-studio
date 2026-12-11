@@ -30,4 +30,6 @@ $50 setup (promo until 31 December) + $29/month: a small team that would rather 
 - A high-resolution logo file
 - Saturday hours, if they open
 
+polished: 2026-12-11 (Lighthouse phone: perf 97-99 / a11y 100 / bp 100 / seo 100) — phone hero photos side by side so both labels show, footer wordmark fixed, specialty and audience chips in even rows on desktop
+
 preview: https://the-printing-edge-lonsdale--wattle-previews.netlify.app
