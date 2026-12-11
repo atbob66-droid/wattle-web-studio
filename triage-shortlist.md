@@ -1931,7 +1931,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: pest-control:colac-vic | swept 2026-12-11
 
 ### Action Tammy's Mobile Dog Wash — Balcatta, WA 6021
-- status: to check
+- status: rejected: responsive Bootstrap site, ABN postcode mismatch
 - dated score: 5 (no viewport (not mobile), © 2017, gen: WordPress 6.3.15)
 - site: https://www.dogwashing.com.au/
 - email: tammy@dogwashing.com.au (on https://www.dogwashing.com.au/)
