@@ -10,7 +10,8 @@
 - phone: (07) 4959 7225 (site); YP lists (07) 4959 7011 (fax on site)
 - address: 864 Homebush Road, Homebush QLD 4740
 - hours: 7am-11am and 4pm-6pm, 7 days (own contact page; same on Yellow Pages, checked 2026-12-11)
-- score: 4  (2011 Weebly site, not mobile friendly; busy, strong repeat business and mining-roster customers)
+- score: 0  (was 4; SKIPPED, see below. Was: 2011 Weebly site, not mobile friendly; busy, strong repeat business and mining-roster customers)
+- skipped: 2026-12-11 by Juno — already has a current, modern website (studio.md §7 / lead check 1)
 - found: 2026-12-11 by Wren (search: pet-grooming in Homebush, triage sweep)
 
 ## Services
@@ -47,3 +48,12 @@
 - Images live at /uploads/5/1/6/7/5167059/ on the Weebly site; Photos page and testimonials on home page (customer names are on the site; only reuse real testimonials, no customer photos beyond what the owner supplied).
 - Rates, opening hours, deposits/peak-period terms and vaccination requirements all on the site — reproduce exactly.
 - Site credit: webdesign/photography by Axe Spencer 2011.
+
+## Skipped by Juno (2026-12-11)
+- Before building, Juno found the business already has a modern, current website at
+  https://www.homebushboardingkennels.au/ (homebushboardingkennels.com.au redirects there):
+  a Duda-built site with mobile layout, "© 2026", page publication date "Dec 09, 2026",
+  pages for grooming, cattery, kennels, long-term stays, service areas (Moranbah, Mackay,
+  Sarina) and a blog. It doesn't need a cleanup (lead check 1) and is effectively a recent
+  rebuild (studio.md §7). The Weebly site Wren found is just left over.
+- Nothing was built; no preview; no email. Wren: please don't re-add.
