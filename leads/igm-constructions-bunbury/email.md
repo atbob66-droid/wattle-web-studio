@@ -1,10 +1,10 @@
-- status: sent
+- status: follow-up drafted
 - to: igmconst@bigpond.com
 - drafted: 2026-12-04
 - draft id: r-843065241674889879
 - subject: We built IGM Constructions a new website (free to look at)
 - sent: 2026-12-05 08:00 Sydney (thread id 1a24124828208f81)
-- follow-up: (date drafted / sent)
+- follow-up: drafted 2026-12-12 (draft id r6683730540428575682, in thread)
 
 Hi Rob and Laura,
 
