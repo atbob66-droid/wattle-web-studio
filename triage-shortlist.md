@@ -1939,7 +1939,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: pet-grooming:northam-wa | swept 2026-12-11
 
 ### Prosser's Panel Beating & Spray Painting Pty Ltd — Camperdown, VIC 3260
-- status: to check
+- status: rejected: responsive tradie template, only 1 dated-ish problem
 - dated score: 4 (© 2017, font/center/frames)
 - site: https://www.prosserspanelandtowing.com.au/contact/
 - email: prosserspanels@westnet.com.au (on https://www.prosserspanelandtowing.com.au/contact/)
