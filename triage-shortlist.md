@@ -1971,7 +1971,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: motor-mechanics:scottsdale-tas | swept 2026-12-11
 
 ### Centurion Cabinets Pty L — Malaga, WA 6090
-- status: to check
+- status: rejected: modern-ish Weebly site (viewport, © 2020), not dated enough
 - dated score: 6 (© 2020, table layout, font/center/frames, jquery 1.8, weebly)
 - site: https://www.centurioncabinets.com.au
 - email: info@centurioncabinets.com (on https://www.centurioncabinets.com.au)
@@ -1979,7 +1979,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: cabinet-makers:northam-wa | swept 2026-12-11
 
 ### Bayswater Cabinets — Bayswater, WA 6053
-- status: to check
+- status: lead saved
 - dated score: 4 (no viewport (not mobile), no © year, weebly, few photos)
 - site: https://www.cabinets.net.au/
 - email: mail@cabinets.net.au (on https://www.cabinets.net.au/contact.html)
