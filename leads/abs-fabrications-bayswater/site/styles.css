@@ -51,10 +51,10 @@ p{margin:0 0 var(--s2)}
 .head-in{display:flex;align-items:center;gap:var(--s3);min-height:76px}
 .brand{text-decoration:none;display:inline-flex;margin-right:auto}
 .wm{display:inline-flex;flex-direction:column;align-items:stretch;line-height:1}
-.wm-top{display:flex;align-items:flex-end;justify-content:space-between;padding:0 .2rem}
-.wm-abs{font-family:var(--display);font-weight:700;font-size:1.9rem;letter-spacing:.02em;color:var(--orange);-webkit-text-stroke:.6px var(--purple)}
-.wm-arrow{width:30px;height:26px;margin-bottom:3px;fill:var(--purple)}
-.wm-arrow .wm-shaft{fill:var(--orange)}
+.wm-top{display:flex;align-items:flex-end;gap:.35rem;padding:0 .2rem}
+.wm-abs{font-family:var(--display);font-weight:700;font-size:1.9rem;letter-spacing:.02em;color:var(--purple)}
+.wm-arrow{width:30px;height:26px;margin-bottom:3px;fill:var(--orange-600)}
+.wm-arrow .wm-shaft{fill:var(--purple)}
 .wm-bar{background:var(--purple);color:var(--white);font-family:var(--display);font-weight:700;font-size:.98rem;letter-spacing:.2em;text-transform:uppercase;padding:.2rem .45rem .18rem;margin-top:2px}
 .nav ul{list-style:none;margin:0;padding:0;display:flex;gap:.25rem}
 .nav a{display:block;padding:.6rem .8rem;font-family:var(--display);font-weight:600;font-size:1.15rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink);text-decoration:none;border-bottom:3px solid transparent}
@@ -109,7 +109,7 @@ p{margin:0 0 var(--s2)}
 .sec-steel .photo-frame figcaption{color:var(--muted)}
 
 /* metal part tag */
-.tag{display:inline-flex;align-items:center;gap:.45rem;background:var(--orange);color:var(--ink);font-family:var(--display);font-weight:700;font-size:.95rem;letter-spacing:.1em;padding:.2rem .65rem .2rem .45rem;border-radius:3px 12px 12px 3px;flex:none}
+.tag{display:inline-flex;align-items:center;gap:.45rem;background:var(--orange);color:var(--ink);font-family:var(--display);font-weight:700;font-size:.95rem;letter-spacing:.1em;padding:.2rem .65rem .2rem .45rem;border-radius:3px 12px 12px 3px;flex:none;white-space:nowrap}
 .tag-hole{width:9px;height:9px;border-radius:50%;background:var(--steel-900);box-shadow:inset 0 0 0 2px rgba(0,0,0,.15)}
 
 /* sections */
@@ -190,6 +190,12 @@ p{margin:0 0 var(--s2)}
 .svc::after{content:"";position:absolute;right:0;bottom:0;width:26px;height:26px;background:linear-gradient(135deg,transparent 50%,var(--white) 50%)}
 .svc-n{display:block;font-family:var(--display);font-weight:700;font-size:3.2rem;line-height:1;color:var(--orange-600);color:#b55f00;margin-bottom:.5rem}
 .svc p{color:var(--muted);margin:0}
+.svc-cta{background:var(--purple);border-top-color:var(--orange);color:var(--white)}
+.svc-cta p{color:#e6dcf0}
+.svc-cta .svc-n{color:var(--orange)}
+.svc-cta a{color:var(--white);font-weight:600}
+.svc-cta a:hover{color:var(--orange)}
+.bend{margin-top:-1px}
 .mini-h{font-size:1.35rem;text-transform:uppercase;margin-top:var(--s4)}
 .chips{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:.6rem}
 .chips li{background:var(--white);border:2px solid var(--purple);color:var(--purple);font-family:var(--display);font-weight:600;font-size:1.1rem;letter-spacing:.06em;text-transform:uppercase;padding:.35rem .9rem}
@@ -238,7 +244,9 @@ p{margin:0 0 var(--s2)}
 .site-foot{background:var(--ink);color:var(--muted-dark)}
 .plate{height:28px;border-top:6px solid var(--orange)}
 .foot-in{display:grid;grid-template-columns:1.4fr 1fr .8fr;gap:var(--s5);padding:var(--s6) 0 var(--s5)}
-.brand-foot .wm-abs{-webkit-text-stroke:0}
+.brand-foot .wm-abs{color:var(--orange)}
+.brand-foot .wm-arrow{fill:var(--orange)}
+.brand-foot .wm-arrow .wm-shaft{fill:var(--purple-300)}
 .brand-foot{margin-bottom:var(--s3)}
 .foot-brand p{max-width:28em}
 .foot-h{font-size:1.3rem;color:var(--white);text-transform:uppercase;letter-spacing:.08em}
@@ -267,7 +275,8 @@ p{margin:0 0 var(--s2)}
   .hero-in,.split,.cta-in,.contact-grid,.project,.project-wide,.mat-in{grid-template-columns:1fr}
   .split-rev>:first-child,.project-rev .project-img{order:0}
   .hero-media{order:-1}
-  .hero-media .chamfer{aspect-ratio:16/10}
+  .hero-media .chamfer{aspect-ratio:16/9}
+  .split>.drawing{display:none}
   .hero-media .chamfer img{object-position:50% 60%}
   .cutlist li{grid-template-columns:3.6rem 1fr;row-gap:.3rem}
   .cut-desc{grid-column:2}
@@ -285,6 +294,8 @@ p{margin:0 0 var(--s2)}
   .wm-bar{font-size:.84rem;letter-spacing:.16em}
   .wm-arrow{width:25px;height:22px}
   .hero{padding-top:1.25rem}
+  .hero-media .chamfer{aspect-ratio:2/1}
+  .hero .eyebrow{font-size:.95rem;letter-spacing:.12em}
   .hero-media .chamfer{--c:22px}
   .hero-media figcaption{font-size:.95rem}
   .btns .btn{width:100%}
