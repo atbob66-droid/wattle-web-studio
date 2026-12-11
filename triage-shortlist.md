@@ -1907,7 +1907,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: butchers:narrogin-wa | swept 2026-12-10
 
 ### Plough Book Sales — Mount Moriac, VIC 3240
-- status: to check
+- status: lead saved
 - dated score: 9 (no viewport (not mobile), © 2008, no https, font/center/frames, few photos)
 - site: http://www.ploughbooksales.com.au
 - email: stephen@ploughbooksales.com.au (on http://www.ploughbooksales.com.au)
@@ -1923,7 +1923,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: pet-grooming:northam-wa | swept 2026-12-11
 
 ### No Dirt Pest Control — Moolap, VIC 3224
-- status: to check
+- status: rejected: modern responsive site with viewport, extensive pages
 - dated score: 6 (no viewport (not mobile), © 2020, no https, jquery 1.12)
 - site: http://www.nodirt.net.au
 - email: andrew@nodirt.net.au (on http://www.nodirt.net.au)
