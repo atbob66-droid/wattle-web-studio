@@ -1945,3 +1945,27 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: prosserspanels@westnet.com.au (on https://www.prosserspanelandtowing.com.au/contact/)
 - YP: https://www.yellowpages.com.au/camperdown-vic/bpp/prossers-panel-beating-spray-painting-pty-ltd-580320630 | phone (03) 5593 1863 | years 42 | hours: Mon - Fri 8:00 am - 5:00 pm
 - search: panel-beaters:warrnambool-vic | swept 2026-12-11
+
+### A G Leech Mitsubishi — Maryborough, VIC 3465
+- status: to check
+- dated score: 5 (no viewport (not mobile), no © year, no https, jquery 1.12, gen: Leech)
+- site: http://www.leechs.com.au
+- email: sales@leechs.com.au (on http://www.leechs.com.au)
+- YP: https://www.yellowpages.com.au/maryborough-vic/bpp/a-g-leech-mitsubishi-580440662 | phone 0417 569 919 | years ? | hours: none on YP
+- search: motor-mechanics:ararat-vic | swept 2026-12-11
+
+### Balanced Paws — Sale, VIC 3850
+- status: to check
+- dated score: 4 (no © year, font/center/frames, jquery 1.8, weebly)
+- site: https://www.balancedpaws.com.au
+- email: balancedpaws@icloud.com (on https://www.balancedpaws.com.au/contact-us.html)
+- YP: https://www.yellowpages.com.au/sale-vic/bpp/balanced-paws-580931339 | phone 0478 033 780 | years ? | hours: none on YP
+- search: pet-grooming:bairnsdale-vic | swept 2026-12-11
+
+### FUEL TECH AUTOMOTIVE — Kings Meadows, TAS 7249
+- status: to check
+- dated score: 3 (no viewport (not mobile), no © year)
+- site: https://www.fueltech.com.au/
+- email: info@fueltech.com.au (on https://www.fueltech.com.au/auto_contact.html)
+- YP: https://www.yellowpages.com.au/kings-meadows-tas/bpp/fuel-tech-automotive-580305517 | phone (03) 6343 5907 | years ? | hours: none on YP
+- search: motor-mechanics:scottsdale-tas | swept 2026-12-11
