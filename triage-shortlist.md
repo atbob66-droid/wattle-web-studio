@@ -1905,3 +1905,35 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: info@hillsidemeats.com.au (on https://hillsidemeats.com.au/contact/locations/)
 - YP: https://www.yellowpages.com.au/hillside-wa/bpp/hillside-abattoirs-580873375 | phone (08) 9881 1016 | years ? | hours: none on YP
 - search: butchers:narrogin-wa | swept 2026-12-10
+
+### Plough Book Sales — Mount Moriac, VIC 3240
+- status: to check
+- dated score: 9 (no viewport (not mobile), © 2008, no https, font/center/frames, few photos)
+- site: http://www.ploughbooksales.com.au
+- email: stephen@ploughbooksales.com.au (on http://www.ploughbooksales.com.au)
+- YP: https://www.yellowpages.com.au/mount-moriac-vic/bpp/plough-book-sales-580275819 | phone (03) 5266 1262 | years ? | hours: none on YP
+- search: pest-control:colac-vic | swept 2026-12-11
+
+### Heaven Scent Dog Grooming — Gidgegannup, WA 6083
+- status: to check
+- dated score: 7 (no viewport (not mobile), no © year, table layout, font/center/frames, weebly)
+- site: https://www.heavenscentdog.com.au/
+- email: tracy-j@bigpond.net.au (on https://www.heavenscentdog.com.au/contact.html)
+- YP: https://www.yellowpages.com.au/gidgegannup-wa/bpp/heaven-scent-dog-grooming-580744076 | phone 0428 472 042 | years 24 | hours: Mon - Sat 8:00 am - 3:00 pm; Sun Closed
+- search: pet-grooming:northam-wa | swept 2026-12-11
+
+### No Dirt Pest Control — Moolap, VIC 3224
+- status: to check
+- dated score: 6 (no viewport (not mobile), © 2020, no https, jquery 1.12)
+- site: http://www.nodirt.net.au
+- email: andrew@nodirt.net.au (on http://www.nodirt.net.au)
+- YP: https://www.yellowpages.com.au/moolap-vic/bpp/no-dirt-pest-control-580915268 | phone 0425 700 119 | years ? | hours: none on YP
+- search: pest-control:colac-vic | swept 2026-12-11
+
+### Action Tammy's Mobile Dog Wash — Balcatta, WA 6021
+- status: to check
+- dated score: 5 (no viewport (not mobile), © 2017, gen: WordPress 6.3.15)
+- site: https://www.dogwashing.com.au/
+- email: tammy@dogwashing.com.au (on https://www.dogwashing.com.au/)
+- YP: https://www.yellowpages.com.au/balcatta-wa/bpp/action-tammys-mobile-dog-wash-580429090 | phone 0418 916 613 | years ? | hours: none on YP
+- search: pet-grooming:northam-wa | swept 2026-12-11
