@@ -183,6 +183,15 @@ Approved section; `no` entries move to Rejected and are never suggested again.
 - found: 2026-12-09
 - decision: ?
 
+### Muddy Dogs - Dog Grooming — St Albans, VIC
+- website: http://www.muddydogs.com.au
+- email: kellie@muddydogs.com.au (published on http://www.muddydogs.com.au/dog-grooming-melbourne-west-contact.html)
+- trade: dog grooming   score if built: 4
+- fails only: still trading — Active ABN (Kellie L'Hotellier, VIC 3021, checked 2026-12-11) but no hours on own site/YP/Google; only a Groomably aggregator listing (Tue-Fri 9-5, 46 Google reviews, undated)
+- passes: © 2009 Serif WebPlus site, no https, dated design, separate mobile redirect; about/services/FAQ/contact pages, owner story since 2009
+- found: 2026-12-11
+- decision: ?
+
 ## Approved (turned into leads)
 
 ## Rejected

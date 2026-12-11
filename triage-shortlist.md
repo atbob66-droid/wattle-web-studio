@@ -1987,7 +1987,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: cabinet-makers:northam-wa | swept 2026-12-11
 
 ### Muddy Dogs - Dog Grooming — St Albans, VIC 3021
-- status: to check
+- status: near-miss (trading: Active ABN Kellie L'Hotellier 3021 VIC checked 2026-12-11, but no hours on own site/YP/Google; only Groomably aggregator)
 - dated score: 6 (© 2009, no https, generator: Serif WebPlus X7 (15,0,4,38))
 - site: http://www.muddydogs.com.au
 - email: kellie@muddydogs.com.au (on http://www.muddydogs.com.au/dog-grooming-melbourne-west-contact.html)
@@ -1995,7 +1995,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: pet-grooming:kyneton-vic | swept 2026-12-11
 
 ### Soda Lime Glass — Lambton, NSW 2299
-- status: to check
+- status: rejected: responsive Weebly template, thin content (3-line about), cleanup case weak
 - dated score: 4 (no © year, font/center/frames, jquery 1.8, weebly)
 - site: https://www.sodalimeglass.com.au/
 - email: info@sodalimeglass.com.au (on https://www.sodalimeglass.com.au/)
@@ -2003,7 +2003,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: glaziers:singleton-nsw | swept 2026-12-11
 
 ### Victory Trophies — North Geelong, VIC 3215
-- status: to check
+- status: rejected: single page only, not enough content for a multi-page site
 - dated score: 4 (no viewport (not mobile), no © year, no https)
 - site: http://www.victorytrophies.com.au
 - email: info@victorytrophies.com.au (on http://www.victorytrophies.com.au)
