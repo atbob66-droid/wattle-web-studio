@@ -31,3 +31,5 @@ $50 setup + $29/month (promo until 31 December): content is thin and they'll wan
 - Only 3 real photos exist. Their banners and gallery images are stock (welders, a plumber); the small guillotine and gate pictures may also be stock, so none were used.
 - ABN not shown in the footer (they don't publish it on their site).
 - Canonical domain set to https://absfabrications.com.au/ (their site is http only today).
+
+preview: https://abs-fabrications-bayswater--wattle-previews.netlify.app
