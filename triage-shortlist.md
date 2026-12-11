@@ -2011,7 +2011,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: trophies:colac-vic | swept 2026-12-11
 
 ### Homebush Boarding Kennels & Cattery — Homebush, QLD 4740
-- status: to check
+- status: lead saved
 - dated score: 12 (no viewport (not mobile), © 2011, no https, table layout, font/center/frames, jquery 1.8, weebly)
 - site: http://homebushboardingkennels.weebly.com
 - email: info@homebushboardingkennels.com.au (on http://homebushboardingkennels.weebly.com/contact-us.html)
