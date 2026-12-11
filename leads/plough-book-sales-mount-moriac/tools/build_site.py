@@ -89,7 +89,7 @@ def header(active, depth=0):
     <a class="brand" href="{pre}index.html">{ICON['plough']}<span class="brand-t"><span class="b1">Plough</span><span class="b2">Book Sales</span></span><span class="sr">, home</span></a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><span class="bars" aria-hidden="true"></span>Menu</button>
     <nav id="site-nav" class="nav" aria-label="Main"><ul>{items}</ul></nav>
-    <a class="btn btn-rust head-cta" href="{pre}contact.html#order">{ICON['box']}<span>Send an order</span><span class="olist-n" data-count hidden></span></a>
+    <a class="btn btn-rust head-cta" href="{pre}contact.html#order">{ICON['box']}<span class="cta-l">Send an order</span><span class="cta-s">Order</span><span class="olist-n" data-count hidden></span></a>
   </div>
 </header>
 <main id="main">
@@ -179,7 +179,8 @@ def item_li(it, depth=1, show_subjects=False):
         for num, lab in it["subjects"]:
             if num in BY_NUM:
                 anchor = f"#{code}" if code else ""
-                meta.append(f'<a class="xlink" href="{pre}catalogue/{BY_NUM[num]["slug"]}.html{anchor}">{e(lab)}</a>')
+                tgt = PART_OF.get((BY_NUM[num]["slug"], code or it["title"]), BY_NUM[num]["slug"])
+                meta.append(f'<a class="xlink" href="{pre}catalogue/{tgt}.html{anchor}">{e(lab)}</a>')
     idattr = ""
     if code and code not in SEEN_IDS:
         SEEN_IDS.add(code); idattr = f' id="{code}"'
@@ -188,8 +189,7 @@ def item_li(it, depth=1, show_subjects=False):
     lab = f"{code} " if code else ""
     return (f'<li{idattr}>{codehtml}<span class="it"><span class="tt">{t}</span>'
             f'{"<span class=meta>" + " ".join(meta) + "</span>" if meta else ""}</span>'
-            f'<span class="pr">{e(pr)}</span>'
-            f'<button class="add" type="button" data-c="{code}" data-p="{e(pr)}">Add<span class="sr"> {lab}to order list</span></button></li>')
+            f'<span class="pr">{e(pr)}</span></li>')
 
 
 # ---------------------------------------------------------------- catalogue subject pages
@@ -211,55 +211,107 @@ def sec_kind(name, subject):
     return k or name
 
 
-def subject_page(p):
-    SEEN_IDS.clear()
-    secs = []
-    chips = []
-    for i, s in enumerate(p["sections"]):
+PER_PAGE = 520
+
+
+def subject_parts(p):
+    """Split a subject into pages of at most PER_PAGE items, keeping section order."""
+    parts, cur, n = [], [], 0
+    for s in p["sections"]:
         kind = sec_kind(s["name"], p["title"])
-        sid = "s-" + slugify(kind)
-        chips.append(f'<li><a href="#{sid}">{e(kind)} <span>{len(s["items"])}</span></a></li>')
-        lis = "\n".join(item_li(it) for it in s["items"])
-        d = SEC_DESC.get(kind, "")
-        secs.append(f"""<section class="cat-sec" id="{sid}" aria-labelledby="{sid}-h">
-  <div class="cat-sec-head"><h2 id="{sid}-h">{e(kind)}</h2><p class="muted">{len(s["items"])} {"item" if len(s["items"]) == 1 else "items"}{". " + e(d) if d else ""}</p></div>
+        items = s["items"]
+        start = 0
+        while start < len(items):
+            room = PER_PAGE - n
+            if room <= 0 or (n and len(items) - start > room and room < 120):
+                parts.append(cur); cur, n = [], 0; room = PER_PAGE
+            take = items[start:start + room]
+            cur.append((kind, take, start > 0, len(items)))
+            n += len(take); start += len(take)
+    if cur:
+        parts.append(cur)
+    return parts
+
+
+def part_file(p, i):
+    return f"{p['slug']}.html" if i == 0 else f"{p['slug']}-{i + 1}.html"
+
+
+def subject_page(p):
+    parts = subject_parts(p)
+    p["parts"] = len(parts)
+    where = {}
+    for i, part in enumerate(parts):
+        for kind, _, cont, _t in part:
+            where.setdefault(kind, i)
+    chips_all = []
+    for s in p["sections"]:
+        kind = sec_kind(s["name"], p["title"])
+        chips_all.append((kind, len(s["items"]), where[kind]))
+    idx = SUBJECTS.index(p)
+    prev_p = SUBJECTS[idx - 1] if idx > 0 else None
+    next_p = SUBJECTS[idx + 1] if idx + 1 < len(SUBJECTS) else None
+    kinds = ", ".join(sec_kind(s["name"], p["title"]).lower() for s in p["sections"])
+    for i, part in enumerate(parts):
+        SEEN_IDS.clear()
+        secs = []
+        for kind, items, cont, total in part:
+            sid = "s-" + slugify(kind) + ("-cont" if cont else "")
+            lis = "\n".join(item_li(it) for it in items)
+            d = SEC_DESC.get(kind, "")
+            note = (f"continued: {total} items in all" if cont else
+                    f'{total} {"item" if total == 1 else "items"}{". " + e(d) if d else ""}')
+            secs.append(f"""<section class="cat-sec" id="{sid}" aria-labelledby="{sid}-h">
+  <div class="cat-sec-head"><h2 id="{sid}-h">{e(kind)}{" (continued)" if cont else ""}</h2><p class="muted">{note}</p></div>
   <ul class="items">
 {lis}
   </ul>
 </section>""")
-    idx = SUBJECTS.index(p)
-    prev_p = SUBJECTS[idx - 1] if idx > 0 else None
-    next_p = SUBJECTS[idx + 1] if idx + 1 < len(SUBJECTS) else None
-    pn = '<nav class="pn wrap" aria-label="Neighbouring subjects">'
-    pn += f'<a href="{prev_p["slug"]}.html">&larr; {e(prev_p["title"])}</a>' if prev_p else "<span></span>"
-    pn += f'<a href="{next_p["slug"]}.html">{e(next_p["title"])} &rarr;</a>' if next_p else "<span></span>"
-    pn += "</nav>"
-    kinds = ", ".join(sec_kind(s["name"], p["title"]).lower() for s in p["sections"])
-    desc = f"{p['title']} books, manuals and literature from Plough Book Sales: {p['count']} items ({kinds}). Covers {p['keywords']}."
-    if len(desc) > 300:
-        desc = desc[:297].rsplit(" ", 1)[0] + "…"
-    body = f"""<section class="cat-hero furrow-bg">
+        chips = "".join(
+            f'<li><a href="{"" if w == i else part_file(p, w)}#s-{slugify(k)}">{e(k)} <span>{c}</span></a></li>'
+            for k, c, w in chips_all)
+        pager = ""
+        if len(parts) > 1:
+            links = "".join(
+                (f'<li><span aria-current="page">Part {j + 1}</span></li>' if j == i else
+                 f'<li><a href="{part_file(p, j)}">Part {j + 1}</a></li>') for j in range(len(parts)))
+            pager = f'<nav class="parts wrap" aria-label="{e(p["title"])} parts"><p>This subject is long, so it&rsquo;s split into {len(parts)} parts. The filter searches this part; <a href="../catalogue.html">search the catalogue</a> to look through everything.</p><ul>{links}</ul></nav>'
+        pn = '<nav class="pn wrap" aria-label="Neighbouring subjects">'
+        pn += f'<a href="{prev_p["slug"]}.html">&larr; {e(prev_p["title"])}</a>' if prev_p else "<span></span>"
+        if i + 1 < len(parts):
+            pn += f'<a href="{part_file(p, i + 1)}">{e(p["title"])} part {i + 2} &rarr;</a>'
+        else:
+            pn += f'<a href="{next_p["slug"]}.html">{e(next_p["title"])} &rarr;</a>' if next_p else "<span></span>"
+        pn += "</nav>"
+        ptxt = f" (part {i + 1} of {len(parts)})" if len(parts) > 1 else ""
+        desc = f"{p['title']} books, manuals and literature from Plough Book Sales{ptxt}: {p['count']} items ({kinds}). Covers {p['keywords']}."
+        if len(desc) > 300:
+            desc = desc[:297].rsplit(" ", 1)[0] + "…"
+        crumb_extra = f' <span aria-hidden="true">/</span> Part {i + 1}' if len(parts) > 1 else ""
+        body = f"""<section class="cat-hero furrow-bg">
   <div class="wrap">
-    <p class="crumb"><a href="../catalogue.html">Catalogue</a> <span aria-hidden="true">/</span> {e(p['title'])}</p>
-    <h1>{e(p['title'])}</h1>
+    <p class="crumb"><a href="../catalogue.html">Catalogue</a> <span aria-hidden="true">/</span> {e(p['title'])}{crumb_extra}</p>
+    <h1>{e(p['title'])}{'<span class="h1-part"> part ' + str(i + 1) + ' of ' + str(len(parts)) + '</span>' if len(parts) > 1 else ''}</h1>
     {'<p class="cat-kw">Also covers: ' + e(', '.join(also_kw(p))) + '</p>' if also_kw(p) else ''}
     <p class="cat-facts"><span>{p['count']} items</span><span>Updated {e(p['updated'] or UPDATED)}</span></p>
   </div>
 </section>
 <div class="cat-tools">
   <div class="wrap cat-tools-in">
-    <label class="filter"><span class="sr">Filter this subject</span>{ICON['search']}<input type="search" data-filter placeholder="Filter {e(p['title'])} by model or word, e.g. {e(example_for(p))}" autocomplete="off"></label>
-    <ul class="chips" aria-label="Sections">{''.join(chips)}</ul>
+    <label class="filter"><span class="sr">Filter this {"part" if len(parts) > 1 else "subject"}</span>{ICON['search']}<input type="search" data-filter placeholder="Filter by model or word, e.g. {e(example_for(p))}" autocomplete="off"></label>
+    <ul class="chips" aria-label="Sections">{chips}</ul>
   </div>
   <p class="wrap filter-msg" data-filter-msg aria-live="polite"></p>
 </div>
+{pager}
 <div class="wrap cat-body">
 {''.join(secs)}
 <p class="cat-note">Quote the six-digit code when you order. Prices include GST; postage is added (free over $165 in Australia). <a href="../ordering.html">How to order</a></p>
 </div>
 {pn}
 """
-    page(f"catalogue/{p['slug']}.html", f"{p['title']} books & manuals | Plough Book Sales", desc, "catalogue.html", body, depth=1)
+        title = f"{p['title']} books & manuals{' (part ' + str(i + 1) + ')' if len(parts) > 1 else ''} | Plough Book Sales"
+        page(f"catalogue/{part_file(p, i)}", title, desc, "catalogue.html", body, depth=1)
 
 
 def also_kw(p):
@@ -275,7 +327,15 @@ def example_for(p):
 
 
 # ---------------------------------------------------------------- search index
+PART_OF = {}
+
+
 def build_index():
+    for p in SUBJECTS:
+        for i, part in enumerate(subject_parts(p)):
+            for kind, items, c, t in part:
+                for it in items:
+                    PART_OF.setdefault((p['slug'], it.get('code') or it['title']), part_file(p, i)[:-5])
     rows, seen = [], {}
     for p in SUBJECTS:
         for s in p["sections"]:
@@ -284,13 +344,17 @@ def build_index():
                 key = it.get("code") or it["title"]
                 if key in seen:
                     r = rows[seen[key]]
-                    if p["slug"] not in r[5]:
-                        r[5].append(p["slug"])
+                    ps = PART_OF.get((p["slug"], key), p["slug"])
+                    if ps not in r[5]:
+                        r[5].append(ps)
                     continue
                 seen[key] = len(rows)
                 rows.append([it.get("code", ""), it["title"], price_of(it), it.get("stock", ""),
-                             kind, [p["slug"]]])
-    names = {p["slug"]: p["title"] for p in SUBJECTS}
+                             kind, [PART_OF.get((p["slug"], key), p["slug"])]])
+    names = {}
+    for p in SUBJECTS:
+        for i in range(len(subject_parts(p))):
+            names[part_file(p, i)[:-5]] = p["title"]
     (SITE / "catalogue").mkdir(parents=True, exist_ok=True)
     (SITE / "catalogue" / "search.json").write_text(json.dumps({"s": names, "r": rows}, ensure_ascii=False, separators=(",", ":")))
     return len(rows)
@@ -711,7 +775,6 @@ GALLERY = [
     ("steam-loco-pushed-on-over-temporary-track", 600, 237, "Pushing a steam loco on over temporary track"),
     ("steam-locomotive-loaded-on-low-loader", 600, 408, "The loaded steam loco"),
     ("milling-machines", 640, 421, "Milling machines"),
-    ("round-bales-grass-hay", 640, 229, "Round bales of grass hay"),
 ]
 
 
@@ -944,7 +1007,7 @@ def build_thanks_404():
 
 def build_meta():
     pages = ["index.html", "catalogue.html", "whats-new.html", "remainders.html", "ordering.html", "information.html",
-             "equipment.html", "low-loader.html", "links.html", "about.html", "contact.html"] + [f"catalogue/{p['slug']}.html" for p in SUBJECTS]
+             "equipment.html", "low-loader.html", "links.html", "about.html", "contact.html"] + [f"catalogue/{part_file(p, i)}" for p in SUBJECTS for i in range(p.get("parts", 1))]
     urls = "".join(f"<url><loc>{DOMAIN}{'' if p == 'index.html' else p}</loc></url>\n" for p in pages)
     (SITE / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>\n')
     (SITE / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {DOMAIN}sitemap.xml\n")
@@ -959,9 +1022,9 @@ def build_meta():
 
 if __name__ == "__main__":
     SITE.mkdir(exist_ok=True)
+    n = build_index()
     for p in SUBJECTS:
         subject_page(p)
-    n = build_index()
     build_home(); build_catalogue(); build_whatsnew(); build_remainders(); build_ordering(); build_information()
     build_equipment(); build_lowloader(); build_links(); build_about(); build_contact(); build_thanks_404(); build_meta()
     print("built", len(SUBJECTS), "subject pages;", n, "search rows; unique", UNIQUE)

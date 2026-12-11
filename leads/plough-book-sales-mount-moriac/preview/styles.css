@@ -97,6 +97,7 @@ p{margin:0 0 var(--s4)}
 .nav a[aria-current="page"]{color:#fff;box-shadow:inset 0 -3px 0 var(--rust-l)}
 .menu-btn{display:none}
 .head-cta{white-space:nowrap}
+.cta-s{display:none}
 .olist-n{display:inline-grid;place-items:center;min-width:1.5rem;height:1.5rem;padding:0 .35rem;border-radius:99px;background:var(--paper);color:var(--rust-d);font-size:.85rem;font-weight:700}
 @media (max-width:1080px){
   .menu-btn{display:inline-flex;align-items:center;gap:.5rem;min-height:44px;padding:.4rem .8rem;background:transparent;color:var(--paper);border:2px solid rgba(243,238,223,.5);border-radius:var(--r);font:600 1rem var(--ff);cursor:pointer;order:3}
@@ -109,9 +110,9 @@ p{margin:0 0 var(--s4)}
   .head-cta{order:2}
 }
 @media (max-width:560px){
-  .head-cta span:not(.olist-n){display:none}
+  .head-cta .cta-l{display:none}
+  .head-cta .cta-s{display:inline}
   .head-cta{padding:.5rem .7rem}
-  .head-cta::after{content:"Order";font-weight:600}
   .b1{font-size:1.25rem}.b2{font-size:.68rem;letter-spacing:.14em}
   .logo-mark{width:38px}
 }
@@ -161,7 +162,7 @@ p{margin:0 0 var(--s4)}
 .search-big input{font-size:1.15rem;padding:1rem .75rem}
 
 /* subject index (like the index of a book) */
-.subj-index{list-style:none;margin:0;padding:0;columns:4 220px;column-gap:2.5rem}
+.subj-index{list-style:none;margin:0;padding:0;columns:4 150px;column-gap:clamp(1.25rem,3vw,2.5rem)}
 .subj-index li{break-inside:avoid}
 .subj-index a{display:flex;align-items:baseline;gap:.4rem;padding:.45rem 0;color:var(--ink);text-decoration:none;font-weight:600;min-height:44px;align-items:center}
 .subj-index a::after{content:"";order:2;flex:1;border-bottom:2px dotted var(--line);transform:translateY(-.2em)}
@@ -173,7 +174,8 @@ p{margin:0 0 var(--s4)}
 .items{list-style:none;margin:0;padding:0}
 .items li{display:grid;grid-template-columns:auto minmax(0,1fr) auto auto;gap:.35rem 1rem;align-items:start;padding:.8rem 0;border-bottom:1px solid var(--line-2)}
 .items li[hidden]{display:none}
-.code{font:600 .85rem/1 var(--mono);letter-spacing:.04em;background:var(--ink);color:var(--paper);padding:.35rem .45rem;border-radius:3px;margin-top:.2rem;min-width:4.6rem;text-align:center}
+.cat-body .items li{content-visibility:auto;contain-intrinsic-size:auto 66px}
+.code{font:600 .85rem/1 var(--mono);letter-spacing:.04em;background:var(--ink);color:var(--paper);padding:.35rem .45rem;border-radius:3px;margin-top:.2rem;width:5.9rem;text-align:center;white-space:nowrap}
 .code::before{content:"No.";font-weight:400;opacity:.65;margin-right:.25rem;font-size:.75rem}
 .code-none{background:transparent;color:var(--muted);border:1px solid var(--line)}
 .code-none::before{content:""}
@@ -228,7 +230,7 @@ p{margin:0 0 var(--s4)}
 .snaps-col .snap{max-width:420px}
 .snaps-note{grid-column:1/-1;font-size:.95rem;color:var(--muted);margin:0}
 @media (max-width:860px){.about-split{grid-template-columns:1fr}}
-@media (max-width:420px){.snaps{grid-template-columns:1fr}}
+@media (max-width:420px){.snaps{gap:.9rem}.snap figcaption{font-size:.82rem}.subj-index a{font-size:.95rem}}
 
 /* page hero */
 .page-hero{padding:clamp(2rem,1.5rem + 3vw,4.5rem) 0 clamp(2.5rem,2rem + 3vw,4.5rem)}
@@ -363,3 +365,12 @@ p{margin:0 0 var(--s4)}
 .olist-fab:hover{background:var(--rust-d);color:#fff}
 .olist-fab[hidden],.olist-n[hidden]{display:none}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* multi-part subjects */
+.h1-part{display:block;font-size:.45em;font-family:var(--ff);font-weight:600;letter-spacing:.02em;color:var(--muted);margin-top:.4rem}
+.parts{padding-top:var(--s4)}
+.parts p{font-size:.97rem;color:var(--ink-2);margin-bottom:.5rem;max-width:75ch}
+.parts ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.4rem}
+.parts li a,.parts li span{display:inline-flex;align-items:center;min-height:44px;padding:.3rem .9rem;border:2px solid var(--ink);border-radius:var(--r);font-weight:600;text-decoration:none;color:var(--ink)}
+.parts li a:hover{background:var(--ink);color:var(--paper)}
+.parts span[aria-current]{background:var(--ink);color:var(--paper)}

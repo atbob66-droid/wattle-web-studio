@@ -10,18 +10,27 @@
   function load(){try{return JSON.parse(localStorage.getItem(KEY))||[];}catch(e){return [];}}
   function save(l){try{localStorage.setItem(KEY,JSON.stringify(l));}catch(e){}}
   var list=load();
-  function keyOf(li){var c=li.querySelector('.add').getAttribute('data-c');return c||li.querySelector('.tt').textContent;}
+  function codeOf(li){var c=li.querySelector('.code');return c&&!c.classList.contains('code-none')?c.textContent:'';}
+  function keyOf(li){return codeOf(li)||li.querySelector('.tt').textContent;}
   function has(k){for(var i=0;i<list.length;i++){if(list[i].k===k)return i;}return -1;}
+  function mark(btn,on){btn.setAttribute('aria-pressed',on?'true':'false');btn.firstChild.nodeValue=on?'Added':'Add';}
+  function addBtn(li){if(li._b)return;li._b=1;var c=codeOf(li),btn=d.createElement('button');btn.type='button';btn.className='add';
+    btn.innerHTML='Add<span class="sr"> '+(c?c+' ':'')+'to order list</span>';
+    if(list.length&&has(keyOf(li))>-1)mark(btn,true);li.appendChild(btn);}
+  /* add the buttons in small chunks so long pages stay responsive */
+  var pending=[].slice.call(d.querySelectorAll('.items li'));
+  function chunk(dl){var n=0;while(pending.length&&(dl&&dl.timeRemaining?dl.timeRemaining()>2:n<150)){addBtn(pending.shift());n++;}if(pending.length)later(chunk);}
+  var later=window.requestIdleCallback||function(fn){return setTimeout(fn,30);};
+  if(pending.length)later(chunk);
   function refresh(){
     var c=list.length;
     d.querySelectorAll('[data-count]').forEach(function(el){el.textContent=c;el.hidden=!c;});
     var fab=d.querySelector('[data-fab]');if(fab)fab.hidden=!c||!!d.querySelector('[data-order-items]');
-    d.querySelectorAll('.items .add').forEach(function(btn){var li=btn.closest('li');btn.setAttribute('aria-pressed',has(keyOf(li))>-1?'true':'false');btn.firstChild.nodeValue=has(keyOf(li))>-1?'Added':'Add';});
   }
   d.addEventListener('click',function(e){
     var btn=e.target.closest&&e.target.closest('.items .add');if(!btn)return;
     var li=btn.closest('li'),k=keyOf(li),i=has(k);
-    if(i>-1){list.splice(i,1);}else{list.push({k:k,c:btn.getAttribute('data-c')||'',t:li.querySelector('.tt').textContent,p:btn.getAttribute('data-p')||''});}
+    if(i>-1){list.splice(i,1);mark(btn,false);}else{var pr=li.querySelector('.pr');list.push({k:k,c:codeOf(li),t:li.querySelector('.tt').textContent,p:pr?pr.textContent:''});mark(btn,true);}
     save(list);refresh();
   });
   var ta=d.querySelector('[data-order-items]');
@@ -38,10 +47,9 @@
   var f=d.querySelector('[data-filter]');
   if(f){
     var rows=[].slice.call(d.querySelectorAll('.cat-body .items li')),msg=d.querySelector('[data-filter-msg]'),secs=[].slice.call(d.querySelectorAll('.cat-body .cat-sec')),t;
-    rows.forEach(function(r){r._t=norm(r.textContent);});
     f.addEventListener('input',function(){clearTimeout(t);t=setTimeout(function(){
       var terms=f.value.trim().split(/\s+/).map(norm).filter(Boolean),shown=0;
-      rows.forEach(function(r){var ok=terms.every(function(w){return r._t.indexOf(w)>-1;});r.hidden=!ok;if(ok)shown++;});
+      rows.forEach(function(r){if(!r._t)r._t=norm(r.querySelector('.it').textContent+' '+(r.querySelector('.code')||{textContent:''}).textContent);var ok=terms.every(function(w){return r._t.indexOf(w)>-1;});r.hidden=!ok;if(ok)shown++;});
       secs.forEach(function(s){s.hidden=!s.querySelector('.items li:not([hidden])');});
       msg.textContent=terms.length?(shown?shown+' matching '+(shown===1?'item':'items')+'.':'Nothing matches. Try fewer words, or search the whole catalogue.'):'';
     },120);});
@@ -62,11 +70,11 @@
         res.innerHTML=out.map(function(r){
           var subs=r[5].map(function(s){return '<a class="xlink" href="catalogue/'+s+'.html'+(r[0]?'#'+r[0]:'')+'">'+esc(idx.s[s])+'</a>';}).join(' ');
           var meta=(r[3]?'<span class="tag tag-in">'+esc(r[3])+'</span> ':'')+'<span>'+esc(r[4])+'</span> '+subs;
-          return '<li>'+(r[0]?'<span class="code">'+r[0]+'</span>':'<span class="code code-none">s/h</span>')+'<span class="it"><span class="tt">'+esc(r[1])+'</span><span class="meta">'+meta+'</span></span><span class="pr">'+esc(r[2])+'</span><button class="add" type="button" data-c="'+r[0]+'" data-p="'+esc(r[2])+'">Add<span class="sr"> '+(r[0]?r[0]+' ':'')+'to order list</span></button></li>';
+          return '<li>'+(r[0]?'<span class="code">'+r[0]+'</span>':'<span class="code code-none">s/h</span>')+'<span class="it"><span class="tt">'+esc(r[1])+'</span><span class="meta">'+meta+'</span></span><span class="pr">'+esc(r[2])+'</span></li>';
         }).join('');
         hd.textContent=total?(total+' '+(total===1?'item':'items')+' found for “'+q.trim()+'”'):'Nothing found for “'+q.trim()+'”';
         more.textContent=total>150?'Showing the first 150. Add another word to narrow it down.':(total?'':'Try fewer words, a different spelling, or a model number with and without a hyphen.');
-        wrap.hidden=false;refresh();
+        wrap.hidden=false;res.querySelectorAll('li').forEach(addBtn);
       };
       if(idx)go();else{hd.textContent='Searching…';wrap.hidden=false;fetch('catalogue/search.json').then(function(r){return r.json();}).then(function(j){idx=j;go();}).catch(function(){hd.textContent='Search could not load. Please browse the subjects below.';});}
     }
