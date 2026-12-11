@@ -2019,7 +2019,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: pet-grooming:mackay-qld | swept 2026-12-11
 
 ### Custom Exhaust Specialists — Osborne Park, WA 6017
-- status: to check
+- status: rejected: very thin text content, galleries are images only, no dated trading evidence in time-box
 - dated score: 6 (no viewport (not mobile), no © year, font/center/frames, weebly, few photos)
 - site: https://customexhaustspecialists.weebly.com/
 - email: customex@hotmail.com (on https://customexhaustspecialists.weebly.com/contact.html)
@@ -2051,7 +2051,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: steel-fabricators:northam-wa | swept 2026-12-11
 
 ### Body Essentials By Cilla — Berri, SA 5343
-- status: to check
+- status: rejected: massage, IPL, skin tightening and tattoo removal services (health-adjacent, skip list)
 - dated score: 4 (no © year, font/center/frames, jquery 1.8, weebly)
 - site: https://www.bodyessentialsbycilla.com.au
 - email: bodyessentialscilla@bigpond.com (on https://www.bodyessentialsbycilla.com.au)
