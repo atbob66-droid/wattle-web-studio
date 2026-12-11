@@ -2059,7 +2059,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: hairdressers:berri-sa | swept 2026-12-11
 
 ### Autocraft — Hobart, TAS 7000
-- status: to check
+- status: rejected: thin content (one page of text), responsive, no ABN or dated trading proof found
 - dated score: 6 (© 2015, no https, generator: WordPress 4.2.34)
 - site: http://www.tasautocraft.com.au
 - email: autocraft@netspace.net.au (on http://www.tasautocraft.com.au)
@@ -2067,7 +2067,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: motor-mechanics:huonville-tas | swept 2026-12-11
 
 ### Suzan Quigg Landscape Design — Malanda, QLD 4885
-- status: to check
+- status: rejected: modern responsive https site, only © year dated
 - dated score: 3 (© 2014)
 - site: https://www.suzanquigg.com/
 - email: info@suzanquigg.com (on https://www.suzanquigg.com/)
