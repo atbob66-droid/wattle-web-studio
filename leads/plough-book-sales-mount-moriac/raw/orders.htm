@@ -1,0 +1,813 @@
+<html>
+<head>
+<meta name="ROBOTS" content="NOINDEX">
+<title>Plough Book Sales: Secure Order Form</title>
+<script language="JavaScript" type="text/javascript">
+<!--
+function blank_row(n)	// blank all data fields in this row
+{
+	var input_list = n.getElementsByTagName("input"); // get all input tags in this row
+	// skip first input as it is button, but process all other inputs
+	for(var i = 1; i < input_list.length; i++)
+	{
+		input_list[i].value="";
+		//alert("got input " + input_list[i].name);
+	}
+}
+
+// add up the totals for each row,
+// total of all rows at bottom
+// set postage if Australian, else change readonly field to allow data entry
+// then add up grand total.
+function add_up_totals()
+{
+	var total = 0.0;
+
+	document.order_form.cost1total.value = (document.order_form.order_qty1.value * document.order_form.cost1.value).toFixed(2);
+	total += parseFloat(document.order_form.cost1total.value);
+	document.order_form.cost2total.value = (document.order_form.order_qty2.value * document.order_form.cost2.value).toFixed(2);
+	total += parseFloat(document.order_form.cost2total.value);
+	document.order_form.cost3total.value = (document.order_form.order_qty3.value * document.order_form.cost3.value).toFixed(2);
+	total += parseFloat(document.order_form.cost3total.value);
+	document.order_form.cost4total.value = (document.order_form.order_qty4.value * document.order_form.cost4.value).toFixed(2);
+	total += parseFloat(document.order_form.cost4total.value);
+	document.order_form.cost5total.value = (document.order_form.order_qty5.value * document.order_form.cost5.value).toFixed(2);
+	total += parseFloat(document.order_form.cost5total.value);
+	document.order_form.cost6total.value = (document.order_form.order_qty6.value * document.order_form.cost6.value).toFixed(2);
+	total += parseFloat(document.order_form.cost6total.value);
+	document.order_form.cost7total.value = (document.order_form.order_qty7.value * document.order_form.cost7.value).toFixed(2);
+	total += parseFloat(document.order_form.cost7total.value);
+	document.order_form.cost8total.value = (document.order_form.order_qty8.value * document.order_form.cost8.value).toFixed(2);
+	total += parseFloat(document.order_form.cost8total.value);
+	document.order_form.cost9total.value = (document.order_form.order_qty9.value * document.order_form.cost9.value).toFixed(2);
+	total += parseFloat(document.order_form.cost9total.value);
+	document.order_form.cost10total.value = (document.order_form.order_qty10.value * document.order_form.cost10.value).toFixed(2);
+	total += parseFloat(document.order_form.cost10total.value);
+	document.order_form.subtot.value = total.toFixed(2);
+	// alert(document.order_form.order_country.options[document.order_form.order_country.selectedIndex].text);
+	if(document.order_form.order_country.options[document.order_form.order_country.selectedIndex].text == "Australia")
+	{
+		var postage = 0.0;
+
+		document.getElementById("subtot_label").childNodes[0].replaceData(
+			0, document.getElementById("subtot_label").childNodes[0].nodeValue.length,"Sub Total:");
+		document.getElementById("post_label").childNodes[0].replaceData(
+			0, document.getElementById("post_label").childNodes[0].nodeValue.length,"Postage & Handling:");
+		if(total <= 0.0)
+			postage = 0
+		else if(total <= 20.0)
+			postage = 4.50;
+		else if(total <= 60.0)
+			postage = 7.50;
+		else if(total < 165.0)
+		{
+			postage = 12.00;
+			if((postage + total) > 165.0)
+				postage = 165.0 - total;
+		}
+		document.order_form.postage.value = postage.toFixed(2);
+	}
+	else	// foreign
+	{
+		//alert(document.getElementById("post_label").childNodes[0].nodeValue);
+		document.getElementById("subtot_label").childNodes[0].replaceData(
+			0, document.getElementById("subtot_label").childNodes[0].nodeValue.length,"Sub Total (Export is GST Exempt):");
+		// deduct GST from sub-total
+		total = total * 10.0/11.0;
+		document.order_form.subtot.value = total.toFixed(2);
+		document.getElementById("post_label").childNodes[0].replaceData(
+			0, document.getElementById("post_label").childNodes[0].nodeValue.length,"Foreign Postage & Handling, Please ask for a quote:");
+	}
+	postage = parseFloat(document.order_form.postage.value);
+	if(isNaN(postage))
+		postage = 0.0;
+	document.order_form.totalcost.value = (total + postage).toFixed(2);
+}
+
+// get all the text that is in a given node, and return it
+function extractNodeText(node)
+{
+	var text = "";
+	if(node.nodeType == 3) // if node.TEXT_NODE
+		text = node.nodeValue;
+	else	// non text node, recurse
+	{
+		var children = node.childNodes;
+		for(var i = 0; i < children.length; i++)
+			text += extractNodeText(children[i]);
+	}
+	return(text)
+}
+
+// create a printer friendly version of page and print it.
+function print_page()
+{
+	var printwin = window.open("","printwindow");
+	printwin.document.open();
+	printwin.document.writeln('<html><head><title>Plough Book Sales: Secure Order Form</title></head><body onload="window.print();">');
+	printwin.document.write("<center><h1>Plough Book Sales - Order Form</h1>");
+	printwin.document.write("<p>P.O. Box 14, Belmont, Vic. 3216, Australia<br>");
+	printwin.document.write("Phone: +61 (0)3 52 661262 &nbsp;&nbsp;FAX: +61 (0)3 52 662180<br>");
+	printwin.document.writeln("Website: http://www.ploughbooksales.com.au<br>E-mail: stephen@ploughbooksales.com.au</p></center>");
+	var disclaimer = document.getElementById("disclaimer");
+	printwin.document.writeln("<p><small>" + extractNodeText(disclaimer) + "</small></p>");
+	printwin.document.write("<hr>");
+	printwin.document.write("<p>Name: <b>" + document.order_form.order_title.value);
+	printwin.document.write(" " + document.order_form.order_firstname.value);
+	printwin.document.write(" " + document.order_form.order_lasttname.value);
+	printwin.document.write("</b></p><p>Company: <b>" + document.order_form.order_company.value);
+	printwin.document.write("</b></p><p>Address: <b>" + document.order_form.order_address.value);
+	printwin.document.write("<br>" + document.order_form.order_address2.value);
+	printwin.document.write("<br>" + document.order_form.order_city.value);
+	printwin.document.write(", " + document.order_form.order_state.value);
+	printwin.document.write(", " + document.order_form.order_postcode.value);
+	printwin.document.write("<br>" + document.order_form.order_country.options[document.order_form.order_country.selectedIndex].text);
+	printwin.document.writeln("</b></p><p>Work phone: <b>" + document.order_form.order_work_phone.value);
+	printwin.document.write("</b> AH phone: <b>" + document.order_form.order_ah_phone.value);
+	printwin.document.write("</b></p><p>Fax: <b>" + document.order_form.order_fax.value);
+	printwin.document.write("</b> E-mail: <b>" + document.order_form.order_email.value);
+	printwin.document.write('</b><table width="100%" align="center" border="0" cellpadding="2" cellspacing="0">');
+	printwin.document.write('<thead><tr align="center"><td colspan=5>Items Ordered</td></tr>');
+	printwin.document.write('<tr align="left"><td>Code</td><td>Quantity</td><td>Title/Description</td><td>Cost each $A<br>(Inc. GST)</td><td>Total $A</td></tr>');
+	printwin.document.write('</thead><tbody align="left">');
+	printwin.document.write("<tr><td><b>" + document.order_form.order_extra1.value);
+	printwin.document.write("</b></td><td><b>" + document.order_form.order_qty1.value);
+	printwin.document.write("</b></td><td>" + document.order_form.order_product1.value);
+	printwin.document.write("</td><td><b>" + document.order_form.cost1.value);
+	printwin.document.write("</b></td><td>" + document.order_form.cost1total.value);
+	printwin.document.write("</td></tr><tr><td><b>" + document.order_form.order_extra2.value);
+	printwin.document.write("</b></td><td><b>" + document.order_form.order_qty2.value);
+	printwin.document.write("</b></td><td>" + document.order_form.order_product2.value);
+	printwin.document.write("</td><td><b>" + document.order_form.cost2.value);
+	printwin.document.write("</b></td><td>" + document.order_form.cost2total.value);
+	printwin.document.write("</td></tr><tr><td><b>" + document.order_form.order_extra3.value);
+	printwin.document.write("</b></td><td><b>" + document.order_form.order_qty3.value);
+	printwin.document.write("</b></td><td>" + document.order_form.order_product3.value);
+	printwin.document.write("</td><td><b>" + document.order_form.cost3.value);
+	printwin.document.write("</b></td><td>" + document.order_form.cost3total.value);
+	printwin.document.write("</td></tr><tr><td><b>" + document.order_form.order_extra4.value);
+	printwin.document.write("</b></td><td><b>" + document.order_form.order_qty4.value);
+	printwin.document.write("</b></td><td>" + document.order_form.order_product4.value);
+	printwin.document.write("</td><td><b>" + document.order_form.cost4.value);
+	printwin.document.write("</b></td><td>" + document.order_form.cost4total.value);
+	printwin.document.write("</td></tr><tr><td><b>" + document.order_form.order_extra5.value);
+	printwin.document.write("</b></td><td><b>" + document.order_form.order_qty5.value);
+	printwin.document.write("</b></td><td>" + document.order_form.order_product5.value);
+	printwin.document.write("</td><td><b>" + document.order_form.cost5.value);
+	printwin.document.write("</b></td><td>" + document.order_form.cost5total.value);
+	printwin.document.write("</td></tr><tr><td><b>" + document.order_form.order_extra6.value);
+	printwin.document.write("</b></td><td><b>" + document.order_form.order_qty6.value);
+	printwin.document.write("</b></td><td>" + document.order_form.order_product6.value);
+	printwin.document.write("</td><td><b>" + document.order_form.cost6.value);
+	printwin.document.write("</b></td><td>" + document.order_form.cost6total.value);
+	printwin.document.write("</td></tr><tr><td><b>" + document.order_form.order_extra7.value);
+	printwin.document.write("</b></td><td><b>" + document.order_form.order_qty7.value);
+	printwin.document.write("</b></td><td>" + document.order_form.order_product7.value);
+	printwin.document.write("</td><td><b>" + document.order_form.cost7.value);
+	printwin.document.write("</b></td><td>" + document.order_form.cost7total.value);
+	printwin.document.write("</td></tr><tr><td><b>" + document.order_form.order_extra8.value);
+	printwin.document.write("</b></td><td><b>" + document.order_form.order_qty8.value);
+	printwin.document.write("</b></td><td>" + document.order_form.order_product8.value);
+	printwin.document.write("</td><td><b>" + document.order_form.cost8.value);
+	printwin.document.write("</b></td><td>" + document.order_form.cost8total.value);
+	printwin.document.write("</td></tr><tr><td><b>" + document.order_form.order_extra9.value);
+	printwin.document.write("</b></td><td><b>" + document.order_form.order_qty9.value);
+	printwin.document.write("</b></td><td>" + document.order_form.order_product9.value);
+	printwin.document.write("</td><td><b>" + document.order_form.cost9.value);
+	printwin.document.write("</b></td><td>" + document.order_form.cost9total.value);
+	printwin.document.write("</td></tr><tr><td><b>" + document.order_form.order_extra10.value);
+	printwin.document.write("</b></td><td><b>" + document.order_form.order_qty10.value);
+	printwin.document.write("</b></td><td>" + document.order_form.order_product10.value);
+	printwin.document.write("</td><td><b>" + document.order_form.cost10.value);
+	printwin.document.write("</b></td><td>" + document.order_form.cost10total.value);
+	printwin.document.write("</td></tr><tr><td align=right colspan=4>Sub Total: $A</td><td>" + document.order_form.subtot.value);
+	printwin.document.write("</td></tr><tr><td align=right colspan=4>Postage and Handling: $A</td><td>" + document.order_form.postage.value);
+	printwin.document.write("</td></tr><tr><td align=right colspan=4>Total: $A</td><td>" + document.order_form.totalcost.value);
+	printwin.document.write("</td></tr></tbody></table>");
+	printwin.document.write("<p>Special Instructions and Comments</p><p><b>" + document.order_form.order_comments.value);
+	printwin.document.write("</b></p>");
+	printwin.document.write("</body></html>");
+	printwin.document.close();
+}
+
+// list of form element names to validate
+function verify_form(f) {
+	var all_valid = true;
+	var s;
+	var err_msg;
+
+	err_msg  = "___________________________________\n\n";
+	err_msg += "This form will not be submitted because\n";
+	err_msg += "of the errors in the following fields\n";
+	err_msg += "Please correct the problems and re-submit\n";
+	err_msg += "___________________________________\n\n";
+
+	add_up_totals();
+	// check that user has finished with the form
+	if(!window.confirm("Do you want to submit this form now?\n\n(Select cancel to go back to the form)"))
+		return(false);
+
+	for(var i = 0; i < f.length; i++)
+	{
+		var e = f.elements[i];
+		if(f.elements[i].validate != null)
+		{
+			s = e.validate(e);
+			if(s != null)	// if got error message returned
+			{
+				e.parentNode.style.backgroundColor="red";
+				err_msg += s + "\n";
+				//alert("Invalid field data in " + e.name + " " + s);
+				if(all_valid) // if this is first bad field
+					e.focus();	// set focus to first bad one
+				all_valid = false;
+			}
+			else
+				e.parentNode.style.backgroundColor="";
+		}
+	}
+	if(all_valid)
+    		window.alert("Thank you for submiting these details");
+	else
+		window.alert(err_msg);
+	return(all_valid);
+}
+
+// Check whether string s is empty.
+
+function isEmpty(s)
+{   return ((s == null) || (s.length == 0))
+}
+
+// Returns true if string s is empty or 
+// whitespace characters only.
+
+function isWhitespace (s)
+
+{   var i;
+
+    // Is s empty?
+    if (isEmpty(s)) return true;
+
+    // Search through string's characters one by one
+    // until we find a non-whitespace character.
+    // When we do, return false; if we don't, return true.
+
+    for (i = 0; i < s.length; i++)
+    {   
+        // Check that current character isn't whitespace.
+        var c = s.charAt(i);
+
+        if (" \t\n\r".indexOf(c) == -1) return false;
+    }
+
+    // All characters are whitespace.
+    return true;
+}
+
+function validate_string(e)
+{
+	if(isWhitespace(e.value))
+		return(e.err_msg);
+	else
+		return(null);	// no error message so, okay
+}
+
+function validate_postcode(e)
+{
+	if(document.order_form.order_country.options[document.order_form.order_country.selectedIndex].text != "Australia")
+		return(null);	// do not check post code for foreign
+	if(e.value.length != 4) // if wrong length
+		return(e.err_msg);
+	if(e.value.search(/[^0-9]/) != -1) // if not all numbers
+		return(e.err_msg);
+	return(null);		// no error
+}
+
+function validate_text(e)
+{
+	if(isWhitespace(e.value))
+		return(e.err_msg);
+	else
+		return(null);
+}
+
+// -->
+</script>
+</head>
+<body><center><h1>Plough Book Sales - Secure Order Form</h1>
+<p>P.O. Box 14, Belmont, Vic. 3216, Australia<br>
+Phone: +61 (0)3 52 661262</p></center>
+<p>
+You can also select a <a href="http://www.ploughbooksales.com.au/ordfrm.txt">Text Only Version of the Order Form</a></p>
+<hr>
+<p><b>Processing your order:</b> We normally process the mail orders at the end of each week, and post out books and or notifications early the following week, please allow several weeks to receive a reply.
+</p>
+<p id="disclaimer"><small>Please note that due to the large range of books and small demand for some items, it is not possible to keep all the books in stock all of the time. Delays of normally only 12 weeks but sometimes as long as 6 months or more can occur before a back order will be filled. Please use this form when ordering and send with payment to Plough Book Sales. We generally require pre-payment of the orders, as we have to specially order in some of the books, we need a guarantee that the books will be sold when they arrive (and that is done best by getting the money first).</small></p>
+<p>This order form sends your order details to Plough Book Sales; payment is arranged separately, just click on the &quot;Submit&quot; button below, of just use the &quot;Print this page&quot; button below to print out a copy and post it to us.</p>
+<!-- <form name="order_form" action="order.asp" method="POST" onsubmit="return verify_form(this);"> -->
+<!-- <input type="hidden" name="redirect" value="http://esvc001431.wic006tu.server-web.com/"> -->
+<form name="order_form" action="3c-email-db.php" method="POST" onsubmit="return verify_form(this);">
+<input type="hidden" name="redirect" value="http://www.ploughbooksales.com.au/contents.htm">
+<input type="hidden" name="vs" value="VS165245"><p>&nbsp;</p>
+
+<table width="100%" bgcolor="aqua" border="0" cellpadding="0" cellspacing="2" align="center">
+<tr><td align="right" valign="bottom">Name:</td>
+ <td>&nbsp;<table><tr><td colspan="3"><b>Customer Name</b></td></tr>
+ <tr><td>Title</td><td>Given Name(s)</td><td>Surname</td></tr>
+ <tr>
+ <td><input type="text" size="4" maxlength="4" name="order_title"></td>
+ <td><input type="text" size="20" maxlength="20" name="order_firstname"></td>
+ <td><input type="text" size="20" maxlength="20" name="order_lasttname"></td>
+ </tr>
+ </table>
+ </td></tr>
+ <tr>
+ <td align="right">Company:<br>(if applicable)</td>
+ <td>&nbsp;<input type="text" size="38" maxlength="38" name="order_company"></td>
+ </tr>
+ <tr>
+ <td>&nbsp;</td><td>&nbsp;<b>Delivery Address</b></td>
+ </tr>
+ <tr>
+ <td align="right">Address:</td>
+ <td>&nbsp;<input type="text" size="38" maxlength="38" name="order_address"></td>
+ </tr>
+ <tr>
+ <td align="right">&nbsp;</td>
+ <td>&nbsp;<input type="text" size="38" maxlength="38" name="order_address2"></td>
+ </tr>
+ <tr>
+ <td align="right">Town/City:</td>
+ <td>&nbsp;<input type="text" size="28" maxlength="28" name="order_city"></td>
+ </tr>
+ <tr>
+ <td align="right">State/Province:</td>
+ <td>&nbsp;<input type="text" size="10" maxlength="10" name="order_state"></td>
+ </tr>
+ <tr>
+ <td align="right">Postcode:</td>
+ <td>&nbsp;<input type="text" size="10" maxlength="10" name="order_postcode"></td>
+ </tr>
+ <tr>
+ <td align="right">Country:</td>
+ <td>&nbsp;<select name="order_country">
+ <option>Australia</option>
+ <option>New Zealand</option>
+ <option>United Kingdom</option>
+ <option>USA</option>
+ <option></option>
+ <option>Afghanistan</option>
+ <option>Albania</option>
+ <option>Algeria</option>
+ <option>American Samoa</option>
+ <option>Andorra</option>
+ <option>Angola</option>
+ <option>Anguilla</option>
+ <option>Antarctica</option>
+ <option>Antigua And Barbuda</option>
+ <option>Argentina</option>
+ <option>Armenia</option>
+ <option>Aruba</option>
+ <option>Australia</option>
+ <option>Austria</option>
+ <option>Azerbaijan</option>
+ <option>Bahamas</option>
+ <option>Bahrain</option>
+ <option>Bangladesh</option>
+ <option>Barbados</option>
+ <option>Belarus</option>
+ <option>Belgium</option>
+ <option>Belize</option>
+ <option>Benin</option>
+ <option>Bermuda</option>
+ <option>Bhutan</option>
+ <option>Bolivia</option>
+ <option>Bosnia and Herzegovina</option>
+ <option>Botswana</option>
+ <option>Bouvet Island</option>
+ <option>Brazil</option>
+ <option>British Indian Ocean Territory</option>
+ <option>Brunei</option>
+ <option>Bulgaria</option>
+ <option>Burkina Faso</option>
+ <option>Burundi</option>
+ <option>Cambodia</option>
+ <option>Cameroon</option>
+ <option>Canada</option>
+ <option>Cape Verde</option>
+ <option>Cayman Islands</option>
+ <option>Central African Republic</option>
+ <option>Chad</option>
+ <option>Chile</option>
+ <option>China</option>
+ <option>Christmas Island</option>
+ <option>Cocos (Keeling) Islands</option>
+ <option>Colombia</option>
+ <option>Comoros</option>
+ <option>Congo</option>
+ <option>Congo, the Democratic Republic of the</option>
+ <option>Cook Islands</option>
+ <option>Costa Rica</option>
+ <option>Cote d'Ivoire</option>
+ <option>Croatia</option>
+ <option>Cuba</option>
+ <option>Cyprus</option>
+ <option>Czech Republic</option>
+ <option>Dem Rep of Congo (Zaire)</option>
+ <option>Denmark</option>
+ <option>Djibouti</option>
+ <option>Dominica</option>
+ <option>Dominican Republic</option>
+ <option>East Timor</option>
+ <option>Ecuador</option>
+ <option>Egypt</option>
+ <option>El Salvador</option>
+ <option>England</option>
+ <option>Equatorial Guinea</option>
+ <option>Eritrea</option>
+ <option>Espana</option>
+ <option>Estonia</option>
+ <option>Ethiopia</option>
+ <option>Falkland Islands</option>
+ <option>Faroe Islands</option>
+ <option>Fiji</option>
+ <option>Finland</option>
+ <option>France</option>
+ <option>French Guiana</option>
+ <option>French Polynesia</option>
+ <option>French Southern Territories</option>
+ <option>Gabon</option>
+ <option>Gambia</option>
+ <option>Georgia</option>
+ <option>Germany</option>
+ <option>Ghana</option>
+ <option>Gibraltar</option>
+ <option>Great Britain</option>
+ <option>Greece</option>
+ <option>Greenland</option>
+ <option>Grenada</option>
+ <option>Guadeloupe</option>
+ <option>Guam</option>
+ <option>Guatemala</option>
+ <option>Guinea</option>
+ <option>Guinea-Bissau</option>
+ <option>Guyana</option>
+ <option>Haiti</option>
+ <option>Heard and McDonald Islands</option>
+ <option>Honduras</option>
+ <option>Hong Kong</option>
+ <option>Hungary</option>
+ <option>Iceland</option>
+ <option>India</option>
+ <option>Indonesia</option>
+ <option>Iran</option>
+ <option>Iraq</option>
+ <option>Ireland</option>
+ <option>Israel</option>
+ <option>Italy</option>
+ <option>Jamaica</option>
+ <option>Japan</option>
+ <option>Jordan</option>
+ <option>Kazakhstan</option>
+ <option>Kenya</option>
+ <option>Kiribati</option>
+ <option>Korea, Republic of</option>
+ <option>Korea (South)</option>
+ <option>Kuwait</option>
+ <option>Kyrgyzstan</option>
+ <option>Lao People's Democratic Republic</option>
+ <option>Latvia</option>
+ <option>Lebanon</option>
+ <option>Lesotho</option>
+ <option>Liberia</option>
+ <option>Liechtenstein</option>
+ <option>Lithuania</option>
+ <option>Luxembourg</option>
+ <option>Macau</option>
+ <option>Macedonia</option>
+ <option>Madagascar</option>
+ <option>Malawi</option>
+ <option>Malaysia</option>
+ <option>Maldives</option>
+ <option>Mali</option>
+ <option>Malta</option>
+ <option>Marshall Islands</option>
+ <option>Martinique</option>
+ <option>Mauritania</option>
+ <option>Mauritius</option>
+ <option>Mayotte</option>
+ <option>Mexico</option>
+ <option>Micronesia</option>
+ <option>Moldova</option>
+ <option>Monaco</option>
+ <option>Mongolia</option>
+ <option>Montserrat</option>
+ <option>Morocco</option>
+ <option>Mozambique</option>
+ <option>Myanmar</option>
+ <option>Namibia</option>
+ <option>Nauru</option>
+ <option>Nepal</option>
+ <option>Netherlands</option>
+ <option>Netherlands Antilles</option>
+ <option>New Caledonia</option>
+ <option>New Zealand</option>
+ <option>Nicaragua</option>
+ <option>Niger</option>
+ <option>Nigeria</option>
+ <option>Niue</option>
+ <option>Norfolk Island</option>
+ <option>Northern Ireland</option>
+ <option>Northern Mariana Islands</option>
+ <option>Norway</option>
+ <option>Oman</option>
+ <option>Pakistan</option>
+ <option>Palau</option>
+ <option>Panama</option>
+ <option>Papua New Guinea</option>
+ <option>Paraguay</option>
+ <option>Peru</option>
+ <option>Philippines</option>
+ <option>Pitcairn</option>
+ <option>Poland</option>
+ <option>Portugal</option>
+ <option>Puerto Rico</option>
+ <option>Qatar</option>
+ <option>Reunion</option>
+ <option>Romania</option>
+ <option>Russia</option>
+ <option>Rwanda</option>
+ <option>Saint Kitts and Nevis</option>
+ <option>Saint Lucia</option>
+ <option>Saint Vincent and the Grenadines</option>
+ <option>Samoa (Independent)</option>
+ <option>San Marino</option>
+ <option>Sao Tome and Principe</option>
+ <option>Saudi Arabia</option>
+ <option>Scotland</option>
+ <option>Senegal</option>
+ <option>Seychelles</option>
+ <option>Sierra Leone</option>
+ <option>Singapore</option>
+ <option>Slovakia</option>
+ <option>Slovenia</option>
+ <option>Solomon Islands</option>
+ <option>Somalia</option>
+ <option>South Africa</option>
+ <option>South Georgia and the South Sandwich Islands</option>
+ <option>South Korea</option>
+ <option>Spain</option>
+ <option>Sri Lanka</option>
+ <option>St. Helena</option>
+ <option>St. Pierre and Miquelon</option>
+ <option>Sudan</option>
+ <option>Suriname</option>
+ <option>Svalbard and Jan Mayen Islands</option>
+ <option>Swaziland</option>
+ <option>Sweden</option>
+ <option>Switzerland</option>
+ <option>Syria</option>
+ <option>Taiwan</option>
+ <option>Tajikistan</option>
+ <option>Tanzania</option>
+ <option>Thailand</option>
+ <option>Togo</option>
+ <option>Tokelau</option>
+ <option>Tonga</option>
+ <option>Trinidad</option>
+ <option>Trinidad and Tobago</option>
+ <option>Tunisia</option>
+ <option>Turkey</option>
+ <option>Turkmenistan</option>
+ <option>Turks and Caicos Islands</option>
+ <option>Tuvalu</option>
+ <option>Uganda</option>
+ <option>Ukraine</option>
+ <option>United Arab Emirates</option>
+ <option>United Kingdom</option>
+ <option>United States Minor Outlying Islands</option>
+ <option>Uruguay</option>
+ <option>USA</option>
+ <option>Uzbekistan</option>
+ <option>Vanuatu</option>
+ <option>Vatican City State (Holy See)</option>
+ <option>Venezuela</option>
+ <option>Viet Nam</option>
+ <option>Virgin Islands (British)</option>
+ <option>Virgin Islands (U.S.)</option>
+ <option>Wales</option>
+ <option>Wallis and Futuna Islands</option>
+ <option>Western Sahara</option>
+ <option>Yemen</option>
+ <option>Yugoslavia</option>
+ <option>Zambia</option>
+ <option>Zimbabwe</option>
+ </select>
+ </td>
+ </tr>
+ <tr><td>&nbsp;</td></tr>
+ <tr>
+	 <td>&nbsp;</td><td>&nbsp;<b>Extra Contact Details</b> (we only use these in processing this order)</td>
+ </tr>
+ <tr>
+ <td align="right">Phone (Work):</td>
+ <td>&nbsp;<input type="text" size="20" maxlength="20" name="order_work_phone"> After Hours Phone: <input type="text" size="20" maxlength="20" name="order_ah_phone">
+ <input type="hidden" size="20" maxlength="20" name="order_fax" value=""></td>
+ </td>
+ </tr>
+<!-- <tr>
+ <td align="right">Fax:</td>
+ <td>&nbsp;<input type="text" size="20" maxlength="20" name="order_fax"></td>
+ </tr>	-->
+ <tr>
+ <td align="right">E-mail:</td>
+ <td>&nbsp;<input type="text" size="50" maxlength="50" name="order_email"></td>
+ </tr>
+ <!--
+ add "do you want to receive our email newsletter"
+ <input type="checkbox" name="newsletter" checked=? value="false"> 
+ java script "if newsletter is checked, order_www="order_email" else order_www = blank
+ if order_email == blank please enter email address for newsletter
+ -->
+ <tr>
+ <td>&nbsp;</td>
+ <td>&nbsp;</td>
+ </tr>
+ </table>
+<table bgcolor="aqua" width="100%" align="center" border="0" cellpadding="2" cellspacing="0">
+<thead>
+<tr align="center"><td colspan=6><b>Items Ordered</b></td></tr>
+<tr align="center"><td>&nbsp;</td><td>Code</td><td>Quantity</td><td>Title/Description</td><td>Cost each<br>(Inc. GST)</td><td>Click this box to<br>
+<input type="button" value="Add up totals" onclick="add_up_totals()">
+</td></tr>
+</thead>
+<tbody align="center">
+<tr id="row1" bgcolor="silver">
+  <td><input type="button" value="clear" onclick="blank_row(document.getElementById('row1'))"></td>
+  <td><input type="text" name="order_extra1" size="6" maxlength="6"></td>
+  <td>&nbsp;<input type="text" name="order_qty1" value="0" size="5" maxlength="5"></td>
+  <td>&nbsp;<input type="text" name="order_product1" size="50" maxlength="50"></td>
+  <td>&nbsp;$A<input type="text" name="cost1" value="0" size="8" maxlength="8"></td>
+  <td>&nbsp;$A<input type="text" name="cost1total" size="8" maxlength="8" readonly></td>
+</tr>
+<tr id="row2">
+  <td><input type="button" style="background: aqua" value="clear" onclick="blank_row(document.getElementById('row2'))"></td>
+  <td><input type="text" name="order_extra2" size="6" maxlength="6"></td>
+  <td>&nbsp;<input type="text" name="order_qty2" value="0" size="5" maxlength="5"></td>
+  <td>&nbsp;<input type="text" name="order_product2" size="50" maxlength="50"></td>
+  <td>&nbsp;$A<input type="text" name="cost2" value="0" size="8" maxlength="8"></td>
+  <td>&nbsp;$A<input type="text" name="cost2total" size="8" maxlength="8" readonly></td>
+</tr>
+<tr id="row3" bgcolor="silver">
+  <td><input type="button" value="clear" onclick="blank_row(document.getElementById('row3'))"></td>
+  <td><input type="text" name="order_extra3" size="6" maxlength="6"></td>
+  <td>&nbsp;<input type="text" name="order_qty3" value="0" size="5" maxlength="5"></td>
+  <td>&nbsp;<input type="text" name="order_product3" size="50" maxlength="50"></td>
+  <td>&nbsp;$A<input type="text" name="cost3" value="0" size="8" maxlength="8"></td>
+  <td>&nbsp;$A<input type="text" name="cost3total" size="8" maxlength="8" readonly></td>
+</tr>
+<tr id="row4">
+  <td><input type="button" style="background: aqua" value="clear" onclick="blank_row(document.getElementById('row4'))"></td>
+  <td><input type="text" name="order_extra4" size="6" maxlength="6"></td>
+  <td>&nbsp;<input type="text"  name="order_qty4" value="0" size="5" maxlength="5"></td>
+  <td>&nbsp;<input type="text" name="order_product4" size="50" maxlength="50"></td>
+  <td>&nbsp;$A<input type="text" name="cost4" value="0" size="8" maxlength="8"></td>
+  <td>&nbsp;$A<input type="text" name="cost4total" size="8" maxlength="8" readonly></td>
+</tr>
+<tr id="row5" bgcolor="silver">
+  <td><input type="button" value="clear" onclick="blank_row(document.getElementById('row5'))"></td>
+  <td><input type="text" name="order_extra5" size="6" maxlength="6"></td>
+  <td>&nbsp;<input type="text"  name="order_qty5" value="0" size="5" maxlength="5"></td>
+  <td>&nbsp;<input type="text" name="order_product5" size="50" maxlength="50"></td>
+  <td>&nbsp;$A<input type="text" name="cost5" value="0" size="8" maxlength="8"></td>
+  <td>&nbsp;$A<input type="text" name="cost5total" size="8" maxlength="8" readonly></td>
+</tr>
+<tr id="row6">
+  <td><input type="button" style="background: aqua" value="clear" onclick="blank_row(document.getElementById('row6'))"></td>
+  <td><input type="text" name="order_extra6" size="6" maxlength="6"></td>
+  <td>&nbsp;<input type="text"  name="order_qty6" value="0" size="5" maxlength="5"></td>
+  <td>&nbsp;<input type="text" name="order_product6" size="50" maxlength="50"></td>
+  <td>&nbsp;$A<input type="text" name="cost6" value="0" size="8" maxlength="8"></td>
+  <td>&nbsp;$A<input type="text" name="cost6total" size="8" maxlength="8" readonly></td>
+</tr>
+<tr id="row7" bgcolor="silver">
+  <td><input type="button" value="clear" onclick="blank_row(document.getElementById('row7'))"></td>
+  <td><input type="text" name="order_extra7" size="6" maxlength="6"></td>
+  <td>&nbsp;<input type="text" name="order_qty7" value="0" size="5" maxlength="5"></td>
+  <td>&nbsp;<input type="text" name="order_product7" size="50" maxlength="50"></td>
+  <td>&nbsp;$A<input type="text" name="cost7" value="0" size="8" maxlength="8"></td>
+  <td>&nbsp;$A<input type="text" name="cost7total" size="8" maxlength="8" readonly></td>
+</tr>
+<tr id="row8">
+  <td><input type="button" style="background: aqua" value="clear" onclick="blank_row(document.getElementById('row8'))"></td>
+  <td><input type="text" name="order_extra8" size="6" maxlength="6"></td>
+  <td>&nbsp;<input type="text" name="order_qty8" value="0" size="5" maxlength="5"></td>
+  <td>&nbsp;<input type="text" name="order_product8" size="50" maxlength="50"></td>
+  <td>&nbsp;$A<input type="text" name="cost8" value="0" size="8" maxlength="8"></td>
+  <td>&nbsp;$A<input type="text" name="cost8total" size="8" maxlength="8" readonly></td>
+</tr>
+<tr id="row9" bgcolor="silver">
+  <td><input type="button" value="clear" onclick="blank_row(document.getElementById('row9'))"></td>
+  <td><input type="text" name="order_extra9" size="6" maxlength="6"></td>
+  <td>&nbsp;<input type="text" name="order_qty9" value="0" size="5" maxlength="5"></td>
+  <td>&nbsp;<input type="text" name="order_product9" size="50" maxlength="50"></td>
+  <td>&nbsp;$A<input type="text" name="cost9" value="0" size="8" maxlength="8"></td>
+  <td>&nbsp;$A<input type="text" name="cost9total" size="8" maxlength="8" readonly></td>
+</tr>
+<tr id="row10">
+  <td><input type="button" style="background: aqua" value="clear" onclick="blank_row(document.getElementById('row10'))"></td>
+  <td><input type="text" name="order_extra10" size="6" maxlength="6"></td>
+  <td>&nbsp;<input type="text" name="order_qty10" value="0" size="5" maxlength="5"></td>
+  <td>&nbsp;<input type="text" name="order_product10" size="50" maxlength="50"></td>
+  <td>&nbsp;$A<input type="text" name="cost10" value="0" size="8" maxlength="8"></td>
+  <td>&nbsp;$A<input type="text" name="cost10total" size="8" maxlength="8" readonly></td>
+</tr>
+<tr><td colspan=6><hr></td></tr>
+
+<tr>
+<td colspan="5" align="right" id="subtot_label">Sub Total:</td>
+<td>&nbsp;$A<input type=text name="subtot" size=8 maxlength=8 readonly></td></tr>
+
+<tr>
+<td>&nbsp;</td>
+<td colspan="4" align="right" id="post_label">Postage &amp; Handling:</td>
+<td colspan="2">&nbsp;$A<input type=text name="postage" size=8 maxlength=8></td></tr>
+
+<tr>
+<td colspan="4" align="right">
+<input type="button" value="Click to Add up totals" onclick="add_up_totals()"></td>
+<td colspan=1 align="right">Total:</td>
+<td>&nbsp;$A<input type=text name="totalcost" size=8 maxlength=8 readonly></td></tr>
+</tbody>
+</table>
+<table bgcolor="aqua" width="100%" align="center" border="0" cellpadding="2" cellspacing="0">
+ <tr>
+<td colspan="3">Please note: this order form is limited to 10 titles only, if you want to order more, please submit another order form, and quote the <b>Receipt Number</b> of the last order form. Payment is arranged separately; do not include card details.</td>
+</tr>
+<tr><td align="center" colspan=3>
+<b>Postage and handling charges for your order.</b></td></tr>
+<tr align="center">
+<td><b>order&nbsp;value</b></td>
+<td><b>postage&nbsp;in Australia</b></td>
+<td><b>Foreign Orders</b></td></tr>
+<tr align="center"><td><small>$0 - $20</small></td><td><small>$4.50</small></td>
+<td align="left" rowspan=5>
+<p><small>Postage is charged at cost for foreign customers, please contact us for a quote on postage. Foreign customers can pay by personal cheque, but there will be an extra charge for converting the cheque to Australian currency. There is no GST (Goods and Services Tax) on Foreign orders, so foreign customers can deduct 1/11th from the price.</small></p>
+</td></tr>
+<!-- <tr align="center"><td><small>$10 - $20</small></td><td><small>$3.85</small></td></tr>	-->
+<tr align="center"><td><small>$20 - $60</small></td><td><small>$7.50</small></td></tr>
+<tr align="center"><td><small>$60 - $165</small></td><td><small>$12.00</small></td></tr>
+<tr align="center"><td><small>over $165</small></td><td><small>free</small></td></tr>
+</table>
+<table bgcolor="aqua" width="100%" align="center" border="0" cellpadding="2" cellspacing="0">
+ <tr>
+ <td align="center" colspan="2"><b>Special Instructions/Comments</b></td>
+ </tr>
+ <tr>
+ <td align="right">Please add any special instructions such as: Invoice address (if different from the above delivery address) or if this is a multipage order, <b>Receipt Number</b> of previous order.</td>
+ <td>&nbsp;<textarea name="order_comments" rows="4" cols="60"></textarea></td>
+ </tr>
+</table>
+<table bgcolor="aqua" width="100%" align="center" border="0" cellpadding="2" cellspacing="0">
+<tr><td align="center" colspan="2"><b>Payment Methods</b></td></tr>
+<tr><td colspan="2">Payment can be made by <b>Cheque or Money Order</b>. For <b>PayPal</b>, please request an invoice in the comments. <b>Card details cannot be submitted through this form.</b> Do not include card numbers or other card details in the comments or by email.</td></tr>
+</table>
+<table bgcolor="aqua" width="100%" align="center" border="0" cellpadding="0" cellspacing="30">
+ <tr valign="top">
+ <td align="right">
+ <input type="reset"><br>
+will clear the form, and start again
+ </td>
+ <td align="center">
+ <input type="button" value="Print this page" onclick="print_page()"><br>
+to print a copy of your order to post with a cheque or money order
+ </td>
+ <td align="left">
+ <input type="submit" name="B1" value="Submit"><br>
+to send your order details to us; no card details are collected
+ </td>
+ </tr>
+ </table>
+<script language="JavaScript" type="text/javascript">
+<!--
+// set validation routines for each field
+document.order_form.order_city.validate = validate_string;
+document.order_form.order_city.err_msg = "Town/City - is empty";
+document.order_form.order_postcode.validate = validate_postcode;
+document.order_form.order_postcode.err_msg = "Post Code not valid";
+//-->
+</script>
+</form>
+<hr><center><a href="http://www.ploughbooksales.com.au/default.htm">Home Page</a> &nbsp; | &nbsp;
+<a href="http://www.ploughbooksales.com.au/contents.htm">Contents Page (Catalogue)</a> &nbsp; | &nbsp;
+<a href="http://www.ploughbooksales.com.au/whatsnew.htm">What's New</a> &nbsp; | &nbsp;
+<a href="http://www.ploughbooksales.com.au/info/info.htm">Information Pages</a> &nbsp; | &nbsp;
+<a href="http://www.ploughbooksales.com.au/links.htm">Links</a> &nbsp; | &nbsp;
+<a href="http://www.ploughbooksales.com.au/ordfrm.txt">Text Only Version of the Order Form</a></center><hr><address>
+<b>Plough Book Sales,</b> P.O. Box 14, Belmont, Vic. 3216, Australia
+<br>Phone: 03 52661262 (International +61 3 52661262)
+<br>E-mail: <a href="mailto:stephen@ploughbooksales.com.au">&#115;&#116;ephen&#064;ploughbooksales.com.au</a>
+<br></address><center>&copy; 2024, Plough Book Sales</center>
+</body>
+</html>
