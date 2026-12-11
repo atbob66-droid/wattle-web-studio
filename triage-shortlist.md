@@ -2057,3 +2057,19 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: bodyessentialscilla@bigpond.com (on https://www.bodyessentialsbycilla.com.au)
 - YP: https://www.yellowpages.com.au/berri-sa/bpp/body-essentials-by-cilla-580284910?lid=1002195772126 | phone (08) 7100 1376 | years 29 | hours: Mon 9:00 am - 3:00 pm; Tue - Thu 9:00 am - 5:30 pm; Fri 9:00 am - 9:00 pm; Sat 8:00 am - 1:00 pm; Sun Closed
 - search: hairdressers:berri-sa | swept 2026-12-11
+
+### Autocraft — Hobart, TAS 7000
+- status: to check
+- dated score: 6 (© 2015, no https, generator: WordPress 4.2.34)
+- site: http://www.tasautocraft.com.au
+- email: autocraft@netspace.net.au (on http://www.tasautocraft.com.au)
+- YP: https://www.yellowpages.com.au/hobart-tas/bpp/autocraft-580318539 | phone (03) 6234 1044 | years 41 | hours: Mon - Fri 8:00 am - 6:00 pm; Sat - Sun Closed
+- search: motor-mechanics:huonville-tas | swept 2026-12-11
+
+### Suzan Quigg Landscape Design — Malanda, QLD 4885
+- status: to check
+- dated score: 3 (© 2014)
+- site: https://www.suzanquigg.com/
+- email: info@suzanquigg.com (on https://www.suzanquigg.com/)
+- YP: https://www.yellowpages.com.au/malanda-qld/bpp/suzan-quigg-landscape-design-579078256 | phone (07) 4095 1017 | years 32 | hours: Mon - Fri 8:00 am - 5:00 pm; Sat - Sun Closed
+- search: landscape-gardeners:atherton-qld | swept 2026-12-11
