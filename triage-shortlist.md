@@ -2113,3 +2113,27 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: bruno@caiazzaconstructions.com (on https://www.caiazzaconstructions.com/contact-us)
 - YP: https://www.yellowpages.com.au/broadview-sa/bpp/caiazza-constructions-579125679 | phone (08) 7501 6000 | years ? | hours: Mon - Fri 9:00 am - 5:00 pm; Sat - Sun Closed
 - search: concrete-contractors:mount-barker-sa | swept 2026-12-11
+
+### JP Budget Concreting — Chelsea Heights, VIC 3196
+- status: to check
+- dated score: 7 (no viewport (not mobile), © 2013, no https)
+- site: http://www.budgetconcreting.com.au
+- email: paceoz@hotmail.com (on http://www.budgetconcreting.com.au/contact.php)
+- YP: https://www.yellowpages.com.au/chelsea-heights-vic/bpp/jp-budget-concreting-580377683 | phone 0418 828 648 | years 34 | hours: Mon - Sun 7:00 am - 10:00 pm
+- search: concrete-contractors:leongatha-vic | swept 2026-12-12
+
+### Top Dogs of Somerville — Somerville, VIC 3912
+- status: to check
+- dated score: 4 (no viewport (not mobile), no © year, no https)
+- site: http://www.somervilletopdogs.com.au
+- email: andrea@somervilletopdogs.com.au (on http://www.somervilletopdogs.com.au/contact.html)
+- YP: https://www.yellowpages.com.au/somerville-vic/bpp/top-dogs-of-somerville-580799291 | phone 0424 931 791 | years ? | hours: none on YP
+- search: pet-grooming:wonthaggi-vic | swept 2026-12-12
+
+### Sharps Concreting — Koo Wee Rup, VIC 3981
+- status: to check
+- dated score: 3 (© 2016, gen: WordPress 5.0.16)
+- site: https://sharpsconcreting.com/
+- email: info@sharpsconcreting.com (on https://sharpsconcreting.com/)
+- YP: https://www.yellowpages.com.au/koo-wee-rup-vic/bpp/sharps-concreting-580921030 | phone 0438 054 198 | years ? | hours: none on YP
+- search: concrete-contractors:leongatha-vic | swept 2026-12-12
