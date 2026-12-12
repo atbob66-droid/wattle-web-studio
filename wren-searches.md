@@ -198,7 +198,7 @@ Format: `- YYYY-MM-DD | trade | town | STATE | candidates checked | leads saved`
 - 2026-12-06 | triage sweep (40 pairs) | various | all | 211 sites checked | 0 leads saved
 - 2026-12-06 | triage sweep (40 pairs) | various | all | ~145 sites checked | 2 leads saved (from sweep 1 shortlist)
 - 2026-12-06 | triage sweep (40 pairs) | various | all | ~135 sites checked | 1 lead saved
-- 2026-12-06 | triage sweep (40 pairs) | various | all | ~140 sites checked | 0 leads saved yet (8 shortlisted)
+- 2026-12-06 | triage sweep (40 pairs) | various | all | ~140 sites checked | 1 lead saved (Top Dogs of Somerville) (8 shortlisted)
 - 2026-12-07 | triage sweep (40 pairs) | various | all | 163 sites checked | 1 lead saved
 - 2026-12-08 | triage sweep (40 pairs) | various | all | 180 sites checked | 0 leads saved (6 shortlisted)
 - 2026-12-07 | triage sweep (40 pairs) | various | all | 137 sites checked | 0 leads saved
@@ -231,7 +231,7 @@ Format: `- YYYY-MM-DD | trade | town | STATE | candidates checked | leads saved`
 - 2026-12-11 | triage sweep (40 pairs) | various | all | 84 sites checked | 0 leads saved
 - 2026-12-11 | triage sweep (40 pairs) | various | all | 95 sites checked | 1 lead saved (Heaven Scent)
 - 2026-12-11 | triage sweep (40 pairs) | various | all | 59 sites checked | 0 leads saved
-- 2026-12-11 | triage sweep (40 pairs) | various | all | 96 sites checked | 0 leads saved yet
+- 2026-12-11 | triage sweep (40 pairs) | various | all | 96 sites checked | 1 lead saved (Top Dogs of Somerville)
 - 2026-12-11 | triage sweep (40 pairs) | various | all | 90 sites checked | 1 lead saved (Bayswater Cabinets)
 - 2026-12-11 | triage sweep (40 pairs) | various | all | 84 | 0
 - 2026-12-11 | shortlist deep-check (Muddy Dogs near-miss, Soda Lime Glass, Victory Trophies rejected) | - | - | 3 | 0
@@ -239,4 +239,4 @@ Format: `- YYYY-MM-DD | trade | town | STATE | candidates checked | leads saved`
 - 2026-12-12 | triage sweep (40 pairs) | various | all | ~85 sites checked | 1 lead saved (shortlist) 
 - 2026-12-12 | triage sweep (40 pairs) | various | all | ~85 sites checked | 0 leads saved
 - 2026-12-11 | triage sweep (40 pairs) | various | all | 96 | 0
-- 2026-12-12 | triage sweep (40 pairs) | various | all | 103 sites checked | 0 leads saved yet
+- 2026-12-12 | triage sweep (40 pairs) | various | all | 103 sites checked | 1 lead saved (Top Dogs of Somerville)

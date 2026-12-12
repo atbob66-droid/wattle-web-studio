@@ -2115,7 +2115,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: concrete-contractors:mount-barker-sa | swept 2026-12-11
 
 ### JP Budget Concreting — Chelsea Heights, VIC 3196
-- status: to check
+- status: rejected: ABN match unconfirmed (ABN Lookup trading name is postcode 3201, site says 3196) so only one trading proof; repeated filler content
 - dated score: 7 (no viewport (not mobile), © 2013, no https)
 - site: http://www.budgetconcreting.com.au
 - email: paceoz@hotmail.com (on http://www.budgetconcreting.com.au/contact.php)
@@ -2123,7 +2123,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: concrete-contractors:leongatha-vic | swept 2026-12-12
 
 ### Top Dogs of Somerville — Somerville, VIC 3912
-- status: to check
+- status: lead saved
 - dated score: 4 (no viewport (not mobile), no © year, no https)
 - site: http://www.somervilletopdogs.com.au
 - email: andrea@somervilletopdogs.com.au (on http://www.somervilletopdogs.com.au/contact.html)
@@ -2131,7 +2131,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: pet-grooming:wonthaggi-vic | swept 2026-12-12
 
 ### Sharps Concreting — Koo Wee Rup, VIC 3981
-- status: to check
+- status: rejected: responsive Avada WordPress site on HTTPS, single page, not clearly dated
 - dated score: 3 (© 2016, gen: WordPress 5.0.16)
 - site: https://sharpsconcreting.com/
 - email: info@sharpsconcreting.com (on https://sharpsconcreting.com/)
