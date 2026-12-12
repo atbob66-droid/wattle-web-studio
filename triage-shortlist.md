@@ -2249,3 +2249,27 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: james@zuvelaconcrete.com.au (on https://www.zuvelaconcrete.com.au/)
 - YP: https://www.yellowpages.com.au/korora-nsw/bpp/zuvela-concrete-580478111 | phone 0408 096 177 | years 48 | hours: none on YP
 - search: concrete-contractors:kempsey-nsw | swept 2026-12-12
+
+### Stephen Lawrence Constructions Pty Ltd — wagga-wagga-nsw
+- status: to check
+- dated score: 7 (no viewport (not mobile), © 2012, no https)
+- site: http://www.slconstruction.com.au
+- email: stephen@slconstruction.com.au (on http://www.slconstruction.com.au)
+- YP: https://www.yellowpages.com.au/nationwide/bpp/stephen-lawrence-constructions-pty-ltd-580281047?lid=1002194803271 | phone (02) 6921 7705 | years 31 | hours: none on YP
+- search: builders-building-contractors:wagga-wagga-nsw | swept 2026-12-12
+
+### Building Compliance Tasmania — North Hobart, TAS 7000
+- status: to check
+- dated score: 4 (© 2016, no https, gen: WordPress 7.2, few photos)
+- site: http://www.wmca.com.au
+- email: admin@wmca.com.au (on http://www.wmca.com.au)
+- YP: https://www.yellowpages.com.au/north-hobart-tas/bpp/building-compliance-tasmania-580465134 | phone 0419 565 346 | years ? | hours: none on YP
+- search: pest-control:sorell-tas | swept 2026-12-12
+
+### MLB Design & Construction — gympie-qld
+- status: to check
+- dated score: 4 (© 2016, no https, gen: Powered by Visual Composer - drag and drop page builder for WordPress.)
+- site: http://mlbdesignandconstruction.com.au
+- email: admin@mlbdc.com.au (on http://mlbdesignandconstruction.com.au)
+- YP: https://www.yellowpages.com.au/gympie-qld/bpp/mlb-design-construction-580289464?lid=1002195893064 | phone (07) 3743 1024 | years ? | hours: Mon - Fri 9:00 am - 6:00 pm; Sat - Sun Closed
+- search: builders-building-contractors:gympie-qld | swept 2026-12-12
