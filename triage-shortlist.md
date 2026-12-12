@@ -2275,7 +2275,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: builders-building-contractors:gympie-qld | swept 2026-12-12
 
 ### Grain Technology Services — Narrabri, NSW 2390
-- status: to check
+- status: rejected: no dated trading evidence (no hours published anywhere, ABN not confirmed); thin content
 - dated score: 6 (© 2016, no https, flash, gen: WordPress 6.8.13)
 - site: http://www.futari.com.au/contact/
 - email: futari@futari.com.au (on http://www.futari.com.au/contact/)
@@ -2283,7 +2283,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: pest-control:narrabri-nsw | swept 2026-12-12
 
 ### Lawrence Built — Port Macquarie, NSW 2444
-- status: to check
+- status: rejected: modern responsive builder site, not dated
 - dated score: 3 (no © year, no https, font/center/frames)
 - site: http://lawrencebuilt.com.au/
 - email: scott@lawrencebuilt.com.au (on http://lawrencebuilt.com.au/)
