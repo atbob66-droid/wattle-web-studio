@@ -18,6 +18,8 @@ Warm-up for robert@wattlewebstudio.com. Counts come from the Gmail Sent folder
 | 2026-12-09 | 3 | 0 | 0 | ACS Interiors, A Class Plumbing, Gold Medal Meats sent (seen in Sent folder, ~04:51 UTC) |
 | 2026-12-10 | 5 | 0 | 0 | Blackman Gallery, Punch Manufacturing sent (seen in Sent folder); Paul Tall & Co sent (auto-reply received); Stanley Automotive sent; The Printing Edge sent 12:31 UTC (5th) |
 | 2026-12-11 | 3 | 0 | 0 | Heaven Scent Dog Grooming, Bayswater Cabinets, Plough Book Sales sent (seen in Sent folder) |
+| 2026-12-12 | 1 | 2 | 1 | ABS Fabrications pitch sent 03:32 UTC but bounced (550 address not found, dcomemo@mail.com); Charm City + IGM follow-ups sent 03:32 UTC |
 
 ## Bounces / spam reports
 - 2026-12-08: Economy Mowers (sales@economymowers.com.au) bounced, 550 mailbox full (recipient-side, not a spam/reputation issue). Slow down: today's number halved.
+- 2026-12-12: A.B.S. Fabrications (dcomemo@mail.com) bounced, address not found (free mail.com address on their site is dead). Second bounce in 5 days: slow down, today's number halved again to 2.
