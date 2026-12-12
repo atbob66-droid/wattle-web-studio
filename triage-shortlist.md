@@ -2163,7 +2163,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: painters-decorators:lithgow-nsw | swept 2026-12-12
 
 ### Markey's Saddlery — Liverpool, NSW 2170
-- status: to check
+- status: rejected: e-commerce catalogue with shopping cart (hundreds of products), not buildable as a static site
 - dated score: 8 (no viewport (not mobile), © 2014, no https, jquery 1.6)
 - site: http://www.markeysaddlery.com.au
 - email: info@markeysaddlery.com.au (on http://www.markeysaddlery.com.au)
@@ -2171,7 +2171,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: saddlery:lithgow-nsw | swept 2026-12-12
 
 ### Keith Dyer Plumbing Pty Ltd — Blacks Beach, QLD 4740
-- status: to check
+- status: rejected: no trading evidence found (no ABN/hours published), small Weebly site
 - dated score: 6 (no viewport (not mobile), no © year, table layout, jquery 1.8, weebly)
 - site: https://www.dyerplumbing.com.au/
 - email: keith@dyerplumbing.com.au (on https://www.dyerplumbing.com.au/)
@@ -2179,7 +2179,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: plumbers-gasfitters:mackay-qld | swept 2026-12-12
 
 ### Zilco International Pty Ltd — Rhodes, NSW 2138
-- status: to check
+- status: rejected: site blocked by Cloudflare, cannot verify; 64-yr importer with gmail contact
 - dated score: 5 (© 2010, font/center/frames, gen: Zilco International Pty Ltd)
 - site: https://www.zilco.com.au/
 - email: orkans@gmail.com (on https://www.zilco.com.au/)
@@ -2187,7 +2187,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: saddlery:lithgow-nsw | swept 2026-12-12
 
 ### Adapt Plumbing & Gas Services — mackay-qld
-- status: to check
+- status: rejected: responsive modern Weebly template, not clearly dated
 - dated score: 4 (© 2027, table layout, font/center/frames, jquery 1.8, weebly)
 - site: https://www.adaptplumgas.com.au/index.html
 - email: adaptplumgas@gmail.com (on https://www.adaptplumgas.com.au/index.html)
@@ -2195,7 +2195,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: plumbers-gasfitters:mackay-qld | swept 2026-12-12
 
 ### Insparations Day Spa — Launceston, TAS 7250
-- status: to check
+- status: rejected: day spa (health/beauty, AHPRA-adjacent) and WordPress site not clearly dated
 - dated score: 3 (© 2020, font/center/frames, gen: WordPress 7.2)
 - site: https://www.insparations.com.au/
 - email: info@insparations.com.au (on https://www.insparations.com.au/contact/)
@@ -2203,7 +2203,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: hairdressers:launceston-tas | swept 2026-12-12
 
 ### WES Mackay — Paget, QLD 4740
-- status: to check
+- status: rejected: current WordPress 2026 site, not dated
 - dated score: 3 (© 2026, font/center/frames, flash, gen: WordPress 6.7.12)
 - site: https://www.wesmackay.com.au/
 - email: admin@wesmackay.com.au (on https://www.wesmackay.com.au/)
