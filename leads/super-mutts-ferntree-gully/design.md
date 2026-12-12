@@ -15,8 +15,8 @@
 $50 setup (promo until 31 December) + $29/month: a small salon that will want hours, prices and photos kept up to date.
 
 ## Self-review (1–5 after fixes)
-- first impression 4, phone first screen 5, typography 4, photos 4, rhythm 4, distinctive 4, better than current 5
-- Lighthouse (phone, site/): performance 97–99, accessibility 100, best practices 100, SEO 100
+- first impression 4, phone first screen 5, typography 4, photos 4, rhythm 5, distinctive 4, better than current 5 (polish: phone groom menu now puts each price beside its service name, halving the section length; groomers photo pair aligned on phones)
+- Lighthouse (phone, site/): performance 94–100, accessibility 100, best practices 100, SEO 100
 
 ## Robert, please check
 - "Over 15 years" grooming comes from their groomers page, which is undated (it also said "at Super Mutts for over 12 months", left out as it's likely stale). The real figure may now be higher.
@@ -26,3 +26,4 @@ $50 setup (promo until 31 December) + $29/month: a small salon that will want ho
 - The site says "Now taking on new clients" (their site said "for 2026").
 
 preview: https://super-mutts-ferntree-gully--wattle-previews.netlify.app
+polished: 2026-12-12 (Lighthouse phone: perf 94-100 / a11y 100 / bp 100 / seo 100)
