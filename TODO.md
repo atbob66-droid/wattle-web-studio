@@ -1,4 +1,4 @@
-**Today's safe sending number (2026-12-12): 4 new emails (halved after the 2026-12-08 Economy Mowers bounce) — week 1 of warm-up; 4 drafts waiting (ABS Fabrications pitch, follow-ups to Charm City and IGM, [Studio to-do] Google review link), 0 sent today. More follow-ups come due through 2026-12-13.**
+**Today's safe sending number (2026-12-12): 4 new emails (halved after the 2026-12-08 Economy Mowers bounce) — week 1 of warm-up; 4 drafts waiting (ABS Fabrications pitch, follow-ups to Charm City and IGM, [Studio to-do] Google review link), 0 sent today. More follow-ups come due from 12:21 today (Metcalfe), then Gayle's, Wilson, Chambers.**
 # TODO — things only Robert can do
 Tick a box (`[x]`) when done; agents read this file. Newest items at the top.
 
