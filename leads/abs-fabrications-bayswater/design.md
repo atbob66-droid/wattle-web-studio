@@ -15,7 +15,7 @@
 $50 setup + $29/month (promo until 31 December): content is thin and they'll want to add photos and job examples over time.
 
 ## Self-review (1–5 after fixes)
-- first impression 4, phone first screen 4, typography 5, photos 4, rhythm 4, distinctive 4, better than current 5
+- first impression 4, phone first screen 5, typography 5, photos 4, rhythm 4, distinctive 4, better than current 5
 - Lighthouse (phone, site/): performance 98–100, accessibility 100, best practices 100, SEO 100
 
 ## Ask them for
@@ -32,4 +32,5 @@ $50 setup + $29/month (promo until 31 December): content is thin and they'll wan
 - ABN not shown in the footer (they don't publish it on their site).
 - Canonical domain set to https://absfabrications.com.au/ (their site is http only today).
 
+polished: 2026-12-12 (Lighthouse phone: perf 98-100 / a11y 100 / bp 100 / seo 100)
 preview: https://abs-fabrications-bayswater--wattle-previews.netlify.app

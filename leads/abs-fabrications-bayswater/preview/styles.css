@@ -295,6 +295,10 @@ p{margin:0 0 var(--s2)}
   .wm-arrow{width:25px;height:22px}
   .hero{padding-top:1.25rem}
   .hero-media .chamfer{aspect-ratio:2/1}
+  .hero-media{order:0;margin-top:var(--s4)}
+  .hero h1{font-size:clamp(2.3rem,1.5rem + 4vw,2.75rem);margin-bottom:var(--s2)}
+  .hero .lead{font-size:1.05rem}
+  .hero .btns{margin-top:var(--s3)}
   .hero .eyebrow{font-size:.95rem;letter-spacing:.12em}
   .hero-media .chamfer{--c:22px}
   .hero-media figcaption{font-size:.95rem}
