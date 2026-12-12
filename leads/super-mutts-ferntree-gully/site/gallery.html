@@ -14,16 +14,15 @@
 <meta name="theme-color" content="#1a1a1a">
 <link rel="icon" href="favicon.png" sizes="32x32">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@700;800&family=Mulish:wght@400;700&display=swap">
+<link rel="preload" href="fonts/gabarito-700-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts.css">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-head">
   <div class="wrap head-in">
-    <a class="brand" href="index.html"><img src="images/super-mutts-logo.png" width="1007" height="271" alt="Super Mutts, home"></a>
+    <a class="brand" href="index.html"><img decoding="async" loading="lazy" src="images/super-mutts-logo-520.webp" width="520" height="140" alt="Super Mutts, home"></a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><span class="bars" aria-hidden="true"></span>Menu</button>
     <nav id="site-nav" class="nav" aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="prices.html">Prices</a></li><li><a href="groomers.html">The groomers</a></li><li><a href="gallery.html" aria-current="page">Gallery</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
     <a class="btn btn-dark head-cta" href="tel:+61397583458"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span>(03) 9758 3458</span></a>
@@ -42,22 +41,22 @@
     <div class="pair">
       <h2><b>Archie</b> West Highland White Terrier</h2>
       <div class="ba-pair">
-        <figure><img src="images/archie-westie-before.jpg" alt="Archie the Westie before his groom, with a long shaggy coat" width="1066" height="800"><figcaption>Before</figcaption></figure>
-        <figure><img src="images/archie-westie-after.jpg" alt="Archie the Westie after his groom, neatly clipped" width="1066" height="800"><figcaption>After</figcaption></figure>
+        <figure><img decoding="async" fetchpriority="high" srcset="images/archie-westie-before-800.webp 800w, images/archie-westie-before.webp 1066w" sizes="(max-width: 900px) 100vw, 900px" src="images/archie-westie-before.webp" alt="Archie the Westie before his groom, with a long shaggy coat" width="1066" height="800"><figcaption>Before</figcaption></figure>
+        <figure><img decoding="async" loading="lazy" srcset="images/archie-westie-after-800.webp 800w, images/archie-westie-after.webp 1066w" sizes="(max-width: 900px) 100vw, 900px" src="images/archie-westie-after.webp" alt="Archie the Westie after his groom, neatly clipped" width="1066" height="800"><figcaption>After</figcaption></figure>
       </div>
     </div>
     <div class="pair">
       <h2><b>Spike</b> Chinese Crested (hairless)</h2>
       <div class="ba-pair">
-        <figure><img src="images/spike-chinese-crested-before.jpg" alt="Spike the Chinese Crested before his groom, with long straggly hair" width="1066" height="800"><figcaption>Before</figcaption></figure>
-        <figure><img src="images/spike-chinese-crested-after.jpg" alt="Spike the Chinese Crested after his groom, clean and tidy with fluffy ears and feet" width="1066" height="800"><figcaption>After</figcaption></figure>
+        <figure><img decoding="async" loading="lazy" srcset="images/spike-chinese-crested-before-800.webp 800w, images/spike-chinese-crested-before.webp 1066w" sizes="(max-width: 900px) 100vw, 900px" src="images/spike-chinese-crested-before.webp" alt="Spike the Chinese Crested before his groom, with long straggly hair" width="1066" height="800"><figcaption>Before</figcaption></figure>
+        <figure><img decoding="async" loading="lazy" srcset="images/spike-chinese-crested-after-800.webp 800w, images/spike-chinese-crested-after.webp 1066w" sizes="(max-width: 900px) 100vw, 900px" src="images/spike-chinese-crested-after.webp" alt="Spike the Chinese Crested after his groom, clean and tidy with fluffy ears and feet" width="1066" height="800"><figcaption>After</figcaption></figure>
       </div>
     </div>
   </div>
 </section>
 <section class="gal-sec">
   <div class="wrap">
-    <ul class="gal"><li><figure><img src="images/rikki-maltese-teddy-bear-clip.jpg" alt="Rikki, a Maltese cross in a teddy bear clip with a bow tie" width="600" height="800"><figcaption><b>Rikki</b> Maltese x<span>Teddy bear clip</span></figcaption></figure></li><li><figure><img src="images/marley-cavoodle-anime-head.jpg" alt="Marley, a Cavoodle with a short clipped body and a fluffy anime-style head" width="953" height="800"><figcaption><b>Marley</b> Cavoodle<span>Short clip with anime head</span></figcaption></figure></li><li><figure><img src="images/chloe-maltese-short-clip.jpg" alt="Chloe, a Maltese cross in a short clip with fluffy legs, on an orange mat" width="600" height="800"><figcaption><b>Chloe</b> Malt x<span>Short clip with fluffy legs</span></figcaption></figure></li><li><figure><img src="images/penny-spoodle.jpg" alt="Penny, a Spoodle with a short face and long ears" width="600" height="800"><figcaption><b>Penny</b> Spoodle<span>Short face with long ears</span></figcaption></figure></li><li><figure><img src="images/harry-pugalier-undercoat-removed.jpg" alt="Harry, a Pugalier, beside the pile of undercoat removed from his coat" width="1066" height="800"><figcaption><b>Harry</b> Pugalier<span>Removed undercoat</span></figcaption></figure></li><li><figure><img src="images/elle-miniature-schnauzer.jpg" alt="Elle, a Miniature Schnauzer in a breed standard clip" width="1066" height="800"><figcaption><b>Elle</b> Miniature Schnauzer<span>Breed standard clip</span></figcaption></figure></li><li><figure><img src="images/yuki-brussels-griffon.jpg" alt="Yuki, a Brussels Griffon in a short clip with a breed standard face" width="464" height="800"><figcaption><b>Yuki</b> Brussels Griffon<span>Short clip with breed standard face</span></figcaption></figure></li><li><figure><img src="images/meka-st-bernard.jpg" alt="Meka the St Bernard lying on the salon floor with a border collie friend" width="600" height="800"><figcaption><b>Meka</b> St Bernard</figcaption></figure></li><li><figure><img src="images/chewy-australian-shepherd-shop.jpg" alt="Chewy, an Australian Shepherd, standing in the shop" width="874" height="800"><figcaption><b>Chewy</b> Australian Shepherd</figcaption></figure></li></ul>
+    <ul class="gal"><li><figure><img decoding="async" loading="lazy" src="images/rikki-maltese-teddy-bear-clip.webp" alt="Rikki, a Maltese cross in a teddy bear clip with a bow tie" width="600" height="800"><figcaption><b>Rikki</b> Maltese x<span>Teddy bear clip</span></figcaption></figure></li><li><figure><img decoding="async" loading="lazy" srcset="images/marley-cavoodle-anime-head-800.webp 800w, images/marley-cavoodle-anime-head.webp 953w" sizes="(max-width: 900px) 100vw, 900px" src="images/marley-cavoodle-anime-head.webp" alt="Marley, a Cavoodle with a short clipped body and a fluffy anime-style head" width="953" height="800"><figcaption><b>Marley</b> Cavoodle<span>Short clip with anime head</span></figcaption></figure></li><li><figure><img decoding="async" loading="lazy" src="images/chloe-maltese-short-clip.webp" alt="Chloe, a Maltese cross in a short clip with fluffy legs, on an orange mat" width="600" height="800"><figcaption><b>Chloe</b> Malt x<span>Short clip with fluffy legs</span></figcaption></figure></li><li><figure><img decoding="async" loading="lazy" src="images/penny-spoodle.webp" alt="Penny, a Spoodle with a short face and long ears" width="600" height="800"><figcaption><b>Penny</b> Spoodle<span>Short face with long ears</span></figcaption></figure></li><li><figure><img decoding="async" loading="lazy" srcset="images/harry-pugalier-undercoat-removed-800.webp 800w, images/harry-pugalier-undercoat-removed.webp 1066w" sizes="(max-width: 900px) 100vw, 900px" src="images/harry-pugalier-undercoat-removed.webp" alt="Harry, a Pugalier, beside the pile of undercoat removed from his coat" width="1066" height="800"><figcaption><b>Harry</b> Pugalier<span>Removed undercoat</span></figcaption></figure></li><li><figure><img decoding="async" loading="lazy" srcset="images/elle-miniature-schnauzer-800.webp 800w, images/elle-miniature-schnauzer.webp 1066w" sizes="(max-width: 900px) 100vw, 900px" src="images/elle-miniature-schnauzer.webp" alt="Elle, a Miniature Schnauzer in a breed standard clip" width="1066" height="800"><figcaption><b>Elle</b> Miniature Schnauzer<span>Breed standard clip</span></figcaption></figure></li><li><figure><img decoding="async" loading="lazy" src="images/yuki-brussels-griffon.webp" alt="Yuki, a Brussels Griffon in a short clip with a breed standard face" width="464" height="800"><figcaption><b>Yuki</b> Brussels Griffon<span>Short clip with breed standard face</span></figcaption></figure></li><li><figure><img decoding="async" loading="lazy" src="images/meka-st-bernard.webp" alt="Meka the St Bernard lying on the salon floor with a border collie friend" width="600" height="800"><figcaption><b>Meka</b> St Bernard</figcaption></figure></li><li><figure><img decoding="async" loading="lazy" src="images/chewy-australian-shepherd-shop.webp" alt="Chewy, an Australian Shepherd, standing in the shop" width="874" height="800"><figcaption><b>Chewy</b> Australian Shepherd</figcaption></figure></li></ul>
     <p class="gal-more">For the latest photos, <a href="https://www.facebook.com/supermuttsgrooming">visit our Facebook page</a>.</p>
   </div>
 </section>
@@ -65,7 +64,7 @@
 <footer class="site-foot">
   <div class="wrap foot-in">
     <div class="f-brand">
-      <img src="images/super-mutts-logo-light.png" width="1007" height="271" alt="Super Mutts" loading="lazy">
+      <img decoding="async" src="images/super-mutts-logo-light-520.webp" width="520" height="140" alt="Super Mutts" loading="lazy">
       <p>The place for friendly dog loving people. Professional dog grooming and dog supplies in Ferntree Gully.</p>
     </div>
     <div>

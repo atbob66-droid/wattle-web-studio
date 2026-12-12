@@ -14,9 +14,8 @@
 <meta name="theme-color" content="#1a1a1a">
 <link rel="icon" href="favicon.png" sizes="32x32">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@700;800&family=Mulish:wght@400;700&display=swap">
+<link rel="preload" href="fonts/gabarito-700-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts.css">
 <link rel="stylesheet" href="styles.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "PetStore", "name": "Super Mutts", "description": "Professional dog grooming by Carolyn Mathew and team, plus dog food, treats, toys and natural Australian-made shampoos.", "url": "https://www.supermutts.com.au/", "telephone": "+61 3 9758 3458", "email": "info@supermutts.com.au", "image": "https://www.supermutts.com.au/images/og-image.jpg", "logo": "https://www.supermutts.com.au/images/super-mutts-logo.png", "address": {"@type": "PostalAddress", "streetAddress": "20 Alpine Street", "addressLocality": "Ferntree Gully", "addressRegion": "VIC", "postalCode": "3156", "addressCountry": "AU"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "09:00", "closes": "17:00"}], "sameAs": ["https://www.facebook.com/supermuttsgrooming"]}</script>
 </head>
@@ -24,7 +23,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-head">
   <div class="wrap head-in">
-    <a class="brand" href="index.html"><img src="images/super-mutts-logo.png" width="1007" height="271" alt="Super Mutts, home"></a>
+    <a class="brand" href="index.html"><img decoding="async" loading="lazy" src="images/super-mutts-logo-520.webp" width="520" height="140" alt="Super Mutts, home"></a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><span class="bars" aria-hidden="true"></span>Menu</button>
     <nav id="site-nav" class="nav" aria-label="Main"><ul><li><a href="index.html" aria-current="page">Home</a></li><li><a href="prices.html">Prices</a></li><li><a href="groomers.html">The groomers</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
     <a class="btn btn-dark head-cta" href="tel:+61397583458"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span>(03) 9758 3458</span></a>
@@ -49,12 +48,12 @@
     </div>
     <figure class="hero-pic">
       <span class="peek" aria-hidden="true"><i></i><i></i><b></b></span>
-      <div class="frame"><img src="images/rikki-maltese-teddy-bear-clip.jpg" alt="Rikki, a Maltese cross, freshly groomed in a teddy bear clip with a tartan bow tie" width="600" height="800"></div>
+      <div class="frame"><img decoding="async" fetchpriority="high" src="images/rikki-maltese-teddy-bear-clip.webp" alt="Rikki, a Maltese cross, freshly groomed in a teddy bear clip with a tartan bow tie" width="600" height="800"></div>
       <figcaption><b>Rikki</b> Maltese x · Teddy bear clip</figcaption>
     </figure>
   </div>
 </section>
-<div class="scale" aria-hidden="true"><div class="ticks"></div><div class="marks"><span><b>XS</b>&lt;5 kg</span><span><b>S</b>5–10 kg</span><span><b>S/M</b>10–15 kg</span><span><b>M</b>15–20 kg</span><span><b>L</b>20–30 kg</span><span><b>XL</b>30–40 kg</span><span><b>Giant</b>40+ kg</span></div></div>
+<div class="scale" aria-hidden="true"><div class="ticks"></div><div class="marks"><span><b>XS</b>&lt;5<i> kg</i></span><span><b>S</b>5–10<i> kg</i></span><span><b>S/M</b>10–15<i> kg</i></span><span><b>M</b>15–20<i> kg</i></span><span><b>L</b>20–30<i> kg</i></span><span><b>XL</b>30–40<i> kg</i></span><span><b>Giant</b>40+<i> kg</i></span></div></div>
 <section class="menu-sec">
   <div class="wrap">
     <div class="sec-head">
@@ -81,14 +80,14 @@
       <a class="txt-link" href="gallery.html">See more groomed dogs<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     </div>
     <div class="ba-pair">
-      <figure><img src="images/archie-westie-before.jpg" alt="Archie, a West Highland White Terrier, before his groom with a long shaggy coat" width="1066" height="800"><figcaption>Before</figcaption></figure>
-      <figure><img src="images/archie-westie-after.jpg" alt="Archie after his groom, neatly clipped" width="1066" height="800"><figcaption>After</figcaption></figure>
+      <figure><img decoding="async" loading="lazy" srcset="images/archie-westie-before-800.webp 800w, images/archie-westie-before.webp 1066w" sizes="(max-width: 900px) 100vw, 900px" src="images/archie-westie-before.webp" alt="Archie, a West Highland White Terrier, before his groom with a long shaggy coat" width="1066" height="800"><figcaption>Before</figcaption></figure>
+      <figure><img decoding="async" loading="lazy" srcset="images/archie-westie-after-800.webp 800w, images/archie-westie-after.webp 1066w" sizes="(max-width: 900px) 100vw, 900px" src="images/archie-westie-after.webp" alt="Archie after his groom, neatly clipped" width="1066" height="800"><figcaption>After</figcaption></figure>
     </div>
   </div>
 </section>
 <section class="carolyn-sec">
   <div class="wrap car-in">
-    <figure class="car-pic"><span class="peek" aria-hidden="true"><i></i><i></i><b></b></span><div class="frame"><img src="images/harry-pugalier-undercoat-removed.jpg" alt="Harry, a Pugalier, sitting on the grooming table next to the big pile of undercoat removed from his coat" width="1066" height="800"></div><figcaption><b>Harry</b> Pugalier · undercoat removed</figcaption></figure>
+    <figure class="car-pic"><span class="peek" aria-hidden="true"><i></i><i></i><b></b></span><div class="frame"><img decoding="async" loading="lazy" srcset="images/harry-pugalier-undercoat-removed-800.webp 800w, images/harry-pugalier-undercoat-removed.webp 1066w" sizes="(max-width: 900px) 100vw, 900px" src="images/harry-pugalier-undercoat-removed.webp" alt="Harry, a Pugalier, sitting on the grooming table next to the big pile of undercoat removed from his coat" width="1066" height="800"></div><figcaption><b>Harry</b> Pugalier · undercoat removed</figcaption></figure>
     <div class="car-txt">
       <p class="eyebrow">Meet your groomer</p>
       <h2>Carolyn Mathew, owner and head groomer</h2>
@@ -110,7 +109,7 @@
         <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 12H6z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg><span>Most of these can be bought in store to use at home, along with quality food, treats, toys and other essentials for man’s best friend.</span></li>
       </ul>
     </div>
-    <figure class="shop-pic"><img src="images/chewy-australian-shepherd-shop.jpg" alt="Chewy, an Australian Shepherd, standing in the Super Mutts shop in front of shelves of dog food and treats" width="874" height="800"><figcaption><b>Chewy</b> Australian Shepherd, checking out the shelves</figcaption></figure>
+    <figure class="shop-pic"><img decoding="async" loading="lazy" src="images/chewy-australian-shepherd-shop.webp" alt="Chewy, an Australian Shepherd, standing in the Super Mutts shop in front of shelves of dog food and treats" width="874" height="800"><figcaption><b>Chewy</b> Australian Shepherd, checking out the shelves</figcaption></figure>
   </div>
 </section>
 <section class="recur-sec">
@@ -152,7 +151,7 @@
 <footer class="site-foot">
   <div class="wrap foot-in">
     <div class="f-brand">
-      <img src="images/super-mutts-logo-light.png" width="1007" height="271" alt="Super Mutts" loading="lazy">
+      <img decoding="async" src="images/super-mutts-logo-light-520.webp" width="520" height="140" alt="Super Mutts" loading="lazy">
       <p>The place for friendly dog loving people. Professional dog grooming and dog supplies in Ferntree Gully.</p>
     </div>
     <div>

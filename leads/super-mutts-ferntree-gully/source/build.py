@@ -35,7 +35,7 @@ EYES = '<span class="peek" aria-hidden="true"><i></i><i></i><b></b></span>'
 def scale(label=True):
     cls = ['XS', 'S', 'S/M', 'M', 'L', 'XL', 'Giant']
     kg = ['&lt;5', '5–10', '10–15', '15–20', '20–30', '30–40', '40+']
-    cells = ''.join(f'<span><b>{c}</b>{k} kg</span>' for c, k in zip(cls, kg))
+    cells = ''.join(f'<span><b>{c}</b>{k}<i> kg</i></span>' for c, k in zip(cls, kg))
     return f'<div class="scale" aria-hidden="true"><div class="ticks"></div><div class="marks">{cells}</div></div>'
 
 def head(page, title, desc, extra_head=''):
@@ -65,7 +65,7 @@ def head(page, title, desc, extra_head=''):
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-head">
   <div class="wrap head-in">
-    <a class="brand" href="index.html"><img src="images/super-mutts-logo.png" width="1007" height="271" alt="Super Mutts, home"></a>
+    <a class="brand" href="index.html"><img src="images/super-mutts-logo-520.png" width="520" height="140" alt="Super Mutts, home"></a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><span class="bars" aria-hidden="true"></span>Menu</button>
     <nav id="site-nav" class="nav" aria-label="Main"><ul>{''.join(f'<li><a href="{h}"' + (' aria-current="page"' if h == page else '') + f'>{t}</a></li>' for h, t in NAV)}</ul></nav>
     <a class="btn btn-dark head-cta" href="{TEL}">{ic('phone')}<span>{PHONE}</span></a>
@@ -79,7 +79,7 @@ def foot():
 <footer class="site-foot">
   <div class="wrap foot-in">
     <div class="f-brand">
-      <img src="images/super-mutts-logo-light.png" width="1007" height="271" alt="Super Mutts" loading="lazy">
+      <img src="images/super-mutts-logo-light-520.png" width="520" height="140" alt="Super Mutts" loading="lazy">
       <p>The place for friendly dog loving people. Professional dog grooming and dog supplies in Ferntree Gully.</p>
     </div>
     <div>
@@ -117,7 +117,12 @@ SERV = [
  ('teddy', 'Teddy Bear', [95, 100, 120, 130, 150, 170, 190]),
 ]
 
+import re as _re
+def _webp(m):
+    stem = m.group(2)
+    return m.group(1) + (stem + '.webp' if os.path.exists(os.path.join(SITE, 'images', stem + '.webp')) else m.group(2) + m.group(3)) + '"'
 def write(name, html):
+    html = _re.sub(r'(src="images/)([\w-]+)(\.(?:jpg|png))"', _webp, html)
     with open(os.path.join(SITE, name), 'w') as f:
         f.write(html)
 
@@ -270,7 +275,7 @@ def page_hero(eyebrow, h1, lead):
 </section>
 '''
 picker = ''.join(
-  f'<button type="button" class="pick" data-i="{i}" aria-pressed="{"true" if i == 1 else "false"}"><b>{n}</b><span>{k}</span></button>'
+  f'<button type="button" class="pick" data-i="{i}" aria-pressed="{"true" if i == 1 else "false"}"><b>{n.replace("X Large", "X&nbsp;Large")}</b><span>{k.replace("Under ", "&lt;&nbsp;").replace("Over ", "&gt;&nbsp;")}</span></button>'
   for i, (n, k) in enumerate(SIZES))
 def card_rows(i):
     return ''.join(f'<li><span>{lab}</span><b data-s="{key}">From ${vals[i]}</b></li>' for key, lab, vals in SERV)
@@ -286,7 +291,7 @@ pr += f'''<section class="pick-sec">
       <h2 id="pick-h">How much does your dog weigh?</h2>
       <div class="picker" role="group" aria-labelledby="pick-h">{picker}</div>
       <div class="pick-out" aria-live="polite">
-        <p class="pick-for">Prices for a <b id="pick-name">Small</b> dog, <span id="pick-kg">5–10kg</span></p>
+        <p class="pick-for">Prices for a <b id="pick-name">Small</b> dog <span class="kg">(<span id="pick-kg">5–10kg</span>)</span></p>
         <ul class="pick-list" id="pick-list">{card_rows(1)}</ul>
         <p class="pick-note">Long hair and double coat prices include brushing; trimming feet, feathers and so on is extra. Nail clipping and ear cleaning are included in every Wash &amp; Dry.</p>
       </div>

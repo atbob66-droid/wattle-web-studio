@@ -14,16 +14,15 @@
 <meta name="theme-color" content="#1a1a1a">
 <link rel="icon" href="favicon.png" sizes="32x32">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@700;800&family=Mulish:wght@400;700&display=swap">
+<link rel="preload" href="fonts/gabarito-700-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts.css">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-head">
   <div class="wrap head-in">
-    <a class="brand" href="index.html"><img src="images/super-mutts-logo.png" width="1007" height="271" alt="Super Mutts, home"></a>
+    <a class="brand" href="index.html"><img decoding="async" loading="lazy" src="images/super-mutts-logo-520.webp" width="520" height="140" alt="Super Mutts, home"></a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><span class="bars" aria-hidden="true"></span>Menu</button>
     <nav id="site-nav" class="nav" aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="prices.html" aria-current="page">Prices</a></li><li><a href="groomers.html">The groomers</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
     <a class="btn btn-dark head-cta" href="tel:+61397583458"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span>(03) 9758 3458</span></a>
@@ -42,9 +41,9 @@
     <div class="pick-panel">
       <span class="peek" aria-hidden="true"><i></i><i></i><b></b></span>
       <h2 id="pick-h">How much does your dog weigh?</h2>
-      <div class="picker" role="group" aria-labelledby="pick-h"><button type="button" class="pick" data-i="0" aria-pressed="false"><b>Extra Small</b><span>Under 5kg</span></button><button type="button" class="pick" data-i="1" aria-pressed="true"><b>Small</b><span>5–10kg</span></button><button type="button" class="pick" data-i="2" aria-pressed="false"><b>Small/Med</b><span>10–15kg</span></button><button type="button" class="pick" data-i="3" aria-pressed="false"><b>Medium</b><span>15–20kg</span></button><button type="button" class="pick" data-i="4" aria-pressed="false"><b>Large</b><span>20–30kg</span></button><button type="button" class="pick" data-i="5" aria-pressed="false"><b>X Large</b><span>30–40kg</span></button><button type="button" class="pick" data-i="6" aria-pressed="false"><b>Giant</b><span>Over 40kg</span></button></div>
+      <div class="picker" role="group" aria-labelledby="pick-h"><button type="button" class="pick" data-i="0" aria-pressed="false"><b>Extra Small</b><span>&lt;&nbsp;5kg</span></button><button type="button" class="pick" data-i="1" aria-pressed="true"><b>Small</b><span>5–10kg</span></button><button type="button" class="pick" data-i="2" aria-pressed="false"><b>Small/Med</b><span>10–15kg</span></button><button type="button" class="pick" data-i="3" aria-pressed="false"><b>Medium</b><span>15–20kg</span></button><button type="button" class="pick" data-i="4" aria-pressed="false"><b>Large</b><span>20–30kg</span></button><button type="button" class="pick" data-i="5" aria-pressed="false"><b>X&nbsp;Large</b><span>30–40kg</span></button><button type="button" class="pick" data-i="6" aria-pressed="false"><b>Giant</b><span>&gt;&nbsp;40kg</span></button></div>
       <div class="pick-out" aria-live="polite">
-        <p class="pick-for">Prices for a <b id="pick-name">Small</b> dog, <span id="pick-kg">5–10kg</span></p>
+        <p class="pick-for">Prices for a <b id="pick-name">Small</b> dog <span class="kg">(<span id="pick-kg">5–10kg</span>)</span></p>
         <ul class="pick-list" id="pick-list"><li><span>Wash &amp; Dry: short hair</span><b data-s="wash-short">From $35</b></li><li><span>Wash &amp; Dry: long hair</span><b data-s="wash-long">From $60</b></li><li><span>Wash &amp; Dry: double coat</span><b data-s="wash-double">From $85</b></li><li><span>Tidy Up</span><b data-s="tidy">From $75</b></li><li><span>Short Clip</span><b data-s="short">From $90</b></li><li><span>Teddy Bear</span><b data-s="teddy">From $100</b></li></ul>
         <p class="pick-note">Long hair and double coat prices include brushing; trimming feet, feathers and so on is extra. Nail clipping and ear cleaning are included in every Wash &amp; Dry.</p>
       </div>
@@ -97,7 +96,7 @@
 <footer class="site-foot">
   <div class="wrap foot-in">
     <div class="f-brand">
-      <img src="images/super-mutts-logo-light.png" width="1007" height="271" alt="Super Mutts" loading="lazy">
+      <img decoding="async" src="images/super-mutts-logo-light-520.webp" width="520" height="140" alt="Super Mutts" loading="lazy">
       <p>The place for friendly dog loving people. Professional dog grooming and dog supplies in Ferntree Gully.</p>
     </div>
     <div>

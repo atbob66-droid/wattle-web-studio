@@ -14,16 +14,15 @@
 <meta name="theme-color" content="#1a1a1a">
 <link rel="icon" href="favicon.png" sizes="32x32">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@700;800&family=Mulish:wght@400;700&display=swap">
+<link rel="preload" href="fonts/gabarito-700-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts.css">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-head">
   <div class="wrap head-in">
-    <a class="brand" href="index.html"><img src="images/super-mutts-logo.png" width="1007" height="271" alt="Super Mutts, home"></a>
+    <a class="brand" href="index.html"><img decoding="async" loading="lazy" src="images/super-mutts-logo-520.webp" width="520" height="140" alt="Super Mutts, home"></a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><span class="bars" aria-hidden="true"></span>Menu</button>
     <nav id="site-nav" class="nav" aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="prices.html">Prices</a></li><li><a href="groomers.html" aria-current="page">The groomers</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
     <a class="btn btn-dark head-cta" href="tel:+61397583458"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span>(03) 9758 3458</span></a>
@@ -58,9 +57,9 @@
 </section>
 <section class="strip-sec" aria-label="A few of Carolyn's grooms">
   <div class="wrap strip">
-    <figure><img src="images/meka-st-bernard.jpg" alt="Meka the St Bernard lying on the salon floor after a groom, with a border collie friend" width="600" height="800"><figcaption><b>Meka</b> St Bernard</figcaption></figure>
-    <figure><img src="images/elle-miniature-schnauzer.jpg" alt="Elle, a Miniature Schnauzer, in a breed standard clip on the grooming table" width="1066" height="800"><figcaption><b>Elle</b> Breed standard clip</figcaption></figure>
-    <figure><img src="images/yuki-brussels-griffon.jpg" alt="Yuki, a Brussels Griffon, in a short clip with breed standard face" width="464" height="800"><figcaption><b>Yuki</b> Breed standard face</figcaption></figure>
+    <figure><img decoding="async" fetchpriority="high" src="images/meka-st-bernard.webp" alt="Meka the St Bernard lying on the salon floor after a groom, with a border collie friend" width="600" height="800"><figcaption><b>Meka</b> St Bernard</figcaption></figure>
+    <figure><img decoding="async" loading="lazy" srcset="images/elle-miniature-schnauzer-800.webp 800w, images/elle-miniature-schnauzer.webp 1066w" sizes="(max-width: 900px) 100vw, 900px" src="images/elle-miniature-schnauzer.webp" alt="Elle, a Miniature Schnauzer, in a breed standard clip on the grooming table" width="1066" height="800"><figcaption><b>Elle</b> Breed standard clip</figcaption></figure>
+    <figure><img decoding="async" loading="lazy" src="images/yuki-brussels-griffon.webp" alt="Yuki, a Brussels Griffon, in a short clip with breed standard face" width="464" height="800"><figcaption><b>Yuki</b> Breed standard face</figcaption></figure>
   </div>
 </section>
 <section class="recur-sec">
@@ -74,7 +73,7 @@
 <footer class="site-foot">
   <div class="wrap foot-in">
     <div class="f-brand">
-      <img src="images/super-mutts-logo-light.png" width="1007" height="271" alt="Super Mutts" loading="lazy">
+      <img decoding="async" src="images/super-mutts-logo-light-520.webp" width="520" height="140" alt="Super Mutts" loading="lazy">
       <p>The place for friendly dog loving people. Professional dog grooming and dog supplies in Ferntree Gully.</p>
     </div>
     <div>
