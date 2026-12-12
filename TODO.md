@@ -1,4 +1,4 @@
-**Today's safe sending number (2026-12-12): 2 new emails (halved after 2 bounces) — week 1 of warm-up; 5 drafts waiting (Top Dogs pitch; follow-ups Metcalfe, Gayle's, Wilson, Chambers), 3 sent today (ABS pitch bounced, Charm City + IGM follow-ups).**
+**Today's safe sending number (2026-12-12): 2 new emails (halved after 2 bounces) — week 1 of warm-up; 6 drafts waiting (Top Dogs + Super Mutts pitches; follow-ups Metcalfe, Gayle's, Wilson, Chambers), 0 new sent since last run.**
 # TODO — things only Robert can do
 Tick a box (`[x]`) when done; agents read this file. Newest items at the top.
 
