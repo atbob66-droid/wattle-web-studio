@@ -2137,3 +2137,27 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: info@sharpsconcreting.com (on https://sharpsconcreting.com/)
 - YP: https://www.yellowpages.com.au/koo-wee-rup-vic/bpp/sharps-concreting-580921030 | phone 0438 054 198 | years ? | hours: none on YP
 - search: concrete-contractors:leongatha-vic | swept 2026-12-12
+
+### Pedersen Family Homes — Nikenbah, QLD 4655
+- status: to check
+- dated score: 6 (no viewport (not mobile), © 2010)
+- site: https://www.pedersenhomes.com.au/
+- email: doug@pedersenhomes.com.au (on https://www.pedersenhomes.com.au/contact-us.html)
+- YP: https://www.yellowpages.com.au/nikenbah-qld/bpp/pedersen-family-homes-580751119 | phone (07) 4128 3161 | years ? | hours: Sat - Sun Closed
+- search: builders-building-contractors:maryborough-qld | swept 2026-12-12
+
+### Dave Thomas Constructions — maryborough-qld
+- status: to check
+- dated score: 4 (© 2015, no https, gen: MasterSlider 2.26.0 - Responsive Touch Image Slider)
+- site: http://www.davethomasconstructions.com.au
+- email: dtconstructions@bigpond.com.au (on http://www.davethomasconstructions.com.au)
+- YP: https://www.yellowpages.com.au/oakhurst-qld/bpp/dave-thomas-constructions-580646805 | phone 0448 166 090 | years 39 | hours: none on YP
+- search: builders-building-contractors:maryborough-qld | swept 2026-12-12
+
+### M & J Painting & Decorating — Glenmore Park, NSW 2745
+- status: to check
+- dated score: 3 (© 2016)
+- site: https://mjpainting.com.au/
+- email: info@mjpainting.com.au (on https://mjpainting.com.au/)
+- YP: https://www.yellowpages.com.au/glenmore-park-nsw/bpp/m-j-painting-decorating-580415909 | phone 0417 223 288 | years ? | hours: none on YP
+- search: painters-decorators:lithgow-nsw | swept 2026-12-12
