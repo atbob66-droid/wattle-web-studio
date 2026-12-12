@@ -16,7 +16,7 @@ $50 setup (promo until 31 December) + $29/month: a one-person home studio with p
 
 ## Self-review (1–5 after fixes)
 - first impression 4, phone first screen 5, typography 5, photos 4 (originals are only 448px, so shown small as prints), rhythm 4, distinctive 5, better than current 5
-- Lighthouse (phone, site/): performance 96–99, accessibility 100, best practices 100, SEO 100
+- Lighthouse (phone, site/): performance 99, accessibility 100, best practices 100, SEO 100
 
 ## Robert, please check
 - Prices ($50/55/60 complete, $20/25/30 wash & dry) come from their site built in 2011 and may be out of date; worth mentioning in the pitch that prices are easy to change.
@@ -28,4 +28,5 @@ $50 setup (promo until 31 December) + $29/month: a one-person home studio with p
 - 6–10 recent photos of dogs before/after and of the studio
 - Confirmation that the prices are current
 
+polished: 2026-12-12 (Lighthouse phone: perf 99 / a11y 100 / bp 100 / seo 100) — price card no longer has a big gap under each heading on phones; hero eyebrow fits one line on phones; booking hours never break as '9am –' / '6pm'
 preview: https://top-dogs-of-somerville--wattle-previews.netlify.app
