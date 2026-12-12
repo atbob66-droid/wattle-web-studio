@@ -1,0 +1,68 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>  
+  <head><meta http-equiv="Content-Type" content="text/html; charset=ansi_x3.110-1983">  
+      
+    <title>Top Dogs of Somerville - Contact Us
+    </title>  
+    <link rel='stylesheet' href='style.css'>
+    <link rel="SHORTCUT ICON" href="favicon.ico">
+    <script language='javascript'> 
+    function checkField(fieldID)
+    {
+      if (document.getElementById(fieldID).value.length == 0)
+      {
+        alert('Check that you have filled in all required fields');
+        exit;
+      } 
+    }
+    function validate() 
+    {
+      checkField('name');
+      checkField('phone');
+      document.frmmain.submit();
+    }
+    function gallery()
+    {
+      alert('The Gallery is not available yet, check back soon!');
+    }
+    </script> 
+  </head>  
+  <body>   
+    <div class='header'>
+    <img src='images/headerlogosmall.png' style='position:relative;height:150;margin-left:50px;top:30px;'>
+    <img src='images/greytranstitle.png' style='margin-bottom:20px;'>
+    </div>
+    <div class='nav'>
+    <p style='margin-left:190px;'><a href='index.html'>Home</a><a href='services.html'>Services</a><a href='pricing.html'>Pricing</a><a href='¦' onclick='gallery()'>Gallery</a><a href='contact.html'>Contact</a></p>
+    </div>   
+    <div class='main'>
+      <div class='pagetitle'>Contact Us</div>    
+      <div class='content'>
+      <span style='font-weight:bold;'>Below are our contact details.</span>
+      <iframe style='float:right' width="325" height="250" frameborder="0" scrolling="no" marginheight="0" marginwidth="0" src="http://maps.google.com.au/maps?hl=en&amp;q=3+Melrose+Terrace,+somerville&amp;ie=UTF8&amp;hq=&amp;hnear=3+Melrose+Terrace,+Somerville+Victoria+3912&amp;gl=au&amp;ll=-38.227606,145.181885&amp;spn=0.013704,0.019205&amp;z=14&amp;output=embed"></iframe><br />
+      <table>
+      <tr><th style='width:100px'>Phone:</th><td>0424 931 791</td></tr>
+      <tr><th>Address:</th><td>3 Melrose Terrace<br> Somerville VIC 3912</td></tr>
+      <tr><th>Email:</th><td>andrea@somervilletopdogs.com.au </td><tr>
+      <tr><th>Hours:</th><td> Bookings are available from Monday to Saturday 9am - 6pm. Alternative arrangements may be possible on request.</td></tr>
+      </table>
+      <br />
+      <span style='font-weight:bold;'>Use the form below to send us an email.</span>
+      <table style='width:49%;'>
+      <form action='enquiry.php' method='post' name='frmmain' id='frmmain'>
+      <tr><td>Name</td><td style='width:50%''><input type='text' name='name' id='name' style='width:100%' class='required'></td></tr>
+      <tr><td>Phone Number</td><td><input type='text' name='phone' id='phone' style='width:100%' class='required'></td></tr>
+      <tr><td>Email Address (Optional)</td><td><input type='text' name='email' id='email' style='width:100%'></td></tr>
+      <tr><td colspan='2'>Message (Optional)</td></tr>
+      <tr><td colspan='2'><textarea name='message' id='message' style='width:100%;height:200px'></textarea></td></tr>
+      <tr><td colspan='2'><input type='button' Value='Send' name='action' onclick='validate()'></td></tr>
+      <tr><td colspan='2' class='required'>Required fields</td></tr>
+      </form>
+      </table> 
+    </div>     
+    </div>
+    <div class='footer'>
+      Website by Travis Creasey &copy 2011 
+    </div>  
+  </body>
+</html>
