@@ -2225,3 +2225,11 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: info@valleyelectrical.com.au (on http://valleyelectrical.com.au/)
 - YP: https://www.yellowpages.com.au/lithgow-nsw/bpp/valley-electrical-services-580441800 | phone 0407 639 838 | years 40 | hours: Mon - Fri 7:00 am - 5:30 pm
 - search: electricians-electrical-contractors:lithgow-nsw | swept 2026-12-12
+
+### Super Mutts — Ferntree Gully, VIC 3156
+- status: lead saved
+- dated score: 8 (no viewport (not mobile), no © year, no https, font/center/frames, jquery 1.8, weebly)
+- site: http://www.supermutts.com.au
+- email: info@supermutts.com.au (on http://www.supermutts.com.au)
+- YP: https://www.yellowpages.com.au/ferntree-gully-vic/bpp/super-mutts-580910979 | phone (03) 9758 3458 | years ? | hours: none on YP
+- search: pet-grooming:warragul-vic | swept 2026-12-12
