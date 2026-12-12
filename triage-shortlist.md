@@ -2233,3 +2233,19 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: info@supermutts.com.au (on http://www.supermutts.com.au)
 - YP: https://www.yellowpages.com.au/ferntree-gully-vic/bpp/super-mutts-580910979 | phone (03) 9758 3458 | years ? | hours: none on YP
 - search: pet-grooming:warragul-vic | swept 2026-12-12
+
+### Far South Construction — Upper Woodstock, TAS 7150
+- status: rejected: thin 3-page site, no dated trading evidence, responsive
+- dated score: 4 (© 2026, table layout, font/center/frames, jquery 1.8, weebly)
+- site: https://www.farsouthconstruction.com.au/
+- email: farsouthconstruction@outlook.com (on https://www.farsouthconstruction.com.au/contact.html)
+- YP: https://www.yellowpages.com.au/upper-woodstock-tas/bpp/far-south-construction-581006704 | phone 0419 151 042 | years ? | hours: none on YP
+- search: builders-building-contractors:huonville-tas | swept 2026-12-12
+
+### Zuvela Concrete — Korora, NSW 2450
+- status: rejected: professionally designed modern responsive site
+- dated score: 3 (© 2026, flash, generator: WordPress 4.9.26)
+- site: https://www.zuvelaconcrete.com.au/
+- email: james@zuvelaconcrete.com.au (on https://www.zuvelaconcrete.com.au/)
+- YP: https://www.yellowpages.com.au/korora-nsw/bpp/zuvela-concrete-580478111 | phone 0408 096 177 | years 48 | hours: none on YP
+- search: concrete-contractors:kempsey-nsw | swept 2026-12-12
