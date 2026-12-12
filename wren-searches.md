@@ -241,3 +241,4 @@ Format: `- YYYY-MM-DD | trade | town | STATE | candidates checked | leads saved`
 - 2026-12-11 | triage sweep (40 pairs) | various | all | 96 | 0
 - 2026-12-12 | triage sweep (40 pairs) | various | all | 103 sites checked | 1 lead saved (Top Dogs of Somerville)
 - 2026-12-12 | triage sweep (40 pairs) | various | all | 86 sites checked | 0 leads saved
+- 2026-12-12 | triage sweep (40 pairs) | various | all | 93 sites checked | 0 leads saved

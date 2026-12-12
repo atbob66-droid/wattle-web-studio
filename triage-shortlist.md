@@ -2161,3 +2161,51 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: info@mjpainting.com.au (on https://mjpainting.com.au/)
 - YP: https://www.yellowpages.com.au/glenmore-park-nsw/bpp/m-j-painting-decorating-580415909 | phone 0417 223 288 | years ? | hours: none on YP
 - search: painters-decorators:lithgow-nsw | swept 2026-12-12
+
+### Markey's Saddlery — Liverpool, NSW 2170
+- status: to check
+- dated score: 8 (no viewport (not mobile), © 2014, no https, jquery 1.6)
+- site: http://www.markeysaddlery.com.au
+- email: info@markeysaddlery.com.au (on http://www.markeysaddlery.com.au)
+- YP: https://www.yellowpages.com.au/liverpool-nsw/bpp/markeys-saddlery-580404784 | phone (02) 9601 3464 | years ? | hours: Mon - Fri 8:00 am - 5:00 pm; Sat - Sun Closed
+- search: saddlery:lithgow-nsw | swept 2026-12-12
+
+### Keith Dyer Plumbing Pty Ltd — Blacks Beach, QLD 4740
+- status: to check
+- dated score: 6 (no viewport (not mobile), no © year, table layout, jquery 1.8, weebly)
+- site: https://www.dyerplumbing.com.au/
+- email: keith@dyerplumbing.com.au (on https://www.dyerplumbing.com.au/)
+- YP: https://www.yellowpages.com.au/blacks-beach-qld/bpp/keith-dyer-plumbing-pty-ltd-580709762 | phone 0401 239 538 | years ? | hours: none on YP
+- search: plumbers-gasfitters:mackay-qld | swept 2026-12-12
+
+### Zilco International Pty Ltd — Rhodes, NSW 2138
+- status: to check
+- dated score: 5 (© 2010, font/center/frames, gen: Zilco International Pty Ltd)
+- site: https://www.zilco.com.au/
+- email: orkans@gmail.com (on https://www.zilco.com.au/)
+- YP: https://www.yellowpages.com.au/rhodes-nsw/bpp/zilco-international-pty-ltd-580313980 | phone (02) 8765 9999 | years 64 | hours: none on YP
+- search: saddlery:lithgow-nsw | swept 2026-12-12
+
+### Adapt Plumbing & Gas Services — mackay-qld
+- status: to check
+- dated score: 4 (© 2027, table layout, font/center/frames, jquery 1.8, weebly)
+- site: https://www.adaptplumgas.com.au/index.html
+- email: adaptplumgas@gmail.com (on https://www.adaptplumgas.com.au/index.html)
+- YP: https://www.yellowpages.com.au/nationwide/bpp/adapt-plumbing-gas-services-579635040 | phone 0434 643 491 | years 22 | hours: Mon - Fri 8:00 am - 4:00 pm; Sat 9:30 am - 12:00 pm; Sun Closed
+- search: plumbers-gasfitters:mackay-qld | swept 2026-12-12
+
+### Insparations Day Spa — Launceston, TAS 7250
+- status: to check
+- dated score: 3 (© 2020, font/center/frames, gen: WordPress 7.2)
+- site: https://www.insparations.com.au/
+- email: info@insparations.com.au (on https://www.insparations.com.au/contact/)
+- YP: https://www.yellowpages.com.au/launceston-tas/bpp/insparations-day-spa-580740497 | phone (03) 6331 7888 | years ? | hours: none on YP
+- search: hairdressers:launceston-tas | swept 2026-12-12
+
+### WES Mackay — Paget, QLD 4740
+- status: to check
+- dated score: 3 (© 2026, font/center/frames, flash, gen: WordPress 6.7.12)
+- site: https://www.wesmackay.com.au/
+- email: admin@wesmackay.com.au (on https://www.wesmackay.com.au/)
+- YP: https://www.yellowpages.com.au/paget-qld/bpp/wes-mackay-580875488 | phone (07) 4998 5656 | years 19 | hours: Mon - Fri 8:30 am - 5:00 pm; Sat - Sun Closed
+- search: plumbers-gasfitters:mackay-qld | swept 2026-12-12
