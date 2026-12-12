@@ -1,8 +1,9 @@
-**Today's safe sending number (2026-12-12): 2 new emails (halved after 2 bounces) — week 1 of warm-up; 6 drafts waiting (Top Dogs + Super Mutts pitches; follow-ups Metcalfe, Gayle's, Wilson, Chambers), 0 new sent since last run.**
+**Today's safe sending number (2026-12-12): 2 new emails (halved after bounces) — week 1 of warm-up; 0 pitch drafts waiting, all 6 drafts were sent 13:21 UTC (3 pitches + 4 follow-ups sent today so far, over the limit; stop for today).**
 # TODO — things only Robert can do
 Tick a box (`[x]`) when done; agents read this file. Newest items at the top.
 
 
+- [ ] Top Dogs of Somerville pitch: sent OK to andrea@somervilletopdogs.com.au but their domain forwards to a dead address (clareoc@bigpond.com bounce). Andrea may never have seen it. Nothing to do unless you want to phone them. No re-send. (draft made)
 **Sites per day:** (filled in after the first few days of runs)
 
 ## Open
