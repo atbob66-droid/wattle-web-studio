@@ -2209,3 +2209,19 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: admin@wesmackay.com.au (on https://www.wesmackay.com.au/)
 - YP: https://www.yellowpages.com.au/paget-qld/bpp/wes-mackay-580875488 | phone (07) 4998 5656 | years 19 | hours: Mon - Fri 8:30 am - 5:00 pm; Sat - Sun Closed
 - search: plumbers-gasfitters:mackay-qld | swept 2026-12-12
+
+### Southport Fuel Injection — devonport-tas
+- status: near-miss: only still-trading fails (ABN active, no hours/dated evidence); added to near-misses.md
+- dated score: 8 (no viewport (not mobile), no © year, no https, font/center/frames, generator: Microsoft FrontPage 4.0)
+- site: http://www.southportfuelinjection.com/index.htm
+- email: robin@southportfuelinjection.com (on http://www.southportfuelinjection.com/index.htm)
+- YP: https://www.yellowpages.com.au/devonport-tas/bpp/southport-fuel-injection-580754458 | phone 0402 056 566 | years ? | hours: none on YP
+- search: panel-beaters:devonport-tas | swept 2026-12-12
+
+### Valley Electrical Services — lithgow-nsw
+- status: rejected: responsive WordPress site, not clearly dated
+- dated score: 3 (© 2019, no https, gen: WordPress 7.0.9)
+- site: http://valleyelectrical.com.au/
+- email: info@valleyelectrical.com.au (on http://valleyelectrical.com.au/)
+- YP: https://www.yellowpages.com.au/lithgow-nsw/bpp/valley-electrical-services-580441800 | phone 0407 639 838 | years 40 | hours: Mon - Fri 7:00 am - 5:30 pm
+- search: electricians-electrical-contractors:lithgow-nsw | swept 2026-12-12

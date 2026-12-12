@@ -201,6 +201,15 @@ Approved section; `no` entries move to Rejected and are never suggested again.
 - found: 2026-12-12
 - decision: ?
 
+### Southport Fuel Injection — Devonport, TAS
+- website: http://www.southportfuelinjection.com/index.htm
+- email: robin@southportfuelinjection.com (published on http://www.southportfuelinjection.com/index.htm)
+- trade: K-Jetronic fuel injection repair (automotive)   score if built: 4
+- fails only: still trading — ABN 61 154 483 682 Active (checked 2026-12-12) but no opening hours published anywhere and no dated reviews/posts found; only undated directory listings (83 Drake St, 0402 056 566)
+- passes: Microsoft FrontPage 4.0 site, no viewport (not mobile), no HTTPS, table/frames layout, no © year; 4 pages (home, K/KE-Jetronic, fuel distributors, warm-up regulators), real specialist content
+- found: 2026-12-12
+- decision: ?
+
 ## Approved (turned into leads)
 
 ## Rejected
