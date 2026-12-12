@@ -1,4 +1,4 @@
-**Today's safe sending number (2026-12-12): 2 new emails (halved again after the ABS Fabrications bounce today) — week 1 of warm-up; 3 follow-up drafts waiting (Metcalfe, Gayle's, Wilson), 3 sent today (ABS pitch bounced, Charm City + IGM follow-ups). Chambers follow-up due 15:00 Sydney.**
+**Today's safe sending number (2026-12-12): 2 new emails (halved after 2 bounces) — week 1 of warm-up; 5 drafts waiting (Top Dogs pitch; follow-ups Metcalfe, Gayle's, Wilson, Chambers), 3 sent today (ABS pitch bounced, Charm City + IGM follow-ups).**
 # TODO — things only Robert can do
 Tick a box (`[x]`) when done; agents read this file. Newest items at the top.
 
