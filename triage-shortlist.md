@@ -2273,3 +2273,19 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: admin@mlbdc.com.au (on http://mlbdesignandconstruction.com.au)
 - YP: https://www.yellowpages.com.au/gympie-qld/bpp/mlb-design-construction-580289464?lid=1002195893064 | phone (07) 3743 1024 | years ? | hours: Mon - Fri 9:00 am - 6:00 pm; Sat - Sun Closed
 - search: builders-building-contractors:gympie-qld | swept 2026-12-12
+
+### Grain Technology Services — Narrabri, NSW 2390
+- status: to check
+- dated score: 6 (© 2016, no https, flash, gen: WordPress 6.8.13)
+- site: http://www.futari.com.au/contact/
+- email: futari@futari.com.au (on http://www.futari.com.au/contact/)
+- YP: https://www.yellowpages.com.au/narrabri-nsw/bpp/grain-technology-services-580449422 | phone (02) 6792 4588 | years ? | hours: none on YP
+- search: pest-control:narrabri-nsw | swept 2026-12-12
+
+### Lawrence Built — Port Macquarie, NSW 2444
+- status: to check
+- dated score: 3 (no © year, no https, font/center/frames)
+- site: http://lawrencebuilt.com.au/
+- email: scott@lawrencebuilt.com.au (on http://lawrencebuilt.com.au/)
+- YP: https://www.yellowpages.com.au/port-macquarie-nsw/bpp/lawrence-built-580395859 | phone 0412 044 593 | years 51 | hours: none on YP
+- search: builders-building-contractors:kempsey-nsw | swept 2026-12-12
