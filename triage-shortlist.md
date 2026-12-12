@@ -2251,7 +2251,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: concrete-contractors:kempsey-nsw | swept 2026-12-12
 
 ### Stephen Lawrence Constructions Pty Ltd — wagga-wagga-nsw
-- status: to check
+- status: rejected: only Active ABN, no hours or dated trading evidence
 - dated score: 7 (no viewport (not mobile), © 2012, no https)
 - site: http://www.slconstruction.com.au
 - email: stephen@slconstruction.com.au (on http://www.slconstruction.com.au)
@@ -2259,7 +2259,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: builders-building-contractors:wagga-wagga-nsw | swept 2026-12-12
 
 ### Building Compliance Tasmania — North Hobart, TAS 7000
-- status: to check
+- status: rejected: WMcA, established 1961 hospital/commercial contractor, no hours or dated trading evidence
 - dated score: 4 (© 2016, no https, gen: WordPress 7.2, few photos)
 - site: http://www.wmca.com.au
 - email: admin@wmca.com.au (on http://www.wmca.com.au)
@@ -2267,7 +2267,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: pest-control:sorell-tas | swept 2026-12-12
 
 ### MLB Design & Construction — gympie-qld
-- status: to check
+- status: rejected: site bot-blocked (Mod_Security), cannot verify
 - dated score: 4 (© 2016, no https, gen: Powered by Visual Composer - drag and drop page builder for WordPress.)
 - site: http://mlbdesignandconstruction.com.au
 - email: admin@mlbdc.com.au (on http://mlbdesignandconstruction.com.au)
