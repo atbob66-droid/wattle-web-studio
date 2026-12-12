@@ -2139,7 +2139,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: concrete-contractors:leongatha-vic | swept 2026-12-12
 
 ### Pedersen Family Homes — Nikenbah, QLD 4655
-- status: to check
+- status: near-miss (trading proof only YP holiday hours; see near-misses.md)
 - dated score: 6 (no viewport (not mobile), © 2010)
 - site: https://www.pedersenhomes.com.au/
 - email: doug@pedersenhomes.com.au (on https://www.pedersenhomes.com.au/contact-us.html)
@@ -2147,7 +2147,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: builders-building-contractors:maryborough-qld | swept 2026-12-12
 
 ### Dave Thomas Constructions — maryborough-qld
-- status: to check
+- status: rejected: responsive WordPress site with slider, not clearly dated
 - dated score: 4 (© 2015, no https, gen: MasterSlider 2.26.0 - Responsive Touch Image Slider)
 - site: http://www.davethomasconstructions.com.au
 - email: dtconstructions@bigpond.com.au (on http://www.davethomasconstructions.com.au)
@@ -2155,7 +2155,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: builders-building-contractors:maryborough-qld | swept 2026-12-12
 
 ### M & J Painting & Decorating — Glenmore Park, NSW 2745
-- status: to check
+- status: rejected: responsive, single-page, not clearly dated
 - dated score: 3 (© 2016)
 - site: https://mjpainting.com.au/
 - email: info@mjpainting.com.au (on https://mjpainting.com.au/)

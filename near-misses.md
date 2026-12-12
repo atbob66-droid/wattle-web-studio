@@ -192,6 +192,15 @@ Approved section; `no` entries move to Rejected and are never suggested again.
 - found: 2026-12-11
 - decision: ?
 
+### Pedersen Family Homes — Nikenbah (Hervey Bay), QLD
+- website: https://www.pedersenhomes.com.au/
+- email: doug@pedersenhomes.com.au (published on https://www.pedersenhomes.com.au/contact-us.html)
+- trade: home builder   score if built: 4
+- fails only: still trading — no ABN match on ABN Lookup (only an unrelated NT entity), no opening hours on own site, only Yellow Pages 2026 holiday-closure hours; no dated reviews/posts found
+- passes: © 2010, no viewport (not mobile), static HTML pages, small plans gallery; "25+ years" claim, BSA licence number and phone on site
+- found: 2026-12-12
+- decision: ?
+
 ## Approved (turned into leads)
 
 ## Rejected
