@@ -27,3 +27,5 @@ $50 setup (promo until 31 December) + $29/month: a one-person home studio with p
 ## Ask them for
 - 6–10 recent photos of dogs before/after and of the studio
 - Confirmation that the prices are current
+
+preview: https://top-dogs-of-somerville--wattle-previews.netlify.app
