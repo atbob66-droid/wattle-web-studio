@@ -24,3 +24,5 @@ $50 setup (promo until 31 December) + $29/month: a small salon that will want ho
 - The home-page background photo (dogs on a boardwalk) is a Weebly theme image, not theirs, so it's not used.
 - No ABN published, so none shown. The logo came from their recurring appointments PDF (sharper than the website copy).
 - The site says "Now taking on new clients" (their site said "for 2026").
+
+preview: https://super-mutts-ferntree-gully--wattle-previews.netlify.app
