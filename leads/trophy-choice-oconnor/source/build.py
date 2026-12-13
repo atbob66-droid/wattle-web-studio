@@ -184,7 +184,7 @@ home = head("index.html", "Trophy Choice | Trophies, Medals &amp; Awards, O'Conn
 home += f"""<section class="hero on-dark">
   <div class="wrap hero-in">
     <div class="hero-txt">
-      <p class="plate">Trophies · Medals · Awards · Since 1995</p>
+      <p class="plate">Trophies · Medals · Awards<span class="long">&nbsp;· Since 1995</span></p>
       <h1>Trophies, medals &amp; awards, <em>on time and exactly right</em></h1>
       <p class="lead">A comprehensive range of trophies, corporate awards and promotional merchandise at competitive prices, from Western Australia's largest trophy and awards supplier.</p>
       <div class="cta-row">
@@ -219,7 +219,7 @@ home += f"""<section class="hero on-dark">
       <li><b>1995</b><span>started as K&amp;S Trophy Supplies</span></li>
       <li><b>800+</b><span>clubs, schools, associations and businesses</span></li>
       <li><b>2,500+</b><span>orders completed every year</span></li>
-      <li><b>All</b><span>engraving done in-house: computer, hand and laser</span></li>
+      <li><b>40+</b><span>medal ribbon colour combinations</span></li>
     </ul>
   </div>
 </section>
@@ -265,9 +265,10 @@ home += f"""<section class="hero on-dark">
       <figure class="tall"><img src="images/acrylic-honour-board.jpg" alt="Acrylic Best on Ground honour board"><figcaption>Acrylic honour board for Pogo Physio</figcaption></figure>
       <figure class="wide"><img src="images/movember-star-trophies.jpg" alt="Three star-shaped Movember trophies with moustaches"><figcaption>Movember trophies for Christmas Island, 2013</figcaption></figure>
       <figure><img src="images/sublimated-riding-plaques.jpg" alt="Three sublimated championship plaques for an offroad riding club"><figcaption>Sublimated plaques, Offroad Riding Club of WA</figcaption></figure>
-      <figure><img src="images/anzac-stainless-plaque.jpg" alt="Laser engraved stainless steel plaque on a limestone Anzac memorial"><figcaption>Anzac Day memorial plaques, Bicton Primary School</figcaption></figure>
+      <figure class="tall"><img src="images/anzac-stainless-plaque.jpg" alt="Laser engraved stainless steel plaque on a limestone Anzac memorial"><figcaption>Anzac Day memorial plaques, Bicton Primary School</figcaption></figure>
       <figure class="wide"><img src="images/truck-long-service-awards.jpg" alt="Model trucks mounted on jarrah bases as long service awards"><figcaption>Long service awards on jarrah bases, W.A. Limestone</figcaption></figure>
-      <figure><img src="images/name-letters.jpg" alt="Wooden and acrylic name letters"><figcaption>Name letters in wood or acrylic</figcaption></figure>
+      <figure class="wide"><img src="images/name-letters.jpg" alt="Wooden and acrylic name letters"><figcaption>Name letters in wood or acrylic</figcaption></figure>
+      <figure><img src="images/pink-stumps-trophy.jpg" alt="Pink cricket stumps trophy"><figcaption>Trophy recognising McGrath Foundation fundraising</figcaption></figure>
     </div>
     <p style="margin-top:24px"><a class="link-arrow" href="gallery.html">See the full gallery {ic('arrow')}</a></p>
   </div>
@@ -360,7 +361,7 @@ RIBBON_LIST = '<ul class="ticks"><li>Plastic place ribbons</li><li>Satin place r
 
 t = head("trophies.html", "Trophies, Medals, Shields &amp; Awards | Trophy Choice, O'Connor WA",
          "Trophies, medals, cups, shields, perpetuals, honour boards, badges, ribbons and corporate awards. 2026/27 catalogues and price lists. Trophy Choice, O'Connor WA.")
-t += page_head("Trophies &amp; awards", "Trophies &amp; awards", "Trophies, medals, cups, shields, honour boards, badges, ribbons and corporate awards, all engraved in-house. Browse the 2026/27 catalogues and price lists below, then send us a quote request or order.", "2026/27 range")
+t += page_head("Trophies &amp; awards", "Trophies &amp; awards", "Trophies, medals, cups, shields, honour boards, badges, ribbons and corporate awards, all engraved to suit. Browse the 2026/27 catalogues and price lists below, then send us a quote request or order.", "2026/27 range")
 t += '<nav class="subnav" aria-label="On this page"><div class="wrap"><ul>' + ''.join(f'<li><a href="#{k}">{n}</a></li>' for k, n, *_ in PRODS) + '</ul></div></nav>\n'
 for i, (key, short, h2, paras, docs, pics, q) in enumerate(PRODS):
     if docs == "covers":
@@ -400,7 +401,7 @@ METHODS = [
 ]
 e = head("engraving.html", "Engraving, Laser Engraving &amp; Sublimation | Trophy Choice, O'Connor WA",
          "Computerised, hand and laser engraving, sandblasting, sublimation, embroidery and screen printing for trophies, plaques, glassware, signage and clothing. Trophy Choice, O'Connor WA.")
-e += page_head("Engraving", "Engraving &amp; decoration", "Every trophy and award we supply is finished by us. Here's how we personalise them, from engraved plates to full-colour sublimation.", "Done in-house")
+e += page_head("Engraving", "Engraving &amp; decoration", "Here's how we personalise trophies, awards, glassware, signage and clothing, from engraved plates to full-colour sublimation.", "Finishing touches")
 e += '<section class="sec paper"><div class="wrap">'
 for n, (h, ps, img, alt) in enumerate(METHODS, 1):
     e += f"""<article class="method">
