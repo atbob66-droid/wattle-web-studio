@@ -2289,3 +2289,67 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: scott@lawrencebuilt.com.au (on http://lawrencebuilt.com.au/)
 - YP: https://www.yellowpages.com.au/port-macquarie-nsw/bpp/lawrence-built-580395859 | phone 0412 044 593 | years 51 | hours: none on YP
 - search: builders-building-contractors:kempsey-nsw | swept 2026-12-12
+
+### Alison's Garden & Landscape Pty Ltd — Glenorchy, TAS 7010
+- status: to check
+- dated score: 5 (© 2017, no https, generator: WordPress 4.8.25)
+- site: http://alisonsgarden.com.au/
+- email: admin@alisonsgarden.com.au (on http://alisonsgarden.com.au/)
+- YP: https://www.yellowpages.com.au/glenorchy-tas/bpp/alisons-garden-landscape-pty-ltd-580871063 | phone (03) 6273 8022 | years ? | hours: none on YP
+- search: landscape-gardeners:sorell-tas | swept 2026-12-13
+
+### Blue Mountains Automotive — Lawson, NSW 2783
+- status: to check
+- dated score: 5 (no © year, table layout, font/center/frames, jquery 1.8, weebly)
+- site: https://www.bluemountainsautomotive.com.au/
+- email: info@bm-auto.com.au (on https://www.bluemountainsautomotive.com.au/)
+- YP: https://www.yellowpages.com.au/lawson-nsw/bpp/blue-mountains-automotive-580320132 | phone (02) 4759 2158 | years 30 | hours: Mon - Fri 8:00 am - 4:30 pm; Sat - Sun Closed
+- search: motor-mechanics:lithgow-nsw | swept 2026-12-13
+
+### Esperance Plumbing Service — Chadwick, WA 6450
+- status: to check
+- dated score: 4 (© 2016, jquery 1.12)
+- site: https://www.esperanceplumbing.com.au/
+- email: admin@esperanceplumbing.com.au (on https://www.esperanceplumbing.com.au/contact.html)
+- YP: https://www.yellowpages.com.au/chadwick-wa/bpp/esperance-plumbing-service-579713725 | phone (08) 9071 5021 | years 41 | hours: Mon - Fri 8:00 am - 4:30 pm
+- search: plumbers-gasfitters:esperance-wa | swept 2026-12-13
+
+### Flagstaff Autobody Panel Beaters — Kensington, VIC 3031
+- status: to check
+- dated score: 4 (© 2014, no https, gen: Drupal 7 (http://drupal.org))
+- site: http://www.flagstaffautobody.com.au
+- email: info@flagstaffautobody.com.au (on http://www.flagstaffautobody.com.au/contact)
+- YP: https://www.yellowpages.com.au/kensington-vic/bpp/flagstaff-autobody-panel-beaters-580270877 | phone 1300 622 120 | years ? | hours: Mon - Fri 7:30 am - 4:00 pm; Sat 8:00 am - 10:30 am; Sun Closed
+- search: panel-beaters:kyneton-vic | swept 2026-12-13
+
+### Raybal Constructions Pty Ltd — Gosford, NSW 2250
+- status: to check
+- dated score: 4 (no viewport (not mobile), no © year, no https)
+- site: http://raybal.com.au
+- email: enquiry@raybalconstructions.com.au (on http://raybal.com.au)
+- YP: https://www.yellowpages.com.au/gosford-nsw/bpp/raybal-constructions-pty-ltd-580286216 | phone (02) 4322 1212 | years 54 | hours: none on YP
+- search: builders-building-contractors:cessnock-nsw | swept 2026-12-13
+
+### Trophy Choice — O'connor, WA 6163
+- status: to check
+- dated score: 4 (no viewport (not mobile), no © year, no https)
+- site: http://www.trophychoice.com.au
+- email: sales@trophychoice.com.au (on http://www.trophychoice.com.au)
+- YP: https://www.yellowpages.com.au/oconnor-wa/bpp/trophy-choice-580582566 | phone (08) 9331 5455 | years ? | hours: none on YP
+- search: trophies:northam-wa | swept 2026-12-13
+
+### X-Treme Smash Repairs & Detailing Pty Ltd — Sunshine North, VIC 3020
+- status: to check
+- dated score: 4 (no viewport (not mobile), no © year, no https)
+- site: http://www.xtremesmashrepairs.com.au
+- email: x.tremesmash@optusnet.com.au (on http://www.xtremesmashrepairs.com.au/contact.php)
+- YP: https://www.yellowpages.com.au/sunshine-north-vic/bpp/x-treme-smash-repairs-detailing-pty-ltd-580279754 | phone (03) 9312 5367 | years 27 | hours: Mon - Fri 8:00 am - 5:00 pm; Sat - Sun Closed
+- search: panel-beaters:kyneton-vic | swept 2026-12-13
+
+### Perth Medals — Salter Point, WA 6152
+- status: to check
+- dated score: 3 (© 2023, no https, font/center/frames, gen: MasterSlider 3.4.2 - Responsive Touch Image Slider)
+- site: http://perthmedals.com.au/
+- email: sales@perthmedals.com.au (on http://perthmedals.com.au/contact-us/)
+- YP: https://www.yellowpages.com.au/salter-point-wa/bpp/perth-medals-580364090 | phone 0422 400 844 | years ? | hours: none on YP
+- search: trophies:northam-wa | swept 2026-12-13
