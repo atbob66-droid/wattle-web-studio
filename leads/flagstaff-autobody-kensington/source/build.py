@@ -188,7 +188,7 @@ write("index.html", head("index.html", "Flagstaff Autobody | Panel beaters &amp;
 <section class="hero">
   <img class="hero-img" src="images/lighting-bay-finished-car.jpg" alt="A freshly repaired black sedan under the lights of the Flagstaff Autobody lighting bay" width="960" height="640" fetchpriority="high">
   <div class="wrap hero-in">
-    <p class="bay">Collision repair centre · Kensington, Melbourne</p>
+    <p class="bay">Kensington collision repair centre</p>
     <h1>Do it right.<br><span>Do it once.</span></h1>
     <p class="lead">Accident and insurance repairs for Melbourne drivers and fleets. We pick your car up, leave you a replacement car, repair it to factory specification and back it with a lifetime guarantee.</p>
     <div class="actions"><a class="btn btn-yellow btn-lg" href="{PHONE_T}">{ic('phone')}Call {PHONE}</a><a class="btn btn-ghost btn-lg" href="contact.html#enquiry">Send a repair enquiry</a></div>
@@ -454,14 +454,12 @@ GALLERY = [
     ("detail-and-inspection-bay.jpg", "The detail and inspection bay", "Detail and inspection"),
     ("panel-beater-equipment.jpg", "Panel beating equipment and a tool chest in the panel shop", "Panel beater equipment"),
     ("heavy-repair-car-o-liner-bench.jpg", "A car on a Car-O-Liner bench in heavy repair", "Heavy repair"),
-    ("workshop-floor-cleaning.jpg", "A team member cleaning the workshop floor with a scrubber", "Professional panel beaters are clean!"),
     ("light-repair-panel-shop.jpg", "The light repair area of the panel shop", "Light repair"),
     ("car-o-liner-tool-wall.jpg", "The Car-O-Liner tool wall", "Panel beating tools and equipment"),
     ("panel-shop-hoists.jpg", "Cars on hoists in the panel shop", "Heavy assembly and light repair"),
     ("paint-shop-spray-booths.jpg", "Spray booths and prep booths in the paint shop", "Spray and prep booths"),
     ("ppg-paint-mixing.jpg", "PPG paint tins in the mixing room", "Paint mixing"),
     ("spray-painter-in-booth.jpg", "A spray painter at work in the spray booth", "Spray booth"),
-    ("paint-shop-assembly-area.jpg", "The paint shop assembly area", "Paint shop assembly area"),
     ("flagstaff-tow-truck.jpg", "The Flagstaff Autobody tow truck", "Company tow truck"),
     ("customer-office.jpg", "The customer office and waiting area", "Office and amenities"),
 ]

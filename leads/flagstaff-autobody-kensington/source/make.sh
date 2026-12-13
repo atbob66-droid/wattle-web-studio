@@ -8,3 +8,10 @@ python3 source/build.py
 cd ../..
 python3 scripts/optimise_images.py leads/flagstaff-autobody-kensington/site
 python3 scripts/selfhost_fonts.py leads/flagstaff-autobody-kensington/site
+python3 - <<'PY'
+from pathlib import Path
+for p in Path('leads/flagstaff-autobody-kensington/site').glob('*.html'):
+    t=p.read_text()
+    t=t.replace('<img decoding="async" loading="lazy" src="images/logo.webp" width="496"','<img decoding="async" src="images/logo.webp" width="496"',1)
+    p.write_text(t)
+PY
