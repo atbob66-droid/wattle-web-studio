@@ -2393,3 +2393,27 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: info@rmbconstruction.com.au (on https://www.rmbconstruction.com.au/)
 - YP: https://www.yellowpages.com.au/grindelwald-tas/bpp/rmb-constructions-580365759 | phone 0409 009 450 | years ? | hours: none on YP
 - search: builders-building-contractors:george-town-tas | swept 2026-12-13
+
+### Katherine Veterinary Clinic — Katherine, NT 0850
+- status: rejected: veterinary clinic (health practice, skip list)
+- dated score: 8 (no viewport (not mobile), no © year, table layout, font/center/frames, jquery 1.8, weebly)
+- site: https://www.ntvet.com.au/
+- email: humptydoo@ntvet.com.au (on https://www.ntvet.com.au/contact-us.html)
+- YP: https://www.yellowpages.com.au/katherine-nt/bpp/katherine-veterinary-clinic-580544697 | phone (08) 8972 2893 | years ? | hours: Mon - Fri 8:00 am - 5:30 pm; Sat 9:00 am - 12:00 pm
+- search: pet-grooming:katherine-nt | swept 2026-12-13
+
+### Auto Air - Spares — Coonabarabran, NSW 2357
+- status: rejected: site blocks automated access (Mod_Security), content/trading could not be verified
+- dated score: 7 (no viewport (not mobile), © 2012, no https)
+- site: http://www.aaspares.com.au
+- email: admin@aaspares.com.au (on http://www.aaspares.com.au)
+- YP: https://www.yellowpages.com.au/coonabarabran-nsw/bpp/auto-air-spares-580779196 | phone (02) 6842 2550 | years ? | hours: none on YP
+- search: motor-mechanics:gunnedah-nsw | swept 2026-12-13
+
+### Bruce Adderly Sound Studios Pty Ltd — Kialla, VIC 3631
+- status: rejected: email is on a different domain (pippawilson.com), not the business's own
+- dated score: 3 (no viewport (not mobile), no © year, gen: FreeWebSubmission.com Meta Tag Generator)
+- site: https://www.basound.net
+- email: sales@pippawilson.com (on https://www.basound.net)
+- YP: https://www.yellowpages.com.au/kialla-vic/bpp/bruce-adderly-sound-studios-pty-ltd-580315909 | phone (03) 5827 1300 | years ? | hours: none on YP
+- search: builders-building-contractors:echuca-vic | swept 2026-12-13
