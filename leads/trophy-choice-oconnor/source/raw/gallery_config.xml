@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<juiceboxgallery 
+
+	maxImageWidth="1024"
+	maxImageHeight="768"
+	imageQuality="80"
+	thumbWidth="85"
+	thumbHeight="85"
+	thumbQuality="90"
+	resizeOnImport="true"
+	useFlickr="false"
+	cropToFit="false"
+	galleryWidth="100%"
+	galleryTitle=""
+	showOpenButton="false"
+	showExpandButton="false"
+	showThumbsButton="false"
+	indexPageName="index2.html"
+
+>
+  <image imageURL="images/Photo 1.jpg"
+	thumbURL="thumbs/Photo 1.jpg"
+	linkURL="images/Photo 1.jpg"
+	linkTarget="_blank"
+	sourcePath="C:\Users\brodi_000\Documents\IDI Australia\Projects\Trophy Choice July 2011\sitev4\gallery\images\Photo 1.jpg">
+    <title><![CDATA[]]></title>
+    <caption><![CDATA[Perpetual Trophy celebrating Movember on Christmas Island.]]></caption>
+  </image>
+  <image imageURL="images/Photo 2.jpg"
+	thumbURL="thumbs/Photo 2.jpg"
+	linkURL="images/Photo 2.jpg"
+	linkTarget="_blank"
+	sourcePath="C:\Users\brodi_000\Documents\IDI Australia\Projects\Trophy Choice July 2011\sitev4\gallery\images\Photo 2.jpg">
+    <title><![CDATA[]]></title>
+    <caption><![CDATA[Personalised Medal Options.]]></caption>
+  </image>
+  <image imageURL="images/Photo 3.jpg"
+	thumbURL="thumbs/Photo 3.jpg"
+	linkURL="images/Photo 3.jpg"
+	linkTarget="_blank"
+	sourcePath="C:\Users\brodi_000\Documents\IDI Australia\Projects\Trophy Choice July 2011\sitev4\gallery\images\Photo 3.jpg">
+    <title><![CDATA[]]></title>
+    <caption><![CDATA[Sandblasted Glass Trophy for Bank of China, including text in Chinese.]]></caption>
+  </image>
+  <image imageURL="images/Photo 4.jpg"
+	thumbURL="thumbs/Photo 4.jpg"
+	linkURL="images/Photo 4.jpg"
+	linkTarget="_blank"
+	sourcePath="C:\Users\brodi_000\Documents\IDI Australia\Projects\Trophy Choice July 2011\sitev4\gallery\images\Photo 4.jpg">
+    <title><![CDATA[]]></title>
+    <caption><![CDATA[Silver Cup for Golf Challenge between W.A. Salt Refinery and Japan Salt Company, including sublimated text in Japanese.]]></caption>
+  </image>
+  <image imageURL="images/Photo 5.jpg"
+	thumbURL="thumbs/Photo 5.jpg"
+	linkURL="images/Photo 5.jpg"
+	linkTarget="_blank"
+	sourcePath="C:\Users\brodi_000\Documents\IDI Australia\Projects\Trophy Choice July 2011\sitev4\gallery\images\Photo 5.jpg">
+    <title><![CDATA[]]></title>
+    <caption><![CDATA[Pennant screenprinted for Fremantle District Dart Association.]]></caption>
+  </image>
+  <image imageURL="images/Photo 6.jpg"
+	thumbURL="thumbs/Photo 6.jpg"
+	linkURL="images/Photo 6.jpg"
+	linkTarget="_blank"
+	sourcePath="C:\Users\brodi_000\Documents\IDI Australia\Projects\Trophy Choice July 2011\sitev4\gallery\images\Photo 6.jpg">
+    <title><![CDATA[]]></title>
+    <caption><![CDATA[Glass Trophy sublimated to celebrate 60th Birthday.]]></caption>
+  </image>
+  <image imageURL="images/Photo 7.jpg"
+	thumbURL="thumbs/Photo 7.jpg"
+	linkURL="images/Photo 7.jpg"
+	linkTarget="_blank"
+	sourcePath="C:\Users\brodi_000\Documents\IDI Australia\Projects\Trophy Choice July 2011\sitev4\gallery\images\Photo 7.jpg">
+    <title><![CDATA[]]></title>
+    <caption><![CDATA[Trucks mounted on specially made Jarrah Bases as Long Service Awards for W.A. Limestone.]]></caption>
+  </image>
+  <image imageURL="images/Photo 8.jpg"
+	thumbURL="thumbs/Photo 8.jpg"
+	linkURL="images/Photo 8.jpg"
+	linkTarget="_blank"
+	sourcePath="C:\Users\brodi_000\Documents\IDI Australia\Projects\Trophy Choice July 2011\sitev4\gallery\images\Photo 8.jpg">
+    <title><![CDATA[]]></title>
+    <caption><![CDATA[Theodolite mounted on specially made Jarrah Base as Long Service Award for W.A. Limestone.]]></caption>
+  </image>
+  <image imageURL="images/Photo 9.jpg"
+	thumbURL="thumbs/Photo 9.jpg"
+	linkURL="images/Photo 9.jpg"
+	linkTarget="_blank"
+	sourcePath="C:\Users\brodi_000\Documents\IDI Australia\Projects\Trophy Choice July 2011\sitev4\gallery\images\Photo 9.jpg">
+    <title><![CDATA[]]></title>
+    <caption><![CDATA[Commemorative Plaque & Keyring celebrating 25 Years of the State Basketball League.]]></caption>
+  </image>
+  <image imageURL="images/Photo 10.jpg"
+	thumbURL="thumbs/Photo 10.jpg"
+	linkURL="images/Photo 10.jpg"
+	linkTarget="_blank"
+	sourcePath="C:\Users\brodi_000\Documents\IDI Australia\Projects\Trophy Choice July 2011\sitev4\gallery\images\Photo 10.jpg">
+    <title><![CDATA[]]></title>
+    <caption><![CDATA[Movember Trophies for Christmas Island 2013.]]></caption>
+  </image>
+  <image imageURL="images/Photo 11.jpg"
+	thumbURL="thumbs/Photo 11.jpg"
+	linkURL="images/Photo 11.jpg"
+	linkTarget="_blank"
+	sourcePath="C:\Users\brodi_000\Documents\IDI Australia\Projects\Trophy Choice July 2011\sitev4\gallery\images\Photo 11.jpg">
+    <title><![CDATA[]]></title>
+    <caption><![CDATA[Track Suit Jacket supplied and embroidered for Northam Swimming Club.]]></caption>
+  </image>
+  <image imageURL="images/Photo 12.jpg"
+	thumbURL="thumbs/Photo 12.jpg"
+	linkURL="images/Photo 12.jpg"
+	linkTarget="_blank"
+	sourcePath="C:\Users\brodi_000\Documents\IDI Australia\Projects\Trophy Choice July 2011\sitev4\gallery\images\Photo 12.jpg">
+    <title><![CDATA[]]></title>
+    <caption><![CDATA[Polo Shirt supplied and embroidered for Cottesloe Primary School.]]></caption>
+  </image>
+  <image imageURL="images/Photo 13.jpg"
+	thumbURL="thumbs/Photo 13.jpg"
+	linkURL="images/Photo 13.jpg"
+	linkTarget="_blank"
+	sourcePath="C:\Users\brodi_000\Documents\IDI Australia\Projects\Trophy Choice July 2011\sitev4\gallery\images\Photo 13.jpg">
+    <title><![CDATA[]]></title>
+    <caption><![CDATA[Trophy recognising McGrath Foundation Fundraising]]></caption>
+  </image>
+    <image imageURL="images/Photo 14.jpg"
+	thumbURL="thumbs/Photo 14.jpg"
+	linkURL="images/Photo 14.jpg"
+	linkTarget="_blank"
+	sourcePath="C:\Users\brodi_000\Documents\IDI Australia\Projects\Trophy Choice July 2011\sitev4\gallery\images\Photo 14.jpg">
+    <title><![CDATA[]]></title>
+    <caption><![CDATA[Milestone Awards for CBC Cricket Club]]></caption>
+  </image>
+      <image imageURL="images/Photo 15.jpg"
+	thumbURL="thumbs/Photo 15.jpg"
+	linkURL="images/Photo 15.jpg"
+	linkTarget="_blank"
+	sourcePath="C:\Users\brodi_000\Documents\IDI Australia\Projects\Trophy Choice July 2011\sitev4\gallery\images\Photo 15.jpg">
+    <title><![CDATA[]]></title>
+    <caption><![CDATA[Sublimated Trays for Christmas Island Fashion Show]]></caption>
+  </image>
+        <image imageURL="images/Photo 16.jpg"
+	thumbURL="thumbs/Photo 16.jpg"
+	linkURL="images/Photo 16.jpg"
+	linkTarget="_blank"
+	sourcePath="C:\Users\brodi_000\Documents\IDI Australia\Projects\Trophy Choice July 2011\sitev4\gallery\images\Photo 16.jpg">
+    <title><![CDATA[]]></title>
+    <caption><![CDATA[Sublimated Plaques for the Offroad Riding Club of WA]]></caption>
+  </image>
+  <image imageURL="images/Photo 17.jpg"
+	thumbURL="thumbs/Photo 17.jpg"
+	linkURL="images/Photo 17.jpg"
+	linkTarget="_blank"
+	sourcePath="D:\OneDrive\Brodie\IDI Australia\Projects\Trophy Choice\sitev4\gallery\images\Photo 17.jpg">
+    <title><![CDATA[]]></title>
+    <caption><![CDATA[Silicone Wrist Bands available at Trophy Choice in a variety of colours with print personalised to suit.]]></caption>
+  </image>
+  <image imageURL="images/Photo 18.jpg"
+	thumbURL="thumbs/Photo 18.jpg"
+	linkURL="images/Photo 18.jpg"
+	linkTarget="_blank"
+	sourcePath="D:\OneDrive\Brodie\IDI Australia\Projects\Trophy Choice\sitev4\gallery\images\Photo 18.jpg">
+    <title><![CDATA[Full Colour Sublimated Logos adding a 'wow' factor to these Trophies for the Offroad Riding Club of WA.]]></title>
+    <caption><![CDATA[]]></caption>
+  </image>
+  <image imageURL="images/Photo 19.jpg"
+	thumbURL="thumbs/Photo 19.jpg"
+	linkURL="images/Photo 19.jpg"
+	linkTarget="_blank"
+	sourcePath="D:\OneDrive\Brodie\IDI Australia\Projects\Trophy Choice\sitev4\gallery\images\Photo 19.jpg">
+    <title><![CDATA[]]></title>
+    <caption><![CDATA[NEW! Customised table settings available in wood or black acrylic and a variety of fonts]]></caption>
+  </image>
+  <image imageURL="images/Photo 20.jpg"
+	thumbURL="thumbs/Photo 20.jpg"
+	linkURL="images/Photo 20.jpg"
+	linkTarget="_blank"
+	sourcePath="D:\OneDrive\Brodie\IDI Australia\Projects\Trophy Choice\sitev4\gallery\images\Photo 20.jpg">
+    <title><![CDATA[]]></title>
+    <caption><![CDATA[Name Letters, in wood or acrylic, available in three sizes.]]></caption>
+  </image>
+  <image imageURL="images/Photo 21.jpg"
+	thumbURL="thumbs/Photo 21.jpg"
+	linkURL="images/Photo 21.jpg"
+	linkTarget="_blank"
+	sourcePath="D:\OneDrive\Brodie\IDI Australia\Projects\Trophy Choice\sitev4\gallery\images\Photo 21.jpg">
+    <title><![CDATA[]]></title>
+    <caption><![CDATA[New to Trophy Choice! Personalised name plaques available in wood or acrylic and a variety of sizes]]></caption>
+  </image>
+  <image imageURL="images/Photo 22.jpg"
+	thumbURL="thumbs/Photo 22.jpg"
+	linkURL="images/Photo 22.jpg"
+	linkTarget="_blank"
+	sourcePath="D:\OneDrive\Brodie\IDI Australia\Projects\Trophy Choice\sitev4\gallery\images\Photo 22.jpg">
+    <title><![CDATA[]]></title>
+    <caption><![CDATA[Name Boards now available in 3 sizes and various fonts]]></caption>
+  </image>
+  <image imageURL="images/Photo 23.jpg"
+	thumbURL="thumbs/Photo 23.jpg"
+	linkURL="images/Photo 23.jpg"
+	linkTarget="_blank"
+	sourcePath="D:\OneDrive\Brodie\IDI Australia\Projects\Trophy Choice\sitev4\gallery\images\Photo 23.jpg">
+    <title><![CDATA[]]></title>
+    <caption><![CDATA[]]></caption>
+  </image>
+  <image imageURL="images/Photo 24.jpg"
+	thumbURL="thumbs/Photo 24.jpg"
+	linkURL="images/Photo 24.jpg"
+	linkTarget="_blank"
+	sourcePath="D:\OneDrive\Brodie\IDI Australia\Projects\Trophy Choice\sitev4\gallery\images\Photo 24.jpg">
+    <title><![CDATA[]]></title>
+    <caption><![CDATA[]]></caption>
+  </image>
+  <image imageURL="images/Photo 25.jpg"
+	thumbURL="thumbs/Photo 25.jpg"
+	linkURL="images/Photo 25.jpg"
+	linkTarget="_blank"
+	sourcePath="D:\OneDrive\Brodie\IDI Australia\Projects\Trophy Choice\sitev4\gallery\images\Photo 25.jpg">
+    <title><![CDATA[]]></title>
+    <caption><![CDATA[]]></caption>
+  </image>
+  <image imageURL="images/Photo 26.jpg"
+	thumbURL="thumbs/Photo 26.jpg"
+	linkURL="images/Photo 26.jpg"
+	linkTarget="_blank"
+	sourcePath="D:\OneDrive\Brodie\IDI Australia\Projects\Trophy Choice\sitev4\gallery\images\Photo 26.jpg">
+    <title><![CDATA[]]></title>
+    <caption><![CDATA[Trophy Choice now produce personalised Luggage Tags for that Sporting Tour or School Trip.]]></caption>
+  </image>
+  <image imageURL="images/Photo 28.jpg"
+	thumbURL="thumbs/Photo 28.jpg"
+	linkURL="images/Photo 28.jpg"
+	linkTarget="_blank"
+	sourcePath="D:\OneDrive\Brodie\IDI Australia\Projects\Trophy Choice\sitev4\gallery\images\Photo 28.jpg">
+    <title><![CDATA[]]></title>
+    <caption><![CDATA[Trophy Choice produce fully personalised Name Badges for your Club, School or Business requirements. Badge Backing can be either Magnetic or Pin Clip]]></caption>
+  </image>
+  <image imageURL="images/Photo 29.jpg"
+	thumbURL="thumbs/Photo 29.jpg"
+	linkURL="images/Photo 29.jpg"
+	linkTarget="_blank"
+	sourcePath="D:\OneDrive\Brodie\IDI Australia\Projects\Trophy Choice\sitev4\gallery\images\Photo 29.jpg">
+    <title><![CDATA[]]></title>
+    <caption><![CDATA[NEW! Customised table settings available in wood or black acrylic and a variety of fonts]]></caption>
+  </image>
+  <image imageURL="images/Photo 30.jpg"
+	thumbURL="thumbs/Photo 30.jpg"
+	linkURL="images/Photo 30.jpg"
+	linkTarget="_blank"
+	sourcePath="D:\OneDrive\Brodie\IDI Australia\Projects\Trophy Choice\sitev4\gallery\images\Photo 30.jpg">
+    <title><![CDATA[]]></title>
+    <caption><![CDATA[Trophy Choice can provide a variety of stands and acrylic cases for that specially signed Football, Netball, Soccer or Rugby Ball]]></caption>
+  </image>
+  <image imageURL="images/Photo 31.jpg"
+	thumbURL="thumbs/Photo 31.jpg"
+	linkURL="images/Photo 31.jpg"
+	linkTarget="_blank"
+	sourcePath="D:\OneDrive\Brodie\IDI Australia\Projects\Trophy Choice\sitev4\gallery\images\Photo 31.jpg">
+    <title><![CDATA[]]></title>
+    <caption><![CDATA[Promoting your Business, School or Club is our Business! Trophy Choice can provide and personalise merchandise including Polo Shirts, Jackets, Caps and much more!]]></caption>
+  </image>
+  <image imageURL="images/Photo 32.jpg"
+	thumbURL="thumbs/Photo 32.jpg"
+	linkURL="images/Photo 32.jpg"
+	linkTarget="_blank"
+	sourcePath="D:\OneDrive\Brodie\IDI Australia\Projects\Trophy Choice\sitev4\gallery\images\Photo 32.jpg">
+    <title><![CDATA[]]></title>
+    <caption><![CDATA[Trophy Choice provide a range of commemorative medallions recognising individual achievement.
+The Game Medals below have been extremely popular.]]></caption>
+  </image>
+  <image imageURL="images/Photo 33.jpg"
+	thumbURL="thumbs/Photo 33.jpg"
+	linkURL="images/Photo 33.jpg"
+	linkTarget="_blank"
+	sourcePath="D:\OneDrive\Brodie\IDI Australia\Projects\Trophy Choice\sitev4\gallery\images\Photo 33.jpg">
+    <title><![CDATA[]]></title>
+    <caption><![CDATA[Decorative Rosettes for Speech & Drama Festival at Dumbleyung Primary School.]]></caption>
+  </image>
+  <image imageURL="images/Photo 34.jpg"
+	thumbURL="thumbs/Photo 34.jpg"
+	linkURL="images/Photo 34.jpg"
+	linkTarget="_blank"
+	sourcePath="D:\OneDrive\Brodie\IDI Australia\Projects\Trophy Choice\sitev4\gallery\images\Photo 34.jpg">
+    <title><![CDATA[]]></title>
+    <caption><![CDATA[Acrylic Honour Board manufactured for Pogo Physio.]]></caption>
+  </image>
+  <image imageURL="images/Photo 35.jpg"
+	thumbURL="thumbs/Photo 35.jpg"
+	linkURL="images/Photo 35.jpg"
+	linkTarget="_blank"
+	sourcePath="D:\OneDrive\Brodie\IDI Australia\Projects\Trophy Choice\sitev4\gallery\images\Photo 35.jpg">
+    <title><![CDATA[]]></title>
+    <caption><![CDATA[Laser Engraved Stainless Steel Plaques for Anzac Day Memorial at Bicton Primary School.]]></caption>
+  </image>
+  <image imageURL="images/Photo 36.jpg"
+	thumbURL="thumbs/Photo 36.jpg"
+	linkURL="images/Photo 36.jpg"
+	linkTarget="_blank"
+	sourcePath="D:\OneDrive\Brodie\IDI Australia\Projects\Trophy Choice\sitev4\gallery\images\Photo 36.jpg">
+    <title><![CDATA[]]></title>
+    <caption><![CDATA[Boat Switchboards Laser Engraved for STS Marine]]></caption>
+  </image>
+  <image imageURL="images/Photo 37.jpg"
+	thumbURL="thumbs/Photo 37.jpg"
+	linkURL="images/Photo 37.jpg"
+	linkTarget="_blank"
+	sourcePath="D:\OneDrive\Brodie\IDI Australia\Projects\Trophy Choice\sitev4\gallery\images\Photo 37.jpg">
+    <title><![CDATA[]]></title>
+    <caption><![CDATA[Glass Trophies with Sublimated Logos and Text for Civil Construction Federation Awards Night]]></caption>
+  </image>
+  <image imageURL="images/Photo 38.jpg"
+	thumbURL="thumbs/Photo 38.jpg"
+	linkURL="images/Photo 38.jpg"
+	linkTarget="_blank"
+	sourcePath="D:\OneDrive\Brodie\IDI Australia\Projects\Trophy Choice\sitev4\gallery\images\Photo 38.jpg">
+    <title><![CDATA[]]></title>
+    <caption><![CDATA[Sublimated Leavers Jacket designed and manufactured for John Paul College in Kalgoorlie.]]></caption>
+  </image>
+  <image imageURL="images/Photo 39.jpg"
+	thumbURL="thumbs/Photo 39.jpg"
+	linkURL="images/Photo 39.jpg"
+	linkTarget="_blank"
+	sourcePath="D:\OneDrive\Brodie\IDI Australia\Projects\Trophy Choice\sitev4\gallery\images\Photo 39.jpg">
+    <title><![CDATA[]]></title>
+    <caption><![CDATA[Sublimated Leavers Jacket designed and manufactured for John Paul College in Kalgoorlie.]]></caption>
+  </image>
+  <image imageURL="images/Photo 40.jpg"
+	thumbURL="thumbs/Photo 40.jpg"
+	linkURL="images/Photo 40.jpg"
+	linkTarget="_blank"
+	sourcePath="D:\OneDrive\Brodie\IDI Australia\Projects\Trophy Choice\sitev4\gallery\images\Photo 40.jpg">
+    <title><![CDATA[]]></title>
+    <caption><![CDATA[Metal House Water Bottles produced for Santa Maria College.]]></caption>
+  </image>
+</juiceboxgallery>
