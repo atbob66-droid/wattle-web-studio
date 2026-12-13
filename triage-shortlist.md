@@ -2425,3 +2425,19 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: info@petcharmlodge.com.au (on http://petcharmlodge.com.au)
 - YP: https://www.yellowpages.com.au/jaspers-brush-nsw/bpp/petcharm-lodge-580976324 | phone 0498 020 535 | years ? | hours: none on YP
 - search: pet-grooming:nowra-nsw | swept 2026-12-13
+
+### Steve Baker Signs Pty Ltd — Maroochydore, QLD 4558
+- status: to check
+- dated score: 9 (no viewport (not mobile), © 2015, no https, flash, gen: 90 Second Website Builder 9 - http://www.90secondwebsitebuilder.com)
+- site: http://www.stevebakersigns.com
+- email: admin@stevebakersigns.com (on http://www.stevebakersigns.com/Contact_Us.php)
+- YP: https://www.yellowpages.com.au/maroochydore-qld/bpp/steve-baker-signs-pty-ltd-574404172 | phone (07) 5479 4568 | years 39 | hours: Mon - Fri 8:00 am - 4:00 pm; Sat - Sun Closed
+- search: engravers:gympie-qld | swept 2026-12-13
+
+### Astra Architectural Hardware — Garfield, VIC 3814
+- status: to check
+- dated score: 3 (no viewport (not mobile), no © year)
+- site: https://www.astra-online.com.au/
+- email: bosie@bigpond.com.au (on https://www.astra-online.com.au/)
+- YP: https://www.yellowpages.com.au/garfield-vic/bpp/astra-architectural-hardware-580772751 | phone 1800 335 471 | years ? | hours: none on YP
+- search: locksmiths:leongatha-vic | swept 2026-12-13
