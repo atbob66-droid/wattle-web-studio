@@ -2291,7 +2291,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: builders-building-contractors:kempsey-nsw | swept 2026-12-12
 
 ### Alison's Garden & Landscape Pty Ltd — Glenorchy, TAS 7010
-- status: to check
+- status: rejected: ABN postcode mismatch (7015 vs 7010), no hours or second proof
 - dated score: 5 (© 2017, no https, generator: WordPress 4.8.25)
 - site: http://alisonsgarden.com.au/
 - email: admin@alisonsgarden.com.au (on http://alisonsgarden.com.au/)
@@ -2307,7 +2307,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: motor-mechanics:lithgow-nsw | swept 2026-12-13
 
 ### Esperance Plumbing Service — Chadwick, WA 6450
-- status: to check
+- status: rejected: site looks reasonably modern, 3 pages
 - dated score: 4 (© 2016, jquery 1.12)
 - site: https://www.esperanceplumbing.com.au/
 - email: admin@esperanceplumbing.com.au (on https://www.esperanceplumbing.com.au/contact.html)
@@ -2315,7 +2315,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: plumbers-gasfitters:esperance-wa | swept 2026-12-13
 
 ### Flagstaff Autobody Panel Beaters — Kensington, VIC 3031
-- status: to check
+- status: lead saved
 - dated score: 4 (© 2014, no https, gen: Drupal 7 (http://drupal.org))
 - site: http://www.flagstaffautobody.com.au
 - email: info@flagstaffautobody.com.au (on http://www.flagstaffautobody.com.au/contact)
