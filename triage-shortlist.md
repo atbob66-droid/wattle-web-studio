@@ -2417,3 +2417,11 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: sales@pippawilson.com (on https://www.basound.net)
 - YP: https://www.yellowpages.com.au/kialla-vic/bpp/bruce-adderly-sound-studios-pty-ltd-580315909 | phone (03) 5827 1300 | years ? | hours: none on YP
 - search: builders-building-contractors:echuca-vic | swept 2026-12-13
+
+### Petcharm Lodge — Jaspers Brush, NSW 2535
+- status: to check
+- dated score: 6 (© 2018, no https, jquery 1.11, generator: RapidWeaver)
+- site: http://petcharmlodge.com.au
+- email: info@petcharmlodge.com.au (on http://petcharmlodge.com.au)
+- YP: https://www.yellowpages.com.au/jaspers-brush-nsw/bpp/petcharm-lodge-580976324 | phone 0498 020 535 | years ? | hours: none on YP
+- search: pet-grooming:nowra-nsw | swept 2026-12-13
