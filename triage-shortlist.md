@@ -2377,3 +2377,19 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: clean@smscleaning.com.au (on http://smscleaning.com.au/)
 - YP: https://www.yellowpages.com.au/wollongong-nsw/bpp/sms-cleaning-solutions-580700809 | phone 0401 769 752 | years 21 | hours: none on YP
 - search: carpet-cleaning:nowra-nsw | swept 2026-12-13
+
+### Cairns Custom Trophies — Edmonton, QLD 4869
+- status: to check
+- dated score: 7 (no viewport (not mobile), no © year, no https, font/center/frames, jquery 1.5, gen: LMSOFT Web Creator Pro, Version:6.0.0.4)
+- site: http://www.cairnscustomtrophies.com.au
+- email: enquiries@cairnscustomtrophies.com.au (on http://www.cairnscustomtrophies.com.au/contact.html)
+- YP: https://www.yellowpages.com.au/edmonton-qld/bpp/cairns-custom-trophies-580772586 | phone 0421 021 786 | years 13 | hours: none on YP
+- search: trophies:innisfail-qld | swept 2026-12-13
+
+### RMB Constructions — Grindelwald, TAS 7277
+- status: to check
+- dated score: 3 (no viewport (not mobile), © 2026, jquery 1.7)
+- site: https://www.rmbconstruction.com.au/
+- email: info@rmbconstruction.com.au (on https://www.rmbconstruction.com.au/)
+- YP: https://www.yellowpages.com.au/grindelwald-tas/bpp/rmb-constructions-580365759 | phone 0409 009 450 | years ? | hours: none on YP
+- search: builders-building-contractors:george-town-tas | swept 2026-12-13
