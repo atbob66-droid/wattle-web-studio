@@ -220,6 +220,15 @@ Approved section; `no` entries move to Rejected and are never suggested again.
 - found: 2026-12-13
 - decision: ?
 
+### QS Plumbing — Renmark, SA
+- website: http://www.qsplumbing.com.au
+- email: qsplumbing.info@yahoo.com (published on http://www.qsplumbing.com.au/contact%20us.html)
+- trade: plumbing / irrigation / handyman   score if built: 4
+- fails only: still trading — Active ABN (QS PLUMBING PTY LTD, ABN 65 620 160 714, SA 5341, active from 2017-07-01, checked 2026-12-13), but no opening hours published and no dated reviews/posts reachable
+- passes: free 2012 CSS template, no viewport (not mobile), no HTTPS, copyright 2012, dated layout; services, about (20+ yrs owner story), phone, address available
+- found: 2026-12-13
+- decision: ?
+
 ## Approved (turned into leads)
 
 ## Rejected

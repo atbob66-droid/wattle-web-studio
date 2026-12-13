@@ -2355,7 +2355,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: trophies:northam-wa | swept 2026-12-13
 
 ### QS Plumbing — renmark-sa
-- status: to check
+- status: near-miss (2026-12-13): only Active ABN found, no hours/dated evidence
 - dated score: 7 (no viewport (not mobile), © 2012, no https)
 - site: http://www.qsplumbing.com.au
 - email: qsplumbing.info@yahoo.com (on http://www.qsplumbing.com.au)
@@ -2363,7 +2363,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: plumbers-gasfitters:renmark-sa | swept 2026-12-13
 
 ### Oceana Walk Arcade — Cairns City, QLD 4870
-- status: to check
+- status: rejected: shopping arcade, not a small trading business
 - dated score: 3 (© 2012, few photos)
 - site: https://oceanawalk.com.au/
 - email: joanne.brown2@cbre.com (on https://oceanawalk.com.au/contact)
@@ -2371,7 +2371,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: florists:innisfail-qld | swept 2026-12-13
 
 ### SMS Cleaning Solutions — Wollongong, NSW 2500
-- status: to check
+- status: rejected: site returns 406 to curl, cannot verify pages/trading
 - dated score: 3 (no © year, no https, generator: WordPress 4.6.24)
 - site: http://smscleaning.com.au/
 - email: clean@smscleaning.com.au (on http://smscleaning.com.au/)
