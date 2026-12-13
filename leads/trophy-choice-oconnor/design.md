@@ -16,7 +16,7 @@ $299 + $29/month (promo $50 setup until 31 December): catalogues and price lists
 
 ## Self-review (1–5 after fixes)
 - first impression 4, phone first screen 5, typography 4, photos 4, rhythm 4, distinctive 5, better than current 5
-- Lighthouse (phone, site/): performance 97–100, accessibility 100, best practices 100, SEO 100
+- Lighthouse (phone, site/): performance 93–100, accessibility 100, best practices 100, SEO 100
 
 ## Robert, please check
 - The logo is re-set from scratch in Uncial Antiqua to match their blue uncial wordmark (their only logo file is a 142px JPEG). Close, but not their original artwork; ask them for the logo file.
@@ -31,3 +31,4 @@ $299 + $29/month (promo $50 setup until 31 December): catalogues and price lists
 - A photo or two of the O'Connor showroom and the team (Kim and staff).
 
 preview: https://trophy-choice-oconnor--wattle-previews.netlify.app
+polished: 2026-12-13 (Lighthouse phone: perf 93-100 / a11y 100 / bp 100 / seo 100) — section plates now one consistent size (were inflated by paragraph styles), page-header plates spaced from breadcrumb/h1, catalogue covers line up on the shelf on phones, no empty gap in the home gallery on phones, sub-nav fades at the edge to show it scrolls
