@@ -27,4 +27,6 @@ $499 one-off — a large, established workshop that likely has its own IT/hostin
 - Award (Australasian Panel & Paint Best New Shop Victoria 2012) and VACC membership are from their site; VACC membership not independently re-checked.
 - Old job ads / blog posts (2014–2017) were not carried over.
 
+polished: 2026-12-13 (Lighthouse phone: perf 95-100 / a11y 100 / bp 100 / seo 100) — phone: steps and 'what sets us apart' now number/icon beside the heading (page ~1,000px shorter), all phone buttons full width and matched
+
 preview: https://flagstaff-autobody-kensington--wattle-previews.netlify.app
