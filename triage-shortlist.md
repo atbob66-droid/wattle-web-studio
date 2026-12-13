@@ -2299,7 +2299,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: landscape-gardeners:sorell-tas | swept 2026-12-13
 
 ### Blue Mountains Automotive — Lawson, NSW 2783
-- status: to check
+- status: rejected: modern Weebly, listed ABN cancelled, email on different domain
 - dated score: 5 (no © year, table layout, font/center/frames, jquery 1.8, weebly)
 - site: https://www.bluemountainsautomotive.com.au/
 - email: info@bm-auto.com.au (on https://www.bluemountainsautomotive.com.au/)
@@ -2323,7 +2323,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: panel-beaters:kyneton-vic | swept 2026-12-13
 
 ### Raybal Constructions Pty Ltd — Gosford, NSW 2250
-- status: to check
+- status: near-miss: only ABN as trading proof, no hours published
 - dated score: 4 (no viewport (not mobile), no © year, no https)
 - site: http://raybal.com.au
 - email: enquiry@raybalconstructions.com.au (on http://raybal.com.au)
@@ -2331,7 +2331,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: builders-building-contractors:cessnock-nsw | swept 2026-12-13
 
 ### Trophy Choice — O'connor, WA 6163
-- status: to check
+- status: lead saved
 - dated score: 4 (no viewport (not mobile), no © year, no https)
 - site: http://www.trophychoice.com.au
 - email: sales@trophychoice.com.au (on http://www.trophychoice.com.au)
