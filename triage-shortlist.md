@@ -2353,3 +2353,27 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: sales@perthmedals.com.au (on http://perthmedals.com.au/contact-us/)
 - YP: https://www.yellowpages.com.au/salter-point-wa/bpp/perth-medals-580364090 | phone 0422 400 844 | years ? | hours: none on YP
 - search: trophies:northam-wa | swept 2026-12-13
+
+### QS Plumbing — renmark-sa
+- status: to check
+- dated score: 7 (no viewport (not mobile), © 2012, no https)
+- site: http://www.qsplumbing.com.au
+- email: qsplumbing.info@yahoo.com (on http://www.qsplumbing.com.au)
+- YP: https://www.yellowpages.com.au/renmark-west-sa/bpp/qs-plumbing-580749816 | phone 0428 400 662 | years ? | hours: none on YP
+- search: plumbers-gasfitters:renmark-sa | swept 2026-12-13
+
+### Oceana Walk Arcade — Cairns City, QLD 4870
+- status: to check
+- dated score: 3 (© 2012, few photos)
+- site: https://oceanawalk.com.au/
+- email: joanne.brown2@cbre.com (on https://oceanawalk.com.au/contact)
+- YP: https://www.yellowpages.com.au/cairns-city-qld/bpp/oceana-walk-arcade-580967692 | phone (07) 4044 1111 | years ? | hours: none on YP
+- search: florists:innisfail-qld | swept 2026-12-13
+
+### SMS Cleaning Solutions — Wollongong, NSW 2500
+- status: to check
+- dated score: 3 (no © year, no https, generator: WordPress 4.6.24)
+- site: http://smscleaning.com.au/
+- email: clean@smscleaning.com.au (on http://smscleaning.com.au/)
+- YP: https://www.yellowpages.com.au/wollongong-nsw/bpp/sms-cleaning-solutions-580700809 | phone 0401 769 752 | years 21 | hours: none on YP
+- search: carpet-cleaning:nowra-nsw | swept 2026-12-13
