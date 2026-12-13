@@ -1,9 +1,9 @@
-- status: sent
+- status: follow-up drafted
 - to: rusdeneuropro@gmail.com
 - drafted: 2026-12-06
 - draft id: r-6342915796787644109
 - subject: We built Rusden Europro Automotive a new website (free to look at)
 - sent: 2026-12-06 (Robert, seen in Sent folder)
-- follow-up: (date drafted / sent)
+- follow-up: drafted 2026-12-13 (draft id r-2104833037763530926)
 
 Pitch drafted per ola.md (promo price paragraph, until 31 December). Preview and published email re-checked 2026-12-06. Body as in the Gmail draft.

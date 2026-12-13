@@ -1,4 +1,4 @@
-**Today's safe sending number (2026-12-13): 2 new emails (halved after bounces) — week 1 of warm-up; 5 follow-up drafts waiting (Waack's, Grayce, Dalby, Burgess, Ray Tobin), 0 sent so far today. Schier, Simply, Finglinna (due 04:00 UTC), J Anderson, Rusden (06:32 UTC) fall due later today: send follow-ups in small batches.**
+**Today's safe sending number (2026-12-13): 2 new emails (halved after bounces) — week 1 of warm-up; 10 follow-up drafts waiting (Waack's, Grayce, Dalby, Burgess, Ray Tobin, Schier, Simply, Finglinna, J Anderson, Rusden), 0 sent so far today. Send follow-ups in small batches.**
 # TODO — things only Robert can do
 Tick a box (`[x]`) when done; agents read this file. Newest items at the top.
 
