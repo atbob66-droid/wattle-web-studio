@@ -2339,7 +2339,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: trophies:northam-wa | swept 2026-12-13
 
 ### X-Treme Smash Repairs & Detailing Pty Ltd — Sunshine North, VIC 3020
-- status: to check
+- status: rejected: only one trading proof (YP hours); no ABN match for 3020
 - dated score: 4 (no viewport (not mobile), no © year, no https)
 - site: http://www.xtremesmashrepairs.com.au
 - email: x.tremesmash@optusnet.com.au (on http://www.xtremesmashrepairs.com.au/contact.php)
@@ -2347,7 +2347,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: panel-beaters:kyneton-vic | swept 2026-12-13
 
 ### Perth Medals — Salter Point, WA 6152
-- status: to check
+- status: rejected: © 2023, responsive slider, not dated enough
 - dated score: 3 (© 2023, no https, font/center/frames, gen: MasterSlider 3.4.2 - Responsive Touch Image Slider)
 - site: http://perthmedals.com.au/
 - email: sales@perthmedals.com.au (on http://perthmedals.com.au/contact-us/)

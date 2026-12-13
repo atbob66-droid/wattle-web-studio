@@ -210,6 +210,16 @@ Approved section; `no` entries move to Rejected and are never suggested again.
 - found: 2026-12-12
 - decision: ?
 
+### Raybal Constructions — Gosford, NSW
+- website: http://raybal.com.au
+- email: enquiry@raybalconstructions.com.au (published on http://raybal.com.au)
+- trade: commercial/industrial builder
+- score if built: 4
+- fails only: still trading — Yellow Pages and own site publish no hours; ABN Lookup lists Raybal Constructions Pty Limited as active but only one proof found
+- passes: not mobile friendly (no viewport), no HTTPS, 1990s-style PHP layout, tiny text; family business since the early seventies
+- found: 2026-12-13
+- decision: ?
+
 ## Approved (turned into leads)
 
 ## Rejected
