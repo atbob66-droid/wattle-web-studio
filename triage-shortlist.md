@@ -2419,7 +2419,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: builders-building-contractors:echuca-vic | swept 2026-12-13
 
 ### Petcharm Lodge — Jaspers Brush, NSW 2535
-- status: to check
+- status: rejected: no dated trading evidence (no reviews, no YP hours, ABN not confirmed); only 2 thin pages
 - dated score: 6 (© 2018, no https, jquery 1.11, generator: RapidWeaver)
 - site: http://petcharmlodge.com.au
 - email: info@petcharmlodge.com.au (on http://petcharmlodge.com.au)
