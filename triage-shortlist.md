@@ -2427,7 +2427,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: pet-grooming:nowra-nsw | swept 2026-12-13
 
 ### Steve Baker Signs Pty Ltd — Maroochydore, QLD 4558
-- status: to check
+- status: rejected: only one trading proof (YP hours); ABN ambiguous (trading name of a trust, postcode 4572 not 4558), no dated reviews/posts found
 - dated score: 9 (no viewport (not mobile), © 2015, no https, flash, gen: 90 Second Website Builder 9 - http://www.90secondwebsitebuilder.com)
 - site: http://www.stevebakersigns.com
 - email: admin@stevebakersigns.com (on http://www.stevebakersigns.com/Contact_Us.php)
@@ -2435,7 +2435,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: engravers:gympie-qld | swept 2026-12-13
 
 ### Astra Architectural Hardware — Garfield, VIC 3814
-- status: to check
+- status: rejected: thin site, no dated trading evidence found
 - dated score: 3 (no viewport (not mobile), no © year)
 - site: https://www.astra-online.com.au/
 - email: bosie@bigpond.com.au (on https://www.astra-online.com.au/)
