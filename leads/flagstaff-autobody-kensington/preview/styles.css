@@ -299,3 +299,15 @@ p{margin:0 0 var(--s2)}
 .ticks li{display:block;position:relative;padding-left:30px}
 .ticks .i{position:absolute;left:0;top:.15em;margin:0}
 @media (max-width:760px){.gallery figure:first-child{grid-column:auto}}
+/* polish 2026-12-13: tighter phone layout */
+@media (max-width:520px){
+  .steps li,.steps li+li{display:grid;grid-template-columns:52px 1fr;column-gap:14px;align-items:baseline;padding:18px 0 14px}
+  .steps .n{grid-row:1/3;margin:0;font-size:1.7rem}
+  .steps h3{margin-bottom:6px}
+  .feat{gap:0}
+  .feat>div{display:grid;grid-template-columns:32px 1fr;column-gap:14px;border-top-width:2px;padding:18px 0 20px}
+  .feat .i{grid-row:1/3;width:28px;height:28px;margin:2px 0 0}
+  .feat h3{margin-bottom:6px}
+  .actions .btn{flex:1 1 100%}
+  .cta-band .actions{width:100%}
+}
