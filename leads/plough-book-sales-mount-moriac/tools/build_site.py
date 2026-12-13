@@ -374,7 +374,7 @@ def search_form(big=False, depth=0, autofocus=False):
     return f"""<div class="search{' search-big' if big else ''}" role="search" data-search data-target="{pre}catalogue.html">
   <label for="q{'b' if big else ''}" class="sr">Search the catalogue</label>
   <span class="search-ico">{ICON['search']}</span>
-  <input id="q{'b' if big else ''}" name="q" type="search" enterkeyhint="search" placeholder="e.g. Lanz Bulldog, D8, lathe" autocomplete="off">
+  <input id="q{'b' if big else ''}" name="q" type="search" enterkeyhint="search" placeholder="e.g. Lanz Bulldog or D8" autocomplete="off">
   <a class="btn btn-rust" href="{pre}catalogue.html" data-search-go>Search</a>
 </div>"""
 
@@ -415,6 +415,7 @@ def build_home():
       <h1>Books and manuals for tractors, old engines, earthmoving, steam and the workshop</h1>
       <p class="lead">A small part-time business with a big catalogue: books, instruction and parts manuals, sales literature, transfers and decals. Find what you need, then send us your order.</p>
       {search_form(big=True)}
+      <p class="hero-call"><a href="tel:{PHONE_T}">{ICON['phone']}<span>Or phone <strong>{PHONE}</strong></span></a></p>
       <ul class="pop" aria-label="Popular subjects">{pop}</ul>
     </div>
     <aside class="ledger" aria-label="Catalogue at a glance">

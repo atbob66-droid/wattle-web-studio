@@ -1,6 +1,7 @@
 # Plough Book Sales — new site
 
 - built: 2026-12-11 by Juno
+- polished: 2026-12-13 (Lighthouse phone: perf 94-100 / a11y 100 / bp 100 / seo 100). Phone: tap-to-call number now in the first screen under the search, search box no longer runs past the right edge, shorter search hint so it isn't cut off, order buttons full width. The same changes are in tools/build_site.py so a catalogue rebuild keeps them.
 - pages: index, catalogue (search + subject index), 54 subject pages in catalogue/ (the 7 biggest split into parts: 65 catalogue pages in all), whats-new, remainders, ordering, information, equipment, low-loader, links, about, contact, thanks, 404
 - style: an old parts-book / operator's-manual look: cream paper, dark furrow-green ink and plough-share rust, Zilla Slab headings with Source Sans 3 text (18px for older eyes), catalogue codes stamped as "No. 010218" tabs, a ploughed-furrow stripe as the section rule, and Stephen's own 1980s colour prints of low-loader jobs shown as small white-bordered snapshots
 
