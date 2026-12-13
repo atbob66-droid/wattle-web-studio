@@ -229,6 +229,15 @@ Approved section; `no` entries move to Rejected and are never suggested again.
 - found: 2026-12-13
 - decision: ?
 
+### Cairns Custom Trophies — Edmonton, QLD
+- website: http://www.cairnscustomtrophies.com.au
+- email: enquiries@cairnscustomtrophies.com.au (published on http://www.cairnscustomtrophies.com.au/contact.html)
+- trade: trophies   score if built: 4
+- fails only: still trading — ABN 44 758 037 362 Active (matched on YP listing, checked 2026-12-13), but no regular hours published (by appointment; YP lists only 2026 public-holiday closures); newest site content is Dec 2018; no reviews found
+- passes: very dated LMSOFT site: not mobile friendly (no viewport), no HTTPS, 2018 content, table/font-tag layout
+- found: 2026-12-13
+- decision: ?
+
 ## Approved (turned into leads)
 
 ## Rejected

@@ -2379,7 +2379,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: carpet-cleaning:nowra-nsw | swept 2026-12-13
 
 ### Cairns Custom Trophies — Edmonton, QLD 4869
-- status: to check
+- status: near-miss (fails only still trading)
 - dated score: 7 (no viewport (not mobile), no © year, no https, font/center/frames, jquery 1.5, gen: LMSOFT Web Creator Pro, Version:6.0.0.4)
 - site: http://www.cairnscustomtrophies.com.au
 - email: enquiries@cairnscustomtrophies.com.au (on http://www.cairnscustomtrophies.com.au/contact.html)
@@ -2387,7 +2387,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: trophies:innisfail-qld | swept 2026-12-13
 
 ### RMB Constructions — Grindelwald, TAS 7277
-- status: to check
+- status: rejected: no dated trading evidence or hours; office/ABN location ambiguous (Invermay vs Grindelwald)
 - dated score: 3 (no viewport (not mobile), © 2026, jquery 1.7)
 - site: https://www.rmbconstruction.com.au/
 - email: info@rmbconstruction.com.au (on https://www.rmbconstruction.com.au/)
