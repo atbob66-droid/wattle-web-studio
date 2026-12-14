@@ -2523,7 +2523,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: electricians-electrical-contractors:cessnock-nsw | swept 2026-12-14
 
 ### Cupboard Boys Pty Ltd The — Hallam, VIC 3803
-- status: to check
+- status: near-miss (trading: Active ABN under Micallef Family Trust, but no hours/reviews/posts found; YP hours "by appointment")
 - dated score: 6 (no viewport (not mobile), © 2018, no https)
 - site: http://www.thecupboardboys.com.au
 - email: info@thecupboardboys.com.au (on http://www.thecupboardboys.com.au/contact.html)
@@ -2531,7 +2531,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: cabinet-makers:leongatha-vic | swept 2026-12-14
 
 ### Corporate Identity — Malaga, WA 6090
-- status: to check
+- status: rejected: one-page site for a Lutwyche QLD design firm, not the Malaga WA listing; thin content
 - dated score: 4 (no viewport (not mobile), no © year, no https, few photos)
 - site: http://www.corporateidentity.com.au
 - email: andy@corporateidentity.com.au (on http://www.corporateidentity.com.au)
@@ -2539,7 +2539,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: screen-printers:northam-wa | swept 2026-12-14
 
 ### Grange Joinery Pty Ltd — Carrum Downs, VIC 3201
-- status: to check
+- status: rejected: 3-page site, no hours, no dated trading evidence found, thin content
 - dated score: 4 (no viewport (not mobile), no © year, no https, few photos)
 - site: http://www.grange-joinery.com.au
 - email: grangejoinery@bigpond.com (on http://www.grange-joinery.com.au/contact.html)

@@ -268,3 +268,12 @@ Approved section; `no` entries move to Rejected and are never suggested again.
 - passes: bootstrap-2 era template, no © year, jquery 1.8, no https signal; 40+ years experience, portfolio and testimonials pages
 - found: 2026-12-10
 - decision: ?
+
+### Cupboard Boys Pty Ltd The — Hallam, VIC
+- website: http://www.thecupboardboys.com.au
+- email: info@thecupboardboys.com.au (published on http://www.thecupboardboys.com.au/contact.html)
+- trade: cabinet maker   score if built: 4
+- fails only: still trading — ABN 65 451 779 096 Active (Micallef Family Trust, checked 2026-12-14), but no hours (YP says "by appointment"), reviews or posts found
+- passes: 5-page 2018 site, no viewport (not mobile), no HTTPS, dated design, gallery with no captions
+- found: 2026-12-14
+- decision: ?
