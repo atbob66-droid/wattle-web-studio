@@ -19,6 +19,8 @@ Warm-up for robert@wattlewebstudio.com. Counts come from the Gmail Sent folder
 | 2026-12-10 | 5 | 0 | 0 | Blackman Gallery, Punch Manufacturing sent (seen in Sent folder); Paul Tall & Co sent (auto-reply received); Stanley Automotive sent; The Printing Edge sent 12:31 UTC (5th) |
 | 2026-12-11 | 3 | 0 | 0 | Heaven Scent Dog Grooming, Bayswater Cabinets, Plough Book Sales sent (seen in Sent folder) |
 | 2026-12-12 | 3 | 6 | 1 | ABS Fabrications pitch sent 03:32 UTC but bounced (550 address not found, dcomemo@mail.com); Charm City + IGM follow-ups sent 03:32 UTC; at 13:21 UTC Robert sent Top Dogs + Super Mutts pitches and Metcalfe, Gayle's, Wilson, Chambers follow-ups (seen in Sent folder) |
+| 2026-12-13 | 0 | 0 | 0 | nothing sent (drafts only) |
+| 2026-12-14 | 0 | 5 | 0 | Robert sent follow-ups to Waack's (02:47 UTC), Rusden, Vinyl Tree, Rural Wrecking, Goumas (02:52 UTC) (seen in Sent folder) |
 
 ## Bounces / spam reports
 - 2026-12-08: Economy Mowers (sales@economymowers.com.au) bounced, 550 mailbox full (recipient-side, not a spam/reputation issue). Slow down: today's number halved.
