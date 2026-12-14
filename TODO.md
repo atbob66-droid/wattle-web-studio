@@ -1,4 +1,4 @@
-**Today's safe sending number (2026-12-14): 2 new emails (halved after bounces) — week 2 of warm-up; 12 follow-up drafts + 3 new pitch drafts (Flagstaff Autobody, Trophy Choice, Keith Hall Bodyworks) waiting, 5 follow-ups sent so far today. Send in small batches.**
+**Today's safe sending number (2026-12-14): 2 new emails (halved after bounces) — week 2 of warm-up; 12 follow-up drafts + 4 new pitch drafts (Flagstaff Autobody, Trophy Choice, Keith Hall Bodyworks, Nerencom) waiting, 5 follow-ups sent so far today. Send in small batches.**
 # TODO — things only Robert can do
 Tick a box (`[x]`) when done; agents read this file. Newest items at the top.
 
