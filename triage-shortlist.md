@@ -2579,7 +2579,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: pest-control:albury-nsw | swept 2026-12-14
 
 ### 2B Build — Wynyard, TAS 7325
-- status: to check
+- status: rejected: no dated trading evidence (no hours, ABN not matched, no reviews)
 - dated score: 5 (no viewport (not mobile), no © year, no https, jquery 1.4)
 - site: http://www.2bbuild.com.au
 - email: admin@2bbuild.com.au (on http://www.2bbuild.com.au/contact.html)
@@ -2587,7 +2587,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: builders-building-contractors:smithton-tas | swept 2026-12-14
 
 ### Ag-Repair & Sales — Dural, NSW 2158
-- status: to check
+- status: rejected: no dated trading evidence, © 2024 site, ABN not matched
 - dated score: 5 (no viewport (not mobile), © 2024, no https, table layout)
 - site: http://www.agrepair.com.au
 - email: info@agrepair.com.au (on http://www.agrepair.com.au/contact.html)
@@ -2595,7 +2595,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: agricultural-machinery:cessnock-nsw | swept 2026-12-14
 
 ### Sam Lindsey Constructions — wangaratta-vic
-- status: to check
+- status: rejected: no dated trading evidence (only 2013 award; no hours, ABN not matched)
 - dated score: 4 (no viewport (not mobile), no © year, no https)
 - site: http://www.builderswangaratta.com.au/
 - email: info@samlindseyconstructions.com.au (on http://www.builderswangaratta.com.au/contact_builders_wangaratta.html)
