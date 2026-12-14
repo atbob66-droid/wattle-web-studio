@@ -25,3 +25,5 @@ $299 + $29/month (currently $50 setup until 31 December) — a builder with plan
 - Their plan brochures and standard inclusions are dated 2014 — worth asking if they have newer versions.
 - Registration numbers (HIA 856 491, DB-U 21953, CB-L 33050) are as shown in their site header; ABN not shown on the site because they don't publish it.
 - All their project photos are only 640px wide, so they're used in grids, never full width; the wide photos are their own 2000px slider panoramas.
+
+preview: https://mcmahon-builders-traralgon-east--wattle-previews.netlify.app
