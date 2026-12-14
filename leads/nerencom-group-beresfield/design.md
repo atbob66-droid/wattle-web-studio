@@ -2,6 +2,7 @@
 
 - built: 2026-12-14 by Juno
 - pages: index, telecommunications, networks, data-cabling, electrical, about, contact, thanks, 404 (+ company profile and T&Cs PDFs re-hosted in downloads/)
+- polished: 2026-12-14 (Lighthouse phone: perf 97-99 / a11y 100 / bp 100 / seo 100): phone service cards, integrated-project benefits and how-we-work steps now put the icon/number beside the heading with text full width; hero patch panel tighter on phones; ABN kept on one line
 - style: "comms cabinet": logo navy + orange swoosh on deep ink, Chivo (heavy italic echoes their logo) / Source Sans 3. The signature is a patch panel: the four divisions are numbered ports 01–04, each with its own cable colour (voice orange, networks blue, cabling teal, electrical amber), with patch leads swooping out of the hero like the logo swoosh. Service pages carry their port number and colour, and service lists are set as spec sheets.
 
 ## Improvements over their current site
