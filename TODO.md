@@ -1,7 +1,8 @@
-**Today's safe sending number (2026-12-14): 2 new emails (halved after bounces) — week 2 of warm-up; 12 follow-up drafts + 4 new pitch drafts (Flagstaff Autobody, Trophy Choice, Keith Hall Bodyworks, Nerencom) waiting, 5 follow-ups sent so far today. Send in small batches.**
+**Today's safe sending number (2026-12-14): 2 new emails (halved after bounces) — week 2 of warm-up; 9 follow-up drafts waiting, 0 pitches waiting; Robert already sent 4 pitches + 10 follow-ups today (over the safe number — hold off further sends today).**
 # TODO — things only Robert can do
 Tick a box (`[x]`) when done; agents read this file. Newest items at the top.
 
+- [ ] Near misses to review: 29 (open near-misses.md on GitHub, branch main, and set decision: build or no) (draft made)
 
 - [ ] Top Dogs of Somerville pitch: sent OK to andrea@somervilletopdogs.com.au but their domain forwards to a dead address (clareoc@bigpond.com bounce). Andrea may never have seen it. Nothing to do unless you want to phone them. No re-send. (draft made)
 **Sites per day:** (filled in after the first few days of runs)
