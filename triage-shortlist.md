@@ -2441,3 +2441,43 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: bosie@bigpond.com.au (on https://www.astra-online.com.au/)
 - YP: https://www.yellowpages.com.au/garfield-vic/bpp/astra-architectural-hardware-580772751 | phone 1800 335 471 | years ? | hours: none on YP
 - search: locksmiths:leongatha-vic | swept 2026-12-13
+
+### Alcatraz Cages And Animal Systems — Dubbo, NSW 2830
+- status: to check
+- dated score: 6 (no viewport (not mobile), no © year, no https, flash)
+- site: http://lbotest.net.au/centralcoast/alcatraz/alcatraz.html
+- email: alcatrazcages@gmail.com (on http://lbotest.net.au/centralcoast/alcatraz/alcatraz.html)
+- YP: https://www.yellowpages.com.au/dubbo-nsw/bpp/alcatraz-cages-and-animal-systems-580994563 | phone 0400 242 969 | years ? | hours: none on YP
+- search: pet-grooming:dubbo-nsw | swept 2026-12-14
+
+### The Art of Joinery — Mulgrave, NSW 2756
+- status: to check
+- dated score: 6 (© 2016, no https, generator: WordPress 4.5.26)
+- site: http://theartofjoinery.com.au/
+- email: info@theartofjoinery.com.au (on http://theartofjoinery.com.au/)
+- YP: https://www.yellowpages.com.au/mulgrave-nsw/bpp/the-art-of-joinery-580624817 | phone (02) 4577 9022 | years ? | hours: none on YP
+- search: joinery:lithgow-nsw | swept 2026-12-14
+
+### Stockdale Building Company Pty Ltd — Mount Barker, WA 6324
+- status: to check
+- dated score: 4 (© 2020, no https, font/center/frames)
+- site: http://www.stockdalebuilding.com.au
+- email: ds@stockdalebuilding.com.au (on http://www.stockdalebuilding.com.au)
+- YP: https://www.yellowpages.com.au/mount-barker-wa/bpp/stockdale-building-company-pty-ltd-580924339 | phone 0419 784 846 | years ? | hours: none on YP
+- search: builders-building-contractors:albany-wa | swept 2026-12-14
+
+### Fix-It-Fella — Mannum, SA 5238
+- status: to check
+- dated score: 3 (no viewport (not mobile), no © year)
+- site: https://fixitfella.com
+- email: ad-rock@hotmail.com (on https://fixitfella.com)
+- YP: https://www.yellowpages.com.au/mannum-sa/bpp/fix-it-fella-580275996 | phone (08) 8569 2382 | years ? | hours: Mon - Fri 8:00 am - 5:30 pm; Sat - Sun Closed
+- search: landscape-gardeners:mount-barker-sa | swept 2026-12-14
+
+### Keith Hall Bodyworks — Clermont, QLD 4721
+- status: lead saved
+- dated score: 3 (no viewport (not mobile), no © year)
+- site: https://www.keithhallbodyworks.com.au/
+- email: info@keithhallbodyworks.com.au (on https://www.keithhallbodyworks.com.au/)
+- YP: https://www.yellowpages.com.au/clermont-qld/bpp/keith-hall-bodyworks-580618566 | phone (07) 4983 3483 | years ? | hours: Mon - Fri 8:00 am - 5:00 pm; Sat - Sun Closed
+- search: panel-beaters:emerald-qld | swept 2026-12-14
