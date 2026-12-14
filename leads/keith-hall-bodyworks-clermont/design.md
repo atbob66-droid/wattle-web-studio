@@ -30,3 +30,5 @@ $50 + $29/month (promotion until 31 December): a small family workshop that's un
 - Their site's "logo.png" is actually the Debeer Refinish logo, so it isn't used; Debeer is mentioned in text only, as on their site.
 - Two stock-looking car photos from their old site (fast_car, sporty_car) were left out.
 - Fax (07) 4983 1982 is kept from their contact page; drop it if no longer used.
+
+preview: https://keith-hall-bodyworks-clermont--wattle-previews.netlify.app
