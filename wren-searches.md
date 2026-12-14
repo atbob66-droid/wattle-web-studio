@@ -259,3 +259,4 @@ Format: `- YYYY-MM-DD | trade | town | STATE | candidates checked | leads saved`
 - 2026-12-14 | triage sweep (40 pairs) | various | all | 99 sites checked | 1 lead saved
 - 2026-12-14 | triage sweep (40 pairs) | various | all | 40 sites checked | 0 leads saved (All Spraying Cannonvale near-miss)
 - 2026-12-14 | triage sweep (40 pairs) | various | all | 70 sites checked | 1 lead saved (Nerencom Group Beresfield)
+- 2026-12-14 | triage sweep (40 pairs) | various | all | 62 sites checked | 0 leads saved

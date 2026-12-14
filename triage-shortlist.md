@@ -2521,3 +2521,27 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: mattleeelectrical@gmail.com (on https://www.electriciannelsonbay.com.au)
 - YP: https://www.yellowpages.com.au/fingal-bay-nsw/bpp/matt-lee-electricians-nelson-bay-port-stephens-581101670 | phone 0427 625 477 | years ? | hours: Mon - Sun Open 24 Hours
 - search: electricians-electrical-contractors:cessnock-nsw | swept 2026-12-14
+
+### Cupboard Boys Pty Ltd The — Hallam, VIC 3803
+- status: to check
+- dated score: 6 (no viewport (not mobile), © 2018, no https)
+- site: http://www.thecupboardboys.com.au
+- email: info@thecupboardboys.com.au (on http://www.thecupboardboys.com.au/contact.html)
+- YP: https://www.yellowpages.com.au/hallam-vic/bpp/cupboard-boys-pty-ltd-the-580833997 | phone (03) 9796 5797 | years ? | hours: none on YP
+- search: cabinet-makers:leongatha-vic | swept 2026-12-14
+
+### Corporate Identity — Malaga, WA 6090
+- status: to check
+- dated score: 4 (no viewport (not mobile), no © year, no https, few photos)
+- site: http://www.corporateidentity.com.au
+- email: andy@corporateidentity.com.au (on http://www.corporateidentity.com.au)
+- YP: https://www.yellowpages.com.au/malaga-wa/bpp/corporate-identity-580517166 | phone (08) 9249 9029 | years ? | hours: none on YP
+- search: screen-printers:northam-wa | swept 2026-12-14
+
+### Grange Joinery Pty Ltd — Carrum Downs, VIC 3201
+- status: to check
+- dated score: 4 (no viewport (not mobile), no © year, no https, few photos)
+- site: http://www.grange-joinery.com.au
+- email: grangejoinery@bigpond.com (on http://www.grange-joinery.com.au/contact.html)
+- YP: https://www.yellowpages.com.au/carrum-downs-vic/bpp/grange-joinery-pty-ltd-581334838 | phone (03) 9770 8777 | years ? | hours: none on YP
+- search: cabinet-makers:leongatha-vic | swept 2026-12-14
