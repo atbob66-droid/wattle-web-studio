@@ -2443,7 +2443,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: locksmiths:leongatha-vic | swept 2026-12-13
 
 ### Alcatraz Cages And Animal Systems — Dubbo, NSW 2830
-- status: to check
+- status: rejected: page on third-party test domain, no trading evidence
 - dated score: 6 (no viewport (not mobile), no © year, no https, flash)
 - site: http://lbotest.net.au/centralcoast/alcatraz/alcatraz.html
 - email: alcatrazcages@gmail.com (on http://lbotest.net.au/centralcoast/alcatraz/alcatraz.html)
@@ -2451,7 +2451,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: pet-grooming:dubbo-nsw | swept 2026-12-14
 
 ### The Art of Joinery — Mulgrave, NSW 2756
-- status: to check
+- status: rejected: Active ABN only, no hours or dated trading evidence (1 proof)
 - dated score: 6 (© 2016, no https, generator: WordPress 4.5.26)
 - site: http://theartofjoinery.com.au/
 - email: info@theartofjoinery.com.au (on http://theartofjoinery.com.au/)
@@ -2459,7 +2459,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: joinery:lithgow-nsw | swept 2026-12-14
 
 ### Stockdale Building Company Pty Ltd — Mount Barker, WA 6324
-- status: to check
+- status: rejected: responsive site, no ABN/hours, weak trading evidence
 - dated score: 4 (© 2020, no https, font/center/frames)
 - site: http://www.stockdalebuilding.com.au
 - email: ds@stockdalebuilding.com.au (on http://www.stockdalebuilding.com.au)
@@ -2467,7 +2467,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: builders-building-contractors:albany-wa | swept 2026-12-14
 
 ### Fix-It-Fella — Mannum, SA 5238
-- status: to check
+- status: rejected: Toronto, Canada business
 - dated score: 3 (no viewport (not mobile), no © year)
 - site: https://fixitfella.com
 - email: ad-rock@hotmail.com (on https://fixitfella.com)
