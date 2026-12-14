@@ -29,3 +29,5 @@ $299 + $29/month (currently $50 setup until 31 December): a busy B2B contractor 
 - "State Government Approved ICT Services Supplier under Contract 2020 and GTA 5" is quoted as their site says, but their own Contract 2020 badge reads 2009–2012. They may want this updated (e.g. to the current ICT Services Scheme).
 - Telephone page mentions Nortel Networks (their wording); Nortel no longer exists. Kept as-is, since it's worth raising with them rather than editing their facts.
 - Their site photos and NECA/Avaya badges were left out: the photos are low-res stock and the badges are tiny. The NECA membership isn't stated anywhere in their text.
+
+preview: https://nerencom-group-beresfield--wattle-previews.netlify.app
