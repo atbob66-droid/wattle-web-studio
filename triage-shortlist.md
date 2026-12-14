@@ -2545,3 +2545,27 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: grangejoinery@bigpond.com (on http://www.grange-joinery.com.au/contact.html)
 - YP: https://www.yellowpages.com.au/carrum-downs-vic/bpp/grange-joinery-pty-ltd-581334838 | phone (03) 9770 8777 | years ? | hours: none on YP
 - search: cabinet-makers:leongatha-vic | swept 2026-12-14
+
+### McMahon Builders — Traralgon East, VIC 3844
+- status: to check
+- dated score: 7 (no viewport (not mobile), © 2018, no https, table layout)
+- site: http://www.mcmahonbuilders.com.au
+- email: enquiries@mcmahonbuilders.com.au (on http://www.mcmahonbuilders.com.au/contact.html)
+- YP: https://www.yellowpages.com.au/traralgon-east-vic/bpp/mcmahon-builders-580725661 | phone (03) 5174 6174 | years 25 | hours: Mon - Fri 8:00 am - 5:00 pm; Sat - Sun Closed
+- search: builders-building-contractors:sale-vic | swept 2026-12-14
+
+### Windal Park & Helments In Action — Blythewood, WA 6208
+- status: to check
+- dated score: 5 (no viewport (not mobile), no © year, no https, jquery 1.3, gen: WordPress)
+- site: http://windalpark.com.au/
+- email: codlogix1@gmail.com (on http://windalpark.com.au/)
+- YP: https://www.yellowpages.com.au/blythewood-wa/bpp/windal-park-helments-in-action-580489199 | phone (08) 9531 4980 | years ? | hours: none on YP
+- search: saddlery:collie-wa | swept 2026-12-14
+
+### Pinctada McAlpine House — Broome, WA 6725
+- status: to check
+- dated score: 3 (no © year, flash, jquery 1.9, gen: WordPress 6.3.15)
+- site: https://mcalpinehouse.com.au/
+- email: wizard@mcalpinehouse.com.au (on https://mcalpinehouse.com.au/)
+- YP: https://www.yellowpages.com.au/broome-wa/bpp/pinctada-mcalpine-house-580900562 | phone (08) 9192 0588 | years ? | hours: none on YP
+- search: hairdressers:broome-wa | swept 2026-12-14
