@@ -2601,3 +2601,11 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: info@samlindseyconstructions.com.au (on http://www.builderswangaratta.com.au/contact_builders_wangaratta.html)
 - YP: https://www.yellowpages.com.au/wangaratta-vic/bpp/sam-lindsey-constructions-580272495?lid=1002195687032 | phone 0408 316 687 | years 18 | hours: none on YP
 - search: builders-building-contractors:wangaratta-vic | swept 2026-12-14
+
+### All State Locksmiths — Thompson Beach, SA 5501
+- status: rejected: no dated trading evidence (no ABN found/matched, only undated YP hours)
+- dated score: 5 (no viewport (not mobile), © 2018)
+- site: https://www.allstatelocksmiths.com.au
+- email: allstatelocksmiths71@gmail.com (on https://www.allstatelocksmiths.com.au)
+- YP: https://www.yellowpages.com.au/thompson-beach-sa/bpp/all-state-locksmiths-579732254 | phone 0403 868 697 | years ? | hours: Mon - Sun Open 24 Hours
+- search: locksmiths:kadina-sa | swept 2026-12-14
