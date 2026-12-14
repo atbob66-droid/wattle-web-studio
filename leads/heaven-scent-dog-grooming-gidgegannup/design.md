@@ -31,3 +31,4 @@ $50 setup (promo until 31 December) + $29/month: a sole-trader groomer who'd rat
 - A price guide, if they'd like prices shown
 
 preview: https://heaven-scent-dog-grooming-gidgegannup--wattle-previews.netlify.app
+polished: 2026-12-14 (Lighthouse phone: perf 93-100 / a11y 100 / bp 100 / seo 100; phone: hydrobath cards now icon beside heading, 'since 2002' badge pinned to the corner of Tracy's card instead of filling a screen, footer reaches the bottom under the call bar, ABN no longer splits across lines)

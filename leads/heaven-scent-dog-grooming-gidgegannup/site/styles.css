@@ -187,6 +187,8 @@ p{margin:0 0 1em}
 .since{display:grid;place-items:center;text-align:center;width:min(220px,60vw);aspect-ratio:1;border-radius:50%;background:var(--yellow);color:var(--purple-xd);font-family:var(--f-display);justify-self:center;box-shadow:var(--shadow-s);transform:rotate(-6deg)}
 .since span{display:block;font-weight:500;font-size:1rem;letter-spacing:.08em;text-transform:uppercase}
 .since b{display:block;font-size:3.6rem;font-weight:600;line-height:1}
+@media (max-width:859px){.since{width:124px;justify-self:end;margin:0 -.25rem -2rem 0;position:relative;z-index:1}.since span{font-size:.7rem}.since b{font-size:2.1rem}.tracy{gap:0}.tracy-card{padding-top:3.25rem}}
+@media (max-width:699px){.benefits{gap:.75rem}.benefits li{display:grid;grid-template-columns:46px 1fr;column-gap:1rem;align-items:center;padding:1rem 1.1rem}.benefits .ic{margin:0;grid-row:span 2;align-self:start}.benefits h3{font-size:1.15rem;margin:0}.benefits p{grid-column:2}}
 @media (min-width:860px){.tracy{grid-template-columns:auto 1fr;gap:var(--s5)}}
 
 /* Visit band */
@@ -302,7 +304,7 @@ textarea{resize:vertical}
 /* Sticky call bar on phones */
 .callbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:grid;grid-template-columns:1fr 1fr;gap:.5rem;padding:.6rem .75rem calc(.6rem + env(safe-area-inset-bottom));background:rgba(31,23,72,.96);box-shadow:0 -6px 20px rgba(0,0,0,.18)}
 .callbar .btn{min-height:48px;padding:.6rem .8rem;font-size:1rem}
-@media (max-width:959px){body{padding-bottom:76px}}
+@media (max-width:959px){.site-foot{padding-bottom:calc(var(--s4) + 76px)}}
 @media (min-width:960px){.callbar{display:none}}
 @media (max-width:480px){
   .head-in{gap:.6rem;flex-wrap:wrap}
@@ -315,3 +317,4 @@ textarea{resize:vertical}
   .chips{gap:.45rem}
   .chips li{font-size:.9rem;padding:.45rem .8rem}
 }
+.nw{white-space:nowrap}
