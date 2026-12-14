@@ -143,7 +143,7 @@ def page_head(kicker, h1, lead, img=None, alt=""):
 """
 
 
-def cta(title="Bring in your plans — or pick one of ours", text="Free, fixed-price quotes with every item detailed and no hidden costs. Talk to the builder himself."):
+def cta(title="Bring in your plans — or pick one of ours", text="Free, fixed-price quotes with every item detailed and no hidden costs. Talk to the builder directly."):
     return f"""<section class="cta">
   <div class="wrap cta-in">
     <div>
@@ -214,7 +214,7 @@ def plan_card(p, eager=False):
         pic = f'<img class="fp-only" src="images/plans/{slug}-floor-plan.jpg" alt="{name} floor plan" width="665" height="900">'
     else:
         pic = f'<img src="images/plans/{slug}-elevation.jpg" alt="{name} — 3D colour front elevation" width="1200" height="675">'
-    spaced = " ".join(name.upper())
+    spaced = " ".join(name.upper()).replace("   ", "&nbsp;&nbsp; ")
     return f"""<article class="plan" id="{slug}">
   <div class="plan-pic">{pic}</div>
   <div class="plan-block">
@@ -224,7 +224,7 @@ def plan_card(p, eager=False):
     </ul>
     <dl class="plan-spec">
       <div><dt>Living</dt><dd>{liv:.2f} m²</dd></div>
-      <div><dt>Total</dt><dd>{tot:.2f} m² <small>({sq:.2f} sq)</small></dd></div>
+      <div><dt>Total</dt><dd>{tot:.2f} m² <small>{sq:.2f} squares</small></dd></div>
     </dl>
     {dim(f'min. block {w:.2f} × {l:.2f} m', 'dim-light')}
     <p class="plan-links"><a href="downloads/{slug}-floor-plan.pdf">{ic('doc')}Brochure plan <span class="vh">for {name}</span> (PDF)</a>
@@ -264,6 +264,12 @@ home += f"""<section class="hero">
         <a class="btn btn-line-light btn-lg" href="contact.html#quote">Ask for a free quote {ic('arrow')}</a>
       </div>
     </div>
+    <aside class="hero-tb" aria-label="Talk to the builder">
+      <div class="htb-row htb-2"><div><span>Project</span>Your new home, extension or renovation</div><div><span>Area</span>Gippsland &amp; Latrobe Valley</div></div>
+      <div class="htb-row"><div><span>Builder</span>McMahon Builders, Traralgon — est. 2004</div></div>
+      <div class="htb-row htb-2"><div><span>Office</span><a href="{PHONE_T}">{PHONE}</a></div><div><span>Mobile</span><a href="{MOBILE_T}">{MOBILE}</a></div></div>
+      <div class="htb-row htb-2"><div><span>Quote</span>Free &amp; fixed</div><div><span>Sheet</span>Design · Build · Live</div></div>
+    </aside>
   </div>
   <figure class="hero-pano">
     {roof('roof roof-hero')}
@@ -536,7 +542,7 @@ pg = head("gallery.html", "Gallery of our work | McMahon Builders, Traralgon",
 pg += page_head("Gallery", "Our work",
                 "A selection of new homes, townhouses, extensions and renovations we've built across Gippsland and the Latrobe Valley.",
                 "weatherboard-street-panorama.jpg", "Weatherboard home behind a white picket fence on a Gippsland street corner")
-pg += f"""<nav class="subnav" aria-label="Gallery sections"><div class="wrap"><a href="#g-new">New homes</a><a href="#g-ext">Extensions</a><a href="#g-reno">Renovations &amp; outdoor living</a></div></nav>
+pg += f"""<nav class="subnav" aria-label="Gallery sections"><div class="wrap"><a href="#g-new">New homes</a><a href="#g-ext">Extensions</a><a href="#g-reno">Renovations</a></div></nav>
 <section class="sec" id="g-new"><div class="wrap"><h2 class="g-h">New homes &amp; townhouses</h2>{grid(NEW + MORE_NEW, 'photo-grid g4')}</div></section>
 <section class="sec sec-paper" id="g-ext"><div class="wrap"><h2 class="g-h">Extensions</h2>{grid(EXT + MORE_EXT[:4], 'photo-grid g4')}</div></section>
 <section class="sec" id="g-reno"><div class="wrap"><h2 class="g-h">Renovations &amp; outdoor living</h2>{grid(RENO + MORE_EXT[4:], 'photo-grid g4')}</div></section>
@@ -640,7 +646,7 @@ pg += f"""<section class="sec sec-tight">
         <li>{ic('pin')}<div><span>Address</span>{ADDR1}<br>{ADDR2}<br><a href="{MAPS}" rel="noopener">Get directions</a></div></li>
         <li>{ic('clock')}<div><span>Hours</span>Monday – Friday 8:00 am – 5:00 pm<br>Saturday &amp; Sunday closed</div></li>
       </ul>
-      {dim('Traralgon · Gippsland · Latrobe Valley', 'dim-light')}
+      {dim('Traralgon · Gippsland', 'dim-light')}
     </aside>
     <div class="form-card" id="quote">
       <h2>Online enquiry</h2>
