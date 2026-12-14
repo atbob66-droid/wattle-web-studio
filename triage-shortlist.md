@@ -2577,3 +2577,27 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: sales@eldoradobooks.com.au (on http://www.eldoradobooks.com.au)
 - YP: https://www.yellowpages.com.au/east-albury-nsw/bpp/eldorado-books-580402585 | phone (02) 6041 6875 | years ? | hours: none on YP
 - search: pest-control:albury-nsw | swept 2026-12-14
+
+### 2B Build — Wynyard, TAS 7325
+- status: to check
+- dated score: 5 (no viewport (not mobile), no © year, no https, jquery 1.4)
+- site: http://www.2bbuild.com.au
+- email: admin@2bbuild.com.au (on http://www.2bbuild.com.au/contact.html)
+- YP: https://www.yellowpages.com.au/wynyard-tas/bpp/2b-build-580315437 | phone (03) 6442 4649 | years 16 | hours: none on YP
+- search: builders-building-contractors:smithton-tas | swept 2026-12-14
+
+### Ag-Repair & Sales — Dural, NSW 2158
+- status: to check
+- dated score: 5 (no viewport (not mobile), © 2024, no https, table layout)
+- site: http://www.agrepair.com.au
+- email: info@agrepair.com.au (on http://www.agrepair.com.au/contact.html)
+- YP: https://www.yellowpages.com.au/dural-nsw/bpp/ag-repair-sales-580765524 | phone 0422 498 906 | years ? | hours: none on YP
+- search: agricultural-machinery:cessnock-nsw | swept 2026-12-14
+
+### Sam Lindsey Constructions — wangaratta-vic
+- status: to check
+- dated score: 4 (no viewport (not mobile), no © year, no https)
+- site: http://www.builderswangaratta.com.au/
+- email: info@samlindseyconstructions.com.au (on http://www.builderswangaratta.com.au/contact_builders_wangaratta.html)
+- YP: https://www.yellowpages.com.au/wangaratta-vic/bpp/sam-lindsey-constructions-580272495?lid=1002195687032 | phone 0408 316 687 | years 18 | hours: none on YP
+- search: builders-building-contractors:wangaratta-vic | swept 2026-12-14
