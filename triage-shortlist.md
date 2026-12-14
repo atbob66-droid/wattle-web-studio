@@ -2489,3 +2489,35 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: info@allspraying.com.au (on http://allspraying.com.au/)
 - YP: https://www.yellowpages.com.au/cannonvale-qld/bpp/all-spraying-smash-repairs-580949253 | phone 0410 749 320 | years ? | hours: none on YP
 - search: panel-beaters:bowen-qld | swept 2026-12-14
+
+### Nerencom Group — Beresfield, NSW 2322
+- status: lead saved
+- dated score: 8 (no viewport (not mobile), © 2010, no https, table layout)
+- site: http://www.nerencom.com.au
+- email: info@nerencom.com.au (on http://www.nerencom.com.au/contact/index.html)
+- YP: https://www.yellowpages.com.au/beresfield-nsw/bpp/nerencom-group-579721863 | phone (02) 4990 9269 | years 27 | hours: Mon - Fri 9:00 am - 5:30 pm; Sat - Sun Open 24 Hours
+- search: electricians-electrical-contractors:cessnock-nsw | swept 2026-12-14
+
+### K & M Paints — South Geelong, VIC 3220
+- status: to check
+- dated score: 4 (© 2014, jquery 1.11)
+- site: https://www.kmpaints.com.au/
+- email: info@kmpaints.com.au (on https://www.kmpaints.com.au/contactus.php)
+- YP: https://www.yellowpages.com.au/south-geelong-vic/bpp/k-m-paints-580284587 | phone (03) 5223 2332 | years ? | hours: Mon - Fri 7:00 am - 5:30 pm; Sat 8:30 am - 12:00 pm; Sun Closed
+- search: signwriters:colac-vic | swept 2026-12-14
+
+### Silverfern Locksmiths — Craigie, WA 6025
+- status: to check
+- dated score: 4 (© 2016, no https, gen: WordPress 6.0.19)
+- site: http://www.silverfernlocksmithsperth.com.au
+- email: silverfernlocksmiths@hotmail.com (on http://www.silverfernlocksmithsperth.com.au)
+- YP: https://www.yellowpages.com.au/craigie-wa/bpp/silverfern-locksmiths-580738248 | phone 0417 734 773 | years ? | hours: none on YP
+- search: locksmiths:northam-wa | swept 2026-12-14
+
+### Matt Lee Electricians Nelson Bay & Port Stephens — Fingal Bay, NSW 2315
+- status: to check
+- dated score: 3 (no viewport (not mobile), © 2024)
+- site: https://www.electriciannelsonbay.com.au
+- email: mattleeelectrical@gmail.com (on https://www.electriciannelsonbay.com.au)
+- YP: https://www.yellowpages.com.au/fingal-bay-nsw/bpp/matt-lee-electricians-nelson-bay-port-stephens-581101670 | phone 0427 625 477 | years ? | hours: Mon - Sun Open 24 Hours
+- search: electricians-electrical-contractors:cessnock-nsw | swept 2026-12-14
