@@ -2499,7 +2499,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: electricians-electrical-contractors:cessnock-nsw | swept 2026-12-14
 
 ### K & M Paints — South Geelong, VIC 3220
-- status: to check
+- status: rejected: Paint Place banner-group store, thin content (product pages "coming soon")
 - dated score: 4 (© 2014, jquery 1.11)
 - site: https://www.kmpaints.com.au/
 - email: info@kmpaints.com.au (on https://www.kmpaints.com.au/contactus.php)
@@ -2507,7 +2507,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: signwriters:colac-vic | swept 2026-12-14
 
 ### Silverfern Locksmiths — Craigie, WA 6025
-- status: to check
+- status: rejected: site ABN cancelled 2024, https works, modern responsive site, only one cleanup issue
 - dated score: 4 (© 2016, no https, gen: WordPress 6.0.19)
 - site: http://www.silverfernlocksmithsperth.com.au
 - email: silverfernlocksmiths@hotmail.com (on http://www.silverfernlocksmithsperth.com.au)
@@ -2515,7 +2515,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: locksmiths:northam-wa | swept 2026-12-14
 
 ### Matt Lee Electricians Nelson Bay & Port Stephens — Fingal Bay, NSW 2315
-- status: to check
+- status: rejected: modern responsive WordPress site, no real cleanup need
 - dated score: 3 (no viewport (not mobile), © 2024)
 - site: https://www.electriciannelsonbay.com.au
 - email: mattleeelectrical@gmail.com (on https://www.electriciannelsonbay.com.au)
