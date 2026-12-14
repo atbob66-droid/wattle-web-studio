@@ -1,0 +1,274 @@
+
+    <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN"
+        "http://www.w3.org/TR/html4/strict.dtd">
+    <html>
+
+    <head>
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+        <link rel="stylesheet" type="text/css" href="/js/formular.css" />
+        <link rel="stylesheet" type="text/css" media="screen" href="css/main.css" />
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.3.0/css/font-awesome.min.css">
+
+        <script src='https://www.google.com/recaptcha/api.js'></script>
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+        <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+        <script src="https://ajax.googleapis.com/ajax/libs/mootools/1.6.0/mootools.min.js"></script>
+
+        <script type="text/javascript" src="/js/cjmtr-patch.js"></script>
+        <script type="text/javascript" src="/js/more.js"></script>
+        <script type="text/javascript" src="/js/formular.js"></script>
+        <script type="text/javascript" src="/js/autogrow/jquery.autogrowtextarea.js"></script>
+
+        <script type="text/javascript">
+            $(document).ready(function() {
+                $("#myBtn").click(function() {
+                    $("#myModal").modal();
+                });
+            });
+
+            window.addEvent('domready', function() {
+                var formular = new Formular('quoteform', {});
+            });
+
+            $(document).ready(function() {
+                $("#Description").autoGrow();
+            });
+
+            function mailsent() {
+                document.getElementById("content").innerHTML = '<p class="success">Quote Successfully Sent. </p>';
+            }
+
+            function mailnotsent() {
+                document.getElementById("content").innerHTML = '<p class="failure">Quote Failed to Send.</p>';
+            }
+
+            function invalid() {
+                document.getElementById("content").innerHTML = '<p class="failure">CAPTCHA is not valid.</p>';
+            }
+
+            function SubmitForm() {
+                var formular = new Formular('quoteform', {});
+                if (!formular.validate()) {} else {
+                    document.getElementById("quoteform").submit();
+                }
+            }
+
+            function CkVin() {
+                vin = document.getElementById('VIN').value;
+                document.getElementById('VIN').value = vin.toUpperCase();
+
+                var pattern = /^[^\WIOQ]{17}$/;
+                if (!vin.test(pattern)) {
+                    document.getElementById("vinerror").innerHTML = '<span style="position:relative; color:red;">Please enter a 17-digit Code, Must Not Contain IOQ.</span>';
+                } else {
+                    var list = document.getElementById("vinerror");
+                    while (list.hasChildNodes()) {
+                        list.removeChild(list.firstChild);
+                    }
+                }
+            }
+
+            function checkphone() {
+                var phone = document.getElementById("Phone").value;
+                var phonePattern = /^0[0-8]\d{8}$/g;
+                if (!phone.test(phonePattern)) {
+                    document.getElementById("phoneerror").innerHTML = '<span style="position:relative; color:red; ">Please enter a valid phone number.</span>';
+                } else {
+                    var Node = document.getElementById("phoneerror");
+                    Node.removeChild(Node.firstChild);
+                }
+            }
+
+            $(document).ready(function() {
+                $('#filesToUpload').change(function() {
+                    var fp = $("#filesToUpload");
+                    var lg = fp[0].files.length; // get length
+                    var items = fp[0].files;
+                    var fileSize = 0;
+					if (lg > 4 ) 
+					{
+						alert('Please only select 4 Files');
+						$('#filesToUpload').val('');
+						return;
+					}
+                    if (lg > 0) {
+                        for (var i = 0; i < lg; i++) {
+                            fileSize = fileSize + items[i].size; // get file size
+                        }
+						if (fileSize > 10000000 ) {
+							alert('Total File size must not be more than 10 MB');
+							$('#filesToUpload').val('');
+						}
+						
+                    }
+                });
+            });
+        </script>
+        <title>Keith Hall Bodyworks</title>
+        
+    </head>
+
+    <body>
+        <script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-59627118-1', 'auto');
+  ga('send', 'pageview');
+
+</script>            <div id="pageContainer">
+                <div id="header">
+                    <h1>Keith Hall Bodyworks</h1>
+                    <h2>Repairer to all major insurance companies - based in Clermont in Central Qld. </h2> </div>
+                <div id="nav">
+                    <ul>
+                        <li><a href=/ class="">Home</a> </li>
+                        <li><a href="services.php" class="">Services</a> </li>
+                        <li><a href="our-workshop.php" class="">Our Workshop</a> </li>
+                        <li><a href="testimonials.php" class="">Testimonials</a> </li>
+                        <li><a href="request-a-quote.php" class="current">Request a Quote</a> </li>
+                        <li><a href="contact-us.php" class="">Contact Us</a> </li>
+                    </ul>
+                </div>
+                <div id="banner">
+                    <h1>Request a Quote</h1> </div>
+                <!--End Banner-->
+                <div id="contentContainer">
+                    <div class="four column">
+                        <div id="content"></div>
+                        <form id="quoteform" method="POST" action="" enctype="multipart/form-data">
+                            <fieldset>
+                                <h3>Contact Details</h3>
+                                <ul>
+                                    <li>
+                                        <label>Name</label>
+                                        <input class="required" value="" id="Name" name="Name" type="text" /> </li>
+                                    <li>
+                                        <label>Phone</label>
+                                        <input class="required validate-digits" value="" id="Phone" name="Phone" type="text" maxlength="10" onblur="checkphone();" />
+                                        <div id="phoneerror"></div>
+                                        <li>
+                                            <label>E-Mail</label>
+                                            <input class="required validate-email" value="" id="Email" name="Email" type="text" /> </ul>
+                            </fieldset>
+                            <fieldset>
+                                <h3>Vehicle Information</h3>
+                                <ul>
+                                    <li>
+                                        <p>To give an accurate quote, all we need is the vehicle VIN number. It's on your rego sticker, and is is a 17-digit code containing both numbers and letters.</p>
+                                        <label>VIN Number</label>
+                                        <input class="required validate-alphanum" value="" id="VIN" name="VIN" type="text" maxlength="17" onblur="CkVin()" />
+                                        <div id="vinerror"></div>
+                                    </li>
+
+                                    <li>
+                                        <label>Rego Number</label>
+                                        <input class="required validate-alphanum" value="" id="rego" name="rego" type="text" maxlength="10" />
+                                    </li>
+                                    <input type="hidden" value="" name="make" id="make">
+                                    <input type="hidden" value="" name="model" id="model">
+
+                                </ul>
+                            </fieldset>
+                            <fieldset>
+                                <h3>Insurer Information <small>(Optional)</small></h3>
+                                <ul>
+                                    <li>
+                                        <label>Insurer</label>
+                                        <input class="textbox" value="" id="Insurer" name="Insurer" type="text" /> </li>
+                                    <li>
+                                        <label>Claim Number</label>
+                                        <input class="textbox" value="" id="ClaimNo" name="ClaimNo" type="text" /> </li>
+                                </ul>
+                            </fieldset>
+                            <fieldset>
+                                <h3>Damage</h3>
+                                <ul>
+                                    <li>
+                                        <label>Briefly describe the damage.</label>
+                                        <textarea class="required" id="Description" name="Description"></textarea>
+                                        <p>If there is damage that we can't see in the photos, it can be helpful if you describe the damage.</p>
+                                    </li>
+                                </ul>
+                            </fieldset>
+                            <fieldset id="photos">
+                                <h3>Photos</h3>
+                                <p>Photos are optional, but sending us suitable photos will give us the ability to quote your job immediately. <a data-toggle="modal" href="#myModal">Click here</a> for a quick guide to the type of photos we need to assess the repairs you need.</p>
+                                <div>
+                                    <input name="filesToUpload[]" id="filesToUpload" type="file" multiple="multiple" />
+                                </div>
+                            </fieldset>
+                            <fieldset>
+                                <h3>Anti-Spam</h3>
+                                <ul>
+                                    <li>
+                                        <div class="g-recaptcha" data-sitekey="6Lc5_jsUAAAAABMvBlV1iBvIs-5mcb6988_MtH94" align='center'></div>
+                                    </li>
+                                </ul>
+                            </fieldset>
+                            <fieldset class="submit">
+                                <input type="button" class="submit" name="data" value="Send Quote Request" onclick="javascript: SubmitForm();" />
+                            </fieldset>
+                        </form>
+                    </div>
+                    <div class="two column">
+                        <blockquote id="tips">
+                            <h2>Photo Tips</h2>
+                            <ul class="ull ulltext">
+                                <li>Take an overall picture of the car, where the complete car is in frame, with the damaged section in the centre of the photos.</li>
+                                <li>Don't take the images too close - it's important that we can see as much of the damaged area as possible.</li>
+                                <li>Take the photos in natural sunlight where possible - make sure that the damaged area isn't in shadow.</li>
+                            </ul>
+                            <br />
+                        </blockquote>
+                    </div>
+                    <div style="clear: both;">&nbsp;</div>
+                    <p align="right" >Designed By <a href="http://www.KMComputers.com.au" target="_blank">KMDesigns</a> 
+                </div>
+            </div>
+
+            <!-- Modal -->
+            <div class="modal fade" id="myModal">
+                <div class="modal-dialog modal-lg">
+
+                    <!-- Modal content-->
+                    <div class="modal-content">
+
+
+                        <div class="header" style="padding:10px;font-size:20px;text-align:  center;">
+                            To assist us in providing you with an accurate online quote, we ask that you send us some photographs of the damage where possible.
+                            <br> It&#39;s important that the photos you send us show as much of the car as possible to ensure we can see the full extent of the damage.
+                            <br> When taking photos of your car for us to prepare a quote, we recommend that you:
+                        </div>
+
+                        <ul class="ull ulltext" style="padding-left:3em;">
+                            <li>Take an overall picture of the car, where the complete car is in frame, with the damaged section in the centre of the photos.</li>
+                            <li>Don&#39;t take the images too close, we can always zoom in.</li>
+                            <li>Take the photos in natural sunlight where possible.</li>
+                        </ul>
+
+                        <div class="zoom_img" align="center">
+                            <h2><font color="#003399">Good image examples</font></h2>
+                            <img border="0" src="img/photoguide/image_good%20(1).JPG" alt="image_good (1).JPG" name="image01" id="image_good (1).JPG" style="width: 20%;" />
+                            <img border="0" src="img/photoguide/image_good%20(2).JPG" alt="image_good (1).JPG" name="image01" id="image_good (1).JPG" style="width: 20%;" />
+                            <img border="0" src="img/photoguide/image_good%20(3).JPG" alt="image_good (1).JPG" name="image01" id="image_good (1).JPG" style="width: 20%;" />
+                            <br>
+                            <h2><font color="#003399">Bad image examples</font></h2>
+                            <img border="0" src="img/photoguide/image_bad%20(1).JPG" alt="image_good (1).JPG" name="image01" id="image_good (1).JPG" style="width: 20%;" />
+                            <img border="0" src="img/photoguide/image_bad%20(2).JPG" alt="image_good (1).JPG" name="image01" id="image_good (1).JPG" style="width: 20%;" />
+                            <img border="0" src="img/photoguide/image_bad%20(3).JPG" alt="image_good (1).JPG" name="image01" id="image_good (1).JPG" style="width: 20%;" />
+                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-default btn-sm" data-dismiss="modal">Close</button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+    </body>
+
+    </html>
+
