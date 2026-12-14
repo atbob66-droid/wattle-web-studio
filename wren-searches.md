@@ -261,3 +261,4 @@ Format: `- YYYY-MM-DD | trade | town | STATE | candidates checked | leads saved`
 - 2026-12-14 | triage sweep (40 pairs) | various | all | 70 sites checked | 1 lead saved (Nerencom Group Beresfield)
 - 2026-12-14 | triage sweep (40 pairs) | various | all | 62 sites checked | 0 leads saved
 - 2026-12-14 | triage sweep (40 pairs) | various | all | 76 sites checked | 0 leads saved (3 shortlisted)
+- 2026-12-14 | triage sweep (40 pairs) | various | all | ~50 sites checked | 0 leads saved (1 shortlisted)

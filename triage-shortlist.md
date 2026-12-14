@@ -2569,3 +2569,11 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: wizard@mcalpinehouse.com.au (on https://mcalpinehouse.com.au/)
 - YP: https://www.yellowpages.com.au/broome-wa/bpp/pinctada-mcalpine-house-580900562 | phone (08) 9192 0588 | years ? | hours: none on YP
 - search: hairdressers:broome-wa | swept 2026-12-14
+
+### Eldorado Books — East Albury, NSW 2640
+- status: rejected: site behind bot-check, cannot verify content or trading
+- dated score: 4 (no viewport (not mobile), no © year, no https)
+- site: http://www.eldoradobooks.com.au
+- email: sales@eldoradobooks.com.au (on http://www.eldoradobooks.com.au)
+- YP: https://www.yellowpages.com.au/east-albury-nsw/bpp/eldorado-books-580402585 | phone (02) 6041 6875 | years ? | hours: none on YP
+- search: pest-control:albury-nsw | swept 2026-12-14
