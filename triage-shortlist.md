@@ -2481,3 +2481,11 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: info@keithhallbodyworks.com.au (on https://www.keithhallbodyworks.com.au/)
 - YP: https://www.yellowpages.com.au/clermont-qld/bpp/keith-hall-bodyworks-580618566 | phone (07) 4983 3483 | years ? | hours: Mon - Fri 8:00 am - 5:00 pm; Sat - Sun Closed
 - search: panel-beaters:emerald-qld | swept 2026-12-14
+
+### All Spraying Smash Repairs — Cannonvale, QLD 4802
+- status: near-miss (still trading: Active ABN only, no hours or dated reviews found)
+- dated score: 3 (no © year, no https, generator: WordPress 4.9.26)
+- site: http://allspraying.com.au/
+- email: info@allspraying.com.au (on http://allspraying.com.au/)
+- YP: https://www.yellowpages.com.au/cannonvale-qld/bpp/all-spraying-smash-repairs-580949253 | phone 0410 749 320 | years ? | hours: none on YP
+- search: panel-beaters:bowen-qld | swept 2026-12-14

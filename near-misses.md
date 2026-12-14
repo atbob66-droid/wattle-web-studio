@@ -12,6 +12,15 @@ Approved section; `no` entries move to Rejected and are never suggested again.
 
 ## Waiting for Robert
 
+### All Spraying Smash Repairs — Cannonvale, QLD
+- website: http://allspraying.com.au/
+- email: info@allspraying.com.au (published on http://allspraying.com.au/contact/)
+- trade: panel beating / spray painting   score if built: 4
+- fails only: still trading — Active ABN 88 627 297 009 (business name "All Spraying", QLD 4802, checked 2026-12-14), but no opening hours on the site or Yellow Pages, no dated reviews or social posts found
+- passes: no HTTPS, WordPress 4.9 (2018-era), dead Google+ links, captcha-only contact form, dated layout; 90+ years combined experience claim, services, equipment and contact details available
+- found: 2026-12-14
+- decision: ?
+
 ### Photo Mechanical Products — Edinburgh North, SA
 - website: http://www.photomech.net.au
 - email: photo@photomech.net.au (published on http://www.photomech.net.au/content/contact-us)
