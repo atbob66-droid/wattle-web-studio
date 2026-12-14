@@ -2547,7 +2547,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: cabinet-makers:leongatha-vic | swept 2026-12-14
 
 ### McMahon Builders — Traralgon East, VIC 3844
-- status: to check
+- status: lead saved
 - dated score: 7 (no viewport (not mobile), © 2018, no https, table layout)
 - site: http://www.mcmahonbuilders.com.au
 - email: enquiries@mcmahonbuilders.com.au (on http://www.mcmahonbuilders.com.au/contact.html)
@@ -2555,7 +2555,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: builders-building-contractors:sale-vic | swept 2026-12-14
 
 ### Windal Park & Helments In Action — Blythewood, WA 6208
-- status: to check
+- status: rejected: email codlogix1@gmail.com looks like a developer address, no trading evidence
 - dated score: 5 (no viewport (not mobile), no © year, no https, jquery 1.3, gen: WordPress)
 - site: http://windalpark.com.au/
 - email: codlogix1@gmail.com (on http://windalpark.com.au/)
@@ -2563,7 +2563,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: saddlery:collie-wa | swept 2026-12-14
 
 ### Pinctada McAlpine House — Broome, WA 6725
-- status: to check
+- status: rejected: https WordPress site, not dated; accommodation not a clear fit
 - dated score: 3 (no © year, flash, jquery 1.9, gen: WordPress 6.3.15)
 - site: https://mcalpinehouse.com.au/
 - email: wizard@mcalpinehouse.com.au (on https://mcalpinehouse.com.au/)
