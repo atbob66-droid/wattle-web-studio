@@ -2611,7 +2611,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: locksmiths:kadina-sa | swept 2026-12-14
 
 ### D J Hogan Electrical Contractors — Uralla, NT 0852
-- status: to check
+- status: rejected: site blocks access (Mod_Security), unverifiable
 - dated score: 7 (no viewport (not mobile), © 2014, no https)
 - site: http://www.djhogan.net
 - email: djhogan@bigpond.com (on http://www.djhogan.net)
@@ -2619,7 +2619,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: electricians-electrical-contractors:katherine-nt | swept 2026-12-15
 
 ### Traditional Signs — Nutgrove, QLD 4352
-- status: to check
+- status: rejected: no dated trading evidence (no ABN match, no dated posts/reviews)
 - dated score: 7 (no viewport (not mobile), no © year, no https, table layout, font/center/frames, gen: NetObjects Fusion MX for Windows)
 - site: http://www.traditionalsigns.com
 - email: ian@traditionalsigns.com (on http://www.traditionalsigns.com/html/contact_us.html)
@@ -2627,7 +2627,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: engravers:dalby-qld | swept 2026-12-15
 
 ### Ring Road Mobile Auto Electrical Service P/L — Ravenhall, VIC 3023
-- status: to check
+- status: rejected: site blocks access (Mod_Security), unverifiable
 - dated score: 5 (no viewport (not mobile), no © year, no https, table layout)
 - site: http://www.ringroadmobileautoelectrical.com.au
 - email: ringroad@tpg.com.au (on http://www.ringroadmobileautoelectrical.com.au)
@@ -2635,7 +2635,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: auto-electricians:kyneton-vic | swept 2026-12-15
 
 ### Milne Painting & Decorating — Broken Hill, NSW 2880
-- status: to check
+- status: rejected: no dated trading evidence, no hours
 - dated score: 4 (no viewport (not mobile), no © year, no https)
 - site: http://www.milnepainters.com.au
 - email: wayne@milnepainters.com.au (on http://www.milnepainters.com.au)
@@ -2643,7 +2643,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: painters-decorators:broken-hill-nsw | swept 2026-12-15
 
 ### CLASS Locksmiths — Fyshwick, ACT 2609
-- status: to check
+- status: rejected: modern WordPress site, not dated
 - dated score: 3 (© 2015, gen: Site Kit by Google 1.187.0)
 - site: https://www.classlocks.com.au/
 - email: auto@classlocks.com.au (on https://www.classlocks.com.au/contact-class-locksmiths/)
