@@ -31,4 +31,6 @@ $50 + $29/month (promotion until 31 December): a small family workshop that's un
 - Two stock-looking car photos from their old site (fast_car, sporty_car) were left out.
 - Fax (07) 4983 1982 is kept from their contact page; drop it if no longer used.
 
+polished: 2026-12-15 (Lighthouse phone: perf 99-100 / a11y 100 / bp 100 / seo 100) — home stat board stacked (number over label, no more overlapping 'Family'/'All major'), tighter phone 'why choose us' cards, 'ABN 70 088 749 771' kept together in footer
+
 preview: https://keith-hall-bodyworks-clermont--wattle-previews.netlify.app
