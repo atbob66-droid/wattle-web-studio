@@ -2707,7 +2707,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: pet-grooming:gympie-qld | swept 2026-12-15
 
 ### Dasec Pty Ltd — Regents Park, NSW 2143
-- status: to check
+- status: lead saved
 - dated score: 3 (© 2015)
 - site: https://dasec.com.au/
 - email: info@dasec.com.au (on https://dasec.com.au/)
