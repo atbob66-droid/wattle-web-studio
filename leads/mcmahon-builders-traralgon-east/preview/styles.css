@@ -187,8 +187,15 @@ p { margin: 0 0 var(--s2); }
 @media (min-width: 760px) { .plan-strip { grid-template-columns: repeat(3, 1fr); } }
 .plan-strip a { display: block; color: var(--white); text-decoration: none; background: #000; border-radius: var(--radius); overflow: hidden; }
 .plan-strip img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; transition: opacity .2s, transform .3s; }
-.plan-strip span { display: block; padding: .9rem 1rem; font-family: var(--display); font-weight: 500; letter-spacing: .12em; border-top: 3px solid var(--red); }
+.plan-strip span { display: block; padding: .9rem 1rem; font-family: var(--display); font-weight: 500; text-transform: uppercase; letter-spacing: .38em; border-top: 3px solid var(--red); }
 .plan-strip a:hover img { opacity: .9; transform: scale(1.02); }
+
+@media (max-width: 759px) {
+  .plan-strip { grid-auto-flow: column; grid-auto-columns: 82%; overflow-x: auto; scroll-snap-type: x mandatory; margin-right: -20px; padding-right: 20px; padding-bottom: 6px; }
+  .plan-strip a { scroll-snap-align: start; }
+  .feature { margin-bottom: var(--s5); }
+  .feature:last-of-type { margin-bottom: var(--s4); }
+}
 
 /* builder-direct block */
 .direct { display: grid; gap: var(--s5); align-items: center; }
@@ -272,6 +279,18 @@ p { margin: 0 0 var(--s2); }
 .steps p { color: #3a3936; margin: 0; }
 
 /* plans */
+.plan-jump { margin: 0 0 var(--s4); }
+.plan-jump ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .5rem; }
+.plan-jump a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 1rem; border: 1.5px solid var(--ink); border-radius: 999px; font-family: var(--display); font-weight: 500; font-size: .95rem; color: var(--ink); text-decoration: none; background: var(--white); white-space: nowrap; transition: background .15s, color .15s; }
+.plan-jump a:hover, .plan-jump a:focus-visible { background: var(--ink); color: var(--white); }
+@media (max-width: 759px) {
+  .plan-jump { margin-right: -20px; }
+  .plan-jump ul { flex-wrap: nowrap; overflow-x: auto; scroll-snap-type: x proximity; padding: 2px 20px 8px 2px; -webkit-mask-image: linear-gradient(90deg, #000 85%, transparent); mask-image: linear-gradient(90deg, #000 85%, transparent); }
+  .plan-jump li { scroll-snap-align: start; }
+  .plan-pic img { aspect-ratio: 16 / 8; object-position: 50% 70%; }
+  .plan-block { padding: var(--s3) var(--s3) var(--s2); }
+  .plan .dim { margin: var(--s2) 0 .2rem; }
+}
 .plan-tools { display: flex; flex-wrap: wrap; gap: var(--s2) var(--s4); justify-content: space-between; align-items: center; margin-bottom: var(--s5); padding-bottom: var(--s3); border-bottom: 1px solid var(--line); }
 .plan-tools p { margin: 0; color: var(--pencil); font-size: .95rem; }
 .plans { display: grid; gap: var(--s4); }
@@ -282,7 +301,7 @@ p { margin: 0 0 var(--s2); }
 .plan-pic img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
 .plan-pic .fp-only { object-fit: contain; padding: .6rem; }
 .plan-block { padding: var(--s3); border-top: 4px solid var(--red); display: flex; flex-direction: column; flex: 1; }
-.plan-name { font-family: var(--display); font-weight: 500; font-size: 1.45rem; letter-spacing: .1em; margin-bottom: var(--s2); white-space: nowrap; }
+.plan-name { font-family: var(--display); font-weight: 500; font-size: 1.45rem; text-transform: uppercase; letter-spacing: .38em; margin-bottom: var(--s2); white-space: nowrap; }
 .plan-ico { list-style: none; margin: 0 0 var(--s2); padding: 0; display: flex; gap: 1.2rem; color: var(--on-dark); }
 .plan-ico li { display: flex; align-items: center; gap: .35rem; font-size: .95rem; }
 .plan-ico b { font-family: var(--display); font-size: 1.1rem; color: var(--white); }
@@ -292,7 +311,7 @@ p { margin: 0 0 var(--s2); }
 .plan-spec dd { margin: 0; font-family: var(--display); font-weight: 600; font-size: 1.1rem; }
 .plan-spec small { display: block; font-weight: 500; color: var(--on-dark-2); font-size: .8rem; }
 .plan .dim { margin: var(--s3) 0 var(--s2); font-size: .78rem; letter-spacing: .08em; }
-.plan-links { margin: auto 0 0; display: flex; flex-wrap: wrap; gap: .2rem 1.2rem; font-size: .95rem; }
+.plan-links { margin: auto 0 0; display: flex; flex-wrap: wrap; gap: .2rem 1.4rem; font-size: .95rem; }
 .plan-links a { color: var(--white); display: inline-flex; align-items: center; gap: .35rem; min-height: 44px; text-decoration: underline; text-decoration-color: rgba(255,255,255,.4); }
 .plan-links a:hover { color: #ff8a8d; text-decoration-color: currentColor; }
 

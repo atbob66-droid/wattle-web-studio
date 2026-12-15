@@ -16,7 +16,7 @@ $299 + $29/month (currently $50 setup until 31 December) — a builder with plan
 
 ## Self-review (1–5 after fixes)
 - first impression 4, phone first screen 5, typography 4, photos 4, rhythm 4, distinctive 4, better than current 5
-- Lighthouse (phone, site/): performance 92–99, accessibility 100, best practices 100, SEO 100
+- Lighthouse (phone, site/): performance 91–100, accessibility 100, best practices 100, SEO 100
 
 ## Robert, please check
 - Address: their own contact page says "23-31 Eastern Park, Eastern Road, Traralgon" (used on the site); Yellow Pages says "Unit 6 Eastern Road, Traralgon East".
@@ -27,3 +27,4 @@ $299 + $29/month (currently $50 setup until 31 December) — a builder with plan
 - All their project photos are only 640px wide, so they're used in grids, never full width; the wide photos are their own 2000px slider panoramas.
 
 preview: https://mcmahon-builders-traralgon-east--wattle-previews.netlify.app
+polished: 2026-12-15 (Lighthouse phone: perf 91-100 / a11y 100 / bp 100 / seo 100)
