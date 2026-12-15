@@ -2659,7 +2659,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: hairdressers:esperance-wa | swept 2026-12-15
 
 ### Lincoln Locksmiths — Port Lincoln, SA 5606
-- status: to check
+- status: near-miss
 - dated score: 6 (© 2015, no https, generator: WordPress 4.2.34)
 - site: http://www.lincolnlocksmiths.com.au
 - email: lincolnlocksmiths@bigpond.com (on http://www.lincolnlocksmiths.com.au)

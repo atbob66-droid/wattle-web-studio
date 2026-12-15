@@ -247,6 +247,15 @@ Approved section; `no` entries move to Rejected and are never suggested again.
 - found: 2026-12-13
 - decision: ?
 
+### Lincoln Locksmiths — Port Lincoln, SA
+- website: http://www.lincolnlocksmiths.com.au
+- email: lincolnlocksmiths@bigpond.com (published on http://www.lincolnlocksmiths.com.au/contact-us/)
+- trade: locksmith   score if built: 4
+- fails only: still trading — ABN Lookup lists an active business name LINCOLN LOCKSMITHS (SA 5606, checked 2026-12-15), but no opening hours published anywhere (directories say by appointment), no dated reviews or posts found
+- passes: © 2015, WordPress 4.2.34, no HTTPS, 2015-era theme; services, Seaton Ave address, phone and guild memberships available
+- found: 2026-12-15
+- decision: ?
+
 ## Approved (turned into leads)
 
 ## Rejected
