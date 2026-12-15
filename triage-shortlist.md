@@ -2665,3 +2665,19 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: lincolnlocksmiths@bigpond.com (on http://www.lincolnlocksmiths.com.au)
 - YP: https://www.yellowpages.com.au/port-lincoln-sa/bpp/lincoln-locksmiths-580279165 | phone 0439 508 070 | years ? | hours: none on YP
 - search: locksmiths:port-lincoln-sa | swept 2026-12-15
+
+### Super Cobbler — Moonah, TAS 7009
+- status: lead saved
+- dated score: 5 (no © year, no https, flash, generator: Serif WebPlus X8 (16,0,1,21))
+- site: http://supercobbler.com.au/
+- email: info@supercobbler.com.au (on http://supercobbler.com.au/)
+- YP: https://www.yellowpages.com.au/moonah-tas/bpp/super-cobbler-580269283 | phone (03) 6200 8635 | years 31 | hours: none on YP
+- search: shoe-repairs:kingston-tas | swept 2026-12-15
+
+### Timberwood Pty Ltd — orange-nsw
+- status: near-miss
+- dated score: 4 (no viewport (not mobile), no © year, no https)
+- site: http://www.timberwoodnsw.com
+- email: sam@timberwoodnsw.com (on http://www.timberwoodnsw.com/contact.html)
+- YP: https://www.yellowpages.com.au/lidster-nsw/bpp/timberwood-pty-ltd-580700003 | phone 0403 097 097 | years ? | hours: none on YP
+- search: fencing-contractors:orange-nsw | swept 2026-12-15
