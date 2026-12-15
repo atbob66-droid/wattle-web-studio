@@ -2689,3 +2689,19 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: ejvann@bigpond.com.au (on http://johnvannplumbing.weebly.com)
 - YP: https://www.yellowpages.com.au/red-cliffs-vic/bpp/john-vann-plumbing-580475461 | phone 0408 502 683 | years ? | hours: none on YP
 - search: plumbers-gasfitters:mildura-vic | swept 2026-12-15
+
+### Cutting Edge Electrical & Instrumentation — warragul-vic
+- status: to check
+- dated score: 4 (© 2025, table layout, font/center/frames, jquery 1.8, weebly)
+- site: https://www.cuttedge.com.au/
+- email: info@cuttedge.com.au (on https://www.cuttedge.com.au/)
+- YP: https://www.yellowpages.com.au/nationwide/bpp/cutting-edge-electrical-instrumentation-580269686?lid=1002195814004 | phone (03) 5660 8021 | years 30 | hours: Mon - Fri 8:00 am - 5:00 pm; Sat - Sun Closed
+- search: electricians-electrical-contractors:warragul-vic | swept 2026-12-15
+
+### Walk With Me Pets — Buderim, QLD 4556
+- status: to check
+- dated score: 3 (© 2017, jquery 1.12, gen: WordPress 5.6.24, few photos)
+- site: https://www.walkwithmepets.com.au
+- email: walkwithmepets4556@gmail.com (on https://www.walkwithmepets.com.au)
+- YP: https://www.yellowpages.com.au/buderim-qld/bpp/walk-with-me-pets-580501004 | phone 0403 210 841 | years ? | hours: none on YP
+- search: pet-grooming:gympie-qld | swept 2026-12-15
