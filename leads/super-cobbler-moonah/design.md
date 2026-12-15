@@ -29,3 +29,5 @@ $50 setup (promo until 31 December) + $29/month: a one-man shop that won't want 
 - 6–10 recent photos of finished repairs (phone photos are fine), ideally before/after pairs
 - A larger copy of the Super Cobbler badge logo, if he has one
 - Saturday hours, if he opens
+
+preview: https://super-cobbler-moonah--wattle-previews.netlify.app
