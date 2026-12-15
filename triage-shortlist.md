@@ -2681,3 +2681,11 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: sam@timberwoodnsw.com (on http://www.timberwoodnsw.com/contact.html)
 - YP: https://www.yellowpages.com.au/lidster-nsw/bpp/timberwood-pty-ltd-580700003 | phone 0403 097 097 | years ? | hours: none on YP
 - search: fencing-contractors:orange-nsw | swept 2026-12-15
+
+### John Vann Plumbing — Red Cliffs, VIC 3496
+- status: rejected: no ABN match or hours, only 4 thin pages
+- dated score: 11 (no viewport (not mobile), © 2014, no https, table layout, font/center/frames, weebly)
+- site: http://johnvannplumbing.weebly.com
+- email: ejvann@bigpond.com.au (on http://johnvannplumbing.weebly.com)
+- YP: https://www.yellowpages.com.au/red-cliffs-vic/bpp/john-vann-plumbing-580475461 | phone 0408 502 683 | years ? | hours: none on YP
+- search: plumbers-gasfitters:mildura-vic | swept 2026-12-15
