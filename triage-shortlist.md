@@ -2657,3 +2657,11 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: jenny@jjsholidaycottages.com.au (on http://www.jjsholidaycottages.com.au)
 - YP: https://www.yellowpages.com.au/castletown-wa/bpp/jjs-cottages-580909988 | phone (08) 9071 4197 | years ? | hours: none on YP
 - search: hairdressers:esperance-wa | swept 2026-12-15
+
+### Lincoln Locksmiths — Port Lincoln, SA 5606
+- status: to check
+- dated score: 6 (© 2015, no https, generator: WordPress 4.2.34)
+- site: http://www.lincolnlocksmiths.com.au
+- email: lincolnlocksmiths@bigpond.com (on http://www.lincolnlocksmiths.com.au)
+- YP: https://www.yellowpages.com.au/port-lincoln-sa/bpp/lincoln-locksmiths-580279165 | phone 0439 508 070 | years ? | hours: none on YP
+- search: locksmiths:port-lincoln-sa | swept 2026-12-15
