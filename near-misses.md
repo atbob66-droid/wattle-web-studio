@@ -12,6 +12,15 @@ Approved section; `no` entries move to Rejected and are never suggested again.
 
 ## Waiting for Robert
 
+### Walk With Me, Pets — Buderim, QLD
+- website: https://www.walkwithmepets.com.au
+- email: walkwithmepets4556@gmail.com (published on https://www.walkwithmepets.com.au/contact-us and footer of every page)
+- trade: dog walking, pet/home sitting, boarding, grooming   score if built: 4
+- fails only: still trading — Active ABN 29 398 562 470 (business name "WALK WITH ME PETS", QLD 4556, sole trader, checked 2026-12-16), but no opening hours published anywhere (site says "available 365 days"; YP has none), no dated reviews or posts found
+- passes: unfinished template (placeholder address "123 Anywhere Street, London" and a leaked "[siteorigin_widget]" shortcode on the home page), © 2017, WordPress 5.6, WAF blocks default curl; 6 pages with services, rates, about, testimonials, gallery, phone
+- found: 2026-12-16
+- decision: ?
+
 ### Timberwood Pty Ltd — Orange, NSW
 - website: http://www.timberwoodnsw.com
 - email: sam@timberwoodnsw.com (published on http://www.timberwoodnsw.com/contact.html)

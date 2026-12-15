@@ -2691,7 +2691,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: plumbers-gasfitters:mildura-vic | swept 2026-12-15
 
 ### Cutting Edge Electrical & Instrumentation — warragul-vic
-- status: to check
+- status: rejected: responsive Weebly site, © 2025, not clearly dated
 - dated score: 4 (© 2025, table layout, font/center/frames, jquery 1.8, weebly)
 - site: https://www.cuttedge.com.au/
 - email: info@cuttedge.com.au (on https://www.cuttedge.com.au/)
@@ -2699,7 +2699,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: electricians-electrical-contractors:warragul-vic | swept 2026-12-15
 
 ### Walk With Me Pets — Buderim, QLD 4556
-- status: to check
+- status: near-miss
 - dated score: 3 (© 2017, jquery 1.12, gen: WordPress 5.6.24, few photos)
 - site: https://www.walkwithmepets.com.au
 - email: walkwithmepets4556@gmail.com (on https://www.walkwithmepets.com.au)
