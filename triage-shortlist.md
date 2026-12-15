@@ -2705,3 +2705,11 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: walkwithmepets4556@gmail.com (on https://www.walkwithmepets.com.au)
 - YP: https://www.yellowpages.com.au/buderim-qld/bpp/walk-with-me-pets-580501004 | phone 0403 210 841 | years ? | hours: none on YP
 - search: pet-grooming:gympie-qld | swept 2026-12-15
+
+### Dasec Pty Ltd — Regents Park, NSW 2143
+- status: to check
+- dated score: 3 (© 2015)
+- site: https://dasec.com.au/
+- email: info@dasec.com.au (on https://dasec.com.au/)
+- YP: https://www.yellowpages.com.au/regents-park-nsw/bpp/dasec-pty-ltd-580528289 | phone (02) 9645 2500 | years ? | hours: Mon - Fri 8:00 am - 5:00 pm; Sat - Sun Closed
+- search: sewing-machine-repairs:lithgow-nsw | swept 2026-12-15
