@@ -115,6 +115,10 @@ ul{padding-left:1.2em}
   .tag{left:10px;bottom:10px;font-size:.85rem;padding:.55rem .8rem .55rem 1.9rem}
   .hero-btns .btn{flex:1 1 100%}
 }
+@media (max-width:560px){
+  .hero-photo img{aspect-ratio:2/1}
+  .hero-btns{margin:1.1rem 0 1rem}
+}
 
 /* service tickets (the one card grid) */
 .svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:1.25rem;margin-top:var(--s4)}
@@ -125,6 +129,15 @@ ul{padding-left:1.2em}
 .svc p{margin:0;font-size:.98rem;color:var(--muted);line-height:1.5}
 .svc .more{display:inline-flex;align-items:center;gap:.3rem;margin-top:.5rem;font-weight:700;color:var(--blue);font-size:.95rem}
 .svc:hover .more{text-decoration:underline}
+@media (max-width:560px){
+  .svc-grid{gap:.9rem}
+  .svc{grid-template-columns:72px 1fr;gap:.85rem;padding:1rem 1.15rem 1rem 1.05rem}
+  .svc img{width:72px;height:72px}
+  .svc .ticket-no{letter-spacing:.1em;font-size:.76rem}
+  .svc h3{margin:.3rem 0 .2rem}
+  .svc p{font-size:.94rem;line-height:1.45}
+  .svc .more{margin-top:.35rem}
+}
 
 /* split layouts */
 .split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,5vw,4.5rem);align-items:center}
@@ -192,7 +205,7 @@ ul{padding-left:1.2em}
 .work img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:5px;max-width:320px;margin-inline:auto}
 .work figcaption{font-size:.9rem;line-height:1.4;padding:.55rem .3rem 0;color:var(--muted)}
 .work.tall img{aspect-ratio:3/4}
-@media (max-width:560px){.work{grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem}.work figcaption{font-size:.84rem}}
+@media (max-width:560px){.work{grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem}.work figcaption{font-size:.84rem}.work:not(.tall)>li:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - .35rem)}}
 
 .gal-group{padding-top:var(--s5)}
 .gal-group:first-child{padding-top:0}

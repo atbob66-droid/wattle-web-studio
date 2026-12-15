@@ -15,8 +15,8 @@
 $50 setup (promo until 31 December) + $29/month: a one-man shop that won't want to deal with hosting, and he can send new hours or photos to update.
 
 ## Self-review (1–5 after fixes)
-- first impression 4, phone first screen 4, typography 5, photos 4, rhythm 4, distinctive 5, better than current 5
-- Lighthouse (phone, site/): performance 96–100, accessibility 100, best practices 100, SEO 100
+- first impression 4, phone first screen 5, typography 5, photos 4, rhythm 5, distinctive 5, better than current 5
+- Lighthouse (phone, site/): performance 98–100, accessibility 100, best practices 100, SEO 100
 
 ## Robert, please check
 - Years: his site says both "32 years" (home) and "33 years" (shoe repair); the new site says "in the trade since 1985" and "more than 23 years in Brisbane" (his words) instead of a count.
@@ -31,3 +31,4 @@ $50 setup (promo until 31 December) + $29/month: a one-man shop that won't want 
 - Saturday hours, if he opens
 
 preview: https://super-cobbler-moonah--wattle-previews.netlify.app
+polished: 2026-12-16 (Lighthouse phone: perf 98-100 / a11y 100 / bp 100 / seo 100)
