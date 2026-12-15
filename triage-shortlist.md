@@ -2649,3 +2649,11 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: auto@classlocks.com.au (on https://www.classlocks.com.au/contact-class-locksmiths/)
 - YP: https://www.yellowpages.com.au/fyshwick-act/bpp/class-locksmiths-579719942 | phone (02) 6280 6611 | years 49 | hours: Mon - Fri 8:30 am - 5:00 pm; Sat 9:00 am - 12:00 pm; Sun Open 24 Hours
 - search: locksmiths:mitchell-act | swept 2026-12-15
+
+### JJ'S Cottages — Castletown, WA 6450
+- status: rejected: © 2021 site, only weak dated signals, no trading evidence checked (holiday cottages)
+- dated score: 3 (© 2021, no https, jquery 1.11)
+- site: http://www.jjsholidaycottages.com.au
+- email: jenny@jjsholidaycottages.com.au (on http://www.jjsholidaycottages.com.au)
+- YP: https://www.yellowpages.com.au/castletown-wa/bpp/jjs-cottages-580909988 | phone (08) 9071 4197 | years ? | hours: none on YP
+- search: hairdressers:esperance-wa | swept 2026-12-15
