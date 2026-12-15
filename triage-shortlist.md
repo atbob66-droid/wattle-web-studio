@@ -2609,3 +2609,43 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: allstatelocksmiths71@gmail.com (on https://www.allstatelocksmiths.com.au)
 - YP: https://www.yellowpages.com.au/thompson-beach-sa/bpp/all-state-locksmiths-579732254 | phone 0403 868 697 | years ? | hours: Mon - Sun Open 24 Hours
 - search: locksmiths:kadina-sa | swept 2026-12-14
+
+### D J Hogan Electrical Contractors — Uralla, NT 0852
+- status: to check
+- dated score: 7 (no viewport (not mobile), © 2014, no https)
+- site: http://www.djhogan.net
+- email: djhogan@bigpond.com (on http://www.djhogan.net)
+- YP: https://www.yellowpages.com.au/uralla-nt/bpp/d-j-hogan-electrical-contractors-579721487?lid=1002194767920 | phone (08) 8986 0011 | years 28 | hours: Mon - Fri Open 24 Hours; Sat - Sun Closed
+- search: electricians-electrical-contractors:katherine-nt | swept 2026-12-15
+
+### Traditional Signs — Nutgrove, QLD 4352
+- status: to check
+- dated score: 7 (no viewport (not mobile), no © year, no https, table layout, font/center/frames, gen: NetObjects Fusion MX for Windows)
+- site: http://www.traditionalsigns.com
+- email: ian@traditionalsigns.com (on http://www.traditionalsigns.com/html/contact_us.html)
+- YP: https://www.yellowpages.com.au/nutgrove-qld/bpp/traditional-signs-580287511 | phone 0407 928 292 | years ? | hours: Mon - Thu 8:00 am - 7:00 pm; Fri 8:00 am - 5:00 pm; Sat - Sun Closed
+- search: engravers:dalby-qld | swept 2026-12-15
+
+### Ring Road Mobile Auto Electrical Service P/L — Ravenhall, VIC 3023
+- status: to check
+- dated score: 5 (no viewport (not mobile), no © year, no https, table layout)
+- site: http://www.ringroadmobileautoelectrical.com.au
+- email: ringroad@tpg.com.au (on http://www.ringroadmobileautoelectrical.com.au)
+- YP: https://www.yellowpages.com.au/ravenhall-vic/bpp/ring-road-mobile-auto-electrical-service-p-l-580384526 | phone (03) 8390 5820 | years ? | hours: none on YP
+- search: auto-electricians:kyneton-vic | swept 2026-12-15
+
+### Milne Painting & Decorating — Broken Hill, NSW 2880
+- status: to check
+- dated score: 4 (no viewport (not mobile), no © year, no https)
+- site: http://www.milnepainters.com.au
+- email: wayne@milnepainters.com.au (on http://www.milnepainters.com.au)
+- YP: https://www.yellowpages.com.au/broken-hill-nsw/bpp/milne-painting-decorating-580716288 | phone 0417 775 887 | years ? | hours: none on YP
+- search: painters-decorators:broken-hill-nsw | swept 2026-12-15
+
+### CLASS Locksmiths — Fyshwick, ACT 2609
+- status: to check
+- dated score: 3 (© 2015, gen: Site Kit by Google 1.187.0)
+- site: https://www.classlocks.com.au/
+- email: auto@classlocks.com.au (on https://www.classlocks.com.au/contact-class-locksmiths/)
+- YP: https://www.yellowpages.com.au/fyshwick-act/bpp/class-locksmiths-579719942 | phone (02) 6280 6611 | years 49 | hours: Mon - Fri 8:30 am - 5:00 pm; Sat 9:00 am - 12:00 pm; Sun Open 24 Hours
+- search: locksmiths:mitchell-act | swept 2026-12-15
