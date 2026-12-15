@@ -1,4 +1,4 @@
-**Today's safe sending number (2026-12-15): 2 new emails (halved after bounces) — week 2 of warm-up; 2 pitch + 12 follow-up drafts waiting, 2 follow-ups sent so far today (Ray Tobin, Burgess, 02:38 UTC).**
+**Today's safe sending number (2026-12-16): 2 new emails (halved after bounces) — week 2 of warm-up; 2 pitch + 12 follow-up drafts waiting, 2 follow-ups sent on 12-15 (Ray Tobin, Burgess).**
 # TODO — things only Robert can do
 Tick a box (`[x]`) when done; agents read this file. Newest items at the top.
 
