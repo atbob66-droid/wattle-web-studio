@@ -12,6 +12,15 @@ Approved section; `no` entries move to Rejected and are never suggested again.
 
 ## Waiting for Robert
 
+### Timberwood Pty Ltd — Orange, NSW
+- website: http://www.timberwoodnsw.com
+- email: sam@timberwoodnsw.com (published on http://www.timberwoodnsw.com/contact.html)
+- trade: timber fencing, gates, retaining walls, carpentry   score if built: 4
+- fails only: still trading — hours (Mon–Fri 8am–6pm) published on their contact page, but the ABN on their footer (28 237 482 760) is registered to "The trustee for the Canora Family Trust" (NSW 2800, Active) with no Timberwood trading name shown, so the ABN match is ambiguous; no dated reviews/posts found
+- passes: no viewport (not mobile), no HTTPS, IE5-era Spry layout (2010s template), dated; 8+ pages with photos, services and testimonials (undated)
+- found: 2026-12-15
+- decision: ?
+
 ### All Spraying Smash Repairs — Cannonvale, QLD
 - website: http://allspraying.com.au/
 - email: info@allspraying.com.au (published on http://allspraying.com.au/contact/)
