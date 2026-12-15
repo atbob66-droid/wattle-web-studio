@@ -18,6 +18,7 @@ $299 + $29/month (currently $50 setup until 31 December): a small family worksho
 - first impression 4, phone first screen 5, typography 5, photos 4, rhythm 4, distinctive 4, better than current 5
 - Lighthouse (phone, site/): performance 95–100 (gallery 95, others 98–100), accessibility 100, best practices 100, SEO 100
 - Fixed after first look: dead gap under the hero, blurry full-width bookcase crop (photos now never shown wider than ~700px), hero label wrapping on phones, long footer on phones, call bar leaving a pale strip under the footer
+- Polish 2026-12-15: kitchen and cabinetry photo grids on phones are now one feature photo + a 2-up grid (was 9 and 6 full-width photos stacked; each page ~1,000px shorter)
 
 ## Robert, please check
 - Hours (Mon–Thu 8–4, Fri 8–1) come from Yellow Pages, not their own site.
@@ -26,3 +27,4 @@ $299 + $29/month (currently $50 setup until 31 December): a small family worksho
 - ABN is public on the ABR but not published on their site, so it's left off the footer.
 
 preview: https://bayswater-cabinets-bayswater--wattle-previews.netlify.app
+polished: 2026-12-15 (Lighthouse phone: perf 98-100 / a11y 100 / bp 100 / seo 100)
