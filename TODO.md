@@ -1,4 +1,4 @@
-**Today's safe sending number (2026-12-16): 2 new emails (halved after bounces) — week 2 of warm-up; 0 pitch + 10 follow-up drafts waiting, 8 sent so far today (3 pitches + 5 follow-ups, over the number).**
+**Today's safe sending number (2026-12-16): 2 new emails (halved after bounces) — week 2 of warm-up; 0 pitch + 4 follow-up drafts waiting, 14 sent today (3 pitches + 11 follow-ups, well over the number).**
 # TODO — things only Robert can do
 Tick a box (`[x]`) when done; agents read this file. Newest items at the top.
 
