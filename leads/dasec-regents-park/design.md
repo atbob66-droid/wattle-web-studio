@@ -33,3 +33,5 @@ $50 setup (promotion until 31 December) + $29/month: a big machine catalogue and
 - Photos of their Regents Park showroom/workshop, team and installs at customers (none on their current site).
 - A higher-resolution logo (theirs is 256 px wide).
 - Copies of the brochure and parts-list PDFs (or permission to move them) for launch.
+
+preview: https://dasec-regents-park--wattle-previews.netlify.app
