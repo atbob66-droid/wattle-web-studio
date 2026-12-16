@@ -30,4 +30,6 @@ $299 + $29/month (promo $50 setup until 31 December): a busy workshop with a 201
 - Newer and larger photos of recent kitchens and commercial jobs (current ones are from the 2011 site, 472px wide)
 - A photo of the showroom or workshop, and of Charles and Adrian if they're happy to be pictured
 
+polished: 2026-12-17 (Lighthouse phone: perf 95-99 / a11y 100 / bp 100 / seo 100) — phone service cards compact (photo beside text, home ~2,000px shorter), hero facts 2-up on phones, smaller flat-pack drawing on phones, footer page links 2 columns, no white strip under the footer on phones
+
 preview: https://acs-interiors-airport-west--wattle-previews.netlify.app
