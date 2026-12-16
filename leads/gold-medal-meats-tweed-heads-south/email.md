@@ -1,4 +1,4 @@
-- status: follow-up drafted
+- status: followed up
 - to: goldmedalmeats@hotmail.com
 - drafted: 2026-12-09
 - draft id: r-8088077573547612240
@@ -7,3 +7,5 @@
 - follow-up: drafted 2026-12-16 (draft id r-6138960659280837098)
 
 Pitch drafted with promotion paragraph ($50 setup until 31 December); email decoded from their contact page 2026-12-05; preview 200.
+
+Follow-up sent by Robert 2026-12-16 07:03 UTC (seen in Sent folder).

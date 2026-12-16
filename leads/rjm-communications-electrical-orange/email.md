@@ -1,4 +1,4 @@
-- status: follow-up drafted
+- status: followed up
 - to: admin_rjm@rjmcoms.com.au
 - drafted: 2026-12-07
 - draft id: r1009840958629294572
@@ -7,3 +7,5 @@
 - follow-up: drafted 2026-12-14 (draft id r6010380598890265170)
 
 Pitch drafted; email re-checked on https://www.rjmcoms.com.au/contact.html on 2026-12-07; preview returns 200 with label. Note: Juno flagged address/hours/licence for Robert in design.md ("Robert, please check").
+
+Follow-up sent by Robert 2026-12-16 07:03 UTC (seen in Sent folder).

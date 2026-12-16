@@ -1,9 +1,9 @@
-- status: drafted
+- status: sent
 - to: info@dasec.com.au
 - drafted: 2026-12-16
 - draft id: r6255160142460612509
 - subject: We built Dasec a new website (free to look at)
-- sent: (filled in when Robert sends it)
+- sent: 2026-12-16 07:03 UTC (Gmail thread 1a27c57be57f91cc)
 - follow-up: (date drafted / sent)
 
 Hi there,

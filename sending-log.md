@@ -27,3 +27,4 @@ Warm-up for robert@wattlewebstudio.com. Counts come from the Gmail Sent folder
 - 2026-12-12: A.B.S. Fabrications (dcomemo@mail.com) bounced, address not found (free mail.com address on their site is dead). Second bounce in 5 days: slow down, today's number halved again to 2.
 - 2026-12-12: Top Dogs of Somerville pitch (andrea@somervilletopdogs.com.au) accepted, then a forwarding bounce arrived: their domain forwards to clareoc@bigpond.com, which doesn't exist (550 5.1.1, recipient-side). Not a reputation issue, but third bounce-type event in 5 days: keep today's number halved.
 | 2026-12-15 | 0 | 2 | 0 | Robert sent follow-ups to Ray Tobin Signs and Burgess Signs at 02:38 UTC (seen in Sent folder) |
+| 2026-12-16 | 3 | 5 | 0 | 07:03 UTC Robert sent pitches to McMahon Builders, Super Cobbler, Dasec and follow-ups to RJM Communications, Finglinna, Schier, Oceanside, Gold Medal Meats (seen in Sent folder) |
