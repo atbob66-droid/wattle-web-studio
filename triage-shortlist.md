@@ -2713,3 +2713,11 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: info@dasec.com.au (on https://dasec.com.au/)
 - YP: https://www.yellowpages.com.au/regents-park-nsw/bpp/dasec-pty-ltd-580528289 | phone (02) 9645 2500 | years ? | hours: Mon - Fri 8:00 am - 5:00 pm; Sat - Sun Closed
 - search: sewing-machine-repairs:lithgow-nsw | swept 2026-12-15
+
+### Rusty Ford Wreckers — Campbellfield, VIC 3061
+- status: rejected: no ABN, hours or dated trading evidence on site or YP; personal gmail address
+- dated score: 4 (no © year, font/center/frames, jquery 1.8, weebly, few photos)
+- site: https://www.rustyfordwreckers.com.au/contact.html
+- email: xafalcongt@gmail.com (on https://www.rustyfordwreckers.com.au/contact.html)
+- YP: https://www.yellowpages.com.au/campbellfield-vic/bpp/rusty-ford-wreckers-580963590 | phone 0427 318 701 | years ? | hours: none on YP
+- search: auto-electricians:seymour-vic | swept 2026-12-16
