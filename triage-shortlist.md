@@ -2729,3 +2729,11 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: john@jjsconcretelimestone.com.au (on http://jjsconcretelimestone.com.au/contact-us/)
 - YP: https://www.yellowpages.com.au/mundaring-wa/bpp/jjs-concrete-limestone-580922086 | phone 0400 247 838 | years ? | hours: none on YP
 - search: concrete-contractors:northam-wa | swept 2026-12-16
+
+### Lee & Golding Electrical Pty Ltd — Irymple, VIC 3498
+- status: to check
+- dated score: 3 (no © year, jquery 1.7, generator: WordPress 4.8.25)
+- site: https://www.leegolding.com.au/
+- email: admin@leegolding.com.au (on https://www.leegolding.com.au/)
+- YP: https://www.yellowpages.com.au/irymple-vic/bpp/lee-golding-electrical-pty-ltd-580306220 | phone (03) 5024 7155 | years 14 | hours: none on YP
+- search: electricians-electrical-contractors:mildura-vic | swept 2026-12-16
