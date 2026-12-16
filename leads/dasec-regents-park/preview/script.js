@@ -1,0 +1,2 @@
+(function(){var b=document.querySelector('.menu-btn'),n=document.getElementById('site-nav');if(b&&n){b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&n.classList.contains('open')){n.classList.remove('open');b.setAttribute('aria-expanded','false');b.focus();}});}
+var t=(location.search.match(/[?&]type=(\w+)/)||[])[1];if(t){var r=document.querySelector('input[data-type="'+t+'"]');if(r)r.checked=true;}})();

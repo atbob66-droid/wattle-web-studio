@@ -136,6 +136,21 @@ def cta_band(title="Talk to a specialist", text="Tell us what you make and what 
 
 # ---------- products ----------
 P = json.load(open(HERE / "products2.json", encoding="utf-8"))
+# descriptions from the text of their industry pages (name line, then description line)
+import glob as _g
+DESC = {}
+for _f in _g.glob(str(HERE / "notes" / "services-view_*.md")):
+    _ls = Path(_f).read_text(encoding="utf-8").split("IMAGES:")[0].splitlines()
+    if "Category" not in " ".join(_ls):
+        continue
+    _i = [n for n, l in enumerate(_ls) if "Category" in l][0] + 2
+    while _i + 1 < len(_ls):
+        if _ls[_i].strip():
+            DESC.setdefault(_ls[_i].strip(), _ls[_i + 1].strip())
+        _i += 2
+for _k, _v in P.items():
+    if not _v.get("desc") and _k in DESC:
+        _v["desc"] = DESC[_k]
 # merges / fixes
 P["Dürkopp Adler 867-70-M"]["ind"] += P.pop("Dürkopp Adler 867-70")["ind"]
 P["SMRE SM-200-SA"]["ind"] += P.pop("SMRE SM-200")["ind"]
@@ -189,13 +204,13 @@ INDUSTRIES = [
  ("filtration", "Filtration", "Produce high-performance filtration products with greater accuracy and efficiency, from welding stations to CNC and robotic sewing units."),
  ("footwear", "Footwear", "Machines designed specifically for footwear: post-bed and flat-bed shoe stitching, pattern sewing and digital cutting, for consistent quality and more capacity."),
  ("leather-industries", "Leather industries", "Advanced cutting, sewing and automation for leather goods: better productivity, less waste and consistently premium results."),
- ("marine", "Marine", "Marine covers, clears and upholstery produced with greater precision, efficiency and consistency, including “invisible” welds in clear PVC."),
+ ("marine", "Marine", "Navigate ahead of the competition with manufacturing solutions designed specifically for the marine industry: marine products made with greater precision, efficiency and consistency."),
  ("medical", "Medical manufacturing", "Technology solutions and technical support for healthcare product manufacturers, including Solid State and traditional HF welding technologies."),
  ("safety", "Safety", "When safety is your product, there’s no room for compromise. Reproducible safety seams, cargo restraints and protective products made with precision and confidence."),
- ("shade-systems", "Shade systems", "Manufacture custom shade sails and structures efficiently, with long-arm triple-feed sewing and digital cutting."),
- ("transport", "Transport", "Transport seating, upholstery, curtains and tarpaulins produced more efficiently and consistently, with sewing, welding and cutting under one roof."),
- ("upholstery", "Upholstery", "Precision, efficiency and consistency across a wide range of upholstery work, from decorative stitching to heavy furniture seams."),
- ("yacht-sails", "Yacht sails", "Stay competitive with heavy-duty zigzag and triple-feed machines and cutting plotters for precision sail production."),
+ ("shade-systems", "Shade systems", "Transform the way you manufacture shade systems with solutions designed to maximise productivity and quality, and deliver custom shade structures efficiently with outstanding results."),
+ ("transport", "Transport", "Keep your transport manufacturing moving forward: produce transport seating, upholstery and specialised products more efficiently and consistently."),
+ ("upholstery", "Upholstery", "Improve productivity and quality with upholstery manufacturing solutions designed for precision, efficiency and consistency, across a wide range of upholstery applications."),
+ ("yacht-sails", "Yacht sails", "Stay competitive with advanced manufacturing solutions designed for precision yacht sail production, improving efficiency, consistency and overall performance."),
 ]
 
 def pdf_url(p):
@@ -317,7 +332,7 @@ home += f'''<section class="hero"><div class="wrap hero-in">
 <div>
 <p class="kicker">Our location</p>
 <h2>3 Gunya Street, Regents Park</h2>
-<p>Head office, showroom and workshop in Sydney’s west. Victorian office on {VIC}, with specialist partners in South East Queensland, North Queensland, South Australia, Western Australia, New Zealand and Fiji.</p>
+<p>Our head office is in Sydney’s west, with a Victorian office on {VIC}, with specialist partners in South East Queensland, North Queensland, South Australia, Western Australia, New Zealand and Fiji.</p>
 <ul class="info-list">
 <li>{ic("clock")}<span>Monday to Friday, 8am–5pm</span></li>
 <li>{ic("phone")}<a href="{TEL}">{PHONE}</a></li>
@@ -458,7 +473,7 @@ s += f'''<section class="section"><div class="wrap split split-wide">
 <p>We connect with leading brands and experts so our people receive the latest training across every part of the business: internal knowledge sharing, on-the-job operator training, in-house workshops and education days.</p>
 <p>Where it’s needed, installation and operator training are listed on your quotation, so your staff learn to use the equipment properly from day one.</p>
 <ul class="ticks">
-<li>{ic("check")}<span>Installation and positioning at your site</span></li>
+<li>{ic("check")}<span>Installation of new equipment at your site</span></li>
 <li>{ic("check")}<span>Operator training on your own materials</span></li>
 <li>{ic("check")}<span>Machine set-up and testing with your samples and threads before delivery</span></li>
 </ul>
@@ -470,8 +485,9 @@ pages["service.html"] = s
 # ---------- about ----------
 TIMELINE = [
  ("1861", "Dürkopp designs his first sewing machine."),
- ("1867", "Dürkopp and Schmidt start their own company in Bielefeld, Germany. Koch &amp; Co, meanwhile, builds the Adler name in industrial sewing."),
+ ("1867", "Dürkopp and Schmidt start their own company in Bielefeld, Germany."),
  ("1880", "19 Bielefeld companies are making sewing machines, sold all over Europe."),
+ ("c.1900", "Dürkopp moves into bicycles, then cars and trucks. Koch &amp; Co concentrates on industrial sewing, and its Adler brand becomes known worldwide for special sewing machines."),
  ("1920", "Kochs Adler Nähmaschinenwerke stops making bicycles to concentrate on special sewing machines."),
  ("1960s", "Dürkoppwerke also focuses on industrial sewing machines and conveyor systems."),
  ("1964", "Dasec opens its doors in Sydney."),
@@ -490,7 +506,7 @@ a += f'''<section class="section"><div class="wrap split split-wide">
 <p>As a highly accredited Dürkopp Adler specialist and the sole distributor in the Oceania region, we can meet your needs with this market-leading range. Our team is committed to finding the right solution for your specific needs, and to making sure the machinery we supply stands the test of time.</p>
 <p>Our customers appreciate our service because we’re passionate and stop at nothing to make sure they get the right product to help their business become more efficient and successful.</p>
 </div>
-<figure class="md"><span class="rivets" aria-hidden="true"></span>{img("images/sam-caudo-managing-director.jpg", "Sam Caudo, Managing Director of Dasec, beside a Dürkopp Adler machine", 250, 196)}<figcaption><strong>Sam Caudo</strong>Managing Director</figcaption></figure>
+<figure class="md"><span class="rivets" aria-hidden="true"></span>{img("images/sam-caudo-managing-director.jpg", "Sam Caudo, Managing Director of Dasec, beside a Dürkopp Adler machine", 250, 184)}<figcaption><strong>Sam Caudo</strong>Managing Director</figcaption></figure>
 </div></section>
 
 <section class="section bg-paper"><div class="wrap three">
@@ -501,7 +517,7 @@ a += f'''<section class="section"><div class="wrap split split-wide">
 
 <section class="section" id="durkopp-adler"><div class="wrap">
 <div class="section-head"><p class="kicker">The Dürkopp Adler brand</p><h2>Two Bielefeld rivals, one world-class name</h2>
-<p class="muted">In the mid-1800s the industrial revolution turned Bielefeld into a major textiles centre. Imported sewing machines were expensive and hard to service, so two mechanics, Baer and Koch, started the city’s first sewing machine factory. Their apprentices and rivals went on to build Dürkopp Adler.</p></div>
+<p class="muted">In the mid-1800s the industrial revolution turned Bielefeld into a major textiles centre. Imported sewing machines were expensive and hard to service, so two mechanics, Baer and Koch, started the city’s first sewing machine factory. Koch’s company, and the mechanic Dürkopp who once worked there, became the two names behind Dürkopp Adler.</p></div>
 <ol class="timeline">{"".join(f'<li{" class=\"tl-dasec\"" if y == "1964" else ""}><span class="tl-year">{y}</span><p>{t}</p></li>' for y, t in TIMELINE)}</ol>
 <p class="pull center-text">Dürkopp Adler AG, Bielefeld, Germany: proudly imported, distributed and supported by Dasec Pty Limited for over 40 years.</p>
 </div></section>
@@ -568,7 +584,7 @@ c += f'''<section class="section"><div class="wrap contact-grid">
 </div>
 <p><label for="f-address">Address or suburb (for on-site service)</label><input id="f-address" name="address" autocomplete="street-address"></p>
 <div class="row2">
-<p><label for="f-model">Machine model number</label><input id="f-model" name="model" placeholder="e.g. 867-190020"></p>
+<p><label for="f-model">Machine model number</label><input id="f-model" name="model" placeholder="e.g. 867-M"></p>
 <p><label for="f-serial">Serial number</label><input id="f-serial" name="serial"></p>
 </div>
 <p><label for="f-msg">How can we help? *</label><textarea id="f-msg" name="message" rows="6" required></textarea></p>
