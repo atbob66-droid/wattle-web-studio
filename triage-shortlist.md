@@ -2745,3 +2745,19 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: joe@jaghomes.com.au (on http://www.jaghomes.com.au)
 - YP: https://www.yellowpages.com.au/nicholls-act/bpp/jag-quality-homes-580516925 | phone 0418 630 500 | years 36 | hours: none on YP
 - search: builders-building-contractors:belconnen-act | swept 2026-12-16
+
+### C J Bell Pty Ltd — Clinton, QLD 4680
+- status: rejected: responsive Bootstrap site, not clearly dated; no ABN/dated trading evidence on site
+- dated score: 4 (© 2016, no https)
+- site: http://www.cjbell.com.au
+- email: admin@cjbell.com.au (on http://www.cjbell.com.au)
+- YP: https://www.yellowpages.com.au/clinton-qld/bpp/c-j-bell-pty-ltd-580628057 | phone 0408 661 344 | years 26 | hours: Sun Closed
+- search: builders-building-contractors:biloela-qld | swept 2026-12-16
+
+### Coastal Homes Gladstone — Gladstone Central, QLD 4680
+- status: rejected: responsive HTTPS site with 2024 content, not dated enough
+- dated score: 3 (© 2015)
+- site: https://www.coastalhomesgladstone.com.au/
+- email: coastalhomesglad1@bigpond.com (on https://www.coastalhomesgladstone.com.au/contact.html)
+- YP: https://www.yellowpages.com.au/gladstone-central-qld/bpp/coastal-homes-gladstone-579719474 | phone (07) 4978 0222 | years ? | hours: Mon - Thu 9:00 am - 4:00 pm; Fri 9:00 am - 2:00 pm; Sat - Sun 10:00 am - 3:00 pm
+- search: builders-building-contractors:biloela-qld | swept 2026-12-16
