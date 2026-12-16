@@ -26,4 +26,6 @@ $299 + $29/month (currently $50 setup until 31 December): a small family gallery
 - "Seventeen years" on their home page is stale; the new site says "custom framers since 1995" (from their Framing page).
 - Photos are small (300–1280px, from 2013), so they're shown in frames at modest sizes. Newer, larger photos of the gallery and current exhibitions would lift it further.
 
+- polished: 2026-12-16 (Lighthouse phone: perf 94-99 / a11y 100 / bp 100 / seo 100): artists 'how it works' steps put the number beside the heading on phones; printing paper list tighter on phones; footer page links in 2 columns and no white strip under the footer on phones; hero wall label simplified to 'Inside the gallery / Main North Road, Clare'
+
 preview: https://blackman-gallery-clare--wattle-previews.netlify.app

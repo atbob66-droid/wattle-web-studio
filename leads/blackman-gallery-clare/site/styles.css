@@ -272,7 +272,16 @@ p { margin: 0 0 var(--s2); }
 @media (max-width: 760px) {
   .call-bar { display: flex; align-items: center; justify-content: center; gap: .6rem; position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; min-height: 56px; background: var(--pink); color: #fff; font-weight: 600; text-decoration: none; box-shadow: 0 -4px 16px rgba(0,0,0,.18); }
   .call-bar:hover { color: #fff; background: var(--pink-dk); }
-  body { padding-bottom: 56px; }
+  .site-foot { padding-bottom: calc(var(--s4) + 56px); }
+  .foot-links { grid-template-columns: 1fr 1fr; column-gap: var(--s3); }
+  .steps { gap: var(--s3); }
+  .steps li { display: grid; grid-template-columns: auto 1fr; column-gap: .9rem; align-items: center; padding-top: var(--s2); }
+  .steps li .step-n { margin-bottom: 0; }
+  .steps li h3 { margin: 0; }
+  .steps li p { grid-column: 1 / -1; margin-top: .5rem; }
+  .papers li { padding: .85rem 0; }
+  .papers p { font-size: .94rem; line-height: 1.55; }
+  .paper-groups { gap: var(--s4); }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 .contact-info .facts { margin-top: 0; }
