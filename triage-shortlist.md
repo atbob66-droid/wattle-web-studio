@@ -1,4 +1,4 @@
-# Triage shortlist
+- status: rejected: no published hours, reviews or dated trading evidence; ABN match unconfirmed
 
 Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and changes its status line to `lead saved`, `near-miss` or `rejected: <reason>`.
 
@@ -2721,3 +2721,11 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: xafalcongt@gmail.com (on https://www.rustyfordwreckers.com.au/contact.html)
 - YP: https://www.yellowpages.com.au/campbellfield-vic/bpp/rusty-ford-wreckers-580963590 | phone 0427 318 701 | years ? | hours: none on YP
 - search: auto-electricians:seymour-vic | swept 2026-12-16
+
+### JJ's Concrete & Limestone — Mundaring, WA 6073
+- status: to check
+- dated score: 5 (© 2015, no https, jquery 1.7, gen: Powered by Visual Composer - drag and drop page builder for WordPress.)
+- site: http://jjsconcretelimestone.com.au
+- email: john@jjsconcretelimestone.com.au (on http://jjsconcretelimestone.com.au/contact-us/)
+- YP: https://www.yellowpages.com.au/mundaring-wa/bpp/jjs-concrete-limestone-580922086 | phone 0400 247 838 | years ? | hours: none on YP
+- search: concrete-contractors:northam-wa | swept 2026-12-16
