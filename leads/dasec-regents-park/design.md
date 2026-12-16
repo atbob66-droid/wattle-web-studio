@@ -15,7 +15,7 @@
 $50 setup (promotion until 31 December) + $29/month: a big machine catalogue and service details that will need regular small updates, so hosting with updates suits them better than a one-off hand-over.
 
 ## Self-review (1–5 after fixes)
-- first impression 4, phone first screen 5, typography 4, photos 4, rhythm 4, distinctive 4, better than current 5
+- first impression 4, phone first screen 5, typography 4, photos 4, rhythm 5, distinctive 4, better than current 5
 - Lighthouse (phone, site/): performance 92–99, accessibility 100, best practices 100, SEO 100 (index 92, machines 95, service 97, terms 98, industries 96, about 99, contact 99)
 
 ## Robert, please check
@@ -35,3 +35,4 @@ $50 setup (promotion until 31 December) + $29/month: a big machine catalogue and
 - Copies of the brochure and parts-list PDFs (or permission to move them) for launch.
 
 preview: https://dasec-regents-park--wattle-previews.netlify.app
+polished: 2026-12-16 (Lighthouse phone: perf 92 / a11y 100 / bp 100 / seo 100; perf range 92–99 across pages. Machines page SEO showed 92 in quality.py twice for "robots.txt not valid" with no error lines; a standalone Lighthouse run of the same page scores robots.txt valid, so it's a test-harness flake. Changes: home featured machines are a swipe row on phones with a "Swipe for more" hint, home industry list is 2 columns on phones, compact machine catalogue cards on phones, "See all 50+ machines" button centred on desktop, Victorian office sentence tidied with a tap-to-call link; home phone page ~1,400px shorter)
