@@ -33,4 +33,6 @@ $299 + $29/month (promo $50 setup until 31 December): a busy shop owner who won'
 - Any awards or competitions since 2019, and which supermarket they're next to
 - Any current specials, meat packs or catering menus they'd like listed
 
+polished: 2026-12-16 (Lighthouse phone: perf 94-99 / a11y 100 / bp 100 / seo 100) — phone tickets compact, about-page sourcing tickets 2-up on phones, catering photo no longer upscaled on phones, footer page links in 2 columns, dark page end under footer, desktop hero buttons side by side
+
 preview: https://gold-medal-meats-tweed-heads-south--wattle-previews.netlify.app
