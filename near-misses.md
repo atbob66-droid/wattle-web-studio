@@ -274,6 +274,15 @@ Approved section; `no` entries move to Rejected and are never suggested again.
 - found: 2026-12-15
 - decision: ?
 
+### Jag Quality Homes — Nicholls, ACT
+- website: http://www.jaghomes.com.au
+- email: joe@jaghomes.com.au (published on http://www.jaghomes.com.au/contact-us.html and footer of every page)
+- trade: residential builder (custom homes, extensions, renovations, heritage)   score if built: 4
+- fails only: still trading — ABN Lookup shows only "JAG QUALITY HOMES PTY LTD." (ABN 88 688 454 024, ACT 2617, Active, checked 2026-12-17), a postcode that doesn't match Nicholls 2913 and an ABN that looks newer than the 1990 business, so the match is ambiguous; no opening hours anywhere (site or Yellow Pages), no dated reviews/posts found
+- passes: no viewport (not mobile), no HTTPS, 2011/2012-era layout and "For Sale" page ("building to commence early 2012"), stray "Affinity Kitchens and Joinery" header, ancient Google Analytics; 7 pages with services, about, testimonials, gallery, licences (ACT/NSW), phone numbers
+- found: 2026-12-17
+- decision: ?
+
 ## Approved (turned into leads)
 
 ## Rejected

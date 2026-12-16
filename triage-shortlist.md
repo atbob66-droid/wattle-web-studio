@@ -2737,3 +2737,11 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: admin@leegolding.com.au (on https://www.leegolding.com.au/)
 - YP: https://www.yellowpages.com.au/irymple-vic/bpp/lee-golding-electrical-pty-ltd-580306220 | phone (03) 5024 7155 | years 14 | hours: none on YP
 - search: electricians-electrical-contractors:mildura-vic | swept 2026-12-16
+
+### Jag Quality Homes — Nicholls, ACT 2913
+- status: near-miss (no hours/dated trading evidence; ABN ambiguous)
+- dated score: 5 (no viewport (not mobile), no © year, no https, jquery 1.4)
+- site: http://www.jaghomes.com.au
+- email: joe@jaghomes.com.au (on http://www.jaghomes.com.au)
+- YP: https://www.yellowpages.com.au/nicholls-act/bpp/jag-quality-homes-580516925 | phone 0418 630 500 | years 36 | hours: none on YP
+- search: builders-building-contractors:belconnen-act | swept 2026-12-16
