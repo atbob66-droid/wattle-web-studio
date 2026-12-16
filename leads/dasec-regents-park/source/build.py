@@ -68,7 +68,7 @@ def head(page, title, desc, extra=""):
     <a class="brand" href="index.html" aria-label="Dasec, home"><img src="images/dasec-logo.png" alt="" width="128" height="40"><span class="brand-sub">Industrial sewing, cutting &amp; welding</span></a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><span class="bars" aria-hidden="true"></span>Menu</button>
     <nav id="site-nav" class="nav" aria-label="Main"><ul>{"".join(f'<li><a href="{h}"' + (' aria-current="page"' if h == page else '') + f'>{t}</a></li>' for h, t in NAV)}</ul></nav>
-    <a class="btn btn-red head-cta" href="{TEL}">{ic("phone")}<span>{PHONE}</span></a>
+    <a class="btn btn-red head-cta" href="{TEL}" aria-label="Call {PHONE}">{ic("phone")}<span>{PHONE}</span></a>
   </div>
 </header>
 <main id="main">
