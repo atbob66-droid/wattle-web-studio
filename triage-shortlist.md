@@ -2723,7 +2723,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: auto-electricians:seymour-vic | swept 2026-12-16
 
 ### JJ's Concrete & Limestone — Mundaring, WA 6073
-- status: to check
+- status: rejected: no dated trading evidence
 - dated score: 5 (© 2015, no https, jquery 1.7, gen: Powered by Visual Composer - drag and drop page builder for WordPress.)
 - site: http://jjsconcretelimestone.com.au
 - email: john@jjsconcretelimestone.com.au (on http://jjsconcretelimestone.com.au/contact-us/)
