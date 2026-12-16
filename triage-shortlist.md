@@ -2731,7 +2731,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: concrete-contractors:northam-wa | swept 2026-12-16
 
 ### Lee & Golding Electrical Pty Ltd — Irymple, VIC 3498
-- status: to check
+- status: rejected: no dated trading evidence (ABN search ambiguous: only a 3500 match, no hours or dated reviews); multi-state contractor with large team
 - dated score: 3 (no © year, jquery 1.7, generator: WordPress 4.8.25)
 - site: https://www.leegolding.com.au/
 - email: admin@leegolding.com.au (on https://www.leegolding.com.au/)
