@@ -2761,3 +2761,19 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: coastalhomesglad1@bigpond.com (on https://www.coastalhomesgladstone.com.au/contact.html)
 - YP: https://www.yellowpages.com.au/gladstone-central-qld/bpp/coastal-homes-gladstone-579719474 | phone (07) 4978 0222 | years ? | hours: Mon - Thu 9:00 am - 4:00 pm; Fri 9:00 am - 2:00 pm; Sat - Sun 10:00 am - 3:00 pm
 - search: builders-building-contractors:biloela-qld | swept 2026-12-16
+
+### Modern Dog Grooming — Tarneit, VIC 3029
+- status: to check
+- dated score: 4 (© 2013, jquery 1.4)
+- site: https://www.moderndoggrooming.com.au/
+- email: toon@moderndoggrooming.com.au (on https://www.moderndoggrooming.com.au/dog-grooming-tarneit-contact.html)
+- YP: https://www.yellowpages.com.au/tarneit-vic/bpp/modern-dog-grooming-580739429 | phone 0466 005 572 | years ? | hours: none on YP
+- search: pet-grooming:castlemaine-vic | swept 2026-12-16
+
+### Electric NT Pty Ltd — Holtze, NT 0829
+- status: to check
+- dated score: 3 (© 2014, gen: WordPress 7.1.5)
+- site: https://www.electricnt.com.au/
+- email: emailus@electricnt.com.au (on https://www.electricnt.com.au/)
+- YP: https://www.yellowpages.com.au/holtze-nt/bpp/electric-nt-pty-ltd-580927642 | phone (08) 8983 1561 | years 28 | hours: Sun Closed
+- search: electricians-electrical-contractors:palmerston-nt | swept 2026-12-16
