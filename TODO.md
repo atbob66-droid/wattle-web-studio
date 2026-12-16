@@ -1,8 +1,8 @@
-**Today's safe sending number (2026-12-16): 2 new emails (halved after bounces) — week 2 of warm-up; 2 pitch + 12 follow-up drafts waiting, 2 follow-ups sent on 12-15 (Ray Tobin, Burgess).**
+**Today's safe sending number (2026-12-16): 2 new emails (halved after bounces) — week 2 of warm-up; 3 pitch + 12 follow-up drafts waiting, 0 sent so far today.**
 # TODO — things only Robert can do
 Tick a box (`[x]`) when done; agents read this file. Newest items at the top.
 
-- [ ] Near misses to review: 29 (open near-misses.md on GitHub, branch main, and set decision: build or no) (draft made)
+- [ ] Near misses to review: 33 (open near-misses.md on GitHub, branch main, and set decision: build or no) (draft made)
 
 - [ ] Top Dogs of Somerville pitch: sent OK to andrea@somervilletopdogs.com.au but their domain forwards to a dead address (clareoc@bigpond.com bounce). Andrea may never have seen it. Nothing to do unless you want to phone them. No re-send. (draft made)
 **Sites per day:** (filled in after the first few days of runs)
