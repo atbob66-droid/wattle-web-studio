@@ -23,6 +23,8 @@ $299 + $29/month (currently $50 setup until 31 December): a one-man trade with a
 - first impression 4, phone first screen 5, typography 5, photos 3 (source photos are 200×150; shown at native size, nothing bigger exists), rhythm 4, distinctive 4, better than current 5
 - Lighthouse (phone, site/): performance 96–99, accessibility 100, best practices 100, SEO 100
 
+- polished: 2026-12-17 (Lighthouse phone: perf 96-99 / a11y 100 / bp 100 / seo 100): home service cards compact on phones with the diamond plaque beside the heading; services 'And the rest' items the same; tighter testimonials and work steps on phones; footer page links in 2 columns and no cream strip under the footer on phones (~1,000px shorter home page)
+
 ## Robert, please check
 - Photos score 3/5 only because every real job photo on their site is a 200×150 thumbnail (the large slider images there are stock and were not used). Better photos from Dennis would lift the site a lot; worth mentioning in the pitch.
 - Hours (Mon–Thu 7–5, Fri 9–5) come from Yellow Pages; they're not on their own site.
