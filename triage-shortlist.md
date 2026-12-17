@@ -2779,7 +2779,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: electricians-electrical-contractors:palmerston-nt | swept 2026-12-16
 
 ### Cube Concrete Design — Prospect Vale, TAS 7250
-- status: to check
+- status: rejected: no ABN found, no hours or dated trading evidence (2026-12-17)
 - dated score: 8 (no viewport (not mobile), no © year, no https, table layout, font/center/frames, weebly)
 - site: http://cubeconcretedesign.weebly.com/
 - email: cubeconcretedesign@gmail.com (on http://cubeconcretedesign.weebly.com/contact.html)
@@ -2787,7 +2787,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: concrete-contractors:george-town-tas | swept 2026-12-17
 
 ### Hanson Plumbing & Gas — geraldton-wa
-- status: to check
+- status: rejected: ABN lookup ambiguous, hours only on non-qualifying directory, no dated evidence (2026-12-17)
 - dated score: 6 (no viewport (not mobile), no © year, table layout, flash)
 - site: https://www.hansonplumbingandgas.com.au/
 - email: hanson.plumbing@bigpond.com (on https://www.hansonplumbingandgas.com.au/)
