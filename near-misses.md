@@ -12,6 +12,15 @@ Approved section; `no` entries move to Rejected and are never suggested again.
 
 ## Waiting for Robert
 
+### Australasian Fencing — Echuca, VIC
+- website: https://www.australasianfencing.com.au
+- email: info@australasianfencing.com.au (published on https://www.australasianfencing.com.au/contact.html and every page footer)
+- trade: commercial/security steel fencing   score if built: 4
+- fails only: still trading — Active ABN 13 620 746 143 (Australasian Fencing Pty Ltd, VIC 3564, checked 2026-12-18), but the only published hours are YP's "Mon-Sun Open 24 Hours" placeholder; no dated reviews/posts found
+- passes: 2000s-era table layout, no viewport (not mobile), no © year, tiny 3-page site; real services, phone, freecall, 18+ project photos
+- found: 2026-12-18
+- decision: ?
+
 ### Walk With Me, Pets — Buderim, QLD
 - website: https://www.walkwithmepets.com.au
 - email: walkwithmepets4556@gmail.com (published on https://www.walkwithmepets.com.au/contact-us and footer of every page)

@@ -2825,3 +2825,11 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: info@fff.com.au (on https://www.fff.com.au/)
 - YP: https://www.yellowpages.com.au/nelson-bay-nsw/bpp/france-family-funerals-581360598 | phone (02) 4058 1960 | years 144 | hours: Mon - Sun Open 24 Hours
 - search: florists:singleton-nsw | swept 2026-12-17
+
+### Australasian Fencing — echuca-vic
+- status: near-miss (Active ABN only; YP "Open 24 Hours" is a placeholder, no dated evidence)
+- dated score: 4 (no viewport (not mobile), no © year, table layout)
+- site: https://www.australasianfencing.com.au:443/
+- email: info@australasianfencing.com.au (on https://www.australasianfencing.com.au:443/)
+- YP: https://www.yellowpages.com.au/echuca-vic/bpp/australasian-fencing-581119748 | phone 0418 176 178 | years ? | hours: Mon - Sun Open 24 Hours
+- search: fencing-contractors:echuca-vic | swept 2026-12-17
