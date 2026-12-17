@@ -2793,3 +2793,19 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: hanson.plumbing@bigpond.com (on https://www.hansonplumbingandgas.com.au/)
 - YP: https://www.yellowpages.com.au/moresby-wa/bpp/hanson-plumbing-gas-580361811 | phone 0418 939 170 | years ? | hours: none on YP
 - search: plumbers-gasfitters:geraldton-wa | swept 2026-12-17
+
+### Great Otway Constructions — Lorne, VIC 3232
+- status: to check
+- dated score: 3 (no © year, no https, generator: WordPress 4.9.26)
+- site: http://greatotwayconstructions.com.au
+- email: info@greatotwayconstructions.com.au (on http://greatotwayconstructions.com.au)
+- YP: https://www.yellowpages.com.au/lorne-vic/bpp/great-otway-constructions-581027905 | phone 0417 547 367 | years ? | hours: Mon - Fri 7:00 am - 4:00 pm; Sat - Sun Closed
+- search: builders-building-contractors:colac-vic | swept 2026-12-17
+
+### JM Bush Construction — Pennyroyal, VIC 3235
+- status: to check
+- dated score: 3 (© 2021, no https, jquery 1.7, gen: WordPress 5.1.19)
+- site: http://jmbushconstruction.com.au
+- email: jason@jmbushconstruction.com.au (on http://jmbushconstruction.com.au)
+- YP: https://www.yellowpages.com.au/pennyroyal-vic/bpp/jm-bush-construction-580938086 | phone 0488 045 201 | years ? | hours: none on YP
+- search: builders-building-contractors:colac-vic | swept 2026-12-17
