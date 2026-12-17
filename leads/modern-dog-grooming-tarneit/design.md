@@ -30,3 +30,5 @@ $50 setup (promo until 31 December) + $29/month: a one-person salon that will wa
 - A few recent photos of the salon and of dogs after a groom
 - Current prices by size (if she's happy to publish them)
 - A logo file in higher resolution, if she has one
+
+preview: https://modern-dog-grooming-tarneit--wattle-previews.netlify.app
