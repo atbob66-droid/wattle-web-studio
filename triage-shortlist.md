@@ -2817,3 +2817,11 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: info@tennesseehill.com.au (on https://www.tennesseehill.com.au/wordpress/)
 - YP: https://www.yellowpages.com.au/lowlands-wa/bpp/tennessee-hill-chalets-580905504 | phone 0499 229 465 | years ? | hours: none on YP
 - search: hairdressers:albany-wa | swept 2026-12-17
+
+### France Family Funerals — Nelson Bay, NSW 2315
+- status: rejected: modern polished responsive site (video hero, 140-year branding), no cleanup need
+- dated score: 5 (no © year, table layout, font/center/frames, jquery 1.8, weebly)
+- site: https://www.fff.com.au/
+- email: info@fff.com.au (on https://www.fff.com.au/)
+- YP: https://www.yellowpages.com.au/nelson-bay-nsw/bpp/france-family-funerals-581360598 | phone (02) 4058 1960 | years 144 | hours: Mon - Sun Open 24 Hours
+- search: florists:singleton-nsw | swept 2026-12-17
