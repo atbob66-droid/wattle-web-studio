@@ -2795,7 +2795,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: plumbers-gasfitters:geraldton-wa | swept 2026-12-17
 
 ### Great Otway Constructions — Lorne, VIC 3232
-- status: to check
+- status: rejected: modern responsive site, only problem is no HTTPS (2026-12-17)
 - dated score: 3 (no © year, no https, generator: WordPress 4.9.26)
 - site: http://greatotwayconstructions.com.au
 - email: info@greatotwayconstructions.com.au (on http://greatotwayconstructions.com.au)
@@ -2803,7 +2803,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: builders-building-contractors:colac-vic | swept 2026-12-17
 
 ### JM Bush Construction — Pennyroyal, VIC 3235
-- status: to check
+- status: rejected: responsive modern look, no ABN/hours/dated trading evidence (2026-12-17)
 - dated score: 3 (© 2021, no https, jquery 1.7, gen: WordPress 5.1.19)
 - site: http://jmbushconstruction.com.au
 - email: jason@jmbushconstruction.com.au (on http://jmbushconstruction.com.au)
