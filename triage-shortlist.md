@@ -2777,3 +2777,19 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: emailus@electricnt.com.au (on https://www.electricnt.com.au/)
 - YP: https://www.yellowpages.com.au/holtze-nt/bpp/electric-nt-pty-ltd-580927642 | phone (08) 8983 1561 | years 28 | hours: Sun Closed
 - search: electricians-electrical-contractors:palmerston-nt | swept 2026-12-16
+
+### Cube Concrete Design — Prospect Vale, TAS 7250
+- status: to check
+- dated score: 8 (no viewport (not mobile), no © year, no https, table layout, font/center/frames, weebly)
+- site: http://cubeconcretedesign.weebly.com/
+- email: cubeconcretedesign@gmail.com (on http://cubeconcretedesign.weebly.com/contact.html)
+- YP: https://www.yellowpages.com.au/prospect-vale-tas/bpp/cube-concrete-design-580801469 | phone 0439 636 674 | years ? | hours: none on YP
+- search: concrete-contractors:george-town-tas | swept 2026-12-17
+
+### Hanson Plumbing & Gas — geraldton-wa
+- status: to check
+- dated score: 6 (no viewport (not mobile), no © year, table layout, flash)
+- site: https://www.hansonplumbingandgas.com.au/
+- email: hanson.plumbing@bigpond.com (on https://www.hansonplumbingandgas.com.au/)
+- YP: https://www.yellowpages.com.au/moresby-wa/bpp/hanson-plumbing-gas-580361811 | phone 0418 939 170 | years ? | hours: none on YP
+- search: plumbers-gasfitters:geraldton-wa | swept 2026-12-17
