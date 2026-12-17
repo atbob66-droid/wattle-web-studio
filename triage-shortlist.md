@@ -2809,3 +2809,11 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: jason@jmbushconstruction.com.au (on http://jmbushconstruction.com.au)
 - YP: https://www.yellowpages.com.au/pennyroyal-vic/bpp/jm-bush-construction-580938086 | phone 0488 045 201 | years ? | hours: none on YP
 - search: builders-building-contractors:colac-vic | swept 2026-12-17
+
+### Tennessee Hill Chalets — Lowlands, WA 6330
+- status: rejected: no dated trading evidence (ABN match is postcode 6014 not 6330; no hours; latest testimonial Apr 2024)
+- dated score: 3 (© 2021, font/center/frames, gen: WordPress 6.0.19)
+- site: https://www.tennesseehill.com.au/wordpress/
+- email: info@tennesseehill.com.au (on https://www.tennesseehill.com.au/wordpress/)
+- YP: https://www.yellowpages.com.au/lowlands-wa/bpp/tennessee-hill-chalets-580905504 | phone 0499 229 465 | years ? | hours: none on YP
+- search: hairdressers:albany-wa | swept 2026-12-17
