@@ -341,3 +341,26 @@ input:focus, select:focus, textarea:focus { border-color: var(--blue-t); outline
   .docket-img, .docket-rows { margin-inline: 1rem; padding-inline: 0; }
   .docket-rows dt { font-size: .9rem; }
 }
+/* polish 2026-12-17 */
+.live { flex-shrink: 0; }
+.nowrap { white-space: nowrap; }
+@media (max-width: 960px) {
+  body { padding-bottom: 0; }
+  .site-foot { padding-bottom: calc(var(--s3) + 70px); }
+}
+@media (max-width: 600px) {
+  .kicker-light { align-items: flex-start; font-size: .78rem; }
+  .kicker-light .live { margin-top: .3em; }
+  .foot-nav { grid-template-columns: 1fr 1fr; column-gap: var(--s3); }
+  .strip { grid-template-columns: 1fr 1fr; gap: .75rem; }
+  .strip .job:first-child { grid-column: 1 / -1; }
+  .strip .job { padding: .45rem .45rem .7rem; }
+  .strip .job:not(:first-child) figcaption { font-size: .92rem; padding-top: .55rem; }
+}
+@media (max-width: 600px) {
+  .jobs { grid-template-columns: 1fr 1fr; gap: .75rem; }
+  .jobs .job { max-width: none; padding: .45rem .45rem .7rem; }
+  .jobs .job figcaption { font-size: .92rem; padding-top: .55rem; }
+  .jobs .job-portrait { background: #fff; }
+  .jobs .job-portrait img { width: 100%; max-height: none; aspect-ratio: 350 / 263; object-fit: contain; background: var(--paper); }
+}

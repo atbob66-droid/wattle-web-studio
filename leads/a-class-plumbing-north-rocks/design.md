@@ -19,6 +19,7 @@ $299 + $29/month (promo $50 setup until 31 December): an established 24/7 busine
 - Lighthouse (phone, site/): performance 99–100, accessibility 100, best practices 100, SEO 100
 - Fixes made after review: phone header no longer wraps the Menu button, docket labels no longer wrap, fleet caption no longer implies all six vans are in the photo, service-page photo pair sits side by side.
 - All photos are their own and small (350×263; fleet 480×360), so they're framed at native size, never stretched.
+- polished: 2026-12-17 (Lighthouse phone: perf 98-99 / a11y 100 / bp 100 / seo 100): projects page photos 2-up on phones (~4,000px shorter, low-res photos no longer upscaled); home 'Recent work' one feature photo + 2-up pair on phones; footer page links in 2 columns and no white strip under the footer on phones; ABN and Contractors Authority no longer split across lines; hero status dot stays beside the first line
 
 ## Robert, please check
 - Their site publishes insurance policy numbers and "Quality Assurance No. AS/NZ SIS 09002"; shown on the About page exactly as published. Worth asking if they still want those public / if still current.
