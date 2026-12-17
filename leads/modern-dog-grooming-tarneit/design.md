@@ -32,3 +32,4 @@ $50 setup (promo until 31 December) + $29/month: a one-person salon that will wa
 - A logo file in higher resolution, if she has one
 
 preview: https://modern-dog-grooming-tarneit--wattle-previews.netlify.app
+polished: 2026-12-17 (Lighthouse phone: perf 96-99 / a11y 100 / bp 100 / seo 100)

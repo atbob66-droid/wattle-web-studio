@@ -270,3 +270,22 @@ input:focus,select:focus,textarea:focus{border-color:var(--blue);outline:3px sol
 @media (max-width:420px){.brand-sub{display:none}.brand-name{font-size:1.08rem}}
 
 @media (max-width:599px){.g-item .dogtag small{display:none}.masonry{column-gap:.75rem}}
+
+/* phone polish: compact services + add-ons */
+@media (max-width:639px){
+.svc{padding:1.35rem 1.2rem;gap:1.25rem;box-shadow:6px 8px 0 var(--blue)}
+.svc .pkg-for{font-size:.72rem}
+.price{font-size:.95rem}
+.price th,.price td{padding:.5rem 0}
+.svc h3{font-size:1.05rem;margin-bottom:.6rem}
+.checks{gap:.35rem;font-size:.96rem;line-height:1.45}
+.checks .i{width:1.25em;height:1.25em;margin-top:.12rem}
+.note{font-size:.88rem}
+.extra{display:grid;grid-template-columns:auto 1fr;column-gap:1rem;align-items:center;padding:1.2rem 1.25rem}
+.extra .ex-ic{grid-row:span 2;margin:0;width:2.75rem;height:2.75rem}
+.extra h3{margin:0;font-size:1.15rem}
+.extra .ex-price{margin:0}
+.extra p:not(.ex-price){grid-column:1/-1;margin-top:.6rem;font-size:.97rem}
+.pkg{padding:1.3rem 1.25rem 1.15rem}
+.pkg p{font-size:.97rem}
+}
