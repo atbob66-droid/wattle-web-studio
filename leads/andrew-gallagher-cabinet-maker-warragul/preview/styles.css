@@ -343,3 +343,15 @@ p { margin: 0 0 var(--s2); }
   .call-bar:hover { background: var(--ink); color: #fff; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; scroll-behavior: auto !important; } }
+
+/* polish 2026-12-18: tighter phone rhythm */
+@media (max-width: 600px) {
+  .phero { padding-bottom: var(--s3); }
+  .svc-list, .about-sec { padding-top: var(--s5); }
+  .foot-grid { gap: var(--s4) var(--s3); }
+  .hours-mini { gap: 6px; }
+  .hours-mini li { display: flex; justify-content: space-between; gap: 12px; }
+  .hours-mini span { display: inline; font-size: .875rem; }
+  .foot-links { grid-template-columns: 1fr 1fr; gap: 4px 16px; }
+  .foot-links a { padding: 10px 0; }
+}

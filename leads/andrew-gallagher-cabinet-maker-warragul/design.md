@@ -2,6 +2,7 @@
 
 - built: 2026-12-08 by Juno
 - pages: index, kitchens, bathrooms, laundries-robes, services, about, contact, thanks, 404
+- polished: 2026-12-18 (Lighthouse phone: perf 98-100 / a11y 100 / bp 100 / seo 100): tighter gap under the page heroes on phones (services, about); footer opening hours as compact label/time rows and page links in 2 columns on phones; galleries, materials board and process checked, no other changes
 - style: warm benchtop off-white, charcoal, oak and sage; Instrument Serif + Manrope; calm, photo-led showroom feel with a "shadow-line" finger-pull groove motif and a materials sample board
 
 ## Improvements over their current site (plain English, 3–5)
