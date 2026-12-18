@@ -2881,3 +2881,11 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: pinpack@ncable.com.au (on http://asparagus.com.au/grower-profile.php?s=peter-and-linda-midgley)
 - YP: https://www.yellowpages.com.au/merbein-south-vic/bpp/australian-asparagus-council-581094279 | phone 0427 256 425 | years ? | hours: none on YP
 - search: landscape-gardeners:mildura-vic | swept 2026-12-18
+
+### Urban Garden Construction — Greensborough, VIC 3088
+- status: to check
+- dated score: 4 (no viewport (not mobile), no © year, no https)
+- site: http://www.urbangardenconstructions.com.au
+- email: urbgden@bigpond.net.au (on http://www.urbangardenconstructions.com.au/contact.htm)
+- YP: https://www.yellowpages.com.au/greensborough-vic/bpp/urban-garden-construction-575865459 | phone 0408 800 505 | years ? | hours: Mon - Fri 7:00 am - 5:00 pm; Sat 8:00 am - 3:00 pm; Sun Closed
+- search: landscape-gardeners:warragul-vic | swept 2026-12-18
