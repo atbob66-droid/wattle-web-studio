@@ -2,6 +2,7 @@
 
 - built: 2026-12-08 by Juno
 - pages: index, framing (framing & printing, passport photos), photography (weddings + portraits gallery), cameras (cameras, accessories, binoculars & telescopes), contact, thanks, 404
+- polished: 2026-12-18 (Lighthouse phone: perf 99-100 / a11y 100 / bp 100 / seo 100): home service cards compact on phones with icon beside heading, smaller hero frame on phones, wedding and portrait gallery walls 3 to a row on phones (equal-height frames, landscape photos wider), opening hours rows on one line, footer details + page links 2 columns and no strip under the footer on phones; desktop unchanged, no content changes
 - style: "a gallery wall on Bombala Street" — their own maroon (#810700) with mat-board cream, near-black ink and a gilt moulding accent; Cormorant Garamond (refined framer's serif) + Figtree; every photo presented in a cream passe-partout mat inside a gilt or black moulding, gallery-wall labels, a strip of their real timber moulding corners, and the 56 wedding/portrait photos hung salon-style at their native size
 
 ## Improvements over their current site (plain English, 3–5)

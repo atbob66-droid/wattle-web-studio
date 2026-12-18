@@ -270,4 +270,30 @@ p { margin: 0 0 var(--s2); max-width: 66ch; }
   .callbar:hover { color: #fff; }
   body { padding-bottom: 56px; }
 }
+/* Polish 2026-12-18: compact phones */
+@media (max-width: 600px) {
+  .ticket-list a { display: grid; grid-template-columns: 40px 1fr; column-gap: 14px; align-items: center; padding: var(--s3) var(--s3) var(--s3) var(--s3); }
+  .ticket-list .ic-lg { margin: 0; width: 30px; height: 30px; }
+  .ticket-list h3 { margin: 0; padding-right: 36px; font-size: var(--step-1); }
+  .ticket-list p { grid-column: 2; margin-top: 4px; font-size: .97rem; line-height: 1.5; }
+  .t-num { top: var(--s3); right: var(--s3); font-size: 1.1rem; }
+}
+@media (max-width: 480px) {
+  .framed-hero img { width: 180px; }
+  .framed-hero .mat { padding: 18px; }
+  .hours th { white-space: nowrap; }
+  .hours td { padding-left: 8px; }
+  .foot-grid { grid-template-columns: 1fr 1fr; gap: var(--s3) var(--s2); }
+  .foot-grid > div:first-child { grid-column: 1 / -1; }
+  .foot-grid > div:last-child { grid-column: 1 / -1; }
+  .foot-nav { display: grid; grid-template-columns: 1fr 1fr; gap: 0 18px; }
+}
+@media (max-width: 600px) {
+  .wall { gap: 14px 10px; }
+  .wall .mini img { height: 128px; width: auto; max-width: none; border-width: 7px; outline-offset: -8px; }
+}
+@media (max-width: 760px) {
+  body { padding-bottom: 0; }
+  .site-footer { padding-bottom: calc(var(--s3) + 56px); }
+}
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
