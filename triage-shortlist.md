@@ -2873,3 +2873,11 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: sales@northernhiregroup.com.au (on https://northernhiregroup.com.au)
 - YP: https://www.yellowpages.com.au/echuca-vic/bpp/northern-hire-group-580934995 | phone (03) 5482 6262 | years ? | hours: none on YP
 - search: lawn-mowers:echuca-vic | swept 2026-12-18
+
+### Australian Asparagus Council — Merbein South, VIC 3505
+- status: rejected: industry body, the email is a grower's personal profile contact
+- dated score: 5 (© 2016, no https, jquery 1.12)
+- site: http://asparagus.com.au/grower-profile.php?s=peter-and-linda-midgley
+- email: pinpack@ncable.com.au (on http://asparagus.com.au/grower-profile.php?s=peter-and-linda-midgley)
+- YP: https://www.yellowpages.com.au/merbein-south-vic/bpp/australian-asparagus-council-581094279 | phone 0427 256 425 | years ? | hours: none on YP
+- search: landscape-gardeners:mildura-vic | swept 2026-12-18
