@@ -2859,7 +2859,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: builders-building-contractors:lithgow-nsw | swept 2026-12-18
 
 ### Geraldton Hotel — Geraldton, WA 6530
-- status: to check
+- status: rejected: ABN ambiguous (multiple Geraldton Hotel entries), large licensed venue, site is a modern PageCloud build
 - dated score: 4 (no viewport (not mobile), © 2020)
 - site: https://www.thegeraldtonhotel.com.au
 - email: admin@thegeraldtonhotel.com.au (on https://www.thegeraldtonhotel.com.au/contact)
@@ -2867,7 +2867,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: hairdressers:geraldton-wa | swept 2026-12-18
 
 ### Northern Hire Group — Echuca, VIC 3564
-- status: to check
+- status: rejected: site blocked by Cloudflare, cannot verify site or trading evidence
 - dated score: 3 (© 2015, gen: Site Kit by Google 1.194.0)
 - site: https://northernhiregroup.com.au
 - email: sales@northernhiregroup.com.au (on https://northernhiregroup.com.au)
