@@ -322,3 +322,12 @@ Approved section; `no` entries move to Rejected and are never suggested again.
 - passes: 5-page 2018 site, no viewport (not mobile), no HTTPS, dated design, gallery with no captions
 - found: 2026-12-14
 - decision: ?
+
+### Casada Constructions Pty Ltd — Boonah, QLD
+- website: https://www.casadaconstructions.com.au/
+- email: casadaconstructions@bigpond.com.au (published on https://www.casadaconstructions.com.au/contact-us.html)
+- trade: home builder   score if built: 3
+- fails only: still trading — Active ABN 19 129 239 854 (checked 2026-12-18) shows QLD 4309, but YP says 4310, so I didn't count it; only evidence is Yellow Pages hours (Mon-Fri 7-5, checked 2026-12-18); no dated reviews/posts found
+- passes: dated Artisteer-style template, typos ("expirience"), tiny sidebar link lists, © 2014, low-res gallery; email on own site
+- found: 2026-12-18
+- decision: ?

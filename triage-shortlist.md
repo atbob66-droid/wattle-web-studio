@@ -2841,3 +2841,19 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: slipway@bermaguiboatrepairs.com.au (on https://www.bermaguimarineservices.com.au/about.htm)
 - YP: https://www.yellowpages.com.au/bermagui-nsw/bpp/bermagui-marine-services-580340318 | phone (02) 6493 4026 | years ? | hours: none on YP
 - search: marine-mechanics:bega-nsw | swept 2026-12-18
+
+### Casada Constructions Pty Ltd — Boonah, QLD 4310
+- status: near-miss: only YP hours confirmed; ABN postcode 4309 vs YP 4310, no dated social/reviews
+- dated score: 3 (© 2014)
+- site: https://www.casadaconstructions.com.au/
+- email: casadaconstructions@bigpond.com.au (on https://www.casadaconstructions.com.au/contact-us.html)
+- YP: https://www.yellowpages.com.au/boonah-qld/bpp/casada-constructions-pty-ltd-580886414 | phone 0417 615 241 | years ? | hours: Mon - Fri 7:00 am - 5:00 pm; Sat - Sun Closed
+- search: builders-building-contractors:warwick-qld | swept 2026-12-18
+
+### Matthew Miller Builders — Blaxland, NSW 2774
+- status: rejected: no hours or dated trading evidence anywhere
+- dated score: 3 (© 2018, no https)
+- site: http://www.matthewmillerbuilders.com.au
+- email: mlmiller@westnet.com.au (on http://www.matthewmillerbuilders.com.au/contact.html)
+- YP: https://www.yellowpages.com.au/blaxland-nsw/bpp/matthew-miller-builders-579715415 | phone 0414 391 724 | years 10 | hours: none on YP
+- search: builders-building-contractors:lithgow-nsw | swept 2026-12-18
