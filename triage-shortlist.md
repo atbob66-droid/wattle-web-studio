@@ -2835,7 +2835,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: fencing-contractors:echuca-vic | swept 2026-12-17
 
 ### Bermagui Marine Services — Bermagui, NSW 2546
-- status: to check
+- status: rejected: no hours, reviews or dated trading evidence found; ABN not on site
 - dated score: 6 (no viewport (not mobile), no © year, table layout, font/center/frames)
 - site: https://www.bermaguimarineservices.com.au/
 - email: slipway@bermaguiboatrepairs.com.au (on https://www.bermaguimarineservices.com.au/about.htm)
