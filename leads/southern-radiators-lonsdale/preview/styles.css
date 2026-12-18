@@ -345,3 +345,19 @@ input:focus, select:focus, textarea:focus { outline: 3px solid var(--cyan); outl
 }
 
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; } }
+
+/* polish 2026-12-18: tighter phone layouts */
+@media (max-width: 560px) {
+  .svc-grid { gap: .85rem; }
+  .svc { flex-direction: row; align-items: stretch; }
+  .svc img { width: 34%; flex: none; aspect-ratio: auto; min-height: 100%; height: auto; object-fit: cover; }
+  .svc-body { padding: .9rem 1rem 1rem; border-top: 0; border-left: 4px solid var(--ink); min-width: 0; }
+  .svc h3 { font-size: 1.2rem; margin-bottom: .35rem; gap: .4rem; }
+  .svc p { font-size: .93rem; line-height: 1.5; margin-bottom: .5rem; }
+  .steps { gap: .6rem; }
+  .steps li { padding: .85rem 1rem .85rem 3.6rem; font-size: .97rem; line-height: 1.55; }
+  .steps li::before { left: .9rem; top: .85rem; width: 2rem; height: 2rem; font-size: 1rem; }
+  .steps strong { font-size: 1.08rem; }
+  .chips { gap: .45rem; }
+  .chips li { padding: .45rem .7rem; font-size: .9rem; }
+}

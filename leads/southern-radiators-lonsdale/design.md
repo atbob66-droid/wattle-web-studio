@@ -1,6 +1,7 @@
 # Southern Radiators & Air Conditioning — new site
 
 - built: 2026-12-08 by Juno
+- polished: 2026-12-18 (Lighthouse phone: perf 95-99 / a11y 100 / bp 100 / seo 100): home service cards compact on phones with photo beside text (home ~3,000px shorter), tighter aircon step cards and workshop chips on phones; gallery, footer and other pages checked, no other changes
 - pages: index, air-conditioning, cooling-systems, heaters, industrial, about, gallery, contact, thanks, 404
 - style: "coolant & core": radiator-black ink with their logo's glow cyan (#2bc4f0; #0b6d93 for text on light), heat red only at the hot end of a C–H temperature-gauge motif, fine radiator-fin texture on dark bands; Chakra Petch (squared, close to their Eurostile-style wordmark) + Work Sans; their own logo in the black header; 26 of their own photos framed (all small originals, max 768px)
 
