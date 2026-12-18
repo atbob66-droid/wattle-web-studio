@@ -2883,7 +2883,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: landscape-gardeners:mildura-vic | swept 2026-12-18
 
 ### Urban Garden Construction — Greensborough, VIC 3088
-- status: to check
+- status: lead saved
 - dated score: 4 (no viewport (not mobile), no © year, no https)
 - site: http://www.urbangardenconstructions.com.au
 - email: urbgden@bigpond.net.au (on http://www.urbangardenconstructions.com.au/contact.htm)
