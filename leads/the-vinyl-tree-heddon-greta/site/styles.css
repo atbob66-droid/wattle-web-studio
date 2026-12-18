@@ -361,3 +361,25 @@ input:focus, select:focus, textarea:focus { outline: 3px solid var(--lime); outl
 .call-bar:hover { color: var(--ink); }
 @media (min-width: 900px) { .call-bar { display: none; } }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+
+/* phones: compact home sections (polish 2026-12-18) */
+@media (max-width: 599px) {
+  .makes { gap: 1.1rem; }
+  .make a { display: grid; grid-template-columns: 42% 1fr; column-gap: 1rem; row-gap: .25rem; align-items: start; }
+  .make .sticker { grid-row: span 2; align-self: center; }
+  .make .sticker img { aspect-ratio: 4 / 3; object-fit: cover; }
+  .make-t { margin-top: .2rem; font-size: 1.02rem; align-items: flex-start; }
+  .make-t .ic { flex: none; margin-top: .05em; }
+  .make-d { font-size: .95rem; line-height: 1.45; }
+  .facts-in { grid-template-columns: 1fr 1fr; gap: 1.1rem 1rem; }
+  .fact { padding-left: .75rem; }
+  .fact-big { font-size: 1.25rem; }
+  .fact span:last-child { font-size: .9rem; line-height: 1.35; }
+  .steps { gap: 1.3rem; }
+  .steps li { display: grid; grid-template-columns: 44px 1fr; column-gap: .9rem; padding-top: 1rem; }
+  .steps .num { margin: 0; grid-row: span 2; }
+  .steps h3 { margin: 0 0 .25rem; align-self: center; }
+  .steps p { margin: 0; }
+  .price-tags { gap: .55rem; }
+  .price-tags li { padding: .55rem 1rem .55rem 1.6rem; }
+}

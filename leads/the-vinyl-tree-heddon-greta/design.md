@@ -18,6 +18,8 @@ $50 setup + $29/month (promotion until 31 December): they publish prices "subjec
 - first impression 4, phone first screen 4, typography 4, photos 4, rhythm 5, distinctive 5, better than current 5
 - Lighthouse (phone, site/): performance 94–100 (gallery 94, home 95), accessibility 100, best practices 100, SEO 100
 
+- polished: 2026-12-18 (Lighthouse phone: perf 95-100 / a11y 100 / bp 100 / seo 100): home 'what we make' cards compact on phones with photo beside text, facts band 2-up, how-it-works steps with number beside heading (home ~1,500px shorter on phones); fixed 22 image alt texts broken by straight quotes inside them (now curly quotes); gallery thumbnails get 400px versions (gallery page 1.8 MB to 0.7 MB, perf 90 to 96)
+
 ## Robert, please check
 - Design service: their pricing page says both "we will spend an hour (provided free)" and "the first 1/2 hour is provided free". The new site uses the more careful "first half hour free (T&Cs apply)". Worth asking them which is right.
 - Hours: their own site says "by appointment only, Monday to Friday"; Yellow Pages says Mon–Fri 9–5. The site uses their own wording.
