@@ -2857,3 +2857,19 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: mlmiller@westnet.com.au (on http://www.matthewmillerbuilders.com.au/contact.html)
 - YP: https://www.yellowpages.com.au/blaxland-nsw/bpp/matthew-miller-builders-579715415 | phone 0414 391 724 | years 10 | hours: none on YP
 - search: builders-building-contractors:lithgow-nsw | swept 2026-12-18
+
+### Geraldton Hotel — Geraldton, WA 6530
+- status: to check
+- dated score: 4 (no viewport (not mobile), © 2020)
+- site: https://www.thegeraldtonhotel.com.au
+- email: admin@thegeraldtonhotel.com.au (on https://www.thegeraldtonhotel.com.au/contact)
+- YP: https://www.yellowpages.com.au/geraldton-wa/bpp/geraldton-hotel-580600203 | phone (08) 9921 3700 | years ? | hours: none on YP
+- search: hairdressers:geraldton-wa | swept 2026-12-18
+
+### Northern Hire Group — Echuca, VIC 3564
+- status: to check
+- dated score: 3 (© 2015, gen: Site Kit by Google 1.194.0)
+- site: https://northernhiregroup.com.au
+- email: sales@northernhiregroup.com.au (on https://northernhiregroup.com.au)
+- YP: https://www.yellowpages.com.au/echuca-vic/bpp/northern-hire-group-580934995 | phone (03) 5482 6262 | years ? | hours: none on YP
+- search: lawn-mowers:echuca-vic | swept 2026-12-18
