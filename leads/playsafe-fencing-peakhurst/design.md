@@ -17,6 +17,7 @@ $299 + $29/month (currently $50 setup until 31 December): a supply business with
 ## Self-review (1–5 after fixes)
 - first impression 4, phone first screen 5, typography 4, photos 4, rhythm 4, distinctive 4, better than current 5
 - Lighthouse (phone, site/): performance 90–100 (index 90, supplies 92, projects 98, fencing 98, about 99, others 100), accessibility 100, best practices 100, SEO 100
+- polished: 2026-12-19 (Lighthouse phone: perf 92-100 / a11y 100 / bp 100 / seo 100): fixed the big lead photo in each of the 5 projects groups collapsing to zero height on phones (5 photos were invisible); home sector cards compact on phones with photo beside text and the product tags as one dotted line (home ~1,350px shorter); tighter 'what we do' rows; footer page links 2 columns on phones; 400px versions of the hero inset, sector photos and 24 gallery thumbnails with correct sizes (home 598 KB to 383 KB, perf 90 to 95; projects 2.3 MB to 1.3 MB, perf 94 to 96)
 
 ## Robert, please check
 - **Where they manufacture now:** their contact page says "Our Minto site has merged with Peakhurst from 1/7/25", but other pages still say products are made at the Minto factory. The new site only says they manufacture to order (and that powder coating is at Peakhurst, per their colours page); it never says the factory is at Minto today. The history timeline keeps the 2010 Minto move as history.
