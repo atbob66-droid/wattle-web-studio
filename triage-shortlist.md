@@ -2833,3 +2833,11 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: info@australasianfencing.com.au (on https://www.australasianfencing.com.au:443/)
 - YP: https://www.yellowpages.com.au/echuca-vic/bpp/australasian-fencing-581119748 | phone 0418 176 178 | years ? | hours: Mon - Sun Open 24 Hours
 - search: fencing-contractors:echuca-vic | swept 2026-12-17
+
+### Bermagui Marine Services — Bermagui, NSW 2546
+- status: to check
+- dated score: 6 (no viewport (not mobile), no © year, table layout, font/center/frames)
+- site: https://www.bermaguimarineservices.com.au/
+- email: slipway@bermaguiboatrepairs.com.au (on https://www.bermaguimarineservices.com.au/about.htm)
+- YP: https://www.yellowpages.com.au/bermagui-nsw/bpp/bermagui-marine-services-580340318 | phone (02) 6493 4026 | years ? | hours: none on YP
+- search: marine-mechanics:bega-nsw | swept 2026-12-18
