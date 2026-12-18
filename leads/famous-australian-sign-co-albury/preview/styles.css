@@ -219,7 +219,7 @@ ul { margin: 0; padding: 0; }
 .dark .panel p { color: var(--ink-2); }
 .dark .panel a:not(.btn) { color: var(--green-ink); }
 .dark .panel a:not(.btn):hover { color: var(--ink); }
-.panel h3 { font-size: 1.45rem; }
+.panel h3, .dark .panel h3 { font-size: 1.45rem; color: var(--ink); }
 .hours { width: 100%; border-collapse: collapse; margin: 0 0 var(--s3); font-size: 1rem; }
 .hours th, .hours td { text-align: left; padding: 10px 0; border-bottom: 1px solid var(--line); }
 .hours th { font-weight: 600; }
@@ -309,7 +309,11 @@ ul { margin: 0; padding: 0; }
 .ft-brand p { color: #c3ccc5; }
 .ft-bottom { border-top: 1px solid #333d36; padding-block: var(--s3); font-size: .88rem; color: #b6c0b8; display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; }
 @media (max-width: 900px) { .ft { grid-template-columns: 1fr 1fr; } }
-@media (max-width: 560px) { .ft { grid-template-columns: 1fr; gap: var(--s4); } }
+@media (max-width: 560px) {
+  .ft { grid-template-columns: 1fr; gap: var(--s4); }
+  .ft .ft-pages { grid-template-columns: 1fr 1fr; gap: 8px 16px; }
+  .ft .ft-pages a { display: inline-block; padding-block: 6px; }
+}
 
 /* Phone call bar */
 .callbar { display: none; }
@@ -318,7 +322,9 @@ ul { margin: 0; padding: 0; }
   .callbar a { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 56px; font-weight: 700; text-decoration: none; }
   .callbar .cb-call { background: var(--gold); color: var(--ink); }
   .callbar .cb-mail { background: var(--forest); color: var(--white); }
-  body { padding-bottom: 56px; }
+  .site-footer { padding-bottom: 56px; }
+  html { background: var(--ink); }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
 .vh { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+@media (max-width: 900px) { .svc-media:has(.svc-icon) { display: none; } }

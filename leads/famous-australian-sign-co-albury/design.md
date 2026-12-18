@@ -28,4 +28,5 @@ $299 + $29/month (currently $50 setup until 31 December) — they have no hostin
 - "Over 20 years" is their own wording (ABN active since 2000).
 - Their captcha contact form is replaced by a Netlify form (enquiries go by email once live); the fax number is kept on the contact page only.
 
+polished: 2026-12-18 (Lighthouse phone: perf 99 / a11y 100 / bp 100 / seo 100) — 'Trading hours' heading on home/about panels was white on white (now visible), decorative icon tiles hidden on phones (services ~575px shorter), footer page links 2 columns + no cream strip under footer on phones, fixed 'banners,' anchor id
 preview: https://famous-australian-sign-co-albury--wattle-previews.netlify.app
