@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.aestheticpropertyservices.com.au/sitemap.xml
