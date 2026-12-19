@@ -2979,7 +2979,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: hairdressers:ulverstone-tas | swept 2026-12-19
 
 ### Aesthetic Painting Services — Berwick, VIC 3806
-- status: to check
+- status: lead saved
 - dated score: 4 (© 2020, no https, generator: WordPress 4.9.26)
 - site: http://www.aestheticpropertyservices.com.au/services/painting/
 - email: info@aestheticpropertyservices.com.au (on http://www.aestheticpropertyservices.com.au/services/painting/)
