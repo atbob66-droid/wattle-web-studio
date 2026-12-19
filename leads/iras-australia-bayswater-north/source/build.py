@@ -126,7 +126,7 @@ def pimg(name, alt, sizes, lazy=True, cls=""):
     w, h = Image.open(os.path.join(OUT, "images/products", name + ".webp")).size
     c = f' class="{cls}"' if cls else ""
     return (f'<img{c} {la}decoding="async" src="images/products/{name}.webp" '
-            f'srcset="images/products/{name}-400.webp {min(400,w) if w>=h else round(400*w/h)}w, images/products/{name}.webp {w}w" '
+            f'srcset="images/products/{name}-400.webp {Image.open(os.path.join(OUT, "images/products", name + "-400.webp")).size[0]}w, images/products/{name}.webp {w}w" '
             f'sizes="{sizes}" width="{w}" height="{h}" alt="{e(alt)}">')
 
 def find(name):
@@ -143,7 +143,7 @@ def tag(code):
 def card(it, featured=False):
     src, name, code, title, fmt, specs, alt = it
     sp = "".join(f"<li>{e(s)}</li>" for s in specs)
-    sizes = "(max-width: 599px) 92vw, (max-width: 899px) 45vw, 300px" if not featured else "(max-width: 899px) 92vw, 560px"
+    sizes = "(max-width: 359px) 92vw, (max-width: 899px) 46vw, 300px" if not featured else "(max-width: 899px) 92vw, 560px"
     return f'''<article class="prod{' prod-feature' if featured else ''}" id="{name}">
   <div class="prod-img">{pimg(name, alt, sizes)}</div>
   <div class="prod-body">
@@ -209,7 +209,7 @@ for r in RANGES:
       <p class="lede">{e(r["intro"])}</p>
       {jump}
     </div>
-    <figure class="page-hero-img">{pimg(cover[1], cover[6], "(max-width: 899px) 92vw, 460px", lazy=False)}</figure>
+    <figure class="page-hero-img">{pimg(cover[1], cover[6], "(max-width: 899px) 92vw, 460px")}</figure>
   </div>
 </section>
 {range_chips(r["slug"])}
@@ -217,7 +217,10 @@ for r in RANGES:
 {order_band()}
 </main>
 '''
-    write(page, head(page, f'{r["title"]} | Iras Australia, Bayswater North', r["meta"]) + header("products.html") + body + footer())
+    from PIL import Image as _I
+    _w = _I.open(os.path.join(OUT, "images/products", cover[1] + ".webp")).size[0]; _w4 = _I.open(os.path.join(OUT, "images/products", cover[1] + "-400.webp")).size[0]
+    pre = f'<link rel="preload" as="image" href="images/products/{cover[1]}.webp" imagesrcset="images/products/{cover[1]}-400.webp {_w4}w, images/products/{cover[1]}.webp {_w}w" imagesizes="(max-width: 899px) 92vw, 460px" media="(min-width: 600px)" fetchpriority="high">\n'
+    write(page, head(page, f'{r["title"]} | Iras Australia, Bayswater North', r["meta"], pre) + header("products.html") + body + footer())
 
 # ---------------- products overview ----------------
 tiles = []
@@ -287,7 +290,7 @@ body = f'''<main id="main">
 <section class="hero">
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <p class="kicker">Importers &amp; converters · Bayswater North, Victoria</p>
+      <p class="kicker">Importers &amp; converters · Bayswater North VIC</p>
       <h1>Gift wrappings, sheeted, rolled or split to&nbsp;your&nbsp;size</h1>
       <p class="lede">A family owned company established in 1982. We specialise in cello, metallic foil, shredded filling, tissue paper, gift wrapping paper and brown kraft paper, and you're welcome to visit our showroom.</p>
       <div class="hero-actions">
@@ -440,7 +443,6 @@ body = f'''<main id="main">
       <caption>Opening hours</caption>
       <tr><th scope="row">Monday – Thursday</th><td>8.30am – 4.30pm</td></tr>
       <tr><th scope="row">Friday</th><td>8.00am – 4.00pm</td></tr>
-      <tr><th scope="row">Saturday – Sunday</th><td>Closed</td></tr>
     </table>
   </div>
 </section>
@@ -471,8 +473,7 @@ body = f'''<main id="main">
         <caption>Opening hours</caption>
         <tr><th scope="row">Monday – Thursday</th><td>8.30am – 4.30pm</td></tr>
         <tr><th scope="row">Friday</th><td>8.00am – 4.00pm</td></tr>
-        <tr><th scope="row">Saturday – Sunday</th><td>Closed</td></tr>
-      </table>
+        </table>
     </div>
     <form class="form" name="contact" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="bot-field">
       <input type="hidden" name="form-name" value="contact">
