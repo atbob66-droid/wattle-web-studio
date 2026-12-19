@@ -31,4 +31,6 @@ $299 + $29/month (currently $50 setup until 31 December): a showroom business th
 - Photos of recent jobs (the galleries look 2012–2018) and any newer 3D drawings.
 - Owner/team names and a line about how the business started, for the About page.
 
+polished: 2026-12-19 (Lighthouse phone: perf 97 / a11y 100 / bp 100 / seo 100; range 97-99) — compact Concept/Design/Create steps and About values with number/icon beside heading on phones, services hardware list 2-up on phones, hardware photos aligned, footer page links 2 columns, no cream strip under footer on phones
+
 preview: https://oceanside-kitchens-gerringong--wattle-previews.netlify.app
