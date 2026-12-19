@@ -2931,7 +2931,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: builders-building-contractors:shepparton-vic | swept 2026-12-19
 
 ### Hair Journey — Palmerston, ACT 2913
-- status: to check
+- status: lead saved
 - dated score: 5 (© 2015, no https, table layout)
 - site: http://www.hairjourney.com.au
 - email: info@hairjourney.com.au (on http://www.hairjourney.com.au)
@@ -2939,7 +2939,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: hairdressers:mitchell-act | swept 2026-12-19
 
 ### Edge Haircutters — O'connor, ACT 2602
-- status: to check
+- status: rejected: no dated trading evidence found, Gmail-only contact, low priority
 - dated score: 3 (© 2016, gen: MasterSlider 3.10.0 - Responsive Touch Image Slider | avt.li/msf)
 - site: https://edgehair.com.au
 - email: edgehair@gmail.com (on https://edgehair.com.au)
