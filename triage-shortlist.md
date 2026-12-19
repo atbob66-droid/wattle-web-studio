@@ -2987,7 +2987,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: painters-decorators:warragul-vic | swept 2026-12-19
 
 ### Tassie Pest Company prospect — launceston-tas
-- status: to check
+- status: near-miss (trading: ABR 'Tassie Pest Company' is postcode 7249, YP is Prospect 7250, ABN not on site -> ambiguous)
 - dated score: 4 (© 2017, font/center/frames, gen: All in One SEO (AIOSEO) 4.9.4.1)
 - site: https://tassiepestcompany.com.au/
 - email: tassiepestcompany@gmail.com (on https://tassiepestcompany.com.au/)
@@ -2995,7 +2995,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: pest-control:launceston-tas | swept 2026-12-19
 
 ### McGregor Project Services — Highton, VIC 3216
-- status: to check
+- status: rejected: project estimating/recruitment services, not a trade; no hours or dated evidence
 - dated score: 3 (© 2014, few photos)
 - site: https://www.mcgregorprojectservices.com.au/
 - email: info@mcgregorprojectservices.com.au (on https://www.mcgregorprojectservices.com.au/)

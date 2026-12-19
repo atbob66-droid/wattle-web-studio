@@ -292,6 +292,15 @@ Approved section; `no` entries move to Rejected and are never suggested again.
 - found: 2026-12-17
 - decision: ?
 
+### Tassie Pest Company — Prospect (Launceston), TAS
+- website: https://tassiepestcompany.com.au
+- email: tassiepestcompany@gmail.com (published on https://tassiepestcompany.com.au/ home page and contact page)
+- trade: pest control (residential/commercial/industrial)   score if built: 4
+- fails only: still trading — site publishes "Mon - Fri 9am - 5pm", but ABN Lookup shows "Tassie Pest Company" at postcode 7249 (YP address is 7250) and no ABN appears on their site, so the match is ambiguous; no dated reviews/posts found
+- passes: © 2017, font/center-era layout, Smart Slider, tiny 5-page site; services, phone, statewide area, "family owned, commercial since 2012", testimonials page
+- found: 2026-12-20
+- decision: ?
+
 ## Approved (turned into leads)
 
 ## Rejected
