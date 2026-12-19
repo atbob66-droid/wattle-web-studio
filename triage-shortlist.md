@@ -2929,3 +2929,19 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: admin@crowconstructions.com.au (on https://crowconstructions.com.au/)
 - YP: https://www.yellowpages.com.au/shepparton-vic/bpp/crow-constructions-pty-ltd-580391762 | phone (03) 5821 4722 | years 20 | hours: none on YP
 - search: builders-building-contractors:shepparton-vic | swept 2026-12-19
+
+### Hair Journey — Palmerston, ACT 2913
+- status: to check
+- dated score: 5 (© 2015, no https, table layout)
+- site: http://www.hairjourney.com.au
+- email: info@hairjourney.com.au (on http://www.hairjourney.com.au)
+- YP: https://www.yellowpages.com.au/palmerston-act/bpp/hair-journey-580865067 | phone 0498 555 127 | years ? | hours: none on YP
+- search: hairdressers:mitchell-act | swept 2026-12-19
+
+### Edge Haircutters — O'connor, ACT 2602
+- status: to check
+- dated score: 3 (© 2016, gen: MasterSlider 3.10.0 - Responsive Touch Image Slider | avt.li/msf)
+- site: https://edgehair.com.au
+- email: edgehair@gmail.com (on https://edgehair.com.au)
+- YP: https://www.yellowpages.com.au/oconnor-act/bpp/edge-haircutters-580279818 | phone (02) 6248 5230 | years ? | hours: none on YP
+- search: hairdressers:mitchell-act | swept 2026-12-19
