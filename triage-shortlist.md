@@ -2945,3 +2945,35 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: edgehair@gmail.com (on https://edgehair.com.au)
 - YP: https://www.yellowpages.com.au/oconnor-act/bpp/edge-haircutters-580279818 | phone (02) 6248 5230 | years ? | hours: none on YP
 - search: hairdressers:mitchell-act | swept 2026-12-19
+
+### Cornerstone Graphics (Aust) P/L — Moorebank, NSW 2170
+- status: to check
+- dated score: 7 (no viewport (not mobile), no © year, no https, table layout, flash)
+- site: http://www.cornerstonegraphics.com.au
+- email: george@cornerstonegraphics.com.au (on http://www.cornerstonegraphics.com.au)
+- YP: https://www.yellowpages.com.au/moorebank-nsw/bpp/cornerstone-graphics-aust-p-l-580340718 | phone (02) 9602 5699 | years ? | hours: Mon - Thu 8:00 am - 4:30 pm; Fri 8:00 am - 1:30 pm; Sat - Sun Closed
+- search: screen-printers:lithgow-nsw | swept 2026-12-19
+
+### Mitan Lawns & Gardens — belconnen-act
+- status: to check
+- dated score: 7 (no viewport (not mobile), no © year, no https, table layout, font/center/frames)
+- site: http://mitan.net.au
+- email: mjholohan@optusnet.com.au (on http://mitan.net.au/contact_us_2.html)
+- YP: https://www.yellowpages.com.au/melba-act/bpp/mitan-lawns-gardens-580862445 | phone 0411 702 840 | years 26 | hours: none on YP
+- search: landscape-gardeners:belconnen-act | swept 2026-12-19
+
+### TLT Landscaping & Carpentry — belconnen-act
+- status: to check
+- dated score: 4 (no viewport (not mobile), no © year, no https)
+- site: http://tltlandscaping.blogspot.com/
+- email: att@internode.on.net (on http://tltlandscaping.blogspot.com/)
+- YP: https://www.yellowpages.com.au/dunlop-act/bpp/tlt-landscaping-carpentry-580608418 | phone 0416 134 393 | years ? | hours: none on YP
+- search: landscape-gardeners:belconnen-act | swept 2026-12-19
+
+### Absolute Paradise Beach House — Turners Beach, TAS 7315
+- status: to check
+- dated score: 3 (no viewport (not mobile), no © year, few photos)
+- site: https://www.absoluteparadisebeachhouse.net
+- email: samie@absoluteparadisebeachhouse.com (on https://www.absoluteparadisebeachhouse.net)
+- YP: https://www.yellowpages.com.au/turners-beach-tas/bpp/absolute-paradise-beach-house-580759397 | phone 0414 876 670 | years ? | hours: none on YP
+- search: hairdressers:ulverstone-tas | swept 2026-12-19
