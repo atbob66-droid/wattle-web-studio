@@ -2977,3 +2977,11 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: samie@absoluteparadisebeachhouse.com (on https://www.absoluteparadisebeachhouse.net)
 - YP: https://www.yellowpages.com.au/turners-beach-tas/bpp/absolute-paradise-beach-house-580759397 | phone 0414 876 670 | years ? | hours: none on YP
 - search: hairdressers:ulverstone-tas | swept 2026-12-19
+
+### Aesthetic Painting Services — Berwick, VIC 3806
+- status: to check
+- dated score: 4 (© 2020, no https, generator: WordPress 4.9.26)
+- site: http://www.aestheticpropertyservices.com.au/services/painting/
+- email: info@aestheticpropertyservices.com.au (on http://www.aestheticpropertyservices.com.au/services/painting/)
+- YP: https://www.yellowpages.com.au/berwick-vic/bpp/aesthetic-painting-services-580286998 | phone 0421 160 620 | years ? | hours: Mon - Sun 7:00 am - 5:30 pm
+- search: painters-decorators:warragul-vic | swept 2026-12-19
