@@ -2915,7 +2915,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: builders-building-contractors:bega-nsw | swept 2026-12-19
 
 ### Iras Australia Pty Ltd — Bayswater North, VIC 3153
-- status: to check
+- status: lead saved
 - dated score: 8 (no viewport (not mobile), © 2009, no https, table layout)
 - site: http://www.irasaustralia.com.au
 - email: iras@irasaustralia.com.au (on http://www.irasaustralia.com.au)
@@ -2923,7 +2923,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: florists:warragul-vic | swept 2026-12-19
 
 ### Crow Constructions Pty. Ltd. — shepparton-vic
-- status: to check
+- status: rejected: site blocked by Cloudflare, content/email/trading could not be verified
 - dated score: 3 (© 2015)
 - site: https://crowconstructions.com.au/
 - email: admin@crowconstructions.com.au (on https://crowconstructions.com.au/)
