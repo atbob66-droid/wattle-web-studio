@@ -109,7 +109,7 @@ def footer():
     <div>
       <h2 class="foot-h">Get in touch</h2>
       <p><a href="{TEL}">{PHONE}</a><br><a href="mailto:{EMAIL}">{EMAIL}</a></p>
-      <p><a href="{BOOK}">Book online</a> · <a href="{VOUCH}">Gift vouchers</a></p>
+      <p><a href="{BOOK}">Book online</a><br><a href="{VOUCH}">Gift vouchers</a></p>
     </div>
     <div>
       <h2 class="foot-h">Open</h2>
@@ -359,9 +359,9 @@ def salon():
       <p>We offer a Hair Journey for all ages, genders and lifestyles, and we are mindful of the chemicals and waste used in everyday life. We strive to contribute to the community, the environment and the future by using Green Chemistry products.</p>
       <p>We are dedicated to supporting and encouraging our team to excel at the highest level of professionalism, so your experience with us is a journey of distinction.</p>
     </div>
-    <figure class="mirror-fig">
-      <span class="mirror mirror-sm"><img src="images/salon-round-mirrors.jpg" width="1600" height="1200" loading="lazy" alt="The salon floor: round mirrors, black chairs and white walls with hanging plants"></span>
-    </figure>
+    <div class="badge-wrap" aria-hidden="true">
+      <div class="badge"><img src="images/hj-monogram.png" width="90" height="101" alt="" loading="lazy"><span class="badge-s">Established</span><span class="badge-b">August 2013</span><span class="badge-l"></span><span class="badge-s">Palmerston · ACT</span></div>
+    </div>
   </div>
 </section>
 
