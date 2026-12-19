@@ -2947,7 +2947,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: hairdressers:mitchell-act | swept 2026-12-19
 
 ### Cornerstone Graphics (Aust) P/L — Moorebank, NSW 2170
-- status: to check
+- status: rejected: thin content (one paragraph, portfolio 'coming soon'), no hours/dated trading evidence beyond YP
 - dated score: 7 (no viewport (not mobile), no © year, no https, table layout, flash)
 - site: http://www.cornerstonegraphics.com.au
 - email: george@cornerstonegraphics.com.au (on http://www.cornerstonegraphics.com.au)
@@ -2955,7 +2955,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: screen-printers:lithgow-nsw | swept 2026-12-19
 
 ### Mitan Lawns & Gardens — belconnen-act
-- status: to check
+- status: rejected: thin content (one services list, no about), no hours or dated trading evidence
 - dated score: 7 (no viewport (not mobile), no © year, no https, table layout, font/center/frames)
 - site: http://mitan.net.au
 - email: mjholohan@optusnet.com.au (on http://mitan.net.au/contact_us_2.html)
@@ -2963,7 +2963,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: landscape-gardeners:belconnen-act | swept 2026-12-19
 
 ### TLT Landscaping & Carpentry — belconnen-act
-- status: to check
+- status: rejected: blogspot page, no dated trading evidence or ABN
 - dated score: 4 (no viewport (not mobile), no © year, no https)
 - site: http://tltlandscaping.blogspot.com/
 - email: att@internode.on.net (on http://tltlandscaping.blogspot.com/)
@@ -2971,7 +2971,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: landscape-gardeners:belconnen-act | swept 2026-12-19
 
 ### Absolute Paradise Beach House — Turners Beach, TAS 7315
-- status: to check
+- status: rejected: holiday accommodation, not a trade; no dated trading evidence
 - dated score: 3 (no viewport (not mobile), no © year, few photos)
 - site: https://www.absoluteparadisebeachhouse.net
 - email: samie@absoluteparadisebeachhouse.com (on https://www.absoluteparadisebeachhouse.net)
