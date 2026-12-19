@@ -2889,3 +2889,27 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: urbgden@bigpond.net.au (on http://www.urbangardenconstructions.com.au/contact.htm)
 - YP: https://www.yellowpages.com.au/greensborough-vic/bpp/urban-garden-construction-575865459 | phone 0408 800 505 | years ? | hours: Mon - Fri 7:00 am - 5:00 pm; Sat 8:00 am - 3:00 pm; Sun Closed
 - search: landscape-gardeners:warragul-vic | swept 2026-12-18
+
+### Mawson Lock Service Pty Ltd — Wollongong, NSW 2500
+- status: to check
+- dated score: 7 (no viewport (not mobile), © 2015, jquery 1.9)
+- site: https://www.mawsonlockservice.com.au/
+- email: sales@mawsonlockservice.com.au (on https://www.mawsonlockservice.com.au/contact)
+- YP: https://www.yellowpages.com.au/wollongong-nsw/bpp/mawson-lock-service-pty-ltd-580534928 | phone (02) 4229 2346 | years ? | hours: Mon - Sun Open 24 Hours
+- search: locksmiths:nowra-nsw | swept 2026-12-19
+
+### Australian Lock Company — Unanderra, NSW 2526
+- status: to check
+- dated score: 3 (© 2010, gen: PRONTO-Xi Avenue)
+- site: https://www.australianlock.com.au/
+- email: orkans@gmail.com (on https://www.australianlock.com.au/)
+- YP: https://www.yellowpages.com.au/unanderra-nsw/bpp/australian-lock-company-580416474 | phone 1300 005 625 | years ? | hours: none on YP
+- search: locksmiths:nowra-nsw | swept 2026-12-19
+
+### Hoyland Constructions Pty Ltd — bega-nsw
+- status: to check
+- dated score: 3 (© 2017, no https)
+- site: http://hoyland.com.au
+- email: hoyland1@bigpond.com (on http://hoyland.com.au)
+- YP: https://www.yellowpages.com.au/bega-nsw/bpp/hoyland-constructions-pty-ltd-579123840 | phone 0408 489 344 | years ? | hours: none on YP
+- search: builders-building-contractors:bega-nsw | swept 2026-12-19
