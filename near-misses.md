@@ -331,3 +331,12 @@ Approved section; `no` entries move to Rejected and are never suggested again.
 - passes: dated Artisteer-style template, typos ("expirience"), tiny sidebar link lists, © 2014, low-res gallery; email on own site
 - found: 2026-12-18
 - decision: ?
+
+### Mawson Lock Service Pty Ltd — Wollongong, NSW
+- website: https://www.mawsonlockservice.com.au/
+- email: sales@mawsonlockservice.com.au (published on https://www.mawsonlockservice.com.au/contact)
+- trade: locksmith   score if built: 4
+- fails only: still trading — own site publishes Mon-Fri 8:30-5 hours (checked 2026-12-19), but ABN lookup gave no confident match (ABN search ambiguous) and no dated reviews/posts found
+- passes: no viewport (not mobile), © 2015, dated 2015 design, thin 1-page-style content with menu of service pages
+- found: 2026-12-19
+- decision: ?

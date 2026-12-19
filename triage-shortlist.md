@@ -2891,7 +2891,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: landscape-gardeners:warragul-vic | swept 2026-12-18
 
 ### Mawson Lock Service Pty Ltd — Wollongong, NSW 2500
-- status: to check
+- status: near-miss: hours on own site but ABN unconfirmed, no second dated proof
 - dated score: 7 (no viewport (not mobile), © 2015, jquery 1.9)
 - site: https://www.mawsonlockservice.com.au/
 - email: sales@mawsonlockservice.com.au (on https://www.mawsonlockservice.com.au/contact)
@@ -2899,7 +2899,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: locksmiths:nowra-nsw | swept 2026-12-19
 
 ### Australian Lock Company — Unanderra, NSW 2526
-- status: to check
+- status: rejected: only email is a personal gmail in footer, no hours/dated trading evidence
 - dated score: 3 (© 2010, gen: PRONTO-Xi Avenue)
 - site: https://www.australianlock.com.au/
 - email: orkans@gmail.com (on https://www.australianlock.com.au/)
@@ -2907,7 +2907,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: locksmiths:nowra-nsw | swept 2026-12-19
 
 ### Hoyland Constructions Pty Ltd — bega-nsw
-- status: to check
+- status: rejected: Active ABN only (2550 matches), no hours or dated evidence
 - dated score: 3 (© 2017, no https)
 - site: http://hoyland.com.au
 - email: hoyland1@bigpond.com (on http://hoyland.com.au)
