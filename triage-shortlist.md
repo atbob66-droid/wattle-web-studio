@@ -2985,3 +2985,19 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: info@aestheticpropertyservices.com.au (on http://www.aestheticpropertyservices.com.au/services/painting/)
 - YP: https://www.yellowpages.com.au/berwick-vic/bpp/aesthetic-painting-services-580286998 | phone 0421 160 620 | years ? | hours: Mon - Sun 7:00 am - 5:30 pm
 - search: painters-decorators:warragul-vic | swept 2026-12-19
+
+### Tassie Pest Company prospect — launceston-tas
+- status: to check
+- dated score: 4 (© 2017, font/center/frames, gen: All in One SEO (AIOSEO) 4.9.4.1)
+- site: https://tassiepestcompany.com.au/
+- email: tassiepestcompany@gmail.com (on https://tassiepestcompany.com.au/)
+- YP: https://www.yellowpages.com.au/prospect-tas/bpp/tassie-pest-company-prospect-580920731 | phone 0447 742 578 | years ? | hours: none on YP
+- search: pest-control:launceston-tas | swept 2026-12-19
+
+### McGregor Project Services — Highton, VIC 3216
+- status: to check
+- dated score: 3 (© 2014, few photos)
+- site: https://www.mcgregorprojectservices.com.au/
+- email: info@mcgregorprojectservices.com.au (on https://www.mcgregorprojectservices.com.au/)
+- YP: https://www.yellowpages.com.au/highton-vic/bpp/mcgregor-project-services-580927358 | phone 0437 700 754 | years ? | hours: none on YP
+- search: landscape-gardeners:colac-vic | swept 2026-12-19
