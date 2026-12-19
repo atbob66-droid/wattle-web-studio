@@ -260,3 +260,29 @@ dialog.lightbox .close{position:absolute;top:.5rem;right:.5rem;min-width:44px;mi
 @media (max-width:899px){body{padding-bottom:56px}}
 @media (min-width:900px){.callbar{display:none}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* refinements after review */
+@media (min-width:900px){.trades-wrap{display:grid;grid-template-columns:4fr 7fr;gap:var(--s6);align-items:start}.trades-wrap .section-head{position:sticky;top:110px;margin:0}}
+@media (max-width:899px){
+  .hero-photo img{aspect-ratio:16/10}
+  .hero-panel{margin-top:-1.75rem;padding:1.5rem 1.25rem 1.6rem}
+  .hero-panel h1{font-size:clamp(2rem,8.4vw,2.6rem)}
+  .hero-panel p{font-size:1rem;margin-bottom:0}
+  .hero-actions{margin-top:1.1rem}
+  .hero-tag{font-size:.72rem;top:.6rem;right:.6rem}
+  .trades-wrap .section-head .btn{display:none}
+  .proj{display:grid;grid-template-columns:40% 1fr;align-items:center;clip-path:none;border-left:4px solid var(--sky)}
+  .proj img{aspect-ratio:1/1;height:100%}
+  .proj figcaption{padding:.8rem 1rem}
+  .proj-grid{gap:.8rem}
+}
+@media (max-width:640px){
+  .page-head::before{display:none}
+  .page-head::after{opacity:1;top:auto;height:10px;width:100%;clip-path:none}
+  .contact-list a[href^="mailto"]{font-size:1rem}
+}
+@media (max-width:599px){
+  .svc-media .pair{display:none}
+  .list li{padding:.4rem 0 .4rem 1.5rem;font-size:1rem}
+  .list li::before{top:.85rem}
+}
