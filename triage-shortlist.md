@@ -2913,3 +2913,19 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: hoyland1@bigpond.com (on http://hoyland.com.au)
 - YP: https://www.yellowpages.com.au/bega-nsw/bpp/hoyland-constructions-pty-ltd-579123840 | phone 0408 489 344 | years ? | hours: none on YP
 - search: builders-building-contractors:bega-nsw | swept 2026-12-19
+
+### Iras Australia Pty Ltd — Bayswater North, VIC 3153
+- status: to check
+- dated score: 8 (no viewport (not mobile), © 2009, no https, table layout)
+- site: http://www.irasaustralia.com.au
+- email: iras@irasaustralia.com.au (on http://www.irasaustralia.com.au)
+- YP: https://www.yellowpages.com.au/bayswater-north-vic/bpp/iras-australia-pty-ltd-579059714 | phone (03) 9720 7894 | years 44 | hours: Mon - Thu 8:30 am - 4:00 pm; Fri 8:00 am - 4:00 pm; Sat - Sun Open 24 Hours
+- search: florists:warragul-vic | swept 2026-12-19
+
+### Crow Constructions Pty. Ltd. — shepparton-vic
+- status: to check
+- dated score: 3 (© 2015)
+- site: https://crowconstructions.com.au/
+- email: admin@crowconstructions.com.au (on https://crowconstructions.com.au/)
+- YP: https://www.yellowpages.com.au/shepparton-vic/bpp/crow-constructions-pty-ltd-580391762 | phone (03) 5821 4722 | years 20 | hours: none on YP
+- search: builders-building-contractors:shepparton-vic | swept 2026-12-19
