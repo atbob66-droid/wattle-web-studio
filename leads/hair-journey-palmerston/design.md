@@ -27,3 +27,5 @@ $50 setup (promo until 31 December) + $29/month: prices and hours change and the
 
 ## Ask them for
 - A few photos of their work (colour, balayage, cuts) and of the team, so the site can show results as well as the salon.
+
+preview: https://hair-journey-palmerston--wattle-previews.netlify.app
