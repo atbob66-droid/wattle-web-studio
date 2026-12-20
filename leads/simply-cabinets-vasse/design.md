@@ -1,6 +1,7 @@
 # Simply Cabinets — new site
 
 - built: 2026-12-06 by Juno
+polished: 2026-12-20 (Lighthouse phone: perf 99-100 / a11y 100 / bp 100 / seo 100)
 - pages: index, services (what we make), design (design & renovate), gallery, about, contact, thanks, 404
 - style: their signal red (from the brush-script logo) + charcoal on crisp solid-surface white and pale limestone; Barlow Condensed headings with Barlow text; a tape-measure ruler strip as the signature detail (a nod to their free measure and quote); their real red wordmark in the header and white in the footer.
 
@@ -17,6 +18,7 @@ $50 setup + $29/month (promo until 31 December): a busy trade that will want pho
 ## Self-review (1–5 after fixes)
 - first impression 5, phone first screen 4, typography 5, photos 4, rhythm 5, distinctive 4, better than current 5
 - Lighthouse (phone, site/): performance 99–100, accessibility 100, best practices 100, SEO 100
+- Polish 2026-12-20: home room cards 2 to a row on phones, storage photos 1 wide + 2 side by side on phones (home ~1,160px shorter), footer hours aligned in columns, footer page links 2 columns on phones.
 - Fixed during review: font-swap layout shift on the services page (preloaded the heading/body fonts), quote mark that rendered as two slashes, empty gallery slots in 5-photo groups.
 
 ## Robert, please check
