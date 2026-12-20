@@ -3003,7 +3003,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: landscape-gardeners:colac-vic | swept 2026-12-19
 
 ### IMC Cleaning Services P/L — Campsie, NSW 2194
-- status: to check
+- status: rejected: no ABN on site, no hours/dated trading evidence
 - dated score: 8 (no viewport (not mobile), © 2016, font/center/frames)
 - site: https://alwaysgoodclean.com.au/
 - email: info@alwaysgoodclean.com.au (on https://alwaysgoodclean.com.au/)
@@ -3011,7 +3011,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: carpet-cleaning:lithgow-nsw | swept 2026-12-20
 
 ### Rite Coat Painting Contractors — Mount Coolum, QLD 4573
-- status: to check
+- status: rejected: no ABN or hours published, no dated trading evidence
 - dated score: 7 (no viewport (not mobile), no © year, no https, table layout, font/center/frames)
 - site: http://www.ritecoat.com.au
 - email: info@ritecoat.com.au (on http://www.ritecoat.com.au)
@@ -3019,7 +3019,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: painters-decorators:gympie-qld | swept 2026-12-20
 
 ### Dragonfly Cleaning — Beecroft, NSW 2119
-- status: to check
+- status: rejected: ABN postcode 2121 vs Beecroft 2119 ambiguous; responsive maintained WP site
 - dated score: 4 (© 2014, jquery 1.11)
 - site: https://www.dragonflycleaning.com.au/
 - email: contact@dragonflycleaning.com.au (on https://www.dragonflycleaning.com.au/contact/)
@@ -3027,7 +3027,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: carpet-cleaning:lithgow-nsw | swept 2026-12-20
 
 ### Lola Wigg Hair Cafe — Albury, NSW 2640
-- status: to check
+- status: rejected: site Cloudflare-blocked, cannot verify
 - dated score: 3 (© 2015)
 - site: https://www.lolawigghaircafe.com.au/
 - email: info@lolawigghaircafe.com.au (on https://www.lolawigghaircafe.com.au/)
