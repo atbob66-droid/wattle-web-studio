@@ -3035,7 +3035,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: hairdressers:albury-nsw | swept 2026-12-20
 
 ### Mimosa Eco Retreat — Termeil, NSW 2539
-- status: to check
+- status: rejected: ambiguous ABN (several Mimosa matches), no hours or dated trading evidence, Divi site maintained with booking engine
 - dated score: 4 (© 2015, jquery 1.10, gen: WordPress 7.1)
 - site: https://mimosaecoretreat.com.au/
 - email: hello@mimosaecoretreat.com.au (on https://mimosaecoretreat.com.au/)
