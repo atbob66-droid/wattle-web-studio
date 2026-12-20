@@ -2,6 +2,7 @@
 
 - built: 2026-12-20 by Juno
 - pages: index, services, projects, about, contact, thanks, 404 (+ _redirects from the old WordPress URLs /services/painting/ etc.)
+- polished: 2026-12-20 (Lighthouse phone: perf 97 / a11y 100 / bp 100 / seo 100): services lists 2 to a row on phones (services page ~1,400px shorter), call-to-action band's diagonal panel now runs full height instead of being cut off, no grey strip under the footer on phones, email on the contact page breaks cleanly after the @
 - style: "folded A" — logo charcoal #3a3a3c + sky blue #25aae1 + cool grey on pale concrete, Archivo/Public Sans, folded-corner photos and panels from the logo's A, job-ticket captions, numbered trade index, night-works band
 
 ## Improvements over their current site (plain English, 3–5)
