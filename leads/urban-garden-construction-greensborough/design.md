@@ -17,6 +17,7 @@ $50 setup + $29/month (promo until 31 December): an older family business with a
 ## Self-review (1–5 after fixes)
 - first impression 4, phone first screen 5, typography 4, photos 4, rhythm 4, distinctive 4, better than current 5
 - Photos are all 800×600 from 2005–07, so they're never shown full-width; the design leans on the stone-strip detail, colour and type. Newer photos would lift it most.
+- Polish 2026-12-21: hero caption no longer hidden behind the photo on phones, service tick lists 2 to a row on phones (~240px shorter), tighter quote section on phones, fax moved into the contact list with an icon, hero 600w + inset 400w on phones (home 611 → 534 KB)
 - Lighthouse (phone, site/): performance 90–99, accessibility 100, best practices 100, SEO 100 (home 90, services 94, gallery 95, about 98, contact 99)
 
 ## Ask them for
@@ -27,5 +28,7 @@ $50 setup + $29/month (promo until 31 December): an older family business with a
 - Opening hours (Mon–Fri 7–5, Sat 8–3) come from Yellow Pages, not their own site
 - ABN not shown on the site (they don't publish it themselves)
 - Their domain is http only; canonical/sitemap use https://www.urbangardenconstructions.com.au, which will be true once hosted on Netlify
+
+polished: 2026-12-21 (Lighthouse phone: perf 91-99 / a11y 100 / bp 100 / seo 100)
 
 preview: https://urban-garden-construction-greensborough--wattle-previews.netlify.app
