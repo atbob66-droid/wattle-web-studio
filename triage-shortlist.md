@@ -3041,3 +3041,11 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: hello@mimosaecoretreat.com.au (on https://mimosaecoretreat.com.au/)
 - YP: https://www.yellowpages.com.au/termeil-nsw/bpp/mimosa-eco-retreat-580874728 | phone (02) 4457 1421 | years ? | hours: none on YP
 - search: hairdressers:ulladulla-nsw | swept 2026-12-20
+
+### Hi Ho Clean & Garden — launceston-tas
+- status: rejected: one-page site, brand advertised for sale, thin content
+- dated score: 5 (© 2014, no https, jquery 1.10)
+- site: http://www.hiho.net.au
+- email: info@hiho.net.au (on http://www.hiho.net.au)
+- YP: https://www.yellowpages.com.au/nationwide/bpp/hi-ho-clean-garden-580271862 | phone 0419 596 989 | years 27 | hours: Mon - Fri 9:00 am - 6:00 pm; Sat - Sun Closed
+- search: landscape-gardeners:launceston-tas | swept 2026-12-20
