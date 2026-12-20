@@ -18,6 +18,7 @@ $299 + $29/month (currently $50 setup until 31 December): an established builder
 - first impression 4, phone first screen 4, typography 5, photos 4, rhythm 4, distinctive 4, better than current 5
 - Lighthouse (phone, site/): performance 98–100, accessibility 100, best practices 100, SEO 100
 - Fixed during review: service cards too tall on phones (now compact rows), dirt-foreground photo leading the projects mosaic (swapped for Royal Rise and re-cropped), ripple pattern ending in a hard edge in the call band and footer, hours table wrapping, misaligned about-page columns, 307 KB of fonts cut to 86 KB.
+- Polish 2026-12-20: projects photos 2 to a row on phones (page ~25,900 to ~15,600px), timeline and awards years beside their text on phones, award photos side by side, tighter past-projects list, eyebrow ovals aligned to the first line.
 
 ## Robert, please check
 - Their photos are at most 630–720px wide, so the hero is a framed photo beside bold type rather than full-width; bigger originals would let it go larger.
@@ -32,3 +33,4 @@ $299 + $29/month (currently $50 setup until 31 December): an established builder
 - Any awards since 2012, and whether they still supply/build Highline sheds.
 
 preview: https://karamfiles-builders-manjimup--wattle-previews.netlify.app
+polished: 2026-12-20 (Lighthouse phone: perf 98 / a11y 100 / bp 100 / seo 100)

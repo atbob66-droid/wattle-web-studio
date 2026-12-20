@@ -346,3 +346,23 @@ input:focus, select:focus, textarea:focus { border-color: var(--blue); outline: 
   .cb-quote { background: var(--ink); color: var(--white); }
   .cb-call:hover, .cb-quote:hover { color: var(--white); }
 }
+
+/* Phone polish (2026-12-20): shorter, denser pages on small screens */
+.eyebrow::before { align-self: flex-start; margin-top: .2em; }
+@media (max-width: 560px) {
+  .eyebrow { letter-spacing: .1em; font-size: .78rem; }
+  .gallery, .gallery.four { grid-template-columns: 1fr 1fr; gap: var(--s3) .9rem; }
+  .gallery figcaption { margin-top: .45rem; font-size: .84rem; line-height: 1.35; }
+  .gallery figcaption strong { font-size: .9rem; }
+  .timeline { gap: 0; }
+  .timeline li { display: grid; grid-template-columns: 4.6rem 1fr; gap: .9rem; padding: var(--s3) 0 var(--s3); }
+  .timeline .yr { font-size: 1.45rem; margin: 0; line-height: 1.2; }
+  .timeline p { font-size: .98rem; }
+  .aw-list > li { grid-template-columns: 3.6rem 1fr; gap: .8rem; padding: .85rem 0; }
+  .aw-list .yr { font-size: 1.1rem; line-height: 1.45; }
+  .aw-list ul li { font-size: .96rem; }
+  .aw-photo { grid-template-columns: 1fr 1fr; gap: .9rem; }
+  .aw-photo .framed img { aspect-ratio: 4 / 3; }
+  .past-list li { padding: .42rem 0 .42rem 1.3rem; font-size: .95rem; }
+  .past-list li::before { top: .9rem; }
+}
