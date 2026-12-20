@@ -3001,3 +3001,35 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: info@mcgregorprojectservices.com.au (on https://www.mcgregorprojectservices.com.au/)
 - YP: https://www.yellowpages.com.au/highton-vic/bpp/mcgregor-project-services-580927358 | phone 0437 700 754 | years ? | hours: none on YP
 - search: landscape-gardeners:colac-vic | swept 2026-12-19
+
+### IMC Cleaning Services P/L — Campsie, NSW 2194
+- status: to check
+- dated score: 8 (no viewport (not mobile), © 2016, font/center/frames)
+- site: https://alwaysgoodclean.com.au/
+- email: info@alwaysgoodclean.com.au (on https://alwaysgoodclean.com.au/)
+- YP: https://www.yellowpages.com.au/campsie-nsw/bpp/imc-cleaning-services-p-l-580743017 | phone (02) 9787 7882 | years ? | hours: none on YP
+- search: carpet-cleaning:lithgow-nsw | swept 2026-12-20
+
+### Rite Coat Painting Contractors — Mount Coolum, QLD 4573
+- status: to check
+- dated score: 7 (no viewport (not mobile), no © year, no https, table layout, font/center/frames)
+- site: http://www.ritecoat.com.au
+- email: info@ritecoat.com.au (on http://www.ritecoat.com.au)
+- YP: https://www.yellowpages.com.au/mount-coolum-qld/bpp/rite-coat-painting-contractors-580408207 | phone 0403 985 830 | years ? | hours: none on YP
+- search: painters-decorators:gympie-qld | swept 2026-12-20
+
+### Dragonfly Cleaning — Beecroft, NSW 2119
+- status: to check
+- dated score: 4 (© 2014, jquery 1.11)
+- site: https://www.dragonflycleaning.com.au/
+- email: contact@dragonflycleaning.com.au (on https://www.dragonflycleaning.com.au/contact/)
+- YP: https://www.yellowpages.com.au/beecroft-nsw/bpp/dragonfly-cleaning-579561146 | phone 0431 404 090 | years ? | hours: Mon - Fri 8:00 am - 8:00 pm; Sat - Sun 8:00 am - 5:00 pm
+- search: carpet-cleaning:lithgow-nsw | swept 2026-12-20
+
+### Lola Wigg Hair Cafe — Albury, NSW 2640
+- status: to check
+- dated score: 3 (© 2015)
+- site: https://www.lolawigghaircafe.com.au/
+- email: info@lolawigghaircafe.com.au (on https://www.lolawigghaircafe.com.au/)
+- YP: https://www.yellowpages.com.au/albury-nsw/bpp/lola-wigg-hair-cafe-580534800 | phone (02) 6021 4119 | years 84 | hours: none on YP
+- search: hairdressers:albury-nsw | swept 2026-12-20
