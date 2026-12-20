@@ -28,4 +28,6 @@ $299 + $29/month (currently $50 setup until 31 December): a busy joinery that wi
 ## Ask them for
 - Larger/original versions of their kitchen photos, and photos of recent jobs (vanities, wardrobes, stairs, furniture have none yet).
 
+polished: 2026-12-20 (Lighthouse phone: perf 99 / a11y 100 / bp 100 / seo 100) — fixed section and page-head eyebrows that rendered large and grey instead of the copper dimension-line style, compact process steps with picture beside text on phones, wide first photo in Recent kitchens on phones (no orphan), footer page links 2 columns; home page on phones ~770px shorter
+
 preview: https://jamie-roach-joinery-glenorchy--wattle-previews.netlify.app
