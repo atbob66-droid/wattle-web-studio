@@ -3033,3 +3033,11 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: info@lolawigghaircafe.com.au (on https://www.lolawigghaircafe.com.au/)
 - YP: https://www.yellowpages.com.au/albury-nsw/bpp/lola-wigg-hair-cafe-580534800 | phone (02) 6021 4119 | years 84 | hours: none on YP
 - search: hairdressers:albury-nsw | swept 2026-12-20
+
+### Mimosa Eco Retreat — Termeil, NSW 2539
+- status: to check
+- dated score: 4 (© 2015, jquery 1.10, gen: WordPress 7.1)
+- site: https://mimosaecoretreat.com.au/
+- email: hello@mimosaecoretreat.com.au (on https://mimosaecoretreat.com.au/)
+- YP: https://www.yellowpages.com.au/termeil-nsw/bpp/mimosa-eco-retreat-580874728 | phone (02) 4457 1421 | years ? | hours: none on YP
+- search: hairdressers:ulladulla-nsw | swept 2026-12-20
