@@ -30,4 +30,6 @@ $50 setup + $29/month (promotion until 31 December): an established 12-person bu
 - Product details (Samsung OfficeServ, Navman vehicle tracking, Government Endorsed Supplier, Panduit certified) are from an old site and may be out of date; obsolete model names were left out on purpose.
 - Their client list (including schools and a council) is shown as published on their site.
 
+- polished: 2026-12-21 (Lighthouse phone: perf 98 / a11y 100 / bp 100 / seo 100): on phones the service cards and VoIP/headset rows put the icon beside the heading with text full width (home ~830px shorter), the 7 steps are tighter, hero stats now fully above the call bar on the first screen, footer service links in 2 columns, no light strip under the footer, hours table rows on one line, 'fit-out' no longer splits across lines, patch-panel port rows end cleanly instead of a cut-off port
+
 preview: https://rjm-communications-electrical-orange--wattle-previews.netlify.app

@@ -295,3 +295,30 @@ legend{font-weight:600;margin-bottom:.55rem;font-size:.97rem;padding:0}
 .hero-dots{display:none}
 @media (min-width:1000px){.hero-dots{display:block;position:absolute;right:4%;top:50%;transform:translateY(-58%);width:min(40%,520px);height:auto;color:rgba(255,255,255,.09)}}
 @media (max-width:640px){.cables{opacity:.3;width:120%;height:45%}.hero-facts strong{font-size:1.65rem}.hero-facts span{font-size:.82rem}.hero-facts li{padding-right:.6rem}}
+
+/* polish 2026-12-21: tighter phone layouts */
+.ports{height:14px;flex-wrap:wrap;justify-content:space-between;row-gap:20px}
+.nobr{white-space:nowrap}
+@media (max-width:819px){
+  .foot-list.plain{grid-template-columns:1fr 1fr;column-gap:1rem}
+}
+@media (max-width:640px){
+  body{padding-bottom:0}
+  .site-foot{padding-bottom:56px}
+  .svc{display:grid;grid-template-columns:auto 1fr;column-gap:1rem;align-items:center;padding:1.5rem 1.25rem 1.25rem}
+  .svc-ic{width:46px;height:46px;margin:0}
+  .svc-ic .i{width:24px;height:24px}
+  .svc h3{margin:0}
+  .svc p,.svc .more{grid-column:1/-1}
+  .svc p{margin:.85rem 0 .6rem}
+  .row-item{column-gap:.9rem;row-gap:.5rem;align-items:center;padding:1.3rem 0}
+  .row-item>div{display:contents}
+  .row-item h3{margin:0}
+  .row-item p{grid-column:1/-1}
+  .steps{gap:1.1rem}
+  .steps li::before{bottom:-1.1rem}
+  .hero{padding-top:2.25rem}
+  .hero-actions{margin-top:1.5rem}
+  .hero-facts{margin-top:1.75rem}
+  .hours th,.hours td{padding:.7rem .75rem;white-space:nowrap;font-size:.95rem}
+}
