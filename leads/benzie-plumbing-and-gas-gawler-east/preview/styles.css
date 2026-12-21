@@ -291,7 +291,7 @@ p{margin:0 0 var(--s2)}
 .dl .i{color:var(--red);margin-top:.15rem}
 .dl dt{font-weight:600;color:var(--ink)}
 .dl dd{margin:0;overflow-wrap:anywhere}
-@media (max-width:540px){.dl div{grid-template-columns:1.75rem 5.25rem 1fr;gap:.4rem}}
+@media (max-width:540px){.dl div{grid-template-columns:1.6rem 4.6rem 1fr;gap:.4rem}.dl dd{font-size:.98rem}}
 .form{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:clamp(1.25rem,4vw,2.25rem);box-shadow:var(--shadow)}
 .form h2{font-size:clamp(1.8rem,1.5rem + 1.2vw,2.4rem)}
 .field{display:grid;gap:.35rem;margin-bottom:1rem}
