@@ -15,7 +15,7 @@
 $299 + $29/month (currently $50 setup until 31 December): a one-man trade business that will want hours, prices and photos updated without dealing with hosting.
 
 ## Self-review (1–5 after fixes)
-- first impression 4, phone first screen 5, typography 5, photos 3 (they have no job photos; only small product cut-outs, used small and sharp), rhythm 4, distinctive 4, better than current 5
+- first impression 4, phone first screen 5, typography 5, photos 3 (they have no job photos; only small product cut-outs, used small and sharp), rhythm 4 (home service cards 2 to a row on phones since the 2026-12-22 polish), distinctive 4, better than current 5
 - Lighthouse (phone, site/): performance 99–100, accessibility 100, best practices 100, SEO 100
 
 ## Ask them for
@@ -30,3 +30,4 @@ $299 + $29/month (currently $50 setup until 31 December): a one-man trade busine
 - Their electrical licence is printed as "130906c"; shown as 130906C.
 
 preview: https://bathurst-air-conditioning-kelso--wattle-previews.netlify.app
+polished: 2026-12-22 (Lighthouse phone: perf 99-100 / a11y 100 / bp 100 / seo 100)
