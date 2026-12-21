@@ -3073,3 +3073,19 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: adam@benzieplumbingandgas.com.au (on http://www.benzieplumbingandgas.com.au/contact/)
 - YP: https://www.yellowpages.com.au/gawler-east-sa/bpp/benzie-plumbing-gas-580743205 | phone 0417 829 186 | years ? | hours: none on YP
 - search: plumbers-gasfitters:gawler-sa | swept 2026-12-21
+
+### Seven Pines Motor Inn — Mildura, VIC 3500
+- status: to check
+- dated score: 5 (no viewport (not mobile), © 2023, no https, jquery 1.6)
+- site: http://www.sevenpines.com.au
+- email: reception@sevenpines.com.au (on http://www.sevenpines.com.au)
+- YP: https://www.yellowpages.com.au/mildura-vic/bpp/seven-pines-motor-inn-580896194 | phone (03) 5021 1931 | years ? | hours: none on YP
+- search: hairdressers:mildura-vic | swept 2026-12-21
+
+### River City Motel — Mildura, VIC 3500
+- status: to check
+- dated score: 3 (no viewport (not mobile), no © year)
+- site: https://www.mildurarivercitymotel.com.au/home.php
+- email: mildurarivercity@bigpond.com (on https://www.mildurarivercitymotel.com.au/contact.php)
+- YP: https://www.yellowpages.com.au/mildura-vic/bpp/river-city-motel-580320654 | phone (03) 5023 5177 | years ? | hours: none on YP
+- search: hairdressers:mildura-vic | swept 2026-12-21
