@@ -3065,3 +3065,11 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: jimashton@bigpond.com (on https://jimashtonpainting.com.au)
 - YP: https://www.yellowpages.com.au/crescent-head-nsw/bpp/jim-ashton-painting-p-l-580268234 | phone 0427 622 406 | years 14 | hours: none on YP
 - search: painters-decorators:kempsey-nsw | swept 2026-12-21
+
+### Benzie Plumbing & Gas — Gawler East, SA 5118
+- status: lead saved
+- dated score: 4 (no viewport (not mobile), © 2026, no https, jquery 1.5)
+- site: http://www.benzieplumbingandgas.com.au
+- email: adam@benzieplumbingandgas.com.au (on http://www.benzieplumbingandgas.com.au/contact/)
+- YP: https://www.yellowpages.com.au/gawler-east-sa/bpp/benzie-plumbing-gas-580743205 | phone 0417 829 186 | years ? | hours: none on YP
+- search: plumbers-gasfitters:gawler-sa | swept 2026-12-21
