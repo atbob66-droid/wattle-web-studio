@@ -2,6 +2,7 @@
 
 - built: 2026-12-19 by Juno
 - pages: index, products, metallic-foil, cello, gift-wrapping, brown-kraft, tissue-paper, shredded-filling, party-lines, ordering, contact, thanks, 404
+- polished: 2026-12-21 (Lighthouse phone: perf 92 / a11y 100 / bp 100 / seo 100; other pages 96-99): home range tiles all 2 to a row on phones, Christmas/Easter cards with photo beside the text, shorter cello photo (home ~1,100px shorter on phones); product photos 4:3 and tighter spec lists on phones (metallic foil ~680px shorter); phone image sizes corrected (home 808 to 659 KB)
 - style: "the wrapping counter": IRAS logo blue + ribbon red on kraft and paper neutrals, Bricolage Grotesque / Figtree, product codes on kraft swing tags, a red ribbon across the hero photo with a "Since 1982" tag, kraft-paper bands, red/white/blue ribbon edge on the footer
 
 ## Improvements over their current site
