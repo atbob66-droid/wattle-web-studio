@@ -3089,3 +3089,19 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: mildurarivercity@bigpond.com (on https://www.mildurarivercitymotel.com.au/contact.php)
 - YP: https://www.yellowpages.com.au/mildura-vic/bpp/river-city-motel-580320654 | phone (03) 5023 5177 | years ? | hours: none on YP
 - search: hairdressers:mildura-vic | swept 2026-12-21
+
+### European Glass & Glazing Pty Ltd — Wetherill Park, NSW 2164
+- status: to check
+- dated score: 10 (no viewport (not mobile), © 2011, no https, table layout, font/center/frames)
+- site: http://www.europeanglass.com.au
+- email: charlie@europeanglass.com.au (on http://www.europeanglass.com.au/Contact-Us.html)
+- YP: https://www.yellowpages.com.au/wetherill-park-nsw/bpp/european-glass-glazing-pty-ltd-580281268 | phone (02) 9609 1270 | years ? | hours: Mon - Fri 8:30 am - 4:00 pm; Sat - Sun Closed
+- search: glaziers:lithgow-nsw | swept 2026-12-21
+
+### Glass Benders Pty Ltd — Windsor, NSW 2756
+- status: to check
+- dated score: 8 (no viewport (not mobile), © 2019, table layout, font/center/frames)
+- site: https://www.glassbenders.com.au/
+- email: info@glassbenders.com.au (on https://www.glassbenders.com.au/contact.html)
+- YP: https://www.yellowpages.com.au/windsor-nsw/bpp/glass-benders-pty-ltd-580440329 | phone (02) 4577 4822 | years 62 | hours: Mon - Fri 8:00 am - 5:00 pm
+- search: glaziers:lithgow-nsw | swept 2026-12-21
