@@ -3075,7 +3075,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: plumbers-gasfitters:gawler-sa | swept 2026-12-21
 
 ### Seven Pines Motor Inn — Mildura, VIC 3500
-- status: to check
+- status: rejected: site blocks curl (406), no trading evidence verifiable
 - dated score: 5 (no viewport (not mobile), © 2023, no https, jquery 1.6)
 - site: http://www.sevenpines.com.au
 - email: reception@sevenpines.com.au (on http://www.sevenpines.com.au)
@@ -3083,7 +3083,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: hairdressers:mildura-vic | swept 2026-12-21
 
 ### River City Motel — Mildura, VIC 3500
-- status: to check
+- status: rejected: hours published but no matching Active ABN found (ABN search ambiguous, no postcode match), no 2nd dated proof
 - dated score: 3 (no viewport (not mobile), no © year)
 - site: https://www.mildurarivercitymotel.com.au/home.php
 - email: mildurarivercity@bigpond.com (on https://www.mildurarivercitymotel.com.au/contact.php)
