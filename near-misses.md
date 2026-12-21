@@ -301,6 +301,15 @@ Approved section; `no` entries move to Rejected and are never suggested again.
 - found: 2026-12-20
 - decision: ?
 
+### Rowan Fitzgerald's Plumbing & Gasfitting — Eaglehawk, VIC
+- website: http://www.fitzgeraldsplumbing.com.au
+- email: rowan@fitzgeraldsplumbing.com.au (published on http://www.fitzgeraldsplumbing.com.au, home page)
+- trade: plumbing & gasfitting   score if built: 4
+- fails only: still trading — Yellow Pages hours (Mon-Fri 8-4, 2026 holiday hours, checked 2026-12-21) but no ABN found on ABR (searched by name, no 3556 match) and no other dated evidence
+- passes: site has no viewport, © 2010-era table layout, no HTTPS, dated design; 6 plumbers, 22+ years claimed on own site
+- found: 2026-12-21
+- decision: ?
+
 ## Approved (turned into leads)
 
 ## Rejected

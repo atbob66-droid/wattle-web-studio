@@ -3049,3 +3049,11 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: info@hiho.net.au (on http://www.hiho.net.au)
 - YP: https://www.yellowpages.com.au/nationwide/bpp/hi-ho-clean-garden-580271862 | phone 0419 596 989 | years 27 | hours: Mon - Fri 9:00 am - 6:00 pm; Sat - Sun Closed
 - search: landscape-gardeners:launceston-tas | swept 2026-12-20
+
+### Rowan Fitzgerald's Plumbing & Gasfitting Pty Ltd — Eaglehawk, VIC 3556
+- status: near-miss (no ABN found, only YP hours)
+- dated score: 10 (no viewport (not mobile), © 2010, no https, table layout, flash)
+- site: http://www.fitzgeraldsplumbing.com.au
+- email: rowan@fitzgeraldsplumbing.com.au (on http://www.fitzgeraldsplumbing.com.au)
+- YP: https://www.yellowpages.com.au/eaglehawk-vic/bpp/rowan-fitzgeralds-plumbing-gasfitting-pty-ltd-580840531 | phone 0432 411 386 | years ? | hours: Mon - Fri 8:00 am - 4:00 pm; Sat - Sun Closed
+- search: plumbers-gasfitters:echuca-vic | swept 2026-12-21
