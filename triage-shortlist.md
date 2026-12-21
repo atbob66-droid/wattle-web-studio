@@ -3057,3 +3057,11 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: rowan@fitzgeraldsplumbing.com.au (on http://www.fitzgeraldsplumbing.com.au)
 - YP: https://www.yellowpages.com.au/eaglehawk-vic/bpp/rowan-fitzgeralds-plumbing-gasfitting-pty-ltd-580840531 | phone 0432 411 386 | years ? | hours: Mon - Fri 8:00 am - 4:00 pm; Sat - Sun Closed
 - search: plumbers-gasfitters:echuca-vic | swept 2026-12-21
+
+### Jim Ashton Painting P/L — kempsey-nsw
+- status: near-miss: Active ABN only, no published hours or dated reviews/posts
+- dated score: 3 (© 2016)
+- site: https://jimashtonpainting.com.au
+- email: jimashton@bigpond.com (on https://jimashtonpainting.com.au)
+- YP: https://www.yellowpages.com.au/crescent-head-nsw/bpp/jim-ashton-painting-p-l-580268234 | phone 0427 622 406 | years 14 | hours: none on YP
+- search: painters-decorators:kempsey-nsw | swept 2026-12-21

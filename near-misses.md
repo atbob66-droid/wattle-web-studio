@@ -310,6 +310,15 @@ Approved section; `no` entries move to Rejected and are never suggested again.
 - found: 2026-12-21
 - decision: ?
 
+### Jim Ashton Painting — Crescent Head (Kempsey), NSW
+- website: https://jimashtonpainting.com.au
+- email: jimashton@bigpond.com (published on https://jimashtonpainting.com.au/contact.html and footer/home page mailto)
+- trade: painters & decorators   score if built: 4
+- fails only: still trading — Active ABN 36 158 630 338 (active from 29 May 2012, checked 2026-12-21), but no hours published on site or YP, only YP review dated 2023-03-12, no Facebook posts found
+- passes: © 2016, 2016-era template site (FMSTUDIOS), dated design, old-style menu; real services, about, commercial project list, licence, gallery
+- found: 2026-12-21
+- decision: ?
+
 ## Approved (turned into leads)
 
 ## Rejected
