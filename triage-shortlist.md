@@ -3091,7 +3091,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: hairdressers:mildura-vic | swept 2026-12-21
 
 ### European Glass & Glazing Pty Ltd — Wetherill Park, NSW 2164
-- status: to check
+- status: lead saved
 - dated score: 10 (no viewport (not mobile), © 2011, no https, table layout, font/center/frames)
 - site: http://www.europeanglass.com.au
 - email: charlie@europeanglass.com.au (on http://www.europeanglass.com.au/Contact-Us.html)
@@ -3099,7 +3099,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: glaziers:lithgow-nsw | swept 2026-12-21
 
 ### Glass Benders Pty Ltd — Windsor, NSW 2756
-- status: to check
+- status: rejected: site blocked (Mod_Security 406), can't verify
 - dated score: 8 (no viewport (not mobile), © 2019, table layout, font/center/frames)
 - site: https://www.glassbenders.com.au/
 - email: info@glassbenders.com.au (on https://www.glassbenders.com.au/contact.html)
