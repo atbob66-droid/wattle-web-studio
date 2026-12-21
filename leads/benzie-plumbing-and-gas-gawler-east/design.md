@@ -28,3 +28,5 @@ $50 setup (promo until 31 December) + $29/month: a sole trader who's out on jobs
 - Terms & conditions kept as their own page, lightly tidied for grammar; it includes their line "GST will be shown on invoices and quotes" (their terms, not ours).
 - ABN is not published on their site, so it's not in the footer.
 - Their old site's contact form is replaced by a Netlify form (name, phone, email, message, same fields).
+
+preview: https://benzie-plumbing-and-gas-gawler-east--wattle-previews.netlify.app
