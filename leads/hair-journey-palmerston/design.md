@@ -2,6 +2,7 @@
 
 - built: 2026-12-19 by Juno
 - pages: index, services (full price list), salon, contact, thanks, 404
+- polished: 2026-12-21 (Lighthouse phone: perf 94 / a11y 100 / bp 100 / seo 100): home service cards 2 to a row on phones (icon above name and price, full price-list card fills the last slot), gift voucher + online shop cards side by side on phones, trust-strip icons and wrapped eyebrow dots aligned to the first line (home ~450px shorter on phones)
 - style: "round mirrors": espresso charcoal + logo gold on oat/paper, Playfair Display / Outfit, round-mirror photo frames with an offset gold ring, a dotted "journey" line through the visit steps, price list set like a salon menu card with dotted leaders
 
 ## Improvements over their current site
