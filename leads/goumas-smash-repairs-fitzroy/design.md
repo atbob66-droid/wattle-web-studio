@@ -29,4 +29,6 @@ $299 + $29/month (currently $50 setup until 31 December): an established, busy f
 - "Established in 1960" comes from the line under their logo; "family owned, over 50 years" comes from their home and about pages.
 - Their ABN isn't published on their site, so it isn't in the footer.
 
+polished: 2026-12-22 (Lighthouse phone: perf 98-100 / a11y 100 / bp 100 / seo 100) — phones: home steps number beside heading, services checklist 2 to a row, claims feature icons beside heading, 'what we tow' 3 tiles in a row, footer Visit/Open side by side (home ~340px, services ~400px, claims ~320px shorter)
+
 preview: https://goumas-smash-repairs-fitzroy--wattle-previews.netlify.app
