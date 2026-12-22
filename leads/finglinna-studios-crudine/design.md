@@ -28,3 +28,4 @@ $50 setup + $29/month (promo until 31 December): a two-artist studio that will w
 - The content is from their site, which hasn't been updated since about 2014 (latest exhibition 2014); worth asking them what's new.
 
 preview: https://finglinna-studios-crudine--wattle-previews.netlify.app
+polished: 2026-12-22 (Lighthouse phone: perf 93-100 / a11y 100 / bp 100 / seo 100)

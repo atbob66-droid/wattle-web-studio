@@ -261,7 +261,14 @@ p { margin: 0 0 1rem; }
   .feature-img img { max-width: 360px; }
 }
 @media (max-width: 640px) {
-  body { padding-bottom: 62px; }
+  .foot-base { padding-bottom: calc(1.5rem + 62px); }
+  .foot-nav { columns: 2; column-gap: 1.5rem; }
+  .foot-nav li { break-inside: avoid; }
+  .chips { gap: .45rem; }
+  .chips li { font-size: .86rem; padding: .45rem .7rem .45rem 1.65rem; }
+  .chips li::before { left: .65rem; width: 8px; height: 8px; }
+  .feature-img img { max-width: 270px; border-width: 6px; }
+  .collected-img img { max-width: 210px; }
   .actionbar { display: grid; grid-template-columns: 1fr 1fr; position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; background: var(--lead); border-top: 1px solid #2b2824; }
   .actionbar a { display: flex; align-items: center; justify-content: center; gap: .5rem; min-height: 58px; color: var(--on-dark); font-weight: 700; text-decoration: none; }
   .actionbar a:first-child { background: var(--amber); color: var(--lead); }
