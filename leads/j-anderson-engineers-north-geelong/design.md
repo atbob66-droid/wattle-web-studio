@@ -28,3 +28,4 @@ $499 one-off: an established company with 20+ staff and an existing web designer
 - Their photos are only 640–800px wide, so they're used at card/gallery size; fresh high-res photos of the workshop and recent jobs would lift the site further.
 
 preview: https://j-anderson-engineers-north-geelong--wattle-previews.netlify.app
+polished: 2026-12-23 (Lighthouse phone: perf 97-99 / a11y 100 / bp 100 / seo 100)

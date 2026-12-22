@@ -316,7 +316,7 @@ p { margin: 0 0 var(--s2); }
   .facts li:nth-child(n+3) { border-top: 1px solid rgba(255,255,255,.22); }
   .hero-actions .btn, .cta-actions .btn { width: 100%; }
   .field-row { grid-template-columns: 1fr; gap: 0; }
-  .feature-media.two .ph:nth-child(2) { margin-top: var(--s3); }
+  .feature-media.two .ph:nth-child(2) { margin-top: 0; }
   .refurb { grid-template-columns: 1fr 1fr; gap: var(--s2); }
   .strip-3 { grid-template-columns: 1fr 1fr; }
   .strip-3 .ph:first-child { grid-column: 1 / -1; }
@@ -328,5 +328,14 @@ p { margin: 0 0 var(--s2); }
   .foot-grid { grid-template-columns: 1fr; gap: var(--s4); }
   .title-block { grid-template-columns: 1fr; }
   .title-block span + span { border-left: 0; border-top: 1px solid rgba(255,255,255,.35); }
+  /* polish: footer reaches the bottom (call bar space inside the dark footer) */
+  body { padding-bottom: 0; }
+  .foot-base { padding-bottom: calc(var(--s3) + 64px); }
+  .foot-nav { display: grid; grid-template-columns: 1fr 1fr; column-gap: var(--s3); }
+  /* polish: shorter trade cards, photos 2 to a row in the gallery */
+  .trio-card img { aspect-ratio: 16 / 9; }
+  .trio-body { padding: var(--s2) var(--s3) var(--s3); }
+  .gallery { grid-template-columns: 1fr 1fr; gap: var(--s3) var(--s2); }
+  .gallery .ph figcaption { font-size: .85rem; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
