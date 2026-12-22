@@ -298,3 +298,17 @@ p { margin: 0 0 var(--s2); }
   .m-text { font-size: .95rem; }
   .m-card .tag { position: static; justify-self: start; margin-top: .6rem; }
 }
+
+/* phones: shorter equipment cards (photo + rate tag side by side, copy below) and 2-column footer links */
+@media (max-width: 759px) {
+  .eq-item { grid-template-columns: 1fr auto; grid-template-areas: "photo rate" "copy copy"; gap: .9rem 1rem; padding: 1rem; }
+  .eq-photo { grid-area: photo; min-height: 0; justify-content: flex-start; }
+  .eq-photo img { max-height: 150px; }
+  .eq-rate { grid-area: rate; }
+  .eq-copy { grid-area: copy; }
+  .eq-rate .eq-add { max-width: 9.5rem; font-size: .9rem; margin-top: .6rem; }
+  .eq-copy h3 { font-size: 1.45rem; }
+  .eq-group { padding-bottom: var(--s4); margin-bottom: var(--s4); }
+  .att-photo { height: 90px; }
+  .foot-nav { grid-template-columns: 1fr 1fr; column-gap: 1rem; }
+}

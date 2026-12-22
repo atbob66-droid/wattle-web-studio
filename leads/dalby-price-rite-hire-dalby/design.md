@@ -27,4 +27,6 @@ $50 + $29/month promo (until 31 December): a small owner-run hire yard whose sit
 - No street address is published (only PO Box 246), so there's no map/directions link. The ABN is not shown because it isn't on their own site.
 - The forklift text said "container mask" on their site; corrected to "container mast".
 
+polished: 2026-12-22 (Lighthouse phone: perf 98 / a11y 100 / bp 100 / seo 100). Equipment cards on phones: photo and rate tag side by side with text below (equipment page ~2,300px shorter), spreader bar photo no longer loaded with top priority, footer page links 2 columns on phones.
+
 preview: https://dalby-price-rite-hire-dalby--wattle-previews.netlify.app
