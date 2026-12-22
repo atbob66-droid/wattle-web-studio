@@ -3105,3 +3105,19 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: info@glassbenders.com.au (on https://www.glassbenders.com.au/contact.html)
 - YP: https://www.yellowpages.com.au/windsor-nsw/bpp/glass-benders-pty-ltd-580440329 | phone (02) 4577 4822 | years 62 | hours: Mon - Fri 8:00 am - 5:00 pm
 - search: glaziers:lithgow-nsw | swept 2026-12-21
+
+### Kalaru Lodge Farmstay Cottages — Wallagoot, NSW 2550
+- status: rejected: no ABN match, no hours or dated evidence (trading unproven)
+- dated score: 7 (no viewport (not mobile), © 2016, no https)
+- site: http://www.kalarulodge.com.au
+- email: info@kalarulodge.com.au (on http://www.kalarulodge.com.au/contact.html)
+- YP: https://www.yellowpages.com.au/wallagoot-nsw/bpp/kalaru-lodge-farmstay-cottages-580904995 | phone (02) 6494 1055 | years ? | hours: none on YP
+- search: hairdressers:bega-nsw | swept 2026-12-22
+
+### Chapman Court Holiday Units — Merimbula, NSW 2548
+- status: rejected: site blocks curl (Mod_Security 406), cannot verify
+- dated score: 6 (no viewport (not mobile), © 2011)
+- site: https://www.chapmancourt.com.au
+- email: chapman@asitis.net.au (on https://www.chapmancourt.com.au)
+- YP: https://www.yellowpages.com.au/merimbula-nsw/bpp/chapman-court-holiday-units-580287493 | phone (02) 6495 1780 | years 31 | hours: Mon - Sun 9:00 am - 8:00 pm
+- search: hairdressers:bega-nsw | swept 2026-12-22
