@@ -15,9 +15,9 @@
 <meta name="theme-color" content="#d4531a">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts.css">
 <link rel="stylesheet" href="styles.css">
   <style id="wws-preview-css">.wws-preview-banner{position:relative;z-index:9999;background:#1f2937;color:#fff;font:600 14px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;text-align:center;padding:8px 12px;margin:0}.wws-preview-banner a{color:#fde68a}.wws-form-off{background:#fef3c7;color:#78350f;border-radius:6px;padding:10px 12px;font-weight:600;margin:0 0 12px}</style>
 </head>
@@ -26,7 +26,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap head-row">
-    <a class="brand" href="index.html" aria-label="Waack's Bakery, home">
+    <a class="brand" href="index.html" aria-label="Waack&rsquo;s Bakery home">
       <span class="brand-top">Waack&rsquo;s</span><span class="brand-main">Bakery</span>
     </a>
     <button class="menu-btn" aria-expanded="false" aria-controls="site-nav"><span class="bars" aria-hidden="true"></span><span class="menu-label">Menu</span></button>
@@ -47,9 +47,9 @@
 <section class="section">
   <div class="wrap shop-layout">
     <div class="shop-main">
-      <figure class="rounded"><img src="images/horsham-shop.jpg" alt="Waack's Bakery Horsham shopfront with its orange Bakery sign and outdoor tables under Amanti umbrellas" width="1176" height="1400"></figure>
+      <figure class="rounded"><img decoding="async" fetchpriority="high" srcset="images/horsham-shop-480.webp 480w, images/horsham-shop-800.webp 800w, images/horsham-shop.webp 1176w" sizes="(max-width: 899px) 91vw, 697px" src="images/horsham-shop.webp" alt="Waack's Bakery Horsham shopfront with its orange Bakery sign and outdoor tables under Amanti umbrellas" width="1176" height="1400"></figure>
       <p>There&rsquo;s a wide selection of pies, pasties, slices, biscuits, rolls and toasties, all ready to grab and go, plus freshly made sandwiches, wraps and focaccia every day.</p><p>If you prefer something sweet, come and try our famous vanilla slice, or one of our choc rolls, cream kisses, eclairs or rum balls.</p><p>Grab something quick to take away, take a seat in our café, or enjoy the sunshine in our outdoor area.</p>
-      <figure class="rounded small-fig"><img src="images/slices-assorted.jpg" alt="A box of assorted slices" width="1050" height="1400" loading="lazy"></figure>
+      <figure class="rounded small-fig"><img decoding="async" srcset="images/slices-assorted-480.webp 480w, images/slices-assorted-800.webp 800w, images/slices-assorted.webp 1050w" sizes="(max-width: 899px) 91vw, 420px" src="images/slices-assorted.webp" alt="A box of assorted slices" width="1050" height="1400" loading="lazy"></figure>
     </div>
     <aside class="info-card" aria-label="Horsham shop details">
       <h2><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> Opening hours</h2>
@@ -93,6 +93,7 @@
   </div>
   <div class="wrap foot-base"><p>&copy; 2026 Waack&rsquo;s Bakery &middot; Stawell &middot; Ararat &middot; Horsham</p></div>
 </footer>
+<nav class="call-bar" aria-label="Call a shop"><span class="call-bar-label">Call</span><a href="tel:+61353581238">Stawell</a><a href="tel:+61353521618">Ararat</a><a href="tel:+61353820957">Horsham</a></nav>
 <script src="script.js"></script>
 </body>
 </html>

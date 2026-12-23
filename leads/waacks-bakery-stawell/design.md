@@ -19,6 +19,10 @@ $50 setup + $29/month (promo until 31 December): three shops with changing hours
 - Photos inside each shop (the Ararat café seating, Stawell counter) and of the vanilla slice / pies on their own
 - Any current specials they'd like on the site (their "Specials" page is empty)
 
+## Self-review (1–5 after polish, 2026-12-24)
+- first impression 4, phone first screen 4 (sticky Call Stawell / Ararat / Horsham bar), typography 4, photos 4, rhythm 4, distinctive 4, better than current 5
+- Lighthouse (phone, site/): performance 94–100, accessibility 100, best practices 100, SEO 100
+
 ## Robert, please check
 - Ararat address: shop page says 168–172 Barkly Street; the 2027 order forms say 170 Barkly St. Site uses 168–172.
 - Horsham: shop page says 40 Firebrace Street; the history text says the bakery is on the corner of Firebrace St and Roberts Place. Both used (they're consistent).
@@ -29,3 +33,4 @@ $50 setup + $29/month (promo until 31 December): three shops with changing hours
 - ABN left off the site because their own site doesn't publish it (ABR shows 37 659 191 367, "WAACK'S ARARAT BAKERY"); add it at launch if they want it.
 
 preview: https://waacks-bakery-stawell-preview.netlify.app
+polished: 2026-12-24 (Lighthouse phone: perf 94-100 / a11y 100 / bp 100 / seo 100)

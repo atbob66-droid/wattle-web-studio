@@ -15,9 +15,9 @@
 <meta name="theme-color" content="#d4531a">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts.css">
 <link rel="stylesheet" href="styles.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Bakery", "name": "Waack's Bakery", "url": "https://waacksbakery.com.au/", "logo": "https://waacksbakery.com.au/images/waacks-logo.jpg", "image": "https://waacksbakery.com.au/images/shopfront-van.jpg", "email": "enquiries@waacksbakery.com.au", "telephone": "+61353581238", "foundingDate": "1995", "address": {"@type": "PostalAddress", "streetAddress": "56 Main Street", "addressLocality": "Stawell", "addressRegion": "VIC", "addressCountry": "AU", "postalCode": "3380"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "07:00", "closes": "16:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday"], "opens": "07:00", "closes": "14:30"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Sunday"], "opens": "08:00", "closes": "14:30"}], "sameAs": ["https://www.facebook.com/waacksbakery/"], "department": [{"@type": "Bakery", "name": "Waack's Bakery Stawell", "url": "https://waacksbakery.com.au/stawell.html", "telephone": "+61353581238", "address": {"@type": "PostalAddress", "streetAddress": "56 Main Street", "addressLocality": "Stawell", "addressRegion": "VIC", "addressCountry": "AU", "postalCode": "3380"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "07:00", "closes": "16:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday"], "opens": "07:00", "closes": "14:30"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Sunday"], "opens": "08:00", "closes": "14:30"}]}, {"@type": "Bakery", "name": "Waack's Bakery Ararat", "url": "https://waacksbakery.com.au/ararat.html", "telephone": "+61353521618", "address": {"@type": "PostalAddress", "streetAddress": "168–172 Barkly Street", "addressLocality": "Ararat", "addressRegion": "VIC", "addressCountry": "AU"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "07:00", "closes": "16:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday", "Sunday"], "opens": "08:00", "closes": "14:30"}]}, {"@type": "Bakery", "name": "Waack's Bakery Horsham", "url": "https://waacksbakery.com.au/horsham.html", "telephone": "+61353820957", "address": {"@type": "PostalAddress", "streetAddress": "40 Firebrace Street", "addressLocality": "Horsham", "addressRegion": "VIC", "addressCountry": "AU"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "08:00", "closes": "16:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday", "Sunday"], "opens": "08:00", "closes": "14:30"}]}]}</script>
   <style id="wws-preview-css">.wws-preview-banner{position:relative;z-index:9999;background:#1f2937;color:#fff;font:600 14px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;text-align:center;padding:8px 12px;margin:0}.wws-preview-banner a{color:#fde68a}.wws-form-off{background:#fef3c7;color:#78350f;border-radius:6px;padding:10px 12px;font-weight:600;margin:0 0 12px}</style>
@@ -27,7 +27,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap head-row">
-    <a class="brand" href="index.html" aria-label="Waack's Bakery, home">
+    <a class="brand" href="index.html" aria-label="Waack&rsquo;s Bakery home">
       <span class="brand-top">Waack&rsquo;s</span><span class="brand-main">Bakery</span>
     </a>
     <button class="menu-btn" aria-expanded="false" aria-controls="site-nav"><span class="bars" aria-hidden="true"></span><span class="menu-label">Menu</span></button>
@@ -50,7 +50,7 @@
       </div>
     </div>
     <div class="hero-photo">
-      <figure class="hero-fig"><img src="images/shopfront-van.jpg" alt="Waack's Bakery shopfront with its orange Coffee, Pies, Cakes sign and the orange Waack's delivery van parked out the front" width="1400" height="818"></figure>
+      <figure class="hero-fig"><img decoding="async" fetchpriority="high" srcset="images/shopfront-van-480.webp 480w, images/shopfront-van-800.webp 800w, images/shopfront-van.webp 1400w" sizes="(max-width: 899px) 91vw, 548px" src="images/shopfront-van.webp" alt="Waack's Bakery shopfront with its orange Coffee, Pies, Cakes sign and the orange Waack's delivery van parked out the front" width="1400" height="818"></figure>
       <p class="sticker" aria-hidden="true"><span>It&rsquo;s very</span><span>very nice</span></p>
     </div>
   </div>
@@ -103,9 +103,9 @@
       <p><a class="btn" href="our-food.html">See what we bake</a></p>
     </div>
     <div class="mosaic">
-      <figure class="m1"><img src="images/pies.jpg" alt="Three golden pies on a blue placemat" width="1050" height="1400" loading="lazy"></figure>
-      <figure class="m2"><img src="images/cream-eclairs.jpg" alt="Tray of chocolate eclairs filled with fresh cream" width="1400" height="1050" loading="lazy"></figure>
-      <figure class="m3"><img src="images/vanilla-slice-coffee.jpg" alt="A Waack's vanilla slice on a plate with a hot chocolate" width="526" height="433" loading="lazy"></figure>
+      <figure class="m1"><img decoding="async" srcset="images/pies-480.webp 480w, images/pies-800.webp 800w, images/pies.webp 1050w" sizes="(max-width: 899px) 48vw, 300px" src="images/pies.webp" alt="Three golden pies on a blue placemat" width="1050" height="1400" loading="lazy"></figure>
+      <figure class="m2"><img decoding="async" srcset="images/cream-eclairs-480.webp 480w, images/cream-eclairs-800.webp 800w, images/cream-eclairs.webp 1400w" sizes="(max-width: 899px) 40vw, 250px" src="images/cream-eclairs.webp" alt="Tray of chocolate eclairs filled with fresh cream" width="1400" height="1050" loading="lazy"></figure>
+      <figure class="m3"><img decoding="async" src="images/vanilla-slice-coffee.webp" alt="A Waack's vanilla slice on a plate with a hot chocolate" width="526" height="433" loading="lazy"></figure>
     </div>
   </div>
 </section>
@@ -118,7 +118,7 @@
       <p>Sandwich, wrap, focaccia, hot food, slice, muffin and fruit platters, plus individual lunch packs for groups on the move. Hot and cold, sweet and savoury, with gluten-free options. Tell us about any dietary needs and we&rsquo;ll do our best.</p>
       <p><a class="btn" href="catering.html">Catering menu &amp; order forms</a></p>
     </div>
-    <figure class="rounded"><img src="images/sandwich-platters.jpg" alt="Five boxed Waack's sandwich platters garnished with parsley" width="1400" height="1050" loading="lazy"></figure>
+    <figure class="rounded"><img decoding="async" srcset="images/sandwich-platters-480.webp 480w, images/sandwich-platters-800.webp 800w, images/sandwich-platters.webp 1400w" sizes="(max-width: 899px) 91vw, 562px" src="images/sandwich-platters.webp" alt="Five boxed Waack's sandwich platters garnished with parsley" width="1400" height="1050" loading="lazy"></figure>
   </div>
 </section>
 
@@ -151,6 +151,7 @@
   </div>
   <div class="wrap foot-base"><p>&copy; 2026 Waack&rsquo;s Bakery &middot; Stawell &middot; Ararat &middot; Horsham</p></div>
 </footer>
+<nav class="call-bar" aria-label="Call a shop"><span class="call-bar-label">Call</span><a href="tel:+61353581238">Stawell</a><a href="tel:+61353521618">Ararat</a><a href="tel:+61353820957">Horsham</a></nav>
 <script src="script.js"></script>
 </body>
 </html>

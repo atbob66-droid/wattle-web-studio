@@ -14,16 +14,16 @@
 <meta name="theme-color" content="#d4531a">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts.css">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap head-row">
-    <a class="brand" href="index.html" aria-label="Waack's Bakery, home">
+    <a class="brand" href="index.html" aria-label="Waack&rsquo;s Bakery home">
       <span class="brand-top">Waack&rsquo;s</span><span class="brand-main">Bakery</span>
     </a>
     <button class="menu-btn" aria-expanded="false" aria-controls="site-nav"><span class="bars" aria-hidden="true"></span><span class="menu-label">Menu</span></button>
@@ -85,6 +85,7 @@
   </div>
   <div class="wrap foot-base"><p>&copy; 2026 Waack&rsquo;s Bakery &middot; Stawell &middot; Ararat &middot; Horsham</p></div>
 </footer>
+<nav class="call-bar" aria-label="Call a shop"><span class="call-bar-label">Call</span><a href="tel:+61353581238">Stawell</a><a href="tel:+61353521618">Ararat</a><a href="tel:+61353820957">Horsham</a></nav>
 <script src="script.js"></script>
 </body>
 </html>
