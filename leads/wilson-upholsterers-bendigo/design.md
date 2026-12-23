@@ -1,7 +1,7 @@
 # Wilson Upholsterers — new site
 
 - built: 2026-12-05 by Juno
-- pages: index, services, gallery, contact (includes location/map), thanks, 404
+- pages: index, services, gallery, contact (includes location + directions), thanks, 404
 - style: deep wine and brass on warm cream, Playfair Display headings with Source Sans 3 body text, framed photos; a heritage-workshop feel suited to antique restoration
 
 ## Improvements over their current site (plain English, 3–5)
