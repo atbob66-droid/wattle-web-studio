@@ -1,5 +1,5 @@
 :root{
-  --wine:#6b1f2a;--wine-dk:#4a141d;--brass:#9a6f2e;--brass-lt:#e2c48f;
+  --wine:#6b1f2a;--wine-dk:#4a141d;--brass:#84601f;--brass-lt:#e2c48f;
   --cream:#f8f3ea;--paper:#fffdf9;--ink:#231b17;--muted:#5c4f47;--line:#e4d8c6;
   --radius:10px;--shadow:0 10px 30px rgba(52,25,20,.12);
   --serif:"Playfair Display",Georgia,"Times New Roman",serif;
@@ -149,8 +149,7 @@ input,select,textarea{width:100%;font:inherit;padding:.7rem .85rem;border:1.5px 
 input:focus,select:focus,textarea:focus{outline:3px solid var(--brass);outline-offset:1px;border-color:var(--wine)}
 textarea{min-height:9rem;resize:vertical}
 .form-note{font-size:.92rem;color:var(--muted)}
-.map{margin-top:2rem;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line)}
-.map iframe{display:block;width:100%;height:340px;border:0}
+.directions{margin-top:1.5rem}
 .btn[disabled],button[disabled]{opacity:.6;cursor:not-allowed}
 button.btn{font:inherit;font-weight:700;cursor:pointer}
 
@@ -163,3 +162,17 @@ button.btn{font:inherit;font-weight:700;cursor:pointer}
 .site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.35rem}
 .foot-base{border-top:1px solid rgba(255,255,255,.15);margin-top:2rem;padding-top:1.2rem;font-size:.88rem;color:#cdbca6}
 .gallery a{text-decoration:none}
+
+/* phones: sticky call bar, compact service cards, footer links in 2 columns */
+.callbar{display:none}
+@media (max-width:759px){
+  .callbar{display:flex;align-items:center;justify-content:center;gap:.55rem;position:fixed;left:0;right:0;bottom:0;z-index:60;min-height:56px;padding:.6rem 1rem calc(.6rem + env(safe-area-inset-bottom));background:var(--wine);color:#fff;font-weight:700;text-decoration:none;box-shadow:0 -4px 14px rgba(52,25,20,.18);border-top:3px solid var(--brass-lt)}
+  .callbar:hover,.callbar:focus-visible{background:var(--wine-dk);color:#fff}
+  body{padding-bottom:calc(56px + env(safe-area-inset-bottom))}
+  .card{flex-direction:row}
+  .card img{width:38%;aspect-ratio:auto;align-self:stretch;flex:none}
+  .card-body{padding:1rem 1.1rem 1.1rem}
+  .card-body h3{font-size:1.2rem;margin-bottom:.35rem}
+  .card-body p{font-size:.97rem;line-height:1.5;margin-bottom:.6rem}
+  .foot-grid>div:last-child ul{grid-template-columns:1fr 1fr;column-gap:1rem}
+}
