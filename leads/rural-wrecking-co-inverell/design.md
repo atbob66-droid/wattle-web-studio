@@ -25,4 +25,6 @@ $50 setup + $29/month (promo until 31 December): their "Now wrecking" list chang
 - Captions only name a model where their own filename or the photo shows it (e.g. "Case MX285", "Steiger Panther ST325"); others say "John Deere", "Arriving on the float" etc.
 - The yard tour video (their YouTube) loads only when someone presses Play, so it doesn't slow the page.
 
+polished: 2026-12-23 (Lighthouse phone: perf 95-100 / a11y 100 / bp 100 / seo 100) — phones: parts list 3 to a row (now-wrecking ~3,700px shorter), footer page links 2 columns
+
 preview: https://rural-wrecking-co-inverell--wattle-previews.netlify.app
