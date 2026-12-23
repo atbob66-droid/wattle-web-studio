@@ -3121,3 +3121,11 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: chapman@asitis.net.au (on https://www.chapmancourt.com.au)
 - YP: https://www.yellowpages.com.au/merimbula-nsw/bpp/chapman-court-holiday-units-580287493 | phone (02) 6495 1780 | years 31 | hours: Mon - Sun 9:00 am - 8:00 pm
 - search: hairdressers:bega-nsw | swept 2026-12-22
+
+### Vitaliya's Beauty Therapy Salon — Lake Gardens, VIC 3355
+- status: rejected: health-adjacent (IPL/microneedling), no hours or dated trading evidence, thin content
+- dated score: 5 (no © year, table layout, font/center/frames, jquery 1.8, weebly)
+- site: https://vitaliyas.com/index.html
+- email: vita@vitaliyas.com (on https://vitaliyas.com/index.html)
+- YP: https://www.yellowpages.com.au/lake-gardens-vic/bpp/vitaliyas-beauty-therapy-salon-580910706 | phone 0405 690 165 | years ? | hours: none on YP
+- search: hairdressers:ararat-vic | swept 2026-12-23
