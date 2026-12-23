@@ -1,10 +1,10 @@
-- status: sent
+- status: follow-up drafted
 - to: enquiries@mcmahonbuilders.com.au
 - drafted: 2026-12-15
 - draft id: r-1147542276692644817
 - subject: We built McMahon Builders a new website (free to look at)
 - sent: 2026-12-16 07:03 UTC (Gmail thread 1a2768a4c48e6231)
-- follow-up: (date drafted / sent)
+- follow-up: drafted 2026-12-23 (draft id r-4642808460674654447)
 
 Hi there,
 
