@@ -230,3 +230,14 @@ form.enquiry button{margin-top:1.4rem;width:100%;cursor:pointer}
   .door::after{left:1rem;bottom:1rem;width:1.8rem}
 }
 .suppliers li>span{display:block;padding:.8rem .25rem}
+/* polish 2026-12-23: phones */
+@media (max-width:599px){
+  .suppliers{grid-template-columns:1fr 1fr;column-gap:1rem}
+  .suppliers a{font-size:.95rem}
+  .suppliers li:last-child{grid-column:1/-1}
+  .foot-grid>div:last-child ul{grid-template-columns:1fr 1fr;column-gap:1rem}
+  .panel-frame::before{inset:auto -.6rem -.6rem auto}
+  .panel-frame::after{inset:-.6rem auto auto -.6rem}
+  .panel-frame.flip::before{inset:auto auto -.6rem -.6rem}
+  .panel-frame.flip::after{inset:-.6rem -.6rem auto auto}
+}

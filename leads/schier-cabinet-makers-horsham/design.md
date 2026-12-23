@@ -23,6 +23,8 @@ $50 setup + $29/month (promo until 31 December): a busy family business with ~20
 - Their site says both "over 18 people" and "almost 20 staff"; I used "almost 20". "More than 20 years in business" comes from their own Corporate section (ABN active since 2004 agrees).
 - Facebook link in the footer uses the URL from lead.md (facebook.com/schiercabinetmakers); their old site links an older /pages/ URL.
 - Sunday "Closed" on the home page hours table comes from Yellow Pages; their own site only lists Mon–Fri and Saturday by appointment.
+- Polish 2026-12-23: the live preview's home hero label was garbled ("Horsham … amp; Murtoa, Victoria" shown twice); fixed to "Horsham showroom · Murtoa factory". If they replied about odd text at the top, that was it.
 - Canonical/sitemap use https://www.schier.com.au/ (their current domain, which is http-only today).
 
 preview: https://schier-cabinet-makers-horsham--wattle-previews.netlify.app
+polished: 2026-12-23 (Lighthouse phone: perf 99-100 / a11y 100 / bp 100 / seo 100)
