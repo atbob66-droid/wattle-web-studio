@@ -3129,3 +3129,11 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: vita@vitaliyas.com (on https://vitaliyas.com/index.html)
 - YP: https://www.yellowpages.com.au/lake-gardens-vic/bpp/vitaliyas-beauty-therapy-salon-580910706 | phone 0405 690 165 | years ? | hours: none on YP
 - search: hairdressers:ararat-vic | swept 2026-12-23
+
+### Able Security Group — Maroochydore, QLD 4558
+- status: rejected: site looks reasonably current, two-store larger company, no clear cleanup case
+- dated score: 3 (© 2015, gen: WordPress 7.1.5)
+- site: https://www.ablesecuritygroup.com/
+- email: bne@ablesecuritygroup.com (on https://www.ablesecuritygroup.com/)
+- YP: https://www.yellowpages.com.au/maroochydore-qld/bpp/able-security-group-580400161 | phone (07) 5443 7955 | years 33 | hours: none on YP
+- search: locksmiths:gympie-qld | swept 2026-12-23
