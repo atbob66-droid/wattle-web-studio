@@ -21,6 +21,10 @@ $50 setup + $29/month (promo until 31 December): a busy one-owner salon with no 
 - Price list or "from" prices, if they want them shown
 - Confirmation of current services (makeup, eyebrow lamination) and whether they still offer anything else
 
+## Self-review (1–5 after fixes, polish 2026-12-24)
+- first impression 4, phone first screen 5, typography 5, photos n/a (none of their own yet; designed around type and icons), rhythm 4, distinctive 4, better than current 5 (they have no site)
+- Lighthouse (phone, site/): performance 99-100, accessibility 100, best practices 100, SEO 100
+
 ## Robert, please check
 - Domain not registered yet — suggested https://www.graycethesalon.com.au; check availability before launch (used for canonical, og:url and sitemap).
 - Email grayce.thesalon@gmail.com is the one from lead.md (still "email-check: Robert to confirm"). Their Kitomba booking page shows a different, personal-looking address (bethanygillie@yahoo.com.au); not used anywhere.
@@ -29,3 +33,4 @@ $50 setup + $29/month (promo until 31 December): a busy one-owner salon with no 
 - "Wheelchair accessible" is from their Google Maps listing.
 
 preview: https://grayce-the-salon-warrnambool-preview.netlify.app
+polished: 2026-12-24 (Lighthouse phone: perf 99 / a11y 100 / bp 100 / seo 100)

@@ -166,3 +166,13 @@ svg{fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-l
 @media (min-width:800px){.mobile-bar{display:none}}
 @media (min-width:1000px){.cards{grid-template-columns:repeat(4,1fr)}.cards .card:last-child{grid-column:span 2}}
 @media (min-width:900px){.svc-list .svc:last-child:nth-child(odd){grid-column:span 2}}
+/* phones: icon beside heading so the services and values lists read shorter */
+@media (max-width:699px){
+.card,.feature{display:grid;grid-template-columns:44px 1fr;column-gap:.9rem;align-items:center}
+.card{padding:1.15rem 1.25rem}
+.card .ic,.feature .ic{width:44px;height:44px}
+.card .ic svg,.feature .ic svg{width:22px;height:22px}
+.card h3,.feature h3{margin:0}
+.card p,.feature p{grid-column:1/-1;margin-top:.55rem}
+.feature-row{gap:1.5rem}
+}
