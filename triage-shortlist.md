@@ -3145,3 +3145,11 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: info@giddingsbuilding.com.au (on https://www.giddingsbuilding.com.au/)
 - YP: https://www.yellowpages.com.au/port-lincoln-sa/bpp/giddings-building-services-578697852 | phone 0427 838 091 | years 19 | hours: none on YP
 - search: builders-building-contractors:port-lincoln-sa | swept 2026-12-24
+
+### River Street Master Cobbler — Ballina, NSW 2478
+- status: rejected: HTTPS, mobile-friendly, presentable Weebly site (checked 2026-12-25); Active ABN + hours but no two real cleanup problems
+- dated score: 4 (no © year, font/center/frames, jquery 1.8, weebly)
+- site: https://mastercobblerballina.com/index.html
+- email: mastercobblerballina@gmail.com (on https://mastercobblerballina.com/contact.html)
+- YP: https://www.yellowpages.com.au/ballina-nsw/bpp/river-street-master-cobbler-580874316 | phone (02) 6681 3969 | years ? | hours: none on YP
+- search: shoe-repairs:casino-nsw | swept 2026-12-24
