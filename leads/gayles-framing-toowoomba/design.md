@@ -8,11 +8,15 @@
 - The busy unrelated stock photo is gone. The home page now opens with their own framed jersey and artwork, says what they do at a glance, and has a big tap-to-call button.
 - Works well on phones, with their email shown as a plain link (it was hidden behind JavaScript) and all three phone numbers tappable.
 - New Gallery and About pages built from their own photos and words, plus a "Why Gayle's" page that turns their long wall of framing advice into eight easy-to-read cards.
-- Contact page with a working form, address, a map and every number. The broken /contact-us address now redirects to it.
+- Contact page with a working form, address, a Get directions button and every number. The broken /contact-us address now redirects to it.
 - Proper Google basics (titles, descriptions, sitemap, business details) on a modern, fast site with no Joomla to maintain.
 
 ## Suggested offer
 $299 + $29/month: a small family shop that will want new framing photos and hours added over time without dealing with hosting.
+
+## Self-review (1–5 after fixes)
+- first impression 4, phone first screen 4, typography 4, photos 4, rhythm 4, distinctive 4, better than current 5
+- Lighthouse (phone, site/): performance 95-100, accessibility 100, best practices 100, SEO 100
 
 ## Robert, please check
 - Opening hours are left off on purpose (Wren's note: they're only on Yellow Pages, Mon–Fri 10–5). The contact page says "Please call before you visit". Add the hours if Gayle confirms them.
@@ -22,3 +26,4 @@ $299 + $29/month: a small family shop that will want new framing photos and hour
 - Gallery photos include a named junior footballer and a police officer's photo in a shadow box, both from their own public gallery.
 
 preview: https://gayles-framing-toowoomba-preview.netlify.app
+polished: 2026-12-25 (Lighthouse phone: perf 95 / a11y 100 / bp 100 / seo 100)
