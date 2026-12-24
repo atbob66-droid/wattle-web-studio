@@ -128,6 +128,7 @@ p{margin:0 0 1em}
 .cards{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
 .card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:0 2px 0 var(--line)}
 .card h3{margin-bottom:.4rem}
+.card h2.card-title{font-size:1.2rem;font-weight:800;margin-bottom:.4rem}
 .card p{margin:0;color:var(--ink-2)}
 .card ul{margin:.3rem 0 0;padding-left:1.1rem;color:var(--ink-2)}
 .card li{margin:.2rem 0}
@@ -231,3 +232,21 @@ dialog.lightbox button{position:absolute;top:.3rem;right:.3rem;background:var(--
 @media (min-width:1000px){.cards-3{grid-template-columns:repeat(3,1fr)}}
 .findus{background:var(--ink);color:#fff;border-radius:14px;padding:1.6rem;border-left:8px solid var(--red);background-image:repeating-linear-gradient(-45deg,rgba(255,255,255,.03) 0 14px,transparent 14px 28px)}
 .findus-addr{font-family:var(--head);font-weight:800;font-size:1.5rem;line-height:1.25;margin-bottom:1.1rem}
+/* phones: compact photo cards, footer links in 2 columns, sticky call bar */
+.nowrap{white-space:nowrap}
+.callbar{display:none}
+@media (max-width:599px){
+  .photo-card{flex-direction:row;align-items:stretch}
+  .photo-card img{width:40%;flex:0 0 40%;aspect-ratio:auto;height:auto;min-height:100%}
+  .photo-card div{padding:.9rem 1rem}
+  .photo-card h3{font-size:1.08rem}
+  .photo-card p{font-size:.95rem;line-height:1.45}
+  .site-footer ul.foot-pages,.site-footer .foot-grid > div:last-child ul{grid-template-columns:1fr 1fr;column-gap:1rem}
+  body{padding-bottom:64px}
+  .callbar{display:grid;grid-template-columns:1.3fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:60;box-shadow:0 -2px 10px rgba(0,0,0,.25)}
+  .callbar a{display:flex;align-items:center;justify-content:center;gap:.45rem;min-height:56px;font-family:var(--head);font-weight:800;text-decoration:none;font-size:.98rem}
+  .callbar a:first-child{background:var(--ink);color:#fff}
+  .callbar a:last-child{background:var(--orange);color:var(--ink)}
+  .callbar a:focus-visible{outline:3px solid var(--gold);outline-offset:-3px}
+  .callbar svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+}

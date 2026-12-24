@@ -14,6 +14,10 @@
 ## Suggested offer
 $50 setup + $29/month (promo until 31 December): an established older-style business that likely won't want to manage hosting; small updates (new gallery photos) suit the monthly plan. The $499 one-off is fine if they'd rather own it outright.
 
+## Self-review (1–5 after fixes, polish 2026-12-24)
+- first impression 4, phone first screen 4, typography 4, photos 4 (small 550px scans, kept small), rhythm 4, distinctive 5, better than current 5
+- Lighthouse (phone, site/): performance 99-100, accessibility 100, best practices 100, SEO 100
+
 ## Robert, please check
 - Hours: their site only says "Open Monday to Friday"; Yellow Pages says 8:00am–5:00pm. The site shows only "Monday to Friday" (no times).
 - Six of their photos (aboard_11, banner_2, banner_4, menu_1, menu_3, trailer_2) are corrupted on their server (half grey), and 3d_1 / misc_2 are missing (404), so they were left out. Several collage images and duplicates were also left out.
@@ -30,3 +34,4 @@ $50 setup + $29/month (promo until 31 December): an established older-style busi
 - Opening times (start/finish) if they want them shown
 
 preview: https://burgess-signs-seymour-preview.netlify.app
+polished: 2026-12-24 (Lighthouse phone: perf 99 / a11y 100 / bp 100 / seo 100)
