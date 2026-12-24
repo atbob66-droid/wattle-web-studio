@@ -3137,3 +3137,11 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: bne@ablesecuritygroup.com (on https://www.ablesecuritygroup.com/)
 - YP: https://www.yellowpages.com.au/maroochydore-qld/bpp/able-security-group-580400161 | phone (07) 5443 7955 | years 33 | hours: none on YP
 - search: locksmiths:gympie-qld | swept 2026-12-23
+
+### Giddings Building Services — port-lincoln-sa
+- status: rejected: responsive HTTPS WordPress site, reasonably designed (only agency footer © 2015); no hours/trading evidence
+- dated score: 3 (© 2015, gen: WordPress 6.6.12)
+- site: https://www.giddingsbuilding.com.au/
+- email: info@giddingsbuilding.com.au (on https://www.giddingsbuilding.com.au/)
+- YP: https://www.yellowpages.com.au/port-lincoln-sa/bpp/giddings-building-services-578697852 | phone 0427 838 091 | years 19 | hours: none on YP
+- search: builders-building-contractors:port-lincoln-sa | swept 2026-12-24
