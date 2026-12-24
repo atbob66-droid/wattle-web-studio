@@ -15,7 +15,7 @@ $299 + $29/month (promo: $50 setup until 31 December): an established business w
 
 ## Self-review (1–5 after fixes)
 - first impression 4, phone first screen 5, typography 4, photos 4 (their photos are 270–640px, so they're shown at medium sizes and in galleries, never full width), rhythm 4, distinctive 4, better than current 5
-- Lighthouse (phone, site/): performance 95–99, accessibility 100, best practices 100, SEO 100
+- Lighthouse (phone, site/): performance 99–100, accessibility 100, best practices 100, SEO 100 (after polish)
 
 ## Robert, please check
 - "30 years experience" on their site dates from 2011, so it's left out (we say "three generations of glaziers" instead). Ask them for the right figure.
@@ -24,4 +24,5 @@ $299 + $29/month (promo: $50 setup until 31 December): an established business w
 - Photo captions describe the kind of glass only (no client names), because the album had no captions.
 - Logo redrawn as SVG from their header; the membership logos are cropped from the image on their own home page.
 
+polished: 2026-12-24 (Lighthouse phone: perf 99-100 / a11y 100 / bp 100 / seo 100; services photo pairs no longer overflow on phones (Mirrors pair showed a sliver), hero image priority on services + projects fixed, ABN kept on one line, fonts one variable file per family)
 preview: https://european-glass-glazing-wetherill-park--wattle-previews.netlify.app

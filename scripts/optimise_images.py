@@ -95,7 +95,11 @@ def main():
                                       f' sizes="(max-width: 900px) 100vw, 900px"', 1)
         if "width=" not in tag:
             tag = tag.replace("<img", f'<img width="{w}" height="{h}"', 1)
-        if first[0] and w >= 600:
+        if 'fetchpriority="high"' in tag:
+            # Hero chosen by hand: respect it, whatever its size.
+            first[0] = False
+            tag = re.sub(r'\sloading="lazy"', "", tag)
+        elif first[0] and w >= 600:
             first[0] = False
             tag = re.sub(r'\sloading="lazy"', "", tag)
             if "fetchpriority" not in tag:
