@@ -96,7 +96,7 @@ p{margin:0 0 var(--s2)}
 .hero-in{display:grid;gap:var(--s4);padding:clamp(2.25rem,5vw,4.75rem) 0 clamp(3rem,6vw,5.25rem)}
 .hero h1{color:#fff;margin-bottom:var(--s3)}
 .hero h1 em{font-style:normal;color:#fff;background:linear-gradient(transparent 82%,var(--red) 82% 92%,transparent 92%)}
-.hero .kicker{color:#fff;display:flex;align-items:flex-start;gap:.6rem}
+.hero .kicker{color:#fff;display:flex;align-items:flex-start;gap:.6rem;text-wrap:balance}
 .hero .kicker .dot{margin-top:.3em;flex:none}
 .hero .kicker .dot{width:.55rem;height:.55rem;border-radius:50%;background:#3DDC84;box-shadow:0 0 0 4px rgba(61,220,132,.2)}
 .hero .lead{color:var(--on-ink)}
@@ -262,7 +262,7 @@ p{margin:0 0 var(--s2)}
 .grid figcaption{font-size:var(--t-s);color:var(--muted);margin-top:.4rem;line-height:1.35}
 .grid .wide{grid-column:span 2}
 @media (min-width:700px){.grid .wide figure{height:100%;display:flex;flex-direction:column}.grid .wide img{aspect-ratio:auto;flex:1;min-height:0}}
-@media (max-width:540px){.grid{grid-template-columns:1fr 1fr;gap:.6rem}.grid figcaption{font-size:.84rem}}
+@media (max-width:540px){.grid{grid-template-columns:1fr 1fr;gap:.6rem;grid-auto-flow:dense}.grid .dw{grid-column:auto}.grid .dw img{aspect-ratio:3/4}.grid figcaption{font-size:.84rem}}
 
 /* about */
 .prose p{max-width:66ch}

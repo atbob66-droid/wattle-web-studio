@@ -30,3 +30,4 @@ $50 setup (promo until 31 December) + $29/month: a sole trader who's out on jobs
 - Their old site's contact form is replaced by a Netlify form (name, phone, email, message, same fields).
 
 preview: https://benzie-plumbing-and-gas-gawler-east--wattle-previews.netlify.app
+polished: 2026-12-24 (Lighthouse phone: perf 99-100 / a11y 100 / bp 100 / seo 100)
