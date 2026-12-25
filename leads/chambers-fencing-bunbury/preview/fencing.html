@@ -16,9 +16,8 @@
 <meta name="theme-color" content="#1f4d2b">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/nunito-sans-variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts.css">
 <link rel="stylesheet" href="styles.css">
   <style id="wws-preview-css">.wws-preview-banner{position:relative;z-index:9999;background:#1f2937;color:#fff;font:600 14px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;text-align:center;padding:8px 12px;margin:0}.wws-preview-banner a{color:#fde68a}.wws-form-off{background:#fef3c7;color:#78350f;border-radius:6px;padding:10px 12px;font-weight:600;margin:0 0 12px}</style>
 </head>
@@ -27,7 +26,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap header-in">
-    <a class="brand" href="index.html"><img src="images/chambers-fencing-logo.png" alt="Chambers Fencing home" width="276" height="63"></a>
+    <a class="brand" href="index.html"><img decoding="async" src="images/chambers-fencing-logo.webp" alt="Chambers Fencing home" width="276" height="63"></a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><span class="bars" aria-hidden="true"></span><span class="menu-label">Menu</span></button>
     <nav id="site-nav" class="site-nav" aria-label="Main">
       <ul><li><a href="index.html">Home</a></li><li><a href="fencing.html" aria-current="page">Fencing</a></li><li><a href="colorbond-fencing.html">Colorbond</a></li><li><a href="hardifence.html">Hardifence</a></li><li><a href="storm-damage.html">Storm damage</a></li><li><a href="faq.html">FAQ</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul>
@@ -43,7 +42,7 @@
       <h1>Fencing installation, any way you want it</h1>
       <p class="lead">Colorbond on a limestone wall? Pinelap between brickwork? Whatever you need, we can do it, on time and on budget.</p>
     </div>
-    <div class="ph-img"><img src="images/pinelap-timber-fence-large.jpg" alt="Stained pinelap timber fence" width="800" height="600"></div>
+    <div class="ph-img"><img decoding="async" fetchpriority="high" src="images/pinelap-timber-fence-large.webp" alt="Stained pinelap timber fence" width="800" height="600"></div>
   </div>
 </section>
 
@@ -51,31 +50,31 @@
   <div class="wrap">
     <div class="section-head"><p class="eyebrow">Fence types</p><h2>What we supply and install</h2></div>
     <div class="pgrid"><article class="pcard">
-  <img src="images/colorbond-fence-cream.jpg" alt="Colorbond fencing" width="370" height="245" loading="lazy">
+  <img decoding="async" src="images/colorbond-fence-cream.webp" alt="Cream Colorbond fence with dark posts" width="370" height="245" loading="lazy">
   <div class="pcard-body"><h3>Colorbond fencing</h3><p>Comes in a great range of colours, so you will easily find something to complement your home, such as your steel roof, gutters or garage door. <a href="colorbond-fencing.html">More about Colorbond</a>.</p></div>
 </article><article class="pcard">
-  <img src="images/hardifence-grey-capped.jpg" alt="Hardifence" width="370" height="245" loading="lazy">
+  <img decoding="async" src="images/hardifence-grey-capped.webp" alt="Grey Hardifence with metal capping" width="370" height="245" loading="lazy">
   <div class="pcard-body"><h3>Hardifence</h3><p>7mm thick interlocking sheets with a metal capping, designed to be buried into sandy soils, eliminating gaps under the fence on level and sloping sites. <a href="hardifence.html">More about Hardifence</a>.</p></div>
 </article><article class="pcard">
-  <img src="images/tubular-metal-front-fence.jpg" alt="Tubular pool fencing" width="800" height="600" loading="lazy">
+  <img decoding="async" src="images/tubular-metal-front-fence.webp" alt="White tubular metal fence in front of a home" width="800" height="600" loading="lazy">
   <div class="pcard-body"><h3>Tubular pool fencing</h3><p>Available in a range of powder-coated colours, styles and heights, with matching gates. Loop-top decorative rings and spears can make a feature of the fence.</p></div>
 </article><article class="pcard">
-  <img src="images/timber-picket-fence.jpg" alt="Timber picket" width="370" height="245" loading="lazy">
+  <img decoding="async" src="images/timber-picket-fence.webp" alt="Timber picket fence on a paved edge" width="370" height="245" loading="lazy">
   <div class="pcard-body"><h3>Timber picket</h3><p>Any style or height of picket fence made to your specifications. Posts, rails and pickets are treated pine, with Windsor, Saxon, flat or arrow tops.</p></div>
 </article><article class="pcard">
-  <img src="images/pinelap-fence-metal-capping.jpg" alt="Pinelap" width="370" height="245" loading="lazy">
+  <img decoding="async" src="images/pinelap-fence-metal-capping.webp" alt="Pinelap timber fence with metal capping" width="370" height="245" loading="lazy">
   <div class="pcard-body"><h3>Pinelap</h3><p>Installed using 125 × 75 treated pine posts at 2400 spacing, three 100 × 38 rails, with 150 × 19 palings tek-screwed on.</p></div>
 </article><article class="pcard">
-  <img src="images/chainmesh-security-fence.jpg" alt="Chainmesh security fencing" width="370" height="245" loading="lazy">
+  <img decoding="async" src="images/chainmesh-security-fence.webp" alt="Chainmesh security fence with barbed wire" width="370" height="245" loading="lazy">
   <div class="pcard-body"><h3>Chainmesh security fencing</h3><p>Chain wire or cyclone mesh from 900mm to 3.6m high, plain galvanised or coated in black or green. A cost-effective way to secure commercial premises, pets and livestock, tennis courts and storage enclosures. Matching gates up to 6m wide, with barbed or razor wire if required.</p></div>
 </article><article class="pcard">
-  <img src="images/slat-gate-colorbond.jpg" alt="Aluminium slats and louvres" width="370" height="245" loading="lazy">
+  <img decoding="async" src="images/slat-gate-colorbond.webp" alt="Aluminium slat gate set in a Colorbond fence" width="370" height="245" loading="lazy">
   <div class="pcard-body"><h3>Aluminium slats and louvres</h3><p>Aluminium slats won’t rot, warp or need repainting, in powder-coated colours or wood-grain finishes. Louvres let in light and keep the sun out while giving you privacy, for screens, gates and sun shades.</p></div>
 </article><article class="pcard">
-  <img src="images/custom-metal-driveway-gates.jpg" alt="Custom-built metal gates" width="370" height="245" loading="lazy">
+  <img decoding="async" src="images/custom-metal-driveway-gates.webp" alt="Decorative metal driveway gates" width="370" height="245" loading="lazy">
   <div class="pcard-body"><h3>Custom-built metal gates</h3><p>We custom build decorative metal gates to suit your fencing and your property, from pedestrian gates to wide driveway gates.</p></div>
 </article><article class="pcard">
-  <img src="images/colorbond-extension-panels.jpg" alt="Extendable privacy panels" width="370" height="245" loading="lazy">
+  <img decoding="async" src="images/colorbond-extension-panels.webp" alt="Colorbond fence with lattice extension panels on top" width="370" height="245" loading="lazy">
   <div class="pcard-body"><h3>Extendable privacy panels</h3><p>Panels and lattice can be added to the top of a fence for more privacy, especially where neighbouring properties are elevated.</p></div>
 </article></div>
   </div>

@@ -15,9 +15,8 @@
 <meta name="theme-color" content="#1f4d2b">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/nunito-sans-variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts.css">
 <link rel="stylesheet" href="styles.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "HomeAndConstructionBusiness", "name": "Chambers Fencing", "url": "https://www.bunburyfencing.com.au/", "logo": "https://www.bunburyfencing.com.au/images/chambers-fencing-logo.png", "image": "https://www.bunburyfencing.com.au/images/colorbond-fence-limestone-base.jpg", "telephone": "+61 427 236 760", "email": "chambersfencing@bigpond.com", "address": {"@type": "PostalAddress", "streetAddress": "223 Picton Highway", "addressLocality": "Bunbury", "addressRegion": "WA", "addressCountry": "AU"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "07:00", "closes": "18:00"}], "areaServed": ["Bunbury", "Busselton", "Dunsborough", "Margaret River", "Capel", "Collie", "Harvey", "Waroona", "Donnybrook", "Balingup", "Manjimup"], "foundingDate": "2003", "paymentAccepted": "Credit card"}</script>
 </head>
@@ -25,7 +24,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap header-in">
-    <a class="brand" href="index.html"><img src="images/chambers-fencing-logo.png" alt="Chambers Fencing home" width="276" height="63"></a>
+    <a class="brand" href="index.html"><img decoding="async" src="images/chambers-fencing-logo.webp" alt="Chambers Fencing home" width="276" height="63"></a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><span class="bars" aria-hidden="true"></span><span class="menu-label">Menu</span></button>
     <nav id="site-nav" class="site-nav" aria-label="Main">
       <ul><li><a href="index.html" aria-current="page">Home</a></li><li><a href="fencing.html">Fencing</a></li><li><a href="colorbond-fencing.html">Colorbond</a></li><li><a href="hardifence.html">Hardifence</a></li><li><a href="storm-damage.html">Storm damage</a></li><li><a href="faq.html">FAQ</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul>
@@ -37,7 +36,7 @@
 <section class="hero">
   <div class="wrap hero-in">
     <div class="hero-copy">
-      <p class="eyebrow eyebrow-light">Bunbury fencing contractors · since 2003</p>
+      <p class="eyebrow eyebrow-light">Bunbury fencing contractors · <span class="nw">since 2003</span></p>
       <h1>Strong, good-looking fences for Bunbury &amp; the South West</h1>
       <p class="lead">Chambers Fencing supplies and installs Colorbond®, Hardifence, timber, pool and security fencing and custom gates, from Waroona to Margaret River. Free quotes, on time and on budget.</p>
       <div class="hero-actions">
@@ -46,9 +45,9 @@
       </div>
     </div>
     <div class="hero-pics">
-      <figure class="hp1"><img src="images/tubular-metal-fence-heritage-home.jpg" alt="Tubular metal fence in front of a heritage home" width="800" height="600"></figure>
-      <figure class="hp2"><img src="images/colorbond-fence-limestone-base.jpg" alt="Charcoal Colorbond fence on a limestone base" width="370" height="245"></figure>
-      <figure class="hp3"><img src="images/stained-timber-fence.jpg" alt="Stained timber fence" width="370" height="245"></figure>
+      <figure class="hp1"><img decoding="async" fetchpriority="high" src="images/tubular-metal-fence-heritage-home.webp" alt="Tubular metal fence in front of a heritage home" width="800" height="600"></figure>
+      <figure class="hp2"><img decoding="async" loading="lazy" src="images/colorbond-fence-limestone-base.webp" alt="Charcoal Colorbond fence on a limestone base" width="370" height="245"></figure>
+      <figure class="hp3"><img decoding="async" loading="lazy" src="images/stained-timber-fence.webp" alt="Stained timber fence" width="370" height="245"></figure>
     </div>
   </div>
 </section>
@@ -86,7 +85,7 @@
       </ol>
       <p class="guarantee">“No pressure. On time. On budget. That’s our guarantee.”</p>
     </div>
-    <div class="split-media"><img src="images/colorbond-fence-garden-retaining.jpg" alt="Colorbond fence with garden retaining" width="370" height="245" loading="lazy"></div>
+    <div class="split-media"><img decoding="async" src="images/colorbond-fence-garden-retaining.webp" alt="Colorbond fence with garden retaining" width="370" height="245" loading="lazy"></div>
   </div>
 </section>
 
@@ -96,7 +95,7 @@
       <div><p class="eyebrow">Fence styles</p><h2>Colorbond, timber, metal and more</h2></div>
       <a class="text-link" href="fencing.html">All fencing types <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     </div>
-    <div class="gallery"><a class="g-item" href="images/colorbond-fence-limestone-base.jpg" data-lightbox="home" data-caption="Colorbond fence on a limestone base"><img src="images/colorbond-fence-limestone-base.jpg" alt="Colorbond fence on a limestone base" width="370" height="245" loading="lazy"></a><a class="g-item" href="images/tubular-metal-fence-heritage-home.jpg" data-lightbox="home" data-caption="Tubular metal front fence"><img src="images/tubular-metal-fence-heritage-home.jpg" alt="Tubular metal front fence" width="800" height="600" loading="lazy"></a><a class="g-item" href="images/pinelap-timber-fence-large.jpg" data-lightbox="home" data-caption="Stained pinelap timber fence"><img src="images/pinelap-timber-fence-large.jpg" alt="Stained pinelap timber fence" width="800" height="600" loading="lazy"></a><a class="g-item" href="images/colorbond-fence-dark-green.jpg" data-lightbox="home" data-caption="Dark green Colorbond fence"><img src="images/colorbond-fence-dark-green.jpg" alt="Dark green Colorbond fence" width="370" height="245" loading="lazy"></a><a class="g-item" href="images/timber-picket-fence-paved.jpg" data-lightbox="home" data-caption="Timber picket fence"><img src="images/timber-picket-fence-paved.jpg" alt="Timber picket fence" width="800" height="600" loading="lazy"></a><a class="g-item" href="images/hardifence-sloping-site.jpg" data-lightbox="home" data-caption="Hardifence on a sloping site"><img src="images/hardifence-sloping-site.jpg" alt="Hardifence on a sloping site" width="449" height="297" loading="lazy"></a><a class="g-item" href="images/custom-metal-driveway-gates.jpg" data-lightbox="home" data-caption="Decorative metal driveway gates"><img src="images/custom-metal-driveway-gates.jpg" alt="Decorative metal driveway gates" width="370" height="245" loading="lazy"></a><a class="g-item" href="images/slat-gate-colorbond.jpg" data-lightbox="home" data-caption="Slat gate in a Colorbond fence"><img src="images/slat-gate-colorbond.jpg" alt="Slat gate in a Colorbond fence" width="370" height="245" loading="lazy"></a></div>
+    <div class="gallery"><a class="g-item" href="images/colorbond-fence-limestone-base.webp" data-lightbox="home" data-caption="Colorbond fence on a limestone base"><img decoding="async" src="images/colorbond-fence-limestone-base.webp" alt="Colorbond fence on a limestone base" width="370" height="245" loading="lazy"></a><a class="g-item" href="images/tubular-metal-fence-heritage-home.webp" data-lightbox="home" data-caption="Tubular metal front fence"><img decoding="async" src="images/tubular-metal-fence-heritage-home.webp" alt="Tubular metal front fence" width="800" height="600" loading="lazy"></a><a class="g-item" href="images/pinelap-timber-fence-large.webp" data-lightbox="home" data-caption="Stained pinelap timber fence"><img decoding="async" src="images/pinelap-timber-fence-large.webp" alt="Stained pinelap timber fence" width="800" height="600" loading="lazy"></a><a class="g-item" href="images/colorbond-fence-dark-green.webp" data-lightbox="home" data-caption="Dark green Colorbond fence"><img decoding="async" src="images/colorbond-fence-dark-green.webp" alt="Dark green Colorbond fence" width="370" height="245" loading="lazy"></a><a class="g-item" href="images/timber-picket-fence-paved.webp" data-lightbox="home" data-caption="Timber picket fence"><img decoding="async" src="images/timber-picket-fence-paved.webp" alt="Timber picket fence" width="800" height="600" loading="lazy"></a><a class="g-item" href="images/hardifence-sloping-site.webp" data-lightbox="home" data-caption="Hardifence on a sloping site"><img decoding="async" src="images/hardifence-sloping-site.webp" alt="Hardifence on a sloping site" width="449" height="297" loading="lazy"></a><a class="g-item" href="images/custom-metal-driveway-gates.webp" data-lightbox="home" data-caption="Decorative metal driveway gates"><img decoding="async" src="images/custom-metal-driveway-gates.webp" alt="Decorative metal driveway gates" width="370" height="245" loading="lazy"></a><a class="g-item" href="images/slat-gate-colorbond.webp" data-lightbox="home" data-caption="Slat gate in a Colorbond fence"><img decoding="async" src="images/slat-gate-colorbond.webp" alt="Slat gate in a Colorbond fence" width="370" height="245" loading="lazy"></a></div>
   </div>
 </section>
 
