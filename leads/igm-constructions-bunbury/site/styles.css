@@ -288,3 +288,28 @@ a.c-card:hover { background: #ece8e1; color: var(--text); }
 .call-bar a { display: flex; align-items: center; justify-content: center; gap: 8px; padding: 14px 8px; font-weight: 700; text-decoration: none; color: var(--white); background: var(--red); }
 .call-bar a + a { background: var(--ink); }
 @media (min-width: 800px) { .call-bar { display: none; } }
+
+/* phones: tighter cards, shorter photos, compact footer links */
+@media (max-width: 799px) {
+  .svc-card { display: grid; grid-template-columns: 46px 1fr; column-gap: 14px; align-items: center; padding: 22px 20px; }
+  .svc-card .svc-ic { width: 46px; height: 46px; margin: 0; }
+  .svc-card h3 { margin: 0; }
+  .svc-card p, .svc-card .more { grid-column: 1 / -1; }
+  .svc-card p { margin: 12px 0 10px; }
+  .footer-links { display: grid; grid-template-columns: 1fr 1fr; column-gap: 16px; }
+  .footer-links a { display: inline-block; padding: 6px 0; }
+}
+@media (max-width: 599px) {
+  .proj-card img { aspect-ratio: 16 / 10; }
+}
+@media (max-width: 639px) {
+  .awards { gap: 12px; }
+  .award { display: grid; grid-template-columns: 32px 1fr; column-gap: 14px; align-items: start; padding: 18px 20px 16px; }
+  .award-ic { grid-row: 1 / span 3; margin: 4px 0 0; }
+  .award .winner, .award h2, .award p { grid-column: 2; }
+}
+@media (max-width: 759px) {
+  .chips { flex-wrap: nowrap; overflow-x: auto; scroll-snap-type: x proximity; margin-right: -20px; padding-right: 20px; padding-bottom: 6px; scrollbar-width: thin; }
+  .chips li { flex: none; scroll-snap-align: start; }
+  .chips a { white-space: nowrap; }
+}

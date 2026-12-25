@@ -16,9 +16,11 @@
 <meta name="theme-color" content="#1d2125">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/source-sans-3-variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/barlow-condensed-700-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="images/binningup-bedroom-wide-800.webp" media="(max-width: 899px)" fetchpriority="high">
+<link rel="preload" as="image" href="images/binningup-bedroom-wide.webp" media="(min-width: 900px)" fetchpriority="high">
+<link rel="stylesheet" href="fonts.css">
 <link rel="stylesheet" href="styles.css">
   <style id="wws-preview-css">.wws-preview-banner{position:relative;z-index:9999;background:#1f2937;color:#fff;font:600 14px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;text-align:center;padding:8px 12px;margin:0}.wws-preview-banner a{color:#fde68a}.wws-form-off{background:#fef3c7;color:#78350f;border-radius:6px;padding:10px 12px;font-weight:600;margin:0 0 12px}</style>
 </head>
@@ -27,7 +29,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap header-in">
-    <a class="brand" href="index.html"><img src="images/igm-constructions-logo.png" alt="IGM Constructions home" width="160" height="63"></a>
+    <a class="brand" href="index.html"><img decoding="async" src="images/igm-constructions-logo.webp" alt="IGM Constructions home" width="160" height="63"></a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><span class="bars" aria-hidden="true"></span><span class="menu-label">Menu</span></button>
     <nav id="site-nav" class="site-nav" aria-label="Main">
       <ul><li><a href="index.html">Home</a></li><li><a href="about.html" aria-current="page">Our Story</a></li><li><a href="services.html">Services</a></li><li><a href="residential.html">Residential</a></li><li><a href="commercial.html">Commercial</a></li><li><a href="awards.html">Awards</a></li><li><a href="contact.html">Contact</a></li></ul>
@@ -36,7 +38,7 @@
   </div>
 </header>
 <main id="main">
-<section class="page-hero has-img" style="--bg:url('images/binningup-bedroom-wide.jpg')">
+<section class="page-hero has-img" style="--bg:url('images/binningup-bedroom-wide.webp');--bg-sm:url('images/binningup-bedroom-wide-800.webp')">
   <div class="wrap">
     <p class="eyebrow">Our story</p>
     <h1>Building in the South West since 1981</h1>
@@ -54,7 +56,7 @@
         <li>We are passionate about building and focused on excellence.</li>
       </ul>
     </div>
-    <div class="split-img"><img src="images/projects/binningup-living-views-sm.jpg" alt="Living area with wall-to-wall windows at the award-winning Binningup Residence" width="720" height="481" loading="lazy"></div>
+    <div class="split-img"><img decoding="async" fetchpriority="high" src="images/projects/binningup-living-views-sm.webp" alt="Living area with wall-to-wall windows at the award-winning Binningup Residence" width="720" height="481"></div>
   </div>
 </section>
 <section class="section alt">
@@ -80,13 +82,13 @@
     <div class="section-head"><p class="eyebrow dark">Our clients</p><h2>Trusted by South West businesses</h2></div>
     <p class="narrow">Alongside custom homes, our commercial clients have included Collie Ridge Resort, Bunbury Nissan, Carwash Bunbury and Bunbury City Glass.</p>
     <div class="proj-grid three"><a class="proj-card" href="commercial.html#collie-ridge-resort">
-  <img src="images/projects/collie-ridge-resort-overview-sm.jpg" alt="Resort accommodation units with gardens" width="720" height="480" loading="lazy">
+  <img decoding="async" src="images/projects/collie-ridge-resort-overview-sm.webp" alt="Resort accommodation units with gardens" width="720" height="480" loading="lazy">
   <span class="proj-card-txt"><span class="tag">Commercial</span><span class="proj-name">Collie Ridge Resort</span></span>
 </a><a class="proj-card" href="commercial.html#bunbury-nissan">
-  <img src="images/projects/bunbury-nissan-exterior-sm.jpg" alt="Dealership exterior and car yard" width="720" height="443" loading="lazy">
+  <img decoding="async" src="images/projects/bunbury-nissan-exterior-sm.webp" alt="Dealership exterior and car yard" width="720" height="443" loading="lazy">
   <span class="proj-card-txt"><span class="tag">Commercial</span><span class="proj-name">Bunbury Nissan</span></span>
 </a><a class="proj-card" href="commercial.html#carwash-bunbury">
-  <img src="images/projects/carwash-bunbury-dusk-sm.jpg" alt="Car wash building lit at dusk" width="720" height="360" loading="lazy">
+  <img decoding="async" src="images/projects/carwash-bunbury-dusk-sm.webp" alt="Car wash building lit at dusk" width="720" height="360" loading="lazy">
   <span class="proj-card-txt"><span class="tag">Commercial</span><span class="proj-name">Carwash Bunbury</span></span>
 </a></div>
   </div>
@@ -107,7 +109,7 @@
 <footer class="site-footer">
   <div class="wrap footer-grid">
     <div class="footer-brand">
-      <img src="images/igm-constructions-logo.png" alt="IGM Constructions" width="160" height="63" loading="lazy">
+      <img decoding="async" src="images/igm-constructions-logo.webp" alt="IGM Constructions" width="160" height="63" loading="lazy">
       <p>A quality builder with a personal touch. Custom homes and commercial building throughout the South West of WA since 1981.</p>
     </div>
     <div>
