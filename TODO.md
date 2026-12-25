@@ -1,4 +1,4 @@
-**Today's safe sending number (2026-12-25): 2 new emails (halved after bounces) — week 2 of warm-up; 7 pitch + 20 follow-up drafts waiting, 0 sent so far today. Promo $50 setup ends 31 Dec.**
+**Today's safe sending number (2026-12-26): 2 new emails (halved after bounces) — week 2 of warm-up; 7 pitch + 20 follow-up drafts waiting, 0 sent so far today. Promo $50 setup ends 31 Dec.**
 # TODO — things only Robert can do
 Tick a box (`[x]`) when done; agents read this file. Newest items at the top.
 
