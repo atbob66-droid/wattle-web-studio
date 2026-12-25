@@ -321,7 +321,8 @@ a.sector:hover { border-color: var(--maroon); box-shadow: var(--shadow); transfo
   .person { display: block; padding: 18px; }
   .person img { float: left; width: 84px; height: auto; margin: 0 14px 10px 0; }
   .person h3 { padding-top: 14px; }
-  .person .role { margin-bottom: 1.4em; }
+  .person .role { margin-bottom: 1em; }
+  .person p:not(.role) { clear: left; }
   .pgrid { gap: 12px; }
   .pcard { flex-direction: row; align-items: stretch; }
   .pcard-img { flex: 0 0 40%; aspect-ratio: auto; min-height: 104px; position: relative; }

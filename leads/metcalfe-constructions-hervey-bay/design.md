@@ -3,7 +3,7 @@
 - built: 2026-12-04 by Juno
 - pages: index, about, services (What we build), projects, 42 project pages (project-*.html), testimonials, careers, contact, thanks, 404 (plus `_redirects` so their old URLs, e.g. /who_we_are.html, /contact_us.html and every /projects/<sector>/<name>/project_page.html, 301 to the new pages once live on Netlify)
 - style: their logo maroon (#660033) with charcoal, warm sand and a teal accent; Archivo headings / Figtree body; solid, established family-builder feel. Their photos are small (about 470px wide), so the design uses photo mosaics, cards and galleries instead of stretching any image into a big blurry hero
-- generator: `source/build.py` + `source/projects.json` (parsed from their 44 project pages) produce the HTML (static output; edit and re-run to change pages)
+- source: `site/` itself (since the 2026-12-25 polish). `source/build.py` is retired: re-running it would undo the image optimisation, self-hosted fonts and hand edits
 
 ## Improvements over their current site (plain English, 3–5)
 - Works properly on phones (their site has no mobile viewport and a fixed early-2010s layout), with a menu button and a tap-to-call / enquire bar.
@@ -14,6 +14,11 @@
 
 ## Suggested offer
 $299 + $29/month — a busy multi-sector builder that clearly hasn't had time to update its site since 2015; hosting plus small updates (adding new projects and photos) suits them best.
+
+## Self-review (1–5 after fixes, 2026-12-25 polish)
+- first impression 4, phone first screen 4, typography 4, photos 4, rhythm 4, distinctive 4, better than current 5
+- Lighthouse (phone, site/, 11 pages incl. 3 project pages): performance 99–100, accessibility 100, best practices 100, SEO 100
+- Polish: phones: home sector cards icon beside heading, project cards photo beside text on home and projects (home ~2,000px shorter, projects ~9,200px shorter, about half its old length), services sector cards compact, team headshots beside name and role, project details in 2 columns, gallery's last photo no longer left alone at half width, footer page links 2 columns, white strip under footer removed; "Get directions" link on the contact page; space above "See projects in each sector"; images WebP + srcset (6.5 MB to 5.4 MB), fonts self-hosted as one variable file per family (Google Fonts link removed)
 
 ## Robert, please check
 - Their site mixes "QBSA Act Licence No. 1072636" (contact page) and "QBCC Act Licence No. 1072636" (footer). The new site uses QBCC (the current body).

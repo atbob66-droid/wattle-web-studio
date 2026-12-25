@@ -16,9 +16,8 @@
 <meta name="theme-color" content="#660033">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts.css">
 <link rel="stylesheet" href="styles.css">
   <style id="wws-preview-css">.wws-preview-banner{position:relative;z-index:9999;background:#1f2937;color:#fff;font:600 14px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;text-align:center;padding:8px 12px;margin:0}.wws-preview-banner a{color:#fde68a}.wws-form-off{background:#fef3c7;color:#78350f;border-radius:6px;padding:10px 12px;font-weight:600;margin:0 0 12px}</style>
 </head>
@@ -33,7 +32,7 @@
 </div>
 <header class="site-header">
   <div class="wrap header-in">
-    <a class="brand" href="index.html"><img src="images/metcalfe-constructions-logo.png" alt="Metcalfe Constructions home" width="142" height="104"></a>
+    <a class="brand" href="index.html"><img decoding="async" loading="lazy" src="images/metcalfe-constructions-logo.webp" alt="Metcalfe Constructions home" width="142" height="104"></a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><span class="bars" aria-hidden="true"></span><span class="menu-label">Menu</span></button>
     <nav id="site-nav" class="site-nav" aria-label="Main">
       <ul><li><a href="index.html">Home</a></li><li><a href="about.html" aria-current="page">About us</a></li><li><a href="services.html">What we build</a></li><li><a href="projects.html">Projects</a></li><li><a href="testimonials.html">Testimonials</a></li><li><a href="careers.html">Careers</a></li><li><a href="contact.html">Contact</a></li></ul>
@@ -57,11 +56,11 @@
       <p>Ben, Brad and Wade Metcalfe are each specialists in the building industry. Between them they manage a wide variety of projects, from feasibility, budgeting and estimating to contract administration, supervision and practical completion.</p>
       <p>Our main focus has always been the Wide Bay area, and Metcalfe Constructions now also has a permanent branch office in Brisbane. We have completed major projects for corporate, educational, medical and government clients and business partners.</p>
       <p>We take pride in the close working relationships we build with clients, architects and consultants, with a focus on quality, innovation and value-added methods. We run a dedicated apprentice program to keep a skilled workforce for the future, and we are a proud member of the Housing Industry Association.</p>
-      <p class="badge-line"><img src="images/hia-member.png" alt="Member of the Housing Industry Association (HIA)" width="181" height="53" loading="lazy"></p>
+      <p class="badge-line"><img decoding="async" src="images/hia-member.webp" alt="Member of the Housing Industry Association (HIA)" width="181" height="53" loading="lazy"></p>
     </div>
     <div class="split-media">
-      <img src="images/metcalfe-constructions-sign.jpg" alt="Metcalfe Constructions sign at our Pialba office" width="803" height="183" loading="lazy">
-      <img src="images/team/metcalfe-family.jpg" alt="Peter Metcalfe with his sons Ben, Brad and Wade" width="228" height="182" loading="lazy" class="native">
+      <img decoding="async" fetchpriority="high" src="images/metcalfe-constructions-sign.webp" alt="Metcalfe Constructions sign at our Pialba office" width="803" height="183">
+      <img decoding="async" src="images/team/metcalfe-family.webp" alt="Peter Metcalfe with his sons Ben, Brad and Wade" width="228" height="182" loading="lazy" class="native">
     </div>
   </div>
 </section>
@@ -70,16 +69,16 @@
   <div class="wrap">
     <div class="section-head"><p class="eyebrow">Key people</p><h2>The Metcalfe team</h2></div>
     <div class="people"><article class="person">
-      <img src="images/team/peter-metcalfe.jpg" alt="Peter Metcalfe, Managing Director" width="122" height="143" loading="lazy">
+      <img decoding="async" src="images/team/peter-metcalfe.webp" alt="Peter Metcalfe, Managing Director" width="122" height="143" loading="lazy">
       <div><h3>Peter Metcalfe</h3><p class="role">Managing Director</p><p>As managing director and founder, Peter oversees all operations and guides the direction of the company.</p><p>A registered builder and carpenter and joiner, Peter has decades of experience in residential and commercial building. He is recognised for his vast experience in construction, his keen eye for detail and his unwavering commitment to the very highest levels of professionalism and integrity.</p><p>Peter continues to make sure Metcalfe Constructions uses this expertise to deliver a superior built product while still meeting the financial expectations of each client.</p></div>
     </article><article class="person">
-      <img src="images/team/ben-metcalfe.jpg" alt="Ben Metcalfe, Senior Project Manager" width="122" height="143" loading="lazy">
+      <img decoding="async" src="images/team/ben-metcalfe.webp" alt="Ben Metcalfe, Senior Project Manager" width="122" height="143" loading="lazy">
       <div><h3>Ben Metcalfe</h3><p class="role">Senior Project Manager</p><p>Ben started with the company as an apprentice in 1994 and quickly moved through the company, learning all aspects of the business. In 2008 he gained his builder’s registration.</p><p>His strong understanding of construction methods, together with his helpful and co-operative manner, has contributed to numerous successful and harmonious completions. Ben also assists in the strategic direction of the business.</p><p>Ben holds a Low Rise Queensland Building Licence and other formal qualifications including a Carpentry and Joinery Trade Certificate, a Passive Fire, Joint and Penetration Sealing Licence and a Site Supervisor Open Licence.</p></div>
     </article><article class="person">
-      <img src="images/team/wade-metcalfe.jpg" alt="Wade Metcalfe, Project Manager, Brisbane" width="122" height="143" loading="lazy">
+      <img decoding="async" src="images/team/wade-metcalfe.webp" alt="Wade Metcalfe, Project Manager, Brisbane" width="122" height="143" loading="lazy">
       <div><h3>Wade Metcalfe</h3><p class="role">Project Manager, Brisbane</p><p>Wade has experience in all aspects of construction across residential, multi-storey conversions, corporate fit-outs, commercial construction and educational facilities.</p><p>Wade’s main responsibility is supervising projects from inception to completion in the Brisbane area, and developing and maintaining relationships with key clients.</p><p>He is a trade-qualified carpenter and joiner with other qualifications including WH&amp;S Asbestos Removal, an MR driver’s licence, a First Aid Certificate and a Site Supervisor Open Licence.</p></div>
     </article><article class="person">
-      <img src="images/team/brad-metcalfe.jpg" alt="Brad Metcalfe, Site Foreman and Supervisor" width="122" height="143" loading="lazy">
+      <img decoding="async" src="images/team/brad-metcalfe.webp" alt="Brad Metcalfe, Site Foreman and Supervisor" width="122" height="143" loading="lazy">
       <div><h3>Brad Metcalfe</h3><p class="role">Site Foreman and Supervisor</p><p>After proving himself as a licensed drainer, Brad returned to Hervey Bay in 2003 and began his apprenticeship as a carpenter. In 2006, after graduating, he was recognised for his leadership in the building industry and nominated for Queensland’s Apprentice of the Year.</p><p>From small domestic renovations to large commercial construction projects, Brad brings practical experience in residential and commercial construction, specialising in tilt panel and structural steel.</p><p>He is a trade-qualified carpenter and joiner, a licensed rigger and licensed drainer, and holds a Site Supervisor Open Licence.</p></div>
     </article></div>
   </div>
