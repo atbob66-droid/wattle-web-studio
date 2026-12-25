@@ -30,3 +30,4 @@ $299 + $29/month — a busy multi-sector builder that clearly hasn't had time to
 - Office hours are 5am–5pm Mon–Fri exactly as published (early, but builders' hours).
 
 preview: https://metcalfe-constructions-hervey-bay-preview.netlify.app
+polished: 2026-12-25 (Lighthouse phone: perf 99-100 / a11y 100 / bp 100 / seo 100)
