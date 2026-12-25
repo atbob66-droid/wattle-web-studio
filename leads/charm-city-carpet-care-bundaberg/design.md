@@ -14,6 +14,10 @@
 ## Suggested offer
 $299 + $29/month — a small family trade business with no web person; hosting plus small updates (hours, photos, specials) suits them best.
 
+## Self-review (1–5 after fixes, polish 2026-12-25)
+- first impression 4, phone first screen 5, typography 4, photos 4, rhythm 4, distinctive 4, better than current 5
+- Lighthouse (phone, site/): performance 99-100, accessibility 100, best practices 100, SEO 100
+
 ## Robert, please check
 - Opening hours are not on their website (Yellow Pages says Mon–Fri 9–4), so the site shows no hours; add them if they confirm.
 - Testimonials are copied word for word from their own testimonials page; the home page uses their shortened versions as they appear on their current site.
@@ -21,3 +25,4 @@ $299 + $29/month — a small family trade business with no web person; hosting p
 - Team cards use initials, not photos (no team portraits on their site); a team photo would be a nice addition.
 
 preview: https://charm-city-carpet-care-bundaberg-preview.netlify.app
+polished: 2026-12-25 (Lighthouse phone: perf 99 / a11y 100 / bp 100 / seo 100)

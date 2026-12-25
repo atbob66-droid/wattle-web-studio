@@ -14,9 +14,8 @@
 <meta name="theme-color" content="#006b3a">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/nunito-variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts.css">
 <link rel="stylesheet" href="styles.css">
 <script type="application/ld+json">{
  "@context": "https://schema.org",
@@ -48,7 +47,7 @@
 </div></div>
 <header class="site-header">
   <div class="wrap header-in">
-    <a class="brand" href="index.html"><img src="images/charm-city-logo.png" alt="Charm City carpet care &amp; pest control" width="351" height="82"></a>
+    <a class="brand" href="index.html"><img decoding="async" loading="lazy" src="images/charm-city-logo.webp" alt="Charm City carpet care &amp; pest control" width="351" height="82"></a>
     <button class="menu-btn" aria-expanded="false" aria-controls="site-nav"><span class="bars" aria-hidden="true"></span><span class="menu-label">Menu</span></button>
     <nav id="site-nav" class="site-nav" aria-label="Main">
       <ul><li><a href="index.html" aria-current="page">Home</a></li><li><a href="pest-control-bundaberg.html">Pest Control</a></li><li><a href="termite-management-bundaberg.html">Termites</a></li><li><a href="carpet-cleaning-bundaberg.html">Carpet Cleaning</a></li><li><a href="about-charm-city-carpet-care-pest-control-bundaberg.html">About</a></li><li><a href="testimonials.html">Testimonials</a></li><li><a href="contact.html">Contact</a></li></ul>
@@ -69,29 +68,29 @@
       <li><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Rental move-out packages</li>
     </ul>
   </div>
-  <div class="hero-img"><img src="images/laurie-and-team-with-trailer.jpg" alt="Two Charm City team members standing beside the green Charm City trailer" width="583" height="480" fetchpriority="high"></div>
+  <div class="hero-img"><img decoding="async" src="images/laurie-and-team-with-trailer.webp" alt="Two Charm City team members standing beside the green Charm City trailer" width="583" height="480" fetchpriority="high"></div>
 </div></section>
 
 <section class="section"><div class="wrap">
   <div class="section-head center"><p class="kicker">What we do</p><h2>Three services, one local team</h2></div>
   <div class="cards">
     <a class="card" href="pest-control-bundaberg.html">
-      <img src="images/pest-control-treatment-kitchen.jpg" alt="Technician spraying a pest treatment along a kitchen floor" width="484" height="480" loading="lazy">
+      <img decoding="async" src="images/pest-control-treatment-kitchen.webp" alt="Technician spraying a pest treatment along a kitchen floor" width="484" height="480" loading="lazy">
       <div class="card-body"><h3>Pest control</h3><p>Cockroaches, spiders, ants, silverfish, fleas, rodents and other household pests &mdash; treated by licensed technicians.</p><span class="card-link">Pest control &rarr;</span></div>
     </a>
     <a class="card" href="termite-management-bundaberg.html">
-      <img src="images/termatrac-termite-inspection.jpg" alt="Laurie using a Termatrac device to inspect a wall for termites" width="1400" height="1318" loading="lazy">
+      <img decoding="async" srcset="images/termatrac-termite-inspection-800.webp 800w, images/termatrac-termite-inspection.webp 1400w" sizes="(max-width: 900px) 100vw, 900px" src="images/termatrac-termite-inspection.webp" alt="Laurie using a Termatrac device to inspect a wall for termites" width="1400" height="1318" loading="lazy">
       <div class="card-body"><h3>Termite management</h3><p>Thorough inspections with the Termatrac device, written reports and proven treatment and baiting systems.</p><span class="card-link">Termite management &rarr;</span></div>
     </a>
     <a class="card" href="carpet-cleaning-bundaberg.html">
-      <img src="images/upholstery-steam-cleaning.jpg" alt="Steam cleaning a suede lounge suite" width="1400" height="1050" loading="lazy">
+      <img decoding="async" srcset="images/upholstery-steam-cleaning-800.webp 800w, images/upholstery-steam-cleaning.webp 1400w" sizes="(max-width: 900px) 100vw, 900px" src="images/upholstery-steam-cleaning.webp" alt="Steam cleaning a suede lounge suite" width="1400" height="1050" loading="lazy">
       <div class="card-body"><h3>Carpet &amp; steam cleaning</h3><p>Carpets, tiles and hard floors, upholstery and mattresses brought back to life with hot-vapour steam.</p><span class="card-link">Carpet cleaning &rarr;</span></div>
     </a>
   </div>
 </div></section>
 
 <section class="section alt"><div class="wrap split">
-  <div class="split-img"><img src="images/boss-500-hot-vapour-steam-cleaner.jpg" alt="The Boss 500 Hot Vapour steam cleaning unit mounted in the Charm City vehicle" width="634" height="480" loading="lazy"></div>
+  <div class="split-img"><img decoding="async" src="images/boss-500-hot-vapour-steam-cleaner.webp" alt="The Boss 500 Hot Vapour steam cleaning unit mounted in the Charm City vehicle" width="634" height="480" loading="lazy"></div>
   <div class="split-text">
     <p class="kicker">Home of the Boss 500</p>
     <h2>Australian-made &ldquo;Hot Vapour&rdquo; steam cleaning</h2>
@@ -136,8 +135,8 @@
       <p>Carpet, tile &amp; upholstery steam cleaning, pest control and termite management for Bundaberg and surrounding areas.</p>
     </div>
     <div>
-      <h2 class="f-h">Services</h2>
-      <ul class="f-list"><li><a href="pest-control-bundaberg.html">Pest Control</a></li><li><a href="termite-management-bundaberg.html">Termites</a></li><li><a href="carpet-cleaning-bundaberg.html">Carpet Cleaning</a></li><li><a href="about-charm-city-carpet-care-pest-control-bundaberg.html">About</a></li><li><a href="testimonials.html">Testimonials</a></li><li><a href="contact.html">Contact</a></li></ul>
+      <h2 class="f-h">Pages</h2>
+      <ul class="f-list pages"><li><a href="pest-control-bundaberg.html">Pest Control</a></li><li><a href="termite-management-bundaberg.html">Termites</a></li><li><a href="carpet-cleaning-bundaberg.html">Carpet Cleaning</a></li><li><a href="about-charm-city-carpet-care-pest-control-bundaberg.html">About</a></li><li><a href="testimonials.html">Testimonials</a></li><li><a href="contact.html">Contact</a></li></ul>
     </div>
     <div>
       <h2 class="f-h">Contact</h2>
