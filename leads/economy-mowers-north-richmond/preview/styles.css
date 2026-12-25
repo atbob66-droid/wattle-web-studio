@@ -265,3 +265,21 @@ p{margin:0 0 1em}
 @media (min-width:1000px){.call-bar{display:none}}
 
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* phones: compact cards (photo beside text), icons beside headings, one-row jump chips, 2-column footer pages */
+@media (max-width:599px){
+  .cats{gap:.75rem}
+  .cat{display:grid;grid-template-columns:118px 1fr;grid-template-rows:auto 1fr auto;column-gap:.25rem}
+  .cat img{grid-row:1/4;width:118px;height:100%;aspect-ratio:auto;border-bottom:0;border-right:5px solid var(--lime);padding:.4rem}
+  .cat-t{font-size:1.25rem;padding:.85rem .9rem .2rem}
+  .cat-d{padding:0 .9rem;font-size:.93rem}
+  .cat-go{padding:.5rem .9rem .8rem;min-height:44px}
+  .why-list{gap:1.5rem}
+  .why-list li{display:grid;grid-template-columns:44px 1fr;column-gap:1rem;align-items:center}
+  .why-i{margin:0}
+  .why-list p{grid-column:1/-1;margin-top:.6rem}
+  .why-list h3{margin:0}
+  .jump{gap:.4rem}
+  .jump a{flex:none;padding:.4rem .85rem;font-size:.95rem}
+  .f-nav{grid-template-columns:1fr 1fr;column-gap:1rem}
+}

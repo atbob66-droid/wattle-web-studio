@@ -16,8 +16,11 @@ $299 + $29/month (currently $50 setup until 31 December): a dealer whose stock a
 
 ## Self-review (1–5 after fixes)
 - first impression 5, phone first screen 5, typography 5, photos 4, rhythm 5, distinctive 4, better than current 5
-- Lighthouse (phone, site/): performance 97–99, accessibility 100, best practices 100, SEO 100
+- Lighthouse (phone, site/): performance 98–100 (after polish; was 95–99), accessibility 100, best practices 100, SEO 100
 - Fixes made after looking: dark header (their logo's "economy" is white and vanished on white); brightened the darkened slider photos; on phones the hero photo moved below the text so it shows clearly instead of hiding behind a dark overlay
+
+- Polish 2026-12-26: phones: home range cards photo beside text (home ~1,580px shorter), why-us icons beside headings, smaller jump chips (mowers fit one row), footer page links 2 columns; fonts one variable file per family (were 4 files, 2 duplicates)
+- Pitch bounced (mailbox full); only useful if Robert phones them
 
 ## Robert, please check
 - Opening hours (Mon–Fri 9–5, Sat 9–4, Sun 9–2) come from Yellow Pages only; their own site doesn't publish hours. Footer/visit band say "Open 7 days" on that basis.
@@ -34,3 +37,4 @@ $299 + $29/month (currently $50 setup until 31 December): a dealer whose stock a
 - Whether the heating / BBQ / pizza oven side should go on the site too
 
 preview: https://economy-mowers-north-richmond--wattle-previews.netlify.app
+polished: 2026-12-26 (Lighthouse phone: perf 98-100 / a11y 100 / bp 100 / seo 100)
