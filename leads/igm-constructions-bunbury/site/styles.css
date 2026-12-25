@@ -13,8 +13,8 @@
   --line: #e2ded7;
   --white: #fff;
   --radius: 6px;
-  --head: "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
-  --body: "Source Sans 3", "Segoe UI", Arial, sans-serif;
+  --head: "Barlow Condensed", "Barlow Condensed Fallback", "Arial Narrow", Arial, sans-serif;
+  --body: "Source Sans 3", "Source Sans 3 Fallback", "Segoe UI", Arial, sans-serif;
   --wrap: 1180px;
 }
 *, *::before, *::after { box-sizing: border-box; }
@@ -102,7 +102,8 @@ p { margin: 0 0 1em; }
 
 /* page hero */
 .page-hero { background: var(--ink); color: var(--white); padding: 56px 0 48px; position: relative; overflow: hidden; }
-.page-hero.has-img { background: var(--ink) var(--bg) center 55% / cover no-repeat; }
+.page-hero.has-img { background: var(--ink) var(--bg-sm, var(--bg)) center 55% / cover no-repeat; }
+@media (min-width: 900px) { .page-hero.has-img { background-image: var(--bg); } }
 .page-hero.has-img::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(20,23,26,.9) 0%, rgba(20,23,26,.72) 60%, rgba(20,23,26,.5) 100%); }
 .page-hero .wrap { position: relative; }
 .page-hero h1 { color: var(--white); }
@@ -166,7 +167,7 @@ p { margin: 0 0 1em; }
 .award { background: var(--sand); border-left: 4px solid var(--red); border-radius: var(--radius); padding: 24px 24px 18px; }
 .award-ic { color: var(--red); display: block; margin-bottom: 8px; }
 .award .winner { display: block; font-size: .8rem; letter-spacing: .16em; text-transform: uppercase; font-weight: 700; color: var(--muted); }
-.award h3 { margin: 2px 0 6px; font-size: 1.6rem; }
+.award h2 { margin: 2px 0 6px; font-size: 1.6rem; }
 .award p { margin: 0; color: var(--muted); }
 .trio { display: grid; gap: 14px; }
 .trio img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius); }

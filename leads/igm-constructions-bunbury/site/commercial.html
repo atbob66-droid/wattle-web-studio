@@ -15,16 +15,18 @@
 <meta name="theme-color" content="#1d2125">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/source-sans-3-variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/barlow-condensed-700-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="images/projects/carwash-bunbury-dusk-wide-800.webp" media="(max-width: 899px)" fetchpriority="high">
+<link rel="preload" as="image" href="images/projects/carwash-bunbury-dusk-wide.webp" media="(min-width: 900px)" fetchpriority="high">
+<link rel="stylesheet" href="fonts.css">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap header-in">
-    <a class="brand" href="index.html"><img src="images/igm-constructions-logo.png" alt="IGM Constructions home" width="160" height="63"></a>
+    <a class="brand" href="index.html"><img decoding="async" src="images/igm-constructions-logo.webp" alt="IGM Constructions home" width="160" height="63"></a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><span class="bars" aria-hidden="true"></span><span class="menu-label">Menu</span></button>
     <nav id="site-nav" class="site-nav" aria-label="Main">
       <ul><li><a href="index.html">Home</a></li><li><a href="about.html">Our Story</a></li><li><a href="services.html">Services</a></li><li><a href="residential.html">Residential</a></li><li><a href="commercial.html" aria-current="page">Commercial</a></li><li><a href="awards.html">Awards</a></li><li><a href="contact.html">Contact</a></li></ul>
@@ -33,7 +35,7 @@
   </div>
 </header>
 <main id="main">
-<section class="page-hero has-img" style="--bg:url('images/projects/carwash-bunbury-dusk-wide.jpg')">
+<section class="page-hero has-img" style="--bg:url('images/projects/carwash-bunbury-dusk-wide.webp');--bg-sm:url('images/projects/carwash-bunbury-dusk-wide-800.webp')">
   <div class="wrap">
     <p class="eyebrow">Portfolio</p>
     <h1>Commercial projects</h1>
@@ -53,7 +55,7 @@
     <span class="count">5 photos</span>
   </div>
   <div class="gallery">
-    <a class="g-item g-wide" href="images/projects/collie-ridge-resort-overview.jpg" data-lightbox="collie-ridge-resort" data-caption="Collie Ridge Resort: Resort accommodation units with gardens"><img src="images/projects/collie-ridge-resort-overview-sm.jpg" alt="Resort accommodation units with gardens" width="720" height="480" loading="lazy"></a><a class="g-item" href="images/projects/collie-ridge-resort-wide.jpg" data-lightbox="collie-ridge-resort" data-caption="Collie Ridge Resort: Row of resort units with verandahs"><img src="images/projects/collie-ridge-resort-wide-sm.jpg" alt="Row of resort units with verandahs" width="720" height="480" loading="lazy"></a><a class="g-item" href="images/projects/collie-ridge-resort-verandah.jpg" data-lightbox="collie-ridge-resort" data-caption="Collie Ridge Resort: Verandah walkway along the units"><img src="images/projects/collie-ridge-resort-verandah-sm.jpg" alt="Verandah walkway along the units" width="720" height="480" loading="lazy"></a><a class="g-item" href="images/projects/collie-ridge-resort-carpark.jpg" data-lightbox="collie-ridge-resort" data-caption="Collie Ridge Resort: Units and car park"><img src="images/projects/collie-ridge-resort-carpark-sm.jpg" alt="Units and car park" width="720" height="480" loading="lazy"></a><a class="g-item" href="images/projects/collie-ridge-resort-unit.jpg" data-lightbox="collie-ridge-resort" data-caption="Collie Ridge Resort: Close view of a unit with brick and stone detail"><img src="images/projects/collie-ridge-resort-unit-sm.jpg" alt="Close view of a unit with brick and stone detail" width="720" height="480" loading="lazy"></a>
+    <a class="g-item g-wide" href="images/projects/collie-ridge-resort-overview.webp" data-lightbox="collie-ridge-resort" data-caption="Collie Ridge Resort: Resort accommodation units with gardens"><img decoding="async" fetchpriority="high" src="images/projects/collie-ridge-resort-overview-sm.webp" alt="Resort accommodation units with gardens" width="720" height="480"></a><a class="g-item" href="images/projects/collie-ridge-resort-wide.webp" data-lightbox="collie-ridge-resort" data-caption="Collie Ridge Resort: Row of resort units with verandahs"><img decoding="async" src="images/projects/collie-ridge-resort-wide-sm.webp" alt="Row of resort units with verandahs" width="720" height="480" loading="lazy"></a><a class="g-item" href="images/projects/collie-ridge-resort-verandah.webp" data-lightbox="collie-ridge-resort" data-caption="Collie Ridge Resort: Verandah walkway along the units"><img decoding="async" src="images/projects/collie-ridge-resort-verandah-sm.webp" alt="Verandah walkway along the units" width="720" height="480" loading="lazy"></a><a class="g-item" href="images/projects/collie-ridge-resort-carpark.webp" data-lightbox="collie-ridge-resort" data-caption="Collie Ridge Resort: Units and car park"><img decoding="async" src="images/projects/collie-ridge-resort-carpark-sm.webp" alt="Units and car park" width="720" height="480" loading="lazy"></a><a class="g-item" href="images/projects/collie-ridge-resort-unit.webp" data-lightbox="collie-ridge-resort" data-caption="Collie Ridge Resort: Close view of a unit with brick and stone detail"><img decoding="async" src="images/projects/collie-ridge-resort-unit-sm.webp" alt="Close view of a unit with brick and stone detail" width="720" height="480" loading="lazy"></a>
   </div>
 </section>
 <section class="project" id="bunbury-nissan" aria-labelledby="bunbury-nissan-h">
@@ -62,7 +64,7 @@
     <span class="count">4 photos</span>
   </div>
   <div class="gallery">
-    <a class="g-item" href="images/projects/bunbury-nissan-exterior.jpg" data-lightbox="bunbury-nissan" data-caption="Bunbury Nissan: Dealership exterior and car yard"><img src="images/projects/bunbury-nissan-exterior-sm.jpg" alt="Dealership exterior and car yard" width="720" height="443" loading="lazy"></a><a class="g-item" href="images/projects/bunbury-nissan-showroom.jpg" data-lightbox="bunbury-nissan" data-caption="Bunbury Nissan: Showroom with welcome sign"><img src="images/projects/bunbury-nissan-showroom-sm.jpg" alt="Showroom with welcome sign" width="720" height="478" loading="lazy"></a><a class="g-item" href="images/projects/bunbury-nissan-showroom-wide.jpg" data-lightbox="bunbury-nissan" data-caption="Bunbury Nissan: Wide view of the showroom floor"><img src="images/projects/bunbury-nissan-showroom-wide-sm.jpg" alt="Wide view of the showroom floor" width="720" height="293" loading="lazy"></a><a class="g-item" href="images/projects/bunbury-nissan-lounge.jpg" data-lightbox="bunbury-nissan" data-caption="Bunbury Nissan: Customer lounge with red armchairs"><img src="images/projects/bunbury-nissan-lounge-sm.jpg" alt="Customer lounge with red armchairs" width="720" height="964" loading="lazy"></a>
+    <a class="g-item" href="images/projects/bunbury-nissan-exterior.webp" data-lightbox="bunbury-nissan" data-caption="Bunbury Nissan: Dealership exterior and car yard"><img decoding="async" src="images/projects/bunbury-nissan-exterior-sm.webp" alt="Dealership exterior and car yard" width="720" height="443" loading="lazy"></a><a class="g-item" href="images/projects/bunbury-nissan-showroom.webp" data-lightbox="bunbury-nissan" data-caption="Bunbury Nissan: Showroom with welcome sign"><img decoding="async" src="images/projects/bunbury-nissan-showroom-sm.webp" alt="Showroom with welcome sign" width="720" height="478" loading="lazy"></a><a class="g-item" href="images/projects/bunbury-nissan-showroom-wide.webp" data-lightbox="bunbury-nissan" data-caption="Bunbury Nissan: Wide view of the showroom floor"><img decoding="async" src="images/projects/bunbury-nissan-showroom-wide-sm.webp" alt="Wide view of the showroom floor" width="720" height="293" loading="lazy"></a><a class="g-item" href="images/projects/bunbury-nissan-lounge.webp" data-lightbox="bunbury-nissan" data-caption="Bunbury Nissan: Customer lounge with red armchairs"><img decoding="async" src="images/projects/bunbury-nissan-lounge-sm.webp" alt="Customer lounge with red armchairs" width="720" height="964" loading="lazy"></a>
   </div>
 </section>
 <section class="project" id="carwash-bunbury" aria-labelledby="carwash-bunbury-h">
@@ -71,7 +73,7 @@
     <span class="count">5 photos</span>
   </div>
   <div class="gallery">
-    <a class="g-item g-wide" href="images/projects/carwash-bunbury-dusk.jpg" data-lightbox="carwash-bunbury" data-caption="Carwash Bunbury: Car wash building lit at dusk"><img src="images/projects/carwash-bunbury-dusk-sm.jpg" alt="Car wash building lit at dusk" width="720" height="360" loading="lazy"></a><a class="g-item" href="images/projects/carwash-bunbury-dusk-wide.jpg" data-lightbox="carwash-bunbury" data-caption="Carwash Bunbury: Wide view of the car wash at dusk"><img src="images/projects/carwash-bunbury-dusk-wide-sm.jpg" alt="Wide view of the car wash at dusk" width="720" height="379" loading="lazy"></a><a class="g-item" href="images/projects/carwash-bunbury-canopy.jpg" data-lightbox="carwash-bunbury" data-caption="Carwash Bunbury: Curved roof canopy"><img src="images/projects/carwash-bunbury-canopy-sm.jpg" alt="Curved roof canopy" width="720" height="467" loading="lazy"></a><a class="g-item" href="images/projects/carwash-bunbury-canopy-detail.jpg" data-lightbox="carwash-bunbury" data-caption="Carwash Bunbury: Steel canopy from below"><img src="images/projects/carwash-bunbury-canopy-detail-sm.jpg" alt="Steel canopy from below" width="720" height="488" loading="lazy"></a><a class="g-item" href="images/projects/carwash-bunbury-dog-wash.jpg" data-lightbox="carwash-bunbury" data-caption="Carwash Bunbury: Dog wash shelter with curved roof"><img src="images/projects/carwash-bunbury-dog-wash-sm.jpg" alt="Dog wash shelter with curved roof" width="720" height="501" loading="lazy"></a>
+    <a class="g-item g-wide" href="images/projects/carwash-bunbury-dusk.webp" data-lightbox="carwash-bunbury" data-caption="Carwash Bunbury: Car wash building lit at dusk"><img decoding="async" src="images/projects/carwash-bunbury-dusk-sm.webp" alt="Car wash building lit at dusk" width="720" height="360" loading="lazy"></a><a class="g-item" href="images/projects/carwash-bunbury-dusk-wide.webp" data-lightbox="carwash-bunbury" data-caption="Carwash Bunbury: Wide view of the car wash at dusk"><img decoding="async" src="images/projects/carwash-bunbury-dusk-wide-sm.webp" alt="Wide view of the car wash at dusk" width="720" height="379" loading="lazy"></a><a class="g-item" href="images/projects/carwash-bunbury-canopy.webp" data-lightbox="carwash-bunbury" data-caption="Carwash Bunbury: Curved roof canopy"><img decoding="async" src="images/projects/carwash-bunbury-canopy-sm.webp" alt="Curved roof canopy" width="720" height="467" loading="lazy"></a><a class="g-item" href="images/projects/carwash-bunbury-canopy-detail.webp" data-lightbox="carwash-bunbury" data-caption="Carwash Bunbury: Steel canopy from below"><img decoding="async" src="images/projects/carwash-bunbury-canopy-detail-sm.webp" alt="Steel canopy from below" width="720" height="488" loading="lazy"></a><a class="g-item" href="images/projects/carwash-bunbury-dog-wash.webp" data-lightbox="carwash-bunbury" data-caption="Carwash Bunbury: Dog wash shelter with curved roof"><img decoding="async" src="images/projects/carwash-bunbury-dog-wash-sm.webp" alt="Dog wash shelter with curved roof" width="720" height="501" loading="lazy"></a>
   </div>
 </section>
 <section class="project" id="bunbury-city-glass" aria-labelledby="bunbury-city-glass-h">
@@ -80,7 +82,7 @@
     <span class="count">4 photos</span>
   </div>
   <div class="gallery">
-    <a class="g-item" href="images/projects/bunbury-city-glass-facade.jpg" data-lightbox="bunbury-city-glass" data-caption="Bunbury City Glass: Glass showroom facade with tall GLASS sign"><img src="images/projects/bunbury-city-glass-facade-sm.jpg" alt="Glass showroom facade with tall GLASS sign" width="720" height="539" loading="lazy"></a><a class="g-item" href="images/projects/bunbury-city-glass-exterior.jpg" data-lightbox="bunbury-city-glass" data-caption="Bunbury City Glass: Building exterior and car park"><img src="images/projects/bunbury-city-glass-exterior-sm.jpg" alt="Building exterior and car park" width="720" height="481" loading="lazy"></a><a class="g-item" href="images/projects/bunbury-city-glass-glass-stairs.jpg" data-lightbox="bunbury-city-glass" data-caption="Bunbury City Glass: Glass staircase"><img src="images/projects/bunbury-city-glass-glass-stairs-sm.jpg" alt="Glass staircase" width="720" height="539" loading="lazy"></a><a class="g-item" href="images/projects/bunbury-city-glass-factory.jpg" data-lightbox="bunbury-city-glass" data-caption="Bunbury City Glass: Factory floor with gantry crane"><img src="images/projects/bunbury-city-glass-factory-sm.jpg" alt="Factory floor with gantry crane" width="720" height="332" loading="lazy"></a>
+    <a class="g-item" href="images/projects/bunbury-city-glass-facade.webp" data-lightbox="bunbury-city-glass" data-caption="Bunbury City Glass: Glass showroom facade with tall GLASS sign"><img decoding="async" src="images/projects/bunbury-city-glass-facade-sm.webp" alt="Glass showroom facade with tall GLASS sign" width="720" height="539" loading="lazy"></a><a class="g-item" href="images/projects/bunbury-city-glass-exterior.webp" data-lightbox="bunbury-city-glass" data-caption="Bunbury City Glass: Building exterior and car park"><img decoding="async" src="images/projects/bunbury-city-glass-exterior-sm.webp" alt="Building exterior and car park" width="720" height="481" loading="lazy"></a><a class="g-item" href="images/projects/bunbury-city-glass-glass-stairs.webp" data-lightbox="bunbury-city-glass" data-caption="Bunbury City Glass: Glass staircase"><img decoding="async" src="images/projects/bunbury-city-glass-glass-stairs-sm.webp" alt="Glass staircase" width="720" height="539" loading="lazy"></a><a class="g-item" href="images/projects/bunbury-city-glass-factory.webp" data-lightbox="bunbury-city-glass" data-caption="Bunbury City Glass: Factory floor with gantry crane"><img decoding="async" src="images/projects/bunbury-city-glass-factory-sm.webp" alt="Factory floor with gantry crane" width="720" height="332" loading="lazy"></a>
   </div>
 </section>
 
@@ -102,7 +104,7 @@
 <footer class="site-footer">
   <div class="wrap footer-grid">
     <div class="footer-brand">
-      <img src="images/igm-constructions-logo.png" alt="IGM Constructions" width="160" height="63" loading="lazy">
+      <img decoding="async" src="images/igm-constructions-logo.webp" alt="IGM Constructions" width="160" height="63" loading="lazy">
       <p>A quality builder with a personal touch. Custom homes and commercial building throughout the South West of WA since 1981.</p>
     </div>
     <div>
