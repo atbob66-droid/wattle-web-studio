@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Generates leads/metcalfe-constructions-hervey-bay/site/*.html (static output; nothing here is needed on the live site).
+"""RETIRED 2026-12-25: site/ is now the source (images optimised, fonts self-hosted, CSS + contact page edited by hand). Do NOT re-run; it would overwrite those changes.
+Generates leads/metcalfe-constructions-hervey-bay/site/*.html (static output; nothing here is needed on the live site).
 Run: python3 leads/metcalfe-constructions-hervey-bay/source/build.py
 Project data comes from source/projects.json (parsed from their current project pages)."""
 import os, re, json, html
