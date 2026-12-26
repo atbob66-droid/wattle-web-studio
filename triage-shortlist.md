@@ -3155,10 +3155,18 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: shoe-repairs:casino-nsw | swept 2026-12-24
 
 ### Donna Di Lusso — Para Hills, SA 5096
-- status: to check
+- status: rejected: online shop, no dated trading evidence (checked 2026-12-26)
 - dated score: 11 (no viewport (not mobile), © 2014, no https, table layout, font/center/frames, jquery 1.11)
 - site: http://www.lussoshoes.com.au
 - email: info@lussoshoes.com.au (on http://www.lussoshoes.com.au)
 - YP: https://www.yellowpages.com.au/para-hills-sa/bpp/donna-di-lusso-580895290 | phone 0437 535 554 | years ? | hours: none on YP
 - search: shoe-repairs:gawler-sa | swept 2026-12-26
 - status: rejected: online shop only, no hours/ABN/dated trading evidence (checked 2026-12-26)
+
+### Finlay Plumbing Services Pty Ltd — Seaford, SA 5169
+- status: to check
+- dated score: 5 (no viewport (not mobile), no © year, font/center/frames, few photos)
+- site: https://www.finlayplumbing.com/
+- email: seaford@finlayplumbing.com (on https://www.finlayplumbing.com/)
+- YP: https://www.yellowpages.com.au/seaford-sa/bpp/finlay-plumbing-services-pty-ltd-580310094 | phone (08) 8327 4011 | years ? | hours: none on YP
+- search: plumbers-gasfitters:victor-harbor-sa | swept 2026-12-26
