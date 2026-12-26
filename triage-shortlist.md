@@ -3164,9 +3164,17 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - status: rejected: online shop only, no hours/ABN/dated trading evidence (checked 2026-12-26)
 
 ### Finlay Plumbing Services Pty Ltd — Seaford, SA 5169
-- status: to check
+- status: rejected: single-page text-only site, no hours or second dated trading proof (checked 2026-12-26)
 - dated score: 5 (no viewport (not mobile), no © year, font/center/frames, few photos)
 - site: https://www.finlayplumbing.com/
 - email: seaford@finlayplumbing.com (on https://www.finlayplumbing.com/)
 - YP: https://www.yellowpages.com.au/seaford-sa/bpp/finlay-plumbing-services-pty-ltd-580310094 | phone (08) 8327 4011 | years ? | hours: none on YP
 - search: plumbers-gasfitters:victor-harbor-sa | swept 2026-12-26
+
+### Austwide2000 — Raceview, QLD 4305
+- status: rejected: modern responsive site (checked 2026-12-26)
+- dated score: 3 (© 2000)
+- site: https://austwide2000.com.au/
+- email: sales@austwide2000.com.au (on https://austwide2000.com.au/)
+- YP: https://www.yellowpages.com.au/raceview-qld/bpp/austwide2000-580273528 | phone (07) 3288 8816 | years ? | hours: Mon - Fri 6:00 am - 1:15 pm; Sat - Sun Closed
+- search: concrete-contractors:warwick-qld | swept 2026-12-26
