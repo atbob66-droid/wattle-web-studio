@@ -3153,3 +3153,12 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: mastercobblerballina@gmail.com (on https://mastercobblerballina.com/contact.html)
 - YP: https://www.yellowpages.com.au/ballina-nsw/bpp/river-street-master-cobbler-580874316 | phone (02) 6681 3969 | years ? | hours: none on YP
 - search: shoe-repairs:casino-nsw | swept 2026-12-24
+
+### Donna Di Lusso — Para Hills, SA 5096
+- status: to check
+- dated score: 11 (no viewport (not mobile), © 2014, no https, table layout, font/center/frames, jquery 1.11)
+- site: http://www.lussoshoes.com.au
+- email: info@lussoshoes.com.au (on http://www.lussoshoes.com.au)
+- YP: https://www.yellowpages.com.au/para-hills-sa/bpp/donna-di-lusso-580895290 | phone 0437 535 554 | years ? | hours: none on YP
+- search: shoe-repairs:gawler-sa | swept 2026-12-26
+- status: rejected: online shop only, no hours/ABN/dated trading evidence (checked 2026-12-26)
