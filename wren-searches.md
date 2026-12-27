@@ -377,3 +377,5 @@ Format: `- YYYY-MM-DD | trade | town | STATE | candidates checked | leads saved`
 - 2026-12-27 | triage sweep (40 auto pairs, 0 listings) + 2 custom sweeps (4 + 16 pairs) | various | all | 23 sites checked | 0 leads saved
 - 2026-12-27 | triage sweep (40 pairs) | various | all | 2 sites checked | 0 leads saved
 - 2026-12-27 | triage sweep (20 custom pairs) | various | all | 16 sites checked | 2 shortlisted
+- 2026-12-28 | triage sweep (40 pairs) | various | all | 0 | 0
+- 2026-12-28 | triage sweep (20 custom pairs) | upholsterers/signwriters/framers/welders | various | 8 | 0

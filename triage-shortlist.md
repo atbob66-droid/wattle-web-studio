@@ -3194,3 +3194,11 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: jeremy@syndicateengineering.com.au (on http://www.syndicateengineering.com.au/contactus.php)
 - YP: https://www.yellowpages.com.au/shepparton-vic/bpp/syndicate-engineering-579703134?lid=1002194766549 | phone (03) 5849 4216 | years 21 | hours: none on YP
 - search: welders:shepparton-vic | swept 2026-12-27
+
+### JME Tumut Pty Ltd — Tumut, NSW 2720
+- status: near-miss (still trading: Active ABN only, no hours published; see near-misses.md)
+- dated score: 4 (no viewport (not mobile), no © year, no https)
+- site: http://www.jme-tumut.com
+- email: jme01@jme-tumut.com (on http://www.jme-tumut.com)
+- YP: https://www.yellowpages.com.au/tumut-nsw/bpp/jme-tumut-pty-ltd-580866737 | phone 0418 405 115 | years ? | hours: none on YP
+- search: welders:wagga-wagga-nsw | swept 2026-12-27

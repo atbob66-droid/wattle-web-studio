@@ -12,6 +12,15 @@ Approved section; `no` entries move to Rejected and are never suggested again.
 
 ## Waiting for Robert
 
+### JME Tumut Pty Ltd — Tumut, NSW
+- website: http://www.jme-tumut.com
+- email: jme01@jme-tumut.com (published on http://www.jme-tumut.com, homepage)
+- trade: steel fabrication / welding   score if built: 4
+- fails only: still trading — Active ABN 66 111 754 557 (JME (TUMUT) PTY LTD, active from 2004, checked 2026-12-28), but no hours on their site or YP and no dated reviews/posts found
+- passes: no viewport (not mobile), no HTTPS, dated 2000s design, tiny 3-page site (home, our work, gallery); real services and phones
+- found: 2026-12-28
+- decision: ?
+
 ### Australasian Fencing — Echuca, VIC
 - website: https://www.australasianfencing.com.au
 - email: info@australasianfencing.com.au (published on https://www.australasianfencing.com.au/contact.html and every page footer)
