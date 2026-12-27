@@ -3202,3 +3202,11 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: jme01@jme-tumut.com (on http://www.jme-tumut.com)
 - YP: https://www.yellowpages.com.au/tumut-nsw/bpp/jme-tumut-pty-ltd-580866737 | phone 0418 405 115 | years ? | hours: none on YP
 - search: welders:wagga-wagga-nsw | swept 2026-12-27
+
+### Metalpro Engineering — Port Fairy, VIC 3284
+- status: to check
+- dated score: 4 (© 2013, no https)
+- site: http://www.metalproengineering.com
+- email: accounts@metalproengineering.com (on http://www.metalproengineering.com)
+- YP: https://www.yellowpages.com.au/port-fairy-vic/bpp/metalpro-engineering-580286947 | phone 0408 733 609 | years ? | hours: none on YP
+- search: welders:warrnambool-vic | swept 2026-12-27
