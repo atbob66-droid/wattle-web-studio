@@ -3204,7 +3204,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: welders:wagga-wagga-nsw | swept 2026-12-27
 
 ### Metalpro Engineering — Port Fairy, VIC 3284
-- status: to check
+- status: rejected: ABN on YP cancelled 2017, no hours/reviews/dated trading evidence
 - dated score: 4 (© 2013, no https)
 - site: http://www.metalproengineering.com
 - email: accounts@metalproengineering.com (on http://www.metalproengineering.com)
