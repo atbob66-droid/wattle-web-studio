@@ -3180,7 +3180,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: concrete-contractors:warwick-qld | swept 2026-12-26
 
 ### Port Melbourne Frames — Port Melbourne, VIC 3207
-- status: to check
+- status: rejected: no ABN/hours/dated trading evidence found (Flash site, real email info@ on contactus.html)
 - dated score: 5 (no © year, no https, flash, generator: Serif WebPlus X6 (14.0.2.025))
 - site: http://www.portmelbourneframes.com.au
 - email: ninfo@portmelbourneframes.com.au (on http://www.portmelbourneframes.com.au/contactus.html)
@@ -3188,7 +3188,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: picture-framers:geelong-vic | swept 2026-12-27
 
 ### Syndicate Engineering — Shepparton, VIC 3630
-- status: to check
+- status: rejected: no published hours, ABN match ambiguous (3630 vs 3632), no dated trading evidence
 - dated score: 5 (no viewport (not mobile), no © year, no https, jquery 1.6)
 - site: http://www.syndicateengineering.com.au
 - email: jeremy@syndicateengineering.com.au (on http://www.syndicateengineering.com.au/contactus.php)
