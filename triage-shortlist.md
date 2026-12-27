@@ -3178,3 +3178,19 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: sales@austwide2000.com.au (on https://austwide2000.com.au/)
 - YP: https://www.yellowpages.com.au/raceview-qld/bpp/austwide2000-580273528 | phone (07) 3288 8816 | years ? | hours: Mon - Fri 6:00 am - 1:15 pm; Sat - Sun Closed
 - search: concrete-contractors:warwick-qld | swept 2026-12-26
+
+### Port Melbourne Frames — Port Melbourne, VIC 3207
+- status: to check
+- dated score: 5 (no © year, no https, flash, generator: Serif WebPlus X6 (14.0.2.025))
+- site: http://www.portmelbourneframes.com.au
+- email: ninfo@portmelbourneframes.com.au (on http://www.portmelbourneframes.com.au/contactus.html)
+- YP: https://www.yellowpages.com.au/port-melbourne-vic/bpp/port-melbourne-frames-580717520 | phone (03) 9077 8800 | years ? | hours: none on YP
+- search: picture-framers:geelong-vic | swept 2026-12-27
+
+### Syndicate Engineering — Shepparton, VIC 3630
+- status: to check
+- dated score: 5 (no viewport (not mobile), no © year, no https, jquery 1.6)
+- site: http://www.syndicateengineering.com.au
+- email: jeremy@syndicateengineering.com.au (on http://www.syndicateengineering.com.au/contactus.php)
+- YP: https://www.yellowpages.com.au/shepparton-vic/bpp/syndicate-engineering-579703134?lid=1002194766549 | phone (03) 5849 4216 | years 21 | hours: none on YP
+- search: welders:shepparton-vic | swept 2026-12-27
