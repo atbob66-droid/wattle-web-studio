@@ -374,3 +374,4 @@ Format: `- YYYY-MM-DD | trade | town | STATE | candidates checked | leads saved`
 - 2026-12-27 | triage sweep (10 custom pairs: upholsterers/signwriters/welders/mower repairs) | various | all | 12 | 0
 - 2026-12-27 | triage sweep (40 pairs, auto) | various | all | 1 | 0
 - 2026-12-27 | triage sweep (12 custom pairs: upholsterers/signwriters/welders/mower repairs, larger towns) | various | all | 17 | 0
+- 2026-12-27 | triage sweep (40 auto pairs, 0 listings) + 2 custom sweeps (4 + 16 pairs) | various | all | 23 sites checked | 0 leads saved
