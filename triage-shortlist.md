@@ -3218,3 +3218,11 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: lakesinternational@bigpond.com (on http://www.lakesinternational.com.au)
 - YP: https://www.yellowpages.com.au/nationwide/bpp/lakes-international-580278145?lid=1002195889899 | phone (03) 4206 6703 | years ? | hours: Mon - Fri 9:00 am - 5:00 pm; Sat - Sun Closed
 - search: welders:geelong-vic | swept 2026-12-28
+
+### Lupica Plumbing & Drainage Specialists — Beckenham, WA 6107
+- status: to check
+- dated score: 3 (no viewport (not mobile), no © year)
+- site: https://www.lupicaplumbing.com.au
+- email: admin@lupicaplumbing.com.au (on https://www.lupicaplumbing.com.au/contacts.html)
+- YP: https://www.yellowpages.com.au/beckenham-wa/bpp/lupica-plumbing-drainage-specialists-580277693 | phone (08) 9451 3334 | years 48 | hours: none on YP
+- search: plumbers-gasfitters:northam-wa | swept 2026-12-28
