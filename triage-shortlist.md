@@ -3266,3 +3266,27 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: webadmin@cwmq.com.au (on https://www.cwmq.com.au)
 - YP: https://www.yellowpages.com.au/lowood-qld/bpp/collins-wholesale-meat-qld-580270389 | phone (07) 5426 1393 | years ? | hours: Mon - Fri 6:30 am - 11:00 am; Sat Closed; Sun 6:30 am - 11:00 am
 - search: butchers:toowoomba-qld | swept 2026-12-28
+
+### Mower Magic — Greenfields, WA 6210
+- status: to check
+- dated score: 6 (© 2016, no https, generator: WordPress 3.6)
+- site: http://www.mowermagic.com.au
+- email: admin@mowermagic.com.au (on http://www.mowermagic.com.au)
+- YP: https://www.yellowpages.com.au/greenfields-wa/bpp/mower-magic-580773010 | phone (08) 9582 0255 | years ? | hours: Mon - Fri 7:30 am - 5:00 pm; Sat 7:30 am - 12:00 pm; Sun Closed
+- search: lawn-mowers:bunbury-wa | swept 2026-12-28
+
+### Tops Elite — Kawana, QLD 4701
+- status: to check
+- dated score: 5 (no viewport (not mobile), © 2021, jquery 1.2)
+- site: https://www.topselite.com.au/
+- email: sales@topselite.com.au (on https://www.topselite.com.au/contact.htm)
+- YP: https://www.yellowpages.com.au/kawana-qld/bpp/tops-elite-580343939 | phone (07) 4928 8266 | years 22 | hours: Mon - Fri 9:00 am - 3:00 pm; Sun Closed
+- search: joinery:rockhampton-qld | swept 2026-12-28
+
+### Northern Sands & Waste Management — Barron, QLD 4878
+- status: to check
+- dated score: 3 (no © year, no https, generator: WordPress 4.6.29)
+- site: http://northernsands.com.au/
+- email: orders@northernsands.com.au (on http://northernsands.com.au/)
+- YP: https://www.yellowpages.com.au/barron-qld/bpp/northern-sands-waste-management-580375824 | phone (07) 4055 9585 | years 36 | hours: Mon - Fri 7:00 am - 5:00 pm; Sat 7:00 am - 12:00 pm
+- search: lawn-mowers:cairns-qld | swept 2026-12-28
