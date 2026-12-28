@@ -26,3 +26,5 @@ $499 one-off or the monthly plan: a B2B fabricator with a stock list and project
 - "Germanischer Lloyd approved workshop" is their own claim (home page), kept as written.
 - Hours come from Yellow Pages (checked 2026-12-28 by Wren), not their own site.
 - Several product photos are small 2011–2013 originals (400px); shown small in galleries. Newer, larger photos would lift the product pages.
+
+preview: https://tcg-industries-greenfields--wattle-previews.netlify.app
