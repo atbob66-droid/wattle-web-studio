@@ -28,3 +28,4 @@ $499 one-off or the monthly plan: a B2B fabricator with a stock list and project
 - Several product photos are small 2011–2013 originals (400px); shown small in galleries. Newer, larger photos would lift the product pages.
 
 preview: https://tcg-industries-greenfields--wattle-previews.netlify.app
+polished: 2026-12-29 (Lighthouse phone: perf 96–99 / a11y 100 / bp 100 / seo 100; phone hero intro tightened so hours and photo show in the first screen)
