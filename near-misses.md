@@ -12,6 +12,15 @@ Approved section; `no` entries move to Rejected and are never suggested again.
 
 ## Waiting for Robert
 
+### Lupica Plumbing & Drainage Specialists — Beckenham, WA
+- website: https://www.lupicaplumbing.com.au
+- email: admin@lupicaplumbing.com.au (published on https://www.lupicaplumbing.com.au/contacts.html)
+- trade: plumbing & drainage   score if built: 4
+- fails only: still trading — ABN 53 653 236 670 (LUPICA PLUMBING PTY LTD, Active from 2021-08-31, main location WA 6153, checked 2026-12-28), but no opening hours anywhere (YP only says "Open Monday to Friday", no times) and no dated reviews/posts found
+- passes: no viewport (not mobile), no HTTPS-era design: IE8 warning banner, 2010s table-style layout, old Google Analytics UA code, 12+ page site (about, residential, commercial, gas, backflow, subdivisions, gallery, service area); real services, family firm since 1978
+- found: 2026-12-28
+- decision: ?
+
 ### JME Tumut Pty Ltd — Tumut, NSW
 - website: http://www.jme-tumut.com
 - email: jme01@jme-tumut.com (published on http://www.jme-tumut.com, homepage)

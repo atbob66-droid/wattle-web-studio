@@ -3220,7 +3220,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: welders:geelong-vic | swept 2026-12-28
 
 ### Lupica Plumbing & Drainage Specialists — Beckenham, WA 6107
-- status: to check
+- status: near-miss (trading: no hours/dated evidence)
 - dated score: 3 (no viewport (not mobile), no © year)
 - site: https://www.lupicaplumbing.com.au
 - email: admin@lupicaplumbing.com.au (on https://www.lupicaplumbing.com.au/contacts.html)
