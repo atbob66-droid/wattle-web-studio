@@ -3226,3 +3226,27 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: admin@lupicaplumbing.com.au (on https://www.lupicaplumbing.com.au/contacts.html)
 - YP: https://www.yellowpages.com.au/beckenham-wa/bpp/lupica-plumbing-drainage-specialists-580277693 | phone (08) 9451 3334 | years 48 | hours: none on YP
 - search: plumbers-gasfitters:northam-wa | swept 2026-12-28
+
+### Peel Valley Training & Employment — West Tamworth, NSW 2340
+- status: to check
+- dated score: 7 (no viewport (not mobile), © 2016, jquery 1.8, gen: 2017.0.1.363)
+- site: https://www.pvte.com.au/
+- email: pvte@pvte.com.au (on https://www.pvte.com.au/contact-us.html)
+- YP: https://www.yellowpages.com.au/west-tamworth-nsw/bpp/peel-valley-training-employment-580523793 | phone 1800 066 992 | years ? | hours: Mon - Fri 9:00 am - 5:00 pm; Sat - Sun Closed
+- search: welders:tamworth-nsw | swept 2026-12-28
+
+### Weld Mobile — Angle Vale, SA 5117
+- status: to check
+- dated score: 7 (no viewport (not mobile), no © year, no https, table layout, flash)
+- site: http://www.weldmobile.com.au
+- email: rschaefer@adam.com.au (on http://www.weldmobile.com.au)
+- YP: https://www.yellowpages.com.au/angle-vale-sa/bpp/weld-mobile-579712967 | phone 0418 815 112 | years ? | hours: none on YP
+- search: welders:murray-bridge-sa | swept 2026-12-28
+
+### Explosive Promotions — Adelaide, SA 5000
+- status: to check
+- dated score: 5 (no viewport (not mobile), no © year, no https, jquery 1.8, gen: 2018.1.1.386)
+- site: http://www.explosivepromotions.com.au
+- email: enquiries@explosivepromotions.com.au (on http://www.explosivepromotions.com.au)
+- YP: https://www.yellowpages.com.au/adelaide-sa/bpp/explosive-promotions-581361759 | phone (08) 8211 9118 | years ? | hours: Mon - Sat 9:00 am - 5:00 pm; Sun Closed
+- search: welders:murray-bridge-sa | swept 2026-12-28
