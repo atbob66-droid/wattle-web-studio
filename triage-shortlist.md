@@ -955,7 +955,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: builders-building-contractors:collie-wa | swept 2026-12-06
 
 ### AG&D Automatic Gate & Door Service — Templestowe Lower, VIC 3107
-- status: rejected: site blocks curl (Mod_Security), could not verify
+- status: rejected: multi-branch (3 shops), design only moderately dated, unsure it needs a rebuild
 - dated score: 4 (© 2015, no https)
 - site: http://www.agdautomaticgatedoor.com.au
 - email: neil.fitt@bigpond.com (on http://www.agdautomaticgatedoor.com.au/contact-neil/)
@@ -963,7 +963,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: joinery:warragul-vic | swept 2026-12-06
 
 ### Graphic Engraving (Vic) Pty Ltd — Knoxfield, VIC 3180
-- status: rejected: site blocks curl (Mod_Security), could not verify
+- status: rejected: multi-branch (3 shops), design only moderately dated, unsure it needs a rebuild
 - dated score: 4 (no viewport (not mobile), no © year, no https, few photos)
 - site: http://www.graphicengraving.com.au
 - email: sales@graphicengraving.com.au (on http://www.graphicengraving.com.au)
@@ -979,7 +979,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: fencing-contractors:lithgow-nsw | swept 2026-12-06
 
 ### New England Wood Turning Supplies — Gilgai, NSW 2360
-- status: rejected: site blocks curl (Mod_Security), could not verify
+- status: rejected: multi-branch (3 shops), design only moderately dated, unsure it needs a rebuild
 - dated score: 9 (no viewport (not mobile), © 2019, no https, table layout, font/center/frames, gen: Namo WebEditor v5.0)
 - site: http://www.newagemultimedia.com/woodwork/
 - email: newts@newagemultimedia.com (on http://www.newagemultimedia.com/woodwork/)
@@ -1011,7 +1011,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: agricultural-machinery:sale-vic | swept 2026-12-06
 
 ### Dick Burey Country Kitchens — Guyra, NSW 2365
-- status: rejected: site blocks curl (Mod_Security), could not verify
+- status: rejected: multi-branch (3 shops), design only moderately dated, unsure it needs a rebuild
 - dated score: 4 (no viewport (not mobile), © 2020)
 - site: https://dbcountrykitchens.com.au/
 - email: richard@dbcountrykitchens.com.au (on https://dbcountrykitchens.com.au/)
@@ -1035,7 +1035,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: joinery:kempsey-nsw | swept 2026-12-06
 
 ### Greenvalley Mowers — Greensborough, VIC 3088
-- status: rejected: site blocks curl (Mod_Security), could not verify
+- status: rejected: multi-branch (3 shops), design only moderately dated, unsure it needs a rebuild
 - dated score: 9 (no viewport (not mobile), © 2012, no https, flash)
 - site: http://www.greenvalleymowers.com.au
 - email: hello@greenvalleymowers.com.au (on http://www.greenvalleymowers.com.au)
@@ -1051,7 +1051,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: painters-decorators:kyneton-vic | swept 2026-12-06
 
 ### Central West Gates & Fencing — Dubbo, NSW 2830
-- status: rejected: site blocks curl (Mod_Security), could not verify
+- status: rejected: multi-branch (3 shops), design only moderately dated, unsure it needs a rebuild
 - dated score: 7 (no viewport (not mobile), no © year, no https, table layout, font/center/frames)
 - site: http://www.centwestgates.com.au
 - email: sales@cwgf.com.au (on http://www.centwestgates.com.au/contact_us.htm)
@@ -3268,7 +3268,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: butchers:toowoomba-qld | swept 2026-12-28
 
 ### Mower Magic — Greenfields, WA 6210
-- status: to check
+- status: rejected: multi-branch (3 shops), design only moderately dated, unsure it needs a rebuild
 - dated score: 6 (© 2016, no https, generator: WordPress 3.6)
 - site: http://www.mowermagic.com.au
 - email: admin@mowermagic.com.au (on http://www.mowermagic.com.au)
@@ -3276,7 +3276,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: lawn-mowers:bunbury-wa | swept 2026-12-28
 
 ### Tops Elite — Kawana, QLD 4701
-- status: to check
+- status: lead saved
 - dated score: 5 (no viewport (not mobile), © 2021, jquery 1.2)
 - site: https://www.topselite.com.au/
 - email: sales@topselite.com.au (on https://www.topselite.com.au/contact.htm)
@@ -3284,7 +3284,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: joinery:rockhampton-qld | swept 2026-12-28
 
 ### Northern Sands & Waste Management — Barron, QLD 4878
-- status: to check
+- status: rejected: design looks reasonably modern, only no-HTTPS/old WP
 - dated score: 3 (no © year, no https, generator: WordPress 4.6.29)
 - site: http://northernsands.com.au/
 - email: orders@northernsands.com.au (on http://northernsands.com.au/)
