@@ -3250,3 +3250,19 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: enquiries@explosivepromotions.com.au (on http://www.explosivepromotions.com.au)
 - YP: https://www.yellowpages.com.au/adelaide-sa/bpp/explosive-promotions-581361759 | phone (08) 8211 9118 | years ? | hours: Mon - Sat 9:00 am - 5:00 pm; Sun Closed
 - search: welders:murray-bridge-sa | swept 2026-12-28
+
+### TCG Industries — Greenfields, WA 6210
+- status: to check
+- dated score: 5 (© 2013, no https, jquery 1.7, gen: All in One SEO (AIOSEO) 4.9.6.2)
+- site: http://www.tcgindustries.com.au
+- email: info@tcgindustries.com.au (on http://www.tcgindustries.com.au)
+- YP: https://www.yellowpages.com.au/greenfields-wa/bpp/tcg-industries-580359802 | phone (08) 9582 0630 | years 22 | hours: Mon - Thu 7:00 am - 4:00 pm; Fri 7:30 am - 2:00 pm; Sat - Sun Closed
+- search: steel-fabricators:bunbury-wa | swept 2026-12-28
+
+### Collins Wholesale Meat QLD — Lowood, QLD 4311
+- status: to check
+- dated score: 4 (no viewport (not mobile), no © year, table layout)
+- site: https://www.cwmq.com.au
+- email: webadmin@cwmq.com.au (on https://www.cwmq.com.au)
+- YP: https://www.yellowpages.com.au/lowood-qld/bpp/collins-wholesale-meat-qld-580270389 | phone (07) 5426 1393 | years ? | hours: Mon - Fri 6:30 am - 11:00 am; Sat Closed; Sun 6:30 am - 11:00 am
+- search: butchers:toowoomba-qld | swept 2026-12-28
