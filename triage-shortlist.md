@@ -3212,7 +3212,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: welders:warrnambool-vic | swept 2026-12-27
 
 ### Lakes International — geelong-vic
-- status: to check
+- status: rejected: recruitment agency (not a trade), single-page bootstrap template, no hours/ABN/dated trading evidence checked 2026-12-28
 - dated score: 5 (© 2014, no https, jquery 1.8)
 - site: http://www.lakesinternational.com.au
 - email: lakesinternational@bigpond.com (on http://www.lakesinternational.com.au)

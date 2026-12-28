@@ -381,3 +381,5 @@ Format: `- YYYY-MM-DD | trade | town | STATE | candidates checked | leads saved`
 - 2026-12-28 | triage sweep (20 custom pairs) | upholsterers/signwriters/framers/welders | various | 8 | 0
 - 2026-12-28 | triage sweep (40 pairs) | various | all | 1 | 0
 - 2026-12-28 | triage sweep (20 custom pairs) | upholsterers/signwriters/welders/framers/mowers | various | 32 | 1 shortlisted
+- 2026-12-28 | triage sweep (40 pairs) | various | all | 0 | 0
+- 2026-12-28 | triage sweep (20 custom pairs) | upholsterers/signwriters/welders/framers/mowers/engineers | various | 66 | 1 shortlisted (rejected)
