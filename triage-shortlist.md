@@ -3260,7 +3260,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: steel-fabricators:bunbury-wa | swept 2026-12-28
 
 ### Collins Wholesale Meat QLD — Lowood, QLD 4311
-- status: to check
+- status: rejected: only YP hours, no ABN found on site/ambiguous in ABR; contact email is a webmaster address; 5-page wholesale site
 - dated score: 4 (no viewport (not mobile), no © year, table layout)
 - site: https://www.cwmq.com.au
 - email: webadmin@cwmq.com.au (on https://www.cwmq.com.au)
