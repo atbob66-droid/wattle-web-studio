@@ -3252,7 +3252,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: welders:murray-bridge-sa | swept 2026-12-28
 
 ### TCG Industries — Greenfields, WA 6210
-- status: to check
+- status: lead saved
 - dated score: 5 (© 2013, no https, jquery 1.7, gen: All in One SEO (AIOSEO) 4.9.6.2)
 - site: http://www.tcgindustries.com.au
 - email: info@tcgindustries.com.au (on http://www.tcgindustries.com.au)
