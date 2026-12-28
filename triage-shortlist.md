@@ -3228,7 +3228,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: plumbers-gasfitters:northam-wa | swept 2026-12-28
 
 ### Peel Valley Training & Employment — West Tamworth, NSW 2340
-- status: to check
+- status: rejected: training/employment org (likely not-for-profit), not a trade lead
 - dated score: 7 (no viewport (not mobile), © 2016, jquery 1.8, gen: 2017.0.1.363)
 - site: https://www.pvte.com.au/
 - email: pvte@pvte.com.au (on https://www.pvte.com.au/contact-us.html)
@@ -3236,7 +3236,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: welders:tamworth-nsw | swept 2026-12-28
 
 ### Weld Mobile — Angle Vale, SA 5117
-- status: to check
+- status: rejected: one-page flash site, too little content, no hours or dated trading evidence
 - dated score: 7 (no viewport (not mobile), no © year, no https, table layout, flash)
 - site: http://www.weldmobile.com.au
 - email: rschaefer@adam.com.au (on http://www.weldmobile.com.au)
@@ -3244,7 +3244,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: welders:murray-bridge-sa | swept 2026-12-28
 
 ### Explosive Promotions — Adelaide, SA 5000
-- status: to check
+- status: rejected: site blocks curl (403), cannot verify content or trading
 - dated score: 5 (no viewport (not mobile), no © year, no https, jquery 1.8, gen: 2018.1.1.386)
 - site: http://www.explosivepromotions.com.au
 - email: enquiries@explosivepromotions.com.au (on http://www.explosivepromotions.com.au)
