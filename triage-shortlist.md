@@ -3210,3 +3210,11 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: accounts@metalproengineering.com (on http://www.metalproengineering.com)
 - YP: https://www.yellowpages.com.au/port-fairy-vic/bpp/metalpro-engineering-580286947 | phone 0408 733 609 | years ? | hours: none on YP
 - search: welders:warrnambool-vic | swept 2026-12-27
+
+### Lakes International — geelong-vic
+- status: to check
+- dated score: 5 (© 2014, no https, jquery 1.8)
+- site: http://www.lakesinternational.com.au
+- email: lakesinternational@bigpond.com (on http://www.lakesinternational.com.au)
+- YP: https://www.yellowpages.com.au/nationwide/bpp/lakes-international-580278145?lid=1002195889899 | phone (03) 4206 6703 | years ? | hours: Mon - Fri 9:00 am - 5:00 pm; Sat - Sun Closed
+- search: welders:geelong-vic | swept 2026-12-28
