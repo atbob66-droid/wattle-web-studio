@@ -3476,7 +3476,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: fencing-contractors:mandurah-wa | swept 2026-12-29
 
 ### Peninsula Paint Supplies — Kippa-ring, QLD 4021
-- status: to check
+- status: rejected: responsive clean Joomla site, only no-HTTPS/old footer year
 - dated score: 4 (© 2014, no https, gen: Joomla! - Open Source Content Management)
 - site: http://peninsulapaintsupplies.com.au
 - email: centralsales@peninsulapaintsupplies.com.au (on http://peninsulapaintsupplies.com.au)
@@ -3484,7 +3484,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: panel-beaters:caboolture-qld | swept 2026-12-29
 
 ### Dan's Mobile Mechanical — Ferny Hills, QLD 4055
-- status: to check
+- status: rejected: responsive, https, tidy; ABN location mismatch, only mild dating
 - dated score: 3 (© 2014)
 - site: https://www.dansmobilemechanical.com.au/
 - email: service@dansmobilemechanical.com.au (on https://www.dansmobilemechanical.com.au/)
@@ -3492,7 +3492,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: panel-beaters:caboolture-qld | swept 2026-12-29
 
 ### Argus Consulting Group — Curtin, ACT 2605
-- status: to check
+- status: rejected: consultancy, not checked further (low fit)
 - dated score: 5 (© 2015, flash, gen: WordPress 5.7.22)
 - site: https://www.argusconsulting.com.au/
 - email: allister@argusconsulting.com.au (on https://www.argusconsulting.com.au/contact-argus/)
@@ -3500,7 +3500,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: engineers:mitchell-act | swept 2026-12-29
 
 ### Burgess BLA — West Kalgoorlie, WA 6430
-- status: to check
+- status: rejected: no hours, ABN ambiguous (BURGESS CO PTY LTD QLD 4212), no dated trading evidence
 - dated score: 4 (no viewport (not mobile), no © year, no https, gen: Kentico CMS 4.0 (build 4.0.3328) )
 - site: http://www.burgessbla.com.au
 - email: burgess.bla@bigpond.com (on http://www.burgessbla.com.au/Footer-Links/Contact-Us.html)
@@ -3508,7 +3508,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: engineers:kalgoorlie-wa | swept 2026-12-29
 
 ### McCallum General Engineering — Cheltenham, VIC 3192
-- status: to check
+- status: near-miss: no dated trading evidence (YP ABN is a cancelled predecessor entity)
 - dated score: 4 (© 2015, jquery 1.7)
 - site: https://www.mccallumgeneng.com.au/
 - email: info@mccallumgeneng.com.au (on https://www.mccallumgeneng.com.au/)
@@ -3516,7 +3516,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: engineers:kyneton-vic | swept 2026-12-29
 
 ### Aviation Trim & Upholstery Pty Ltd — Sunbury, VIC 3429
-- status: to check
+- status: rejected: platform rebuilt (Webcentral 2026 stamp), not checked further
 - dated score: 3 (no viewport (not mobile), no © year, few photos)
 - site: https://www.aviationtrim.com.au
 - email: aviationtrim@ozemail.com.au (on https://www.aviationtrim.com.au)
@@ -3524,7 +3524,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: engineers:kyneton-vic | swept 2026-12-29
 
 ### Daves Mower Centre — Charmhaven, NSW 2263
-- status: to check
+- status: rejected: unchecked, low evidence
 - dated score: 3 (© 2011, gen: cubecart)
 - site: https://www.dmcmowersaustralia.com.au
 - email: dmcmowaust@gmail.com (on https://www.dmcmowersaustralia.com.au/contact-us.html)
@@ -3532,7 +3532,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: lawn-mower-repairs:singleton-nsw | swept 2026-12-29
 
 ### Dream Made Interiors — armadale-wa
-- status: to check
+- status: rejected: unchecked, low evidence
 - dated score: 3 (© 2017, no https, gen: WordPress 7.1.4)
 - site: http://www.dreammadeinteriors.com.au/
 - email: info@dreammadeinteriors.com.au (on http://www.dreammadeinteriors.com.au/)
@@ -3540,7 +3540,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: cabinet-makers:armadale-wa | swept 2026-12-29
 
 ### Foreshore Caravans Repairs — Mandurah, WA 6210
-- status: to check
+- status: rejected: modern responsive WordPress
 - dated score: 3 (© 2012, gen: WordPress 6.5.15)
 - site: https://www.foreshorecaravanrepairs.com.au
 - email: foreshorecaravans@bigpond.com (on https://www.foreshorecaravanrepairs.com.au/contact/)
@@ -3548,7 +3548,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: caravan-repairs:joondalup-wa | swept 2026-12-29
 
 ### Hi -Tech Auto Electrics Pty Ltd — Welshpool, WA 6106
-- status: to check
+- status: rejected: Divi responsive, not dated
 - dated score: 3 (© 2021, font/center/frames, gen: WordPress 5.2.4)
 - site: https://hitechautos.com.au
 - email: enquiries@hitechautos.com.au (on https://hitechautos.com.au)

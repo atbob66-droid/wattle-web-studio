@@ -12,6 +12,15 @@ Approved section; `no` entries move to Rejected and are never suggested again.
 
 ## Waiting for Robert
 
+### McCallum General Engineering — Cheltenham, VIC
+- website: https://www.mccallumgeneng.com.au
+- email: info@mccallumgeneng.com.au (published on https://www.mccallumgeneng.com.au/about-us.html and contact.html)
+- trade: precision general engineering   score if built: 4
+- fails only: still trading — own site and YP list hours (Mon 8:00am-6:00pm / Mon-Fri 8-6) but no dated reviews/posts; YP's ABN 95 105 456 559 is MCCALLUM INDUSTRIES PTY LTD, Cancelled 2003 (checked 2026-12-30), current ABN not found
+- passes: © 2015 footer, 2015-era Revolution Slider template, viewport locks zoom (maximum-scale=1), 9-page site (about, services, breakdown, maintenance, machining, workshop, gallery with 55 images, contact); family firm since 1995
+- found: 2026-12-30
+- decision: ?
+
 ### Lupica Plumbing & Drainage Specialists — Beckenham, WA
 - website: https://www.lupicaplumbing.com.au
 - email: admin@lupicaplumbing.com.au (published on https://www.lupicaplumbing.com.au/contacts.html)
