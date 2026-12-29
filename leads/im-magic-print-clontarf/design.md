@@ -30,3 +30,5 @@ $299 + $29/month ($50 setup until 31 December): a sole trader who already lets a
 - Bigger photos of recent printed and embroidered work, and of the workshop
 - Current prices / an updated child care order form
 - Confirmation of the address and office hours
+
+preview: https://im-magic-print-clontarf--wattle-previews.netlify.app
