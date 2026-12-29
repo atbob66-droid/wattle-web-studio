@@ -3466,3 +3466,11 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: admin@yeppoonkitchens.com (on https://yeppoonkitchens.com/contact/)
 - YP: https://www.yellowpages.com.au/yeppoon-qld/bpp/yeppoon-kitchens-581370592?lid=1002195016264 | phone (07) 4939 2419 | years 18 | hours: Mon - Fri 7:30 am - 4:00 pm; Sat 7:30 am - 11:00 am; Sun Closed
 - search: cabinet-makers:logan-qld | swept 2026-12-29
+
+### Fence Direct — mandurah-wa
+- status: rejected: responsive 4-page template site, only no-HTTPS problem; thin content, no trading evidence checked
+- dated score: 3 (© 2019, no https)
+- site: http://www.fencedirect.com.au
+- email: info@fencedirect.com.au (on http://www.fencedirect.com.au)
+- YP: https://www.yellowpages.com.au/mandurah-wa/bpp/fence-direct-581088551 | phone 0431 280 242 | years ? | hours: none on YP
+- search: fencing-contractors:mandurah-wa | swept 2026-12-29
