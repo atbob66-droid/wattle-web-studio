@@ -3292,7 +3292,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: lawn-mowers:cairns-qld | swept 2026-12-28
 
 ### Lisa T-Shirts — Rosebery, NSW 2018
-- status: to check
+- status: rejected: very thin 3-page site, no address, no usable content
 - dated score: 9 (no viewport (not mobile), © 2009, table layout, font/center/frames)
 - site: https://www.lisatshirts.com.au/
 - email: sales@lisatshirts.com.au (on https://www.lisatshirts.com.au/Contact.html)
@@ -3332,7 +3332,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: locksmiths:wollongong-nsw | swept 2026-12-29
 
 ### Guthrie Glass & Aluminium Pty Ltd — Kelmscott, WA 6111
-- status: to check
+- status: near-miss (ABN only, no hours anywhere)
 - dated score: 4 (no viewport (not mobile), no © year, table layout)
 - site: https://www.guthrieglass.com.au/
 - email: guthrieglass@bigpond.com (on https://www.guthrieglass.com.au/contact.htm)
@@ -3356,7 +3356,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: locksmiths:wollongong-nsw | swept 2026-12-29
 
 ### Antic Cabinet Makers Pty Ltd — Keysborough, VIC 3173
-- status: to check
+- status: lead saved
 - dated score: 3 (© 2018, no https)
 - site: http://www.antic.com.au
 - email: sash@antic.com.au (on http://www.antic.com.au)

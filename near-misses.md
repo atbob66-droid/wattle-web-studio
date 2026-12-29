@@ -385,3 +385,13 @@ Approved section; `no` entries move to Rejected and are never suggested again.
 - passes: no viewport (not mobile), © 2015, dated 2015 design, thin 1-page-style content with menu of service pages
 - found: 2026-12-19
 - decision: ?
+
+### Guthrie Glass and Aluminium Pty Ltd — Kelmscott, WA
+- website: https://www.guthrieglass.com.au/
+- email: guthrieglass@bigpond.com (published on https://www.guthrieglass.com.au/contact.htm)
+- trade: commercial glazing / aluminium
+- score if built: 4
+- fails only: still trading — Active ABN 40 122 532 236 (WA 6111, checked 2026-12-29), but no opening hours published on their site or Yellow Pages, and no dated reviews/posts found
+- passes: no viewport (not mobile), table layout, Dreamweaver Spry menu, no © year, 7 pages with portfolio photos; email on own site
+- found: 2026-12-29
+- decision: ?
