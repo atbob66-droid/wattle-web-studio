@@ -37,7 +37,7 @@
 - No HTTPS (http only)
 - Dated design: headings and the menu are baked into GIF images (HomeImg.gif etc.), thin grey menu text, huge empty area under the content, stock armchair picture cropped at the right edge
 - Very few photos (about one small picture per page); the Pieces For Sale page is just a line of text until the JavaScript gallery loads
-- Terms and Conditions link in the supplier page points to a PDF that returns 404 on a quick check (terms.pdf guess only; Juno: verify the real link before mentioning)
+- Terms and Conditions are only a PDF download (http://www.nouveaubisgrove.com.au/T&Cs.pdf), no proper page
 
 ## Still trading (dated evidence)
 - 2026-12-29: ABN 30 976 231 708 Active (sole trader, VIC 3125, business name Nouveau-Bisgrove Furnishing) — https://abr.business.gov.au/ABN/View?abn=30976231708
