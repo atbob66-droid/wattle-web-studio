@@ -14,14 +14,15 @@
 <meta name="theme-color" content="#234551">
 <link rel="icon" href="favicon.png" sizes="32x32">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700&family=Figtree:wght@400;600;700&display=swap">
+<link rel="preload" href="fonts/figtree-400-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts.css">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-head">
   <div class="wrap head-in">
-    <a class="brand" href="index.html" aria-label="Immagic Print, home"><img src="images/butterfly.png" alt="" width="364" height="253" class="brand-mark"><span class="brand-txt"><span class="brand-word">Immagic Print</span><span class="brand-tag">Your branded clothing specialist</span></span></a>
+    <a class="brand" href="index.html" aria-label="Immagic Print, home"><img decoding="async" loading="lazy" src="images/butterfly.webp" alt="" width="274" height="220" class="brand-mark"><span class="brand-txt"><span class="brand-word">Immagic Print</span><span class="brand-tag">Your branded clothing specialist</span></span></a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><span class="bars" aria-hidden="true"></span>Menu</button>
     <nav id="site-nav" class="nav" aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="printing.html" aria-current="page">Printing &amp; embroidery</a></li><li><a href="apparel.html">Workwear &amp; apparel</a></li><li><a href="childcare.html">Child care centres</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
     <a class="btn btn-orange head-cta" href="contact.html">Get a quote</a>
@@ -41,19 +42,19 @@
 <section class="svc">
   <div class="wrap svc-in">
     <div class="svc-txt"><span class="m-num">01</span><h2>Screen printing</h2><p>Full in-house screen printing, up to 5 colours, onto tees, polos, hoodies and bags. The go-to for team shirts, uniforms and bulk runs.</p><ul class="ticks"><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>Up to 5 colours</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>Tees, polos, hoodies and bags</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>Printed in-house</li></ul></div>
-    <figure class="work "><img src="images/work-mykindy-tees.jpg" alt="Green and pink tees printed with the MyKindy Merewether Heights logo" width="" height="svc-fig" loading="lazy"><figcaption>MyKindy, Merewether Heights</figcaption></figure>
+    <figure class="work "><img decoding="async" src="images/work-mykindy-tees.webp" alt="Green and pink tees printed with the MyKindy Merewether Heights logo" width="" height="svc-fig" loading="lazy"><figcaption>MyKindy, Merewether Heights</figcaption></figure>
   </div>
 </section>
 <section class="svc alt">
   <div class="wrap svc-in rev">
     <div class="svc-txt"><span class="m-num">02</span><h2>Digital printing</h2><p>Digitally printed transfers are great for one-offs or complex artwork: photo quality results, gradients and fine detail that would be hard to screen print.</p><ul class="ticks"><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>One-offs and small runs</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>Complex, full colour artwork</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>Photo quality results</li></ul></div>
-    <figure class="work "><img src="images/work-linc-electrical-hi-vis.jpg" alt="Yellow hi-vis shirt printed with the LINC Electrical logo" width="" height="svc-fig" loading="lazy"><figcaption>LINC Electrical on hi-vis</figcaption></figure>
+    <figure class="work "><img decoding="async" src="images/work-linc-electrical-hi-vis.webp" alt="Yellow hi-vis shirt printed with the LINC Electrical logo" width="" height="svc-fig" loading="lazy"><figcaption>LINC Electrical on hi-vis</figcaption></figure>
   </div>
 </section>
 <section class="svc">
   <div class="wrap svc-in">
     <div class="svc-txt"><span class="m-num">03</span><h2>Embroidery</h2><p>Embroidery is available onto polos, caps and bags, for a smart finish that lasts wash after wash.</p><ul class="ticks"><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>Polos</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>Caps</li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>Bags</li></ul></div>
-    <figure class="work "><img src="images/work-eskay-kids-embroidery.jpg" alt="Embroidered Eskay Kids leaf logo on a white shirt" width="" height="svc-fig" loading="lazy"><figcaption>Eskay Kids, embroidered</figcaption></figure>
+    <figure class="work "><img decoding="async" src="images/work-eskay-kids-embroidery.webp" alt="Embroidered Eskay Kids leaf logo on a white shirt" width="" height="svc-fig" loading="lazy"><figcaption>Eskay Kids, embroidered</figcaption></figure>
   </div>
 </section>
 <section class="logo-sec">
@@ -64,7 +65,8 @@
 </section>
 <section class="quote-band">
   <div class="wrap qb-in">
-    <div class="qb-txt"><p class="eyebrow light">Need a quote?</p><h2>Tell us four things and we&rsquo;ll price it up.</h2><p class="qb-note">Minimum quantities apply. Prices are on application.</p></div>
+    <div class="qb-txt"><p class="eyebrow light">Need a quote?</p><h2>Tell us four things and we&rsquo;ll price it up.</h2><p class="qb-note">Minimum quantities apply. Prices are on application.</p>
+    <div class="qb-act"><a class="btn btn-orange btn-lg" href="tel:+61423774021"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span>Call 0423 774 021</span></a><a class="btn btn-ghost-light btn-lg" href="mailto:enquiries@immagic.com.au"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>Email your request</span></a></div></div>
     <ol class="qb-list"><li><span class="n">1</span>Quantity</li><li><span class="n">2</span>Garment</li><li><span class="n">3</span>Number of colours in your logo</li><li><span class="n">4</span>Print positions</li></ol>
     <div class="qb-act"><a class="btn btn-orange btn-lg" href="tel:+61423774021"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span>Call 0423 774 021</span></a><a class="btn btn-ghost-light btn-lg" href="mailto:enquiries@immagic.com.au"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>Email your request</span></a></div>
   </div>
@@ -73,7 +75,7 @@
 <footer class="site-foot">
   <div class="ink" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
   <div class="wrap foot-in">
-    <div class="foot-brand"><img src="images/butterfly.png" alt="" width="364" height="253" loading="lazy" class="foot-mark"><p class="foot-name">Immagic Print</p><p>Screen printing, digital printing and embroidery on branded clothing and workwear. Supplying child care centres Australia wide since 1995.</p></div>
+    <div class="foot-brand"><img decoding="async" src="images/butterfly.webp" alt="" width="274" height="220" loading="lazy" class="foot-mark"><p class="foot-name">Immagic Print</p><p>Screen printing, digital printing and embroidery on branded clothing and workwear. Supplying child care centres Australia wide since 1995.</p></div>
     <div><h2 class="foot-h">Contact</h2><ul class="foot-list"><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><a href="tel:+61423774021">0423 774 021</a></li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><a href="mailto:enquiries@immagic.com.au">enquiries@immagic.com.au</a></li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>Unit 10, 349&ndash;351 Macdonnell Road, Clontarf QLD 4019</span></li><li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Mon&ndash;Thu 7am&ndash;2.30pm, Fri 7am&ndash;12 noon</span></li></ul></div>
     <div><h2 class="foot-h">Pages</h2><ul class="foot-list foot-nav"><li><a href="index.html">Home</a></li><li><a href="printing.html">Printing &amp; embroidery</a></li><li><a href="apparel.html">Workwear &amp; apparel</a></li><li><a href="childcare.html">Child care centres</a></li><li><a href="contact.html">Contact</a></li></ul></div>
   </div>
