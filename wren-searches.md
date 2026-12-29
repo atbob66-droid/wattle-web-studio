@@ -395,3 +395,4 @@ Format: `- YYYY-MM-DD | trade | town | STATE | candidates checked | leads saved`
 - 2026-12-29 | deep-checked 12 shortlist entries | 1 lead saved (Antic Cabinet Makers, Keysborough VIC), 2 near-misses
 - 2026-12-29 | triage sweep (40 pairs, auto no-website 6 listings; custom 40 outer-metro pairs) | various | all | 149 sites checked | 1 lead saved (Nouveau-Bisgrove Burwood), 10 shortlisted, 3 near-misses
 - 2026-12-29 | triage sweep (40 auto-picked, 9 new sites) | various | all | 9 | 0 leads saved
+- 2026-12-29 | triage sweep (40 custom regional pairs) | various | all | ~95 sites checked | 0 leads saved, 0 shortlisted
