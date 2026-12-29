@@ -3490,3 +3490,67 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: service@dansmobilemechanical.com.au (on https://www.dansmobilemechanical.com.au/)
 - YP: https://www.yellowpages.com.au/ferny-hills-qld/bpp/dans-mobile-mechanical-580864135 | phone 0488 002 688 | years 12 | hours: Mon - Fri 7:00 am - 6:00 pm; Sat - Sun Closed
 - search: panel-beaters:caboolture-qld | swept 2026-12-29
+
+### Argus Consulting Group — Curtin, ACT 2605
+- status: to check
+- dated score: 5 (© 2015, flash, gen: WordPress 5.7.22)
+- site: https://www.argusconsulting.com.au/
+- email: allister@argusconsulting.com.au (on https://www.argusconsulting.com.au/contact-argus/)
+- YP: https://www.yellowpages.com.au/curtin-act/bpp/argus-consulting-group-580939058 | phone 0409 502 002 | years ? | hours: none on YP
+- search: engineers:mitchell-act | swept 2026-12-29
+
+### Burgess BLA — West Kalgoorlie, WA 6430
+- status: to check
+- dated score: 4 (no viewport (not mobile), no © year, no https, gen: Kentico CMS 4.0 (build 4.0.3328) )
+- site: http://www.burgessbla.com.au
+- email: burgess.bla@bigpond.com (on http://www.burgessbla.com.au/Footer-Links/Contact-Us.html)
+- YP: https://www.yellowpages.com.au/west-kalgoorlie-wa/bpp/burgess-bla-580293213 | phone (08) 9021 7986 | years ? | hours: none on YP
+- search: engineers:kalgoorlie-wa | swept 2026-12-29
+
+### McCallum General Engineering — Cheltenham, VIC 3192
+- status: to check
+- dated score: 4 (© 2015, jquery 1.7)
+- site: https://www.mccallumgeneng.com.au/
+- email: info@mccallumgeneng.com.au (on https://www.mccallumgeneng.com.au/)
+- YP: https://www.yellowpages.com.au/cheltenham-vic/bpp/mccallum-general-engineering-580299506 | phone (03) 9555 0488 | years 31 | hours: Mon - Fri 8:00 am - 6:00 pm; Sun Closed
+- search: engineers:kyneton-vic | swept 2026-12-29
+
+### Aviation Trim & Upholstery Pty Ltd — Sunbury, VIC 3429
+- status: to check
+- dated score: 3 (no viewport (not mobile), no © year, few photos)
+- site: https://www.aviationtrim.com.au
+- email: aviationtrim@ozemail.com.au (on https://www.aviationtrim.com.au)
+- YP: https://www.yellowpages.com.au/sunbury-vic/bpp/aviation-trim-upholstery-pty-ltd-580278497 | phone (03) 9740 3398 | years 28 | hours: none on YP
+- search: engineers:kyneton-vic | swept 2026-12-29
+
+### Daves Mower Centre — Charmhaven, NSW 2263
+- status: to check
+- dated score: 3 (© 2011, gen: cubecart)
+- site: https://www.dmcmowersaustralia.com.au
+- email: dmcmowaust@gmail.com (on https://www.dmcmowersaustralia.com.au/contact-us.html)
+- YP: https://www.yellowpages.com.au/charmhaven-nsw/bpp/daves-mower-centre-580878614 | phone (02) 4392 8923 | years ? | hours: none on YP
+- search: lawn-mower-repairs:singleton-nsw | swept 2026-12-29
+
+### Dream Made Interiors — armadale-wa
+- status: to check
+- dated score: 3 (© 2017, no https, gen: WordPress 7.1.4)
+- site: http://www.dreammadeinteriors.com.au/
+- email: info@dreammadeinteriors.com.au (on http://www.dreammadeinteriors.com.au/)
+- YP: https://www.yellowpages.com.au/seville-grove-wa/bpp/dream-made-interiors-580883015 | phone 0403 579 240 | years ? | hours: none on YP
+- search: cabinet-makers:armadale-wa | swept 2026-12-29
+
+### Foreshore Caravans Repairs — Mandurah, WA 6210
+- status: to check
+- dated score: 3 (© 2012, gen: WordPress 6.5.15)
+- site: https://www.foreshorecaravanrepairs.com.au
+- email: foreshorecaravans@bigpond.com (on https://www.foreshorecaravanrepairs.com.au/contact/)
+- YP: https://www.yellowpages.com.au/mandurah-wa/bpp/foreshore-caravans-repairs-581117693 | phone (08) 9581 3724 | years 26 | hours: Mon - Fri 8:00 am - 4:00 pm; Sat - Sun Closed
+- search: caravan-repairs:joondalup-wa | swept 2026-12-29
+
+### Hi -Tech Auto Electrics Pty Ltd — Welshpool, WA 6106
+- status: to check
+- dated score: 3 (© 2021, font/center/frames, gen: WordPress 5.2.4)
+- site: https://hitechautos.com.au
+- email: enquiries@hitechautos.com.au (on https://hitechautos.com.au)
+- YP: https://www.yellowpages.com.au/welshpool-wa/bpp/hi-tech-auto-electrics-pty-ltd-580399878 | phone (08) 9361 0288 | years ? | hours: none on YP
+- search: auto-electricians:armadale-wa | swept 2026-12-29
