@@ -3340,7 +3340,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: glaziers:mandurah-wa | swept 2026-12-29
 
 ### Im-Magic Print — Clontarf, QLD 4019
-- status: to check
+- status: lead saved
 - dated score: 4 (no viewport (not mobile), © 2024, jquery 1.8, gen: 2018.1.1.386)
 - site: https://www.immagic.com.au/
 - email: enquiries@immagic.com.au (on https://www.immagic.com.au/)
