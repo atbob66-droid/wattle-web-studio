@@ -3290,3 +3290,99 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: orders@northernsands.com.au (on http://northernsands.com.au/)
 - YP: https://www.yellowpages.com.au/barron-qld/bpp/northern-sands-waste-management-580375824 | phone (07) 4055 9585 | years 36 | hours: Mon - Fri 7:00 am - 5:00 pm; Sat 7:00 am - 12:00 pm
 - search: lawn-mowers:cairns-qld | swept 2026-12-28
+
+### Lisa T-Shirts — Rosebery, NSW 2018
+- status: to check
+- dated score: 9 (no viewport (not mobile), © 2009, table layout, font/center/frames)
+- site: https://www.lisatshirts.com.au/
+- email: sales@lisatshirts.com.au (on https://www.lisatshirts.com.au/Contact.html)
+- YP: https://www.yellowpages.com.au/rosebery-nsw/bpp/lisa-t-shirts-580664818 | phone (02) 9550 2333 | years 66 | hours: Mon - Fri 9:00 am - 5:00 pm; Sat - Sun Closed
+- search: screen-printers:blacktown-nsw | swept 2026-12-29
+
+### Sign Style — noarlunga-sa
+- status: to check
+- dated score: 7 (no viewport (not mobile), © 2011, table layout)
+- site: https://www.signstyle.com.au/
+- email: contactus@signstyle.com.au (on https://www.signstyle.com.au/)
+- YP: https://www.yellowpages.com.au/nationwide/bpp/sign-style-580276870?lid=1002195916453 | phone (08) 8299 0505 | years 30 | hours: Mon - Fri 9:00 am - 6:00 pm; Sat - Sun Closed
+- search: engravers:noarlunga-sa | swept 2026-12-29
+
+### Cronulla Locksmiths — Cronulla, NSW 2230
+- status: to check
+- dated score: 6 (© 2017, flash, generator: WordPress 4.9.25)
+- site: https://cronullalocksmiths.com.au/
+- email: rob@cronullalocksmiths.com.au (on https://cronullalocksmiths.com.au/)
+- YP: https://www.yellowpages.com.au/cronulla-nsw/bpp/cronulla-locksmiths-580292840 | phone 0409 652 285 | years 43 | hours: Mon - Fri 9:00 am - 5:00 pm; Sat - Sun Closed
+- search: locksmiths:wollongong-nsw | swept 2026-12-29
+
+### Five Dock Framing — Five Dock, NSW 2046
+- status: to check
+- dated score: 6 (no viewport (not mobile), © 2011)
+- site: https://www.fivedockframing.com.au/
+- email: info@sydneyeaselhire.com.au (on https://www.fivedockframing.com.au/)
+- YP: https://www.yellowpages.com.au/five-dock-nsw/bpp/five-dock-framing-580383681 | phone (02) 9713 5203 | years 29 | hours: none on YP
+- search: picture-framers:campbelltown-nsw | swept 2026-12-29
+
+### Ezy Locksmiths — Beverly Hills, NSW 2209
+- status: to check
+- dated score: 5 (© 2013, font/center/frames)
+- site: https://ezylocksmiths.com.au/
+- email: service@ezylocksmiths.com.au (on https://ezylocksmiths.com.au/)
+- YP: https://www.yellowpages.com.au/beverly-hills-nsw/bpp/ezy-locksmiths-580278242 | phone 0405 200 059 | years 36 | hours: Mon - Fri 8:00 am - 5:00 pm; Sat 8:00 am - 3:00 pm; Sun Closed
+- search: locksmiths:wollongong-nsw | swept 2026-12-29
+
+### Guthrie Glass & Aluminium Pty Ltd — Kelmscott, WA 6111
+- status: to check
+- dated score: 4 (no viewport (not mobile), no © year, table layout)
+- site: https://www.guthrieglass.com.au/
+- email: guthrieglass@bigpond.com (on https://www.guthrieglass.com.au/contact.htm)
+- YP: https://www.yellowpages.com.au/kelmscott-wa/bpp/guthrie-glass-aluminium-pty-ltd-580294129 | phone (08) 9390 8006 | years ? | hours: none on YP
+- search: glaziers:mandurah-wa | swept 2026-12-29
+
+### Im-Magic Print — Clontarf, QLD 4019
+- status: to check
+- dated score: 4 (no viewport (not mobile), © 2024, jquery 1.8, gen: 2018.1.1.386)
+- site: https://www.immagic.com.au/
+- email: enquiries@immagic.com.au (on https://www.immagic.com.au/)
+- YP: https://www.yellowpages.com.au/clontarf-qld/bpp/im-magic-print-580315490 | phone (07) 3283 1088 | years 31 | hours: Mon - Fri 8:00 am - 5:00 pm; Sat - Sun Closed
+- search: screen-printers:southport-qld | swept 2026-12-29
+
+### Vortex Locksmiths — Rozelle, NSW 2039
+- status: to check
+- dated score: 4 (font/center/frames, generator: WordPress 4.8.35)
+- site: https://www.vortexlocksmiths.com.au
+- email: service@vortexlocksmiths.com.au (on https://www.vortexlocksmiths.com.au)
+- YP: https://www.yellowpages.com.au/rozelle-nsw/bpp/vortex-locksmiths-576525464 | phone (02) 9555 9333 | years 54 | hours: Mon - Sun Open 24 Hours
+- search: locksmiths:wollongong-nsw | swept 2026-12-29
+
+### Antic Cabinet Makers Pty Ltd — Keysborough, VIC 3173
+- status: to check
+- dated score: 3 (© 2018, no https)
+- site: http://www.antic.com.au
+- email: sash@antic.com.au (on http://www.antic.com.au)
+- YP: https://www.yellowpages.com.au/keysborough-vic/bpp/antic-cabinet-makers-pty-ltd-580427236 | phone (03) 9798 8945 | years 48 | hours: Mon - Fri 8:00 am - 5:00 pm; Sat - Sun Closed
+- search: cabinet-makers:dandenong-vic | swept 2026-12-29
+
+### DSF Fabrication pty ltd — Knoxfield, VIC 3180
+- status: to check
+- dated score: 3 (© 2019, no https)
+- site: http://www.dsffabrication.com.au
+- email: suman@dsffabrication.com.au (on http://www.dsffabrication.com.au)
+- YP: https://www.yellowpages.com.au/knoxfield-vic/bpp/dsf-fabrication-pty-ltd-581028524 | phone (03) 9764 1271 | years ? | hours: Mon - Fri 7:30 am - 4:30 pm
+- search: steel-fabricators:ringwood-vic | swept 2026-12-29
+
+### Graphic Impressions Hawthorn — Kew, VIC 3101
+- status: to check
+- dated score: 3 (no viewport (not mobile), no © year, gen: NetObjects Fusion 7 for Windows)
+- site: https://graphicimpressions.com.au
+- email: hawthorn@graphicimpressions.com.au (on https://graphicimpressions.com.au/html/contacts.html)
+- YP: https://www.yellowpages.com.au/kew-vic/bpp/graphic-impressions-hawthorn-581351985 | phone 0418 979 804 | years ? | hours: none on YP
+- search: picture-framers:ringwood-vic | swept 2026-12-29
+
+### Phoenix Cabinets Pty Ltd — Dandenong South, VIC 3175
+- status: to check
+- dated score: 3 (no viewport (not mobile), © 2026, jquery 1.8, gen: WordPress 7.1.5)
+- site: https://www.ramsecuritysolutions.com.au/
+- email: service@securitysolutions.com.au (on https://www.ramsecuritysolutions.com.au/)
+- YP: https://www.yellowpages.com.au/dandenong-south-vic/bpp/phoenix-cabinets-pty-ltd-580541059 | phone 1300 551 150 | years ? | hours: none on YP
+- search: cabinet-makers:dandenong-vic | swept 2026-12-29

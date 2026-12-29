@@ -390,3 +390,5 @@ Format: `- YYYY-MM-DD | trade | town | STATE | candidates checked | leads saved`
 - 2026-12-29 | triage sweep (19 custom pairs) | various | all | 18 sites checked | 0 leads saved
 - 2026-12-29 | triage sweep (40 custom pairs) | various | all | 66 sites checked | 0 leads saved
 - 2026-12-29 | triage sweep (40 auto-picked, no YP listings) | various | all | 0 | 0
+- 2026-12-29 | triage sweep (40 auto-picked, no YP listings) | various | all | 1 | 0
+- 2026-12-29 | triage sweep (40 custom metro pairs) | various | all | 12 shortlisted | 0 leads saved yet
