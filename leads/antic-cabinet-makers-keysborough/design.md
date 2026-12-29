@@ -30,3 +30,5 @@ $299 + $29/month (promo: $50 setup until 31 December): an established workshop t
 - Higher-resolution photos of recent kitchens (their current ones are 640px wide)
 - A photo of Bob, Sasha and the team, or the workshop, for the About page
 - Any laundry or dressing-room photos (they mention both, but there are none in the gallery)
+
+preview: https://antic-cabinet-makers-keysborough--wattle-previews.netlify.app
