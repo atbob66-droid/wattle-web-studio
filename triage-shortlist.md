@@ -3388,7 +3388,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: cabinet-makers:dandenong-vic | swept 2026-12-29
 
 ### Sign Guys - Toowong — Toowong, QLD 4066
-- status: to check
+- status: rejected: site is KING-HIT advertising agency, different business, YP 24h hours unreliable
 - dated score: 10 (no viewport (not mobile), © 2017, table layout, font/center/frames, flash)
 - site: https://www.kinghit.com.au
 - email: theking@kinghit.com.au (on https://www.kinghit.com.au/contact.htm)
@@ -3396,7 +3396,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: signwriters:ipswich-qld | swept 2026-12-29
 
 ### Creation Image & Design — Dandenong, VIC 3175
-- status: to check
+- status: near-miss (ABN only, no hours or dated activity)
 - dated score: 7 (no viewport (not mobile), © 2011, no https)
 - site: http://www.creationimagedesign.com.au
 - email: creationimage@optusnet.com.au (on http://www.creationimagedesign.com.au/contact.php)
@@ -3404,7 +3404,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: signwriters:frankston-vic | swept 2026-12-29
 
 ### Crown Upholstery — logan-qld
-- status: to check
+- status: near-miss (ABN only, shop by appointment, no hours)
 - dated score: 7 (no viewport (not mobile), no © year, no https, font/center/frames, jquery 1.5, gen: LMSOFT Web Creator Pro, Version:6.0.0.18)
 - site: http://www.crownupholstery.com.au
 - email: ron@crownupholstery.com.au (on http://www.crownupholstery.com.au/contact.htm)
@@ -3412,7 +3412,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: upholsterers:logan-qld | swept 2026-12-29
 
 ### Southern Cross Signs — logan-qld
-- status: to check
+- status: near-miss (thin content: 3 short pages, ~9 photos)
 - dated score: 7 (no viewport (not mobile), no © year, no https, table layout, font/center/frames)
 - site: http://www.southerncrosssigns.com.au
 - email: info@southerncrosssigns.com.au (on http://www.southerncrosssigns.com.au)
@@ -3420,7 +3420,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: signwriters:logan-qld | swept 2026-12-29
 
 ### Marco's Kitchens — Sumner, QLD 4074
-- status: to check
+- status: rejected: responsive Weebly site, not dated enough
 - dated score: 4 (no © year, font/center/frames, jquery 1.8, weebly, few photos)
 - site: https://www.marcoskitchens.com.au/index.html
 - email: info@marcoskitchens.com.au (on https://www.marcoskitchens.com.au/about.html)
@@ -3436,7 +3436,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: upholsterers:frankston-vic | swept 2026-12-29
 
 ### Letter Stickers — werribee-vic
-- status: to check
+- status: rejected: site blocks automated access, no evidence of dated problems
 - dated score: 3 (© 2012)
 - site: https://www.letterstickers.com.au/
 - email: enquiries@letterstickers.com.au (on https://www.letterstickers.com.au/contact-us)
@@ -3444,7 +3444,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: signwriters:werribee-vic | swept 2026-12-29
 
 ### SignGroove — ipswich-qld
-- status: to check
+- status: rejected: responsive, © 2018 only
 - dated score: 3 (© 2018, no https)
 - site: http://www.signgroove.com.au
 - email: info@signgroove.com.au (on http://www.signgroove.com.au)
@@ -3452,7 +3452,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: signwriters:ipswich-qld | swept 2026-12-29
 
 ### Signsation — Arana Hills, QLD 4054
-- status: to check
+- status: rejected: responsive, not dated enough
 - dated score: 3 (© 2016)
 - site: https://signsation.com.au/
 - email: signsation@hotmail.com (on https://signsation.com.au/)
@@ -3460,7 +3460,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: signwriters:ipswich-qld | swept 2026-12-29
 
 ### Yeppoon Kitchens — Yeppoon, QLD 4703
-- status: to check
+- status: rejected: https, responsive parallax site, not dated enough
 - dated score: 3 (© 2015, gen: Yeppoon Template 4.3.1)
 - site: https://yeppoonkitchens.com/
 - email: admin@yeppoonkitchens.com (on https://yeppoonkitchens.com/contact/)

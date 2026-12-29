@@ -346,6 +346,36 @@ Approved section; `no` entries move to Rejected and are never suggested again.
 - found: 2026-12-29
 - decision: ?
 
+### Creation Image & Design — Dandenong, VIC
+- website: http://www.creationimagedesign.com.au
+- email: creationimage@optusnet.com.au (published on http://www.creationimagedesign.com.au/contact.php)
+- trade: signwriting, digital print, vehicle wraps
+- score if built: 4
+- fails only: still trading — ABN 83 498 348 772 "Creation Image & Design" (VIC 3175) Active, but no opening hours anywhere, no dated reviews or posts; site says established 1995 and © 2011
+- passes: © 2011, no viewport (not mobile), no HTTPS, Spry menu, jQuery 1.4.1, Google+ widget, cramped fixed-width layout; 6 pages with rich service lists
+- found: 2026-12-29
+- decision: ?
+
+### Crown Upholstery — Eatons Hill, QLD
+- website: http://www.crownupholstery.com.au
+- email: ron@crownupholstery.com.au (published on http://www.crownupholstery.com.au/contact.htm)
+- trade: upholstery (commercial/medical-room furniture)
+- score if built: 3
+- fails only: still trading — ABN 28 653 236 644 "Crown Upholstery" (QLD 4037) Active, but shop is by appointment only and no hours or dated evidence found
+- passes: no viewport, no HTTPS, LMSOFT Web Creator template, frames-style layout; "since 1984"
+- found: 2026-12-29
+- decision: ?
+
+### Southern Cross Signs — Alexandra Hills, QLD
+- website: http://www.southerncrosssigns.com.au
+- email: info@southerncrosssigns.com.au (published on http://www.southerncrosssigns.com.au)
+- trade: signs, billboards, routed/engraved signs
+- score if built: 3
+- fails only: enough content — three tiny pages (home, billboards, computerised routing), about 9 photos and a couple of sentences; ABN 18 833 099 054 Active (QLD 4163) and YP hours Mon-Fri 7am-6pm (checked 2026-12-29) pass trading
+- passes: 1990s table layout, no viewport, no HTTPS, purple background with cyan links, tiny pictures
+- found: 2026-12-29
+- decision: ?
+
 ## Approved (turned into leads)
 
 ## Rejected
