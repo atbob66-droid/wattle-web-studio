@@ -3428,7 +3428,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: cabinet-makers:ipswich-qld | swept 2026-12-29
 
 ### Nouveau-Bisgrove Furnishing — Burwood, VIC 3125
-- status: to check
+- status: lead saved
 - dated score: 4 (no viewport (not mobile), no © year, no https)
 - site: http://www.nouveaubisgrove.com.au
 - email: showroom@nouveaubisgrove.com.au (on http://www.nouveaubisgrove.com.au/contacts.htm)
