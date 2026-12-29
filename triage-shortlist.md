@@ -3364,7 +3364,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: cabinet-makers:dandenong-vic | swept 2026-12-29
 
 ### DSF Fabrication pty ltd — Knoxfield, VIC 3180
-- status: to check
+- status: rejected: responsive https site, modern layout, not dated enough
 - dated score: 3 (© 2019, no https)
 - site: http://www.dsffabrication.com.au
 - email: suman@dsffabrication.com.au (on http://www.dsffabrication.com.au)
@@ -3372,7 +3372,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: steel-fabricators:ringwood-vic | swept 2026-12-29
 
 ### Graphic Impressions Hawthorn — Kew, VIC 3101
-- status: to check
+- status: near-miss (ABN active, but hours conflict and no dated activity)
 - dated score: 3 (no viewport (not mobile), no © year, gen: NetObjects Fusion 7 for Windows)
 - site: https://graphicimpressions.com.au
 - email: hawthorn@graphicimpressions.com.au (on https://graphicimpressions.com.au/html/contacts.html)
@@ -3380,7 +3380,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: picture-framers:ringwood-vic | swept 2026-12-29
 
 ### Phoenix Cabinets Pty Ltd — Dandenong South, VIC 3175
-- status: to check
+- status: rejected: site belongs to a different business (RAM Security), email mismatch
 - dated score: 3 (no viewport (not mobile), © 2026, jquery 1.8, gen: WordPress 7.1.5)
 - site: https://www.ramsecuritysolutions.com.au/
 - email: service@securitysolutions.com.au (on https://www.ramsecuritysolutions.com.au/)

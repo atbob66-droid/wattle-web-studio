@@ -337,6 +337,15 @@ Approved section; `no` entries move to Rejected and are never suggested again.
 - found: 2026-12-21
 - decision: ?
 
+### Graphic Impressions Hawthorn — Kew, VIC
+- website: https://graphicimpressions.com.au
+- email: hawthorn@graphicimpressions.com.au (published on https://graphicimpressions.com.au/html/contacts.html)
+- trade: picture framing and mirrors   score if built: 4
+- fails only: still trading — ABN 63 603 237 936 (The trustee for Graphic Impressions Trust, VIC 3101) Active, but own site contradicts itself (home page: "New Address: 9 Thornton Street Kew, by appointment only"; contact page still says open Tue-Sat at old Hawthorn shop) and no dated reviews or posts found
+- passes: NetObjects Fusion table site, fixed 800px width, not mobile, black background, tiny text, outdated address on contact page
+- found: 2026-12-29
+- decision: ?
+
 ## Approved (turned into leads)
 
 ## Rejected
