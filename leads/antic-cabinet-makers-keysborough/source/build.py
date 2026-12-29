@@ -53,7 +53,7 @@ def head(fn, title, desc, extra=''):
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&amp;family=Public+Sans:wght@400;600&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,500&amp;family=Public+Sans:wght@400;600&amp;display=swap">
 <link rel="stylesheet" href="styles.css">{extra}
 </head>
 <body>
@@ -244,7 +244,7 @@ svc = f'''<section class="page-head">
         <h2>Classic and modern kitchens.</h2>
         <p>Whether you love panelled doors, mouldings and marble, or clean handleless lines in gloss and timber, your kitchen is designed around your space and the way you cook.</p>
         <ul class="ticks">
-          <li>{I['check']}<span>Islands, butler&rsquo;s pantries, appliance towers and open shelving</span></li>
+          <li>{I['check']}<span>Islands, walk-in pantries, appliance towers and open shelving</span></li>
           <li>{I['check']}<span>Any finish, material or accessory you desire</span></li>
           <li>{I['check']}<span>Designed with you, made in our workshop, installed by us</span></li>
         </ul>
@@ -260,7 +260,7 @@ svc = f'''<section class="page-head">
       <div>
         <p class="eyebrow">Bathrooms</p>
         <h2>Bathrooms and vanities.</h2>
-        <p>Vanities, shaving cabinets and storage made to the exact size of your bathroom or ensuite, so nothing is wasted and everything has a place.</p>
+        <p>Vanities and storage made to the exact size of your bathroom or ensuite, so nothing is wasted and everything has a place.</p>
         <p><a class="more" href="gallery.html#bathrooms">Bathrooms in the gallery {I['arrow']}</a></p>
       </div>
     </div>
@@ -317,7 +317,7 @@ about = f'''<section class="page-head">
         <li><span class="yr">1978</span><div><h3>Antic Cabinet Makers begins</h3><p>Just four years later, Bob starts his own cabinet making business from home.</p></div></li>
         <li><span class="yr" aria-hidden="true">&rarr;</span><div><h3>The first factory</h3><p>The business slowly grows until it can no longer run from home, and Bob buys his first factory.</p></div></li>
         <li><span class="yr">1988</span><div><h3>The next generation</h3><p>Bob&rsquo;s son Sasha begins his apprenticeship, making him a fourth-generation cabinet maker in the Antic family.</p></div></li>
-        <li><span class="yr">Today</span><div><h3>Sasha at the helm</h3><p>After many years in the trade, Sasha has taken the reins and runs the business with a team of ten, with Bob still in the workshop.</p></div></li>
+        <li><span class="yr">Today</span><div><h3>Sasha at the helm</h3><p>After many years in the trade, Sasha has taken the reins and runs the business with a team of ten, with Bob still working in the business.</p></div></li>
       </ol>
     </div>
     <div>
