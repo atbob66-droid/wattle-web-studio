@@ -3300,7 +3300,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: screen-printers:blacktown-nsw | swept 2026-12-29
 
 ### Sign Style — noarlunga-sa
-- status: to check
+- status: near-miss (ABN ambiguous: Signstyle Australia Pty Ltd is postcode 5048 not 5042; only YP hours)
 - dated score: 7 (no viewport (not mobile), © 2011, table layout)
 - site: https://www.signstyle.com.au/
 - email: contactus@signstyle.com.au (on https://www.signstyle.com.au/)
@@ -3308,7 +3308,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: engravers:noarlunga-sa | swept 2026-12-29
 
 ### Cronulla Locksmiths — Cronulla, NSW 2230
-- status: to check
+- status: rejected: responsive WP site, no hours published, ABN only
 - dated score: 6 (© 2017, flash, generator: WordPress 4.9.25)
 - site: https://cronullalocksmiths.com.au/
 - email: rob@cronullalocksmiths.com.au (on https://cronullalocksmiths.com.au/)
@@ -3316,7 +3316,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: locksmiths:wollongong-nsw | swept 2026-12-29
 
 ### Five Dock Framing — Five Dock, NSW 2046
-- status: to check
+- status: rejected: published email belongs to a different business (sydneyeaselhire.com.au)
 - dated score: 6 (no viewport (not mobile), © 2011)
 - site: https://www.fivedockframing.com.au/
 - email: info@sydneyeaselhire.com.au (on https://www.fivedockframing.com.au/)
@@ -3324,7 +3324,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: picture-framers:campbelltown-nsw | swept 2026-12-29
 
 ### Ezy Locksmiths — Beverly Hills, NSW 2209
-- status: to check
+- status: rejected: site unreachable (empty response)
 - dated score: 5 (© 2013, font/center/frames)
 - site: https://ezylocksmiths.com.au/
 - email: service@ezylocksmiths.com.au (on https://ezylocksmiths.com.au/)
@@ -3348,7 +3348,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: screen-printers:southport-qld | swept 2026-12-29
 
 ### Vortex Locksmiths — Rozelle, NSW 2039
-- status: to check
+- status: rejected: modern WP site, not enough cleanup evidence
 - dated score: 4 (font/center/frames, generator: WordPress 4.8.35)
 - site: https://www.vortexlocksmiths.com.au
 - email: service@vortexlocksmiths.com.au (on https://www.vortexlocksmiths.com.au)

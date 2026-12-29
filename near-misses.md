@@ -395,3 +395,13 @@ Approved section; `no` entries move to Rejected and are never suggested again.
 - passes: no viewport (not mobile), table layout, Dreamweaver Spry menu, no © year, 7 pages with portfolio photos; email on own site
 - found: 2026-12-29
 - decision: ?
+
+### Sign Style — St Marys, SA
+- website: https://www.signstyle.com.au/
+- email: contactus@signstyle.com.au (published on https://www.signstyle.com.au/)
+- trade: signwriter / signage (since 1996, per their site)
+- score if built: 4
+- fails only: still trading — only Yellow Pages hours (Mon–Fri 9–6, checked 2026-12-29); the only ABN found (Signstyle Australia Pty Ltd) is postcode 5048, not their 5042, so it doesn't count
+- passes: no viewport (not mobile), © 2011, table layout, dated design; about 12 service pages with real content
+- found: 2026-12-29
+- decision: ?
