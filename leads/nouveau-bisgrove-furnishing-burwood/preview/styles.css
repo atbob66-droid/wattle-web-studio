@@ -117,7 +117,8 @@ em{font-style:italic}
 .frame{margin:0;background:var(--paper);padding:clamp(.9rem,2vw,1.35rem);border:1px solid var(--line);box-shadow:var(--shadow);border-radius:2px;width:fit-content;max-width:100%;justify-self:center}
 .frame img{border:1px solid #cdbfa8;width:100%}
 .frame figcaption{font-family:var(--serif);font-style:italic;font-size:1.08rem;color:var(--muted);text-align:center;margin-top:.7rem;line-height:1.35;max-width:26ch;margin-left:auto;margin-right:auto}
-.frame-wide{width:min(100%,460px)}
+.frame-wide{width:fit-content}
+.frame-wide img{width:352px;max-width:100%}
 .frame-wide img{aspect-ratio:352/169;object-fit:cover}
 .frame-port{width:min(100%,210px)}
 .frame-port img{aspect-ratio:3/4;object-fit:cover}

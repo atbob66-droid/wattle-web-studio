@@ -31,3 +31,4 @@ $50 setup + $29/month (promo until 31 December; otherwise $299 + $29/month): a f
 - "We guarantee our craftsmanship" and the institutions list are their own words from services.htm / history.htm.
 
 preview: https://nouveau-bisgrove-furnishing-burwood--wattle-previews.netlify.app
+polished: 2026-12-30 (Lighthouse phone: perf 99–100 / a11y 100 / bp 100 / seo 100) — family photo shown at its natural 352px so it's no longer upscaled/soft; re-checked every page
