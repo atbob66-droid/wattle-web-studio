@@ -3386,3 +3386,83 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: service@securitysolutions.com.au (on https://www.ramsecuritysolutions.com.au/)
 - YP: https://www.yellowpages.com.au/dandenong-south-vic/bpp/phoenix-cabinets-pty-ltd-580541059 | phone 1300 551 150 | years ? | hours: none on YP
 - search: cabinet-makers:dandenong-vic | swept 2026-12-29
+
+### Sign Guys - Toowong — Toowong, QLD 4066
+- status: to check
+- dated score: 10 (no viewport (not mobile), © 2017, table layout, font/center/frames, flash)
+- site: https://www.kinghit.com.au
+- email: theking@kinghit.com.au (on https://www.kinghit.com.au/contact.htm)
+- YP: https://www.yellowpages.com.au/toowong-qld/bpp/sign-guys-toowong-580650542 | phone 0414 567 846 | years 31 | hours: Mon - Sun Open 24 Hours
+- search: signwriters:ipswich-qld | swept 2026-12-29
+
+### Creation Image & Design — Dandenong, VIC 3175
+- status: to check
+- dated score: 7 (no viewport (not mobile), © 2011, no https)
+- site: http://www.creationimagedesign.com.au
+- email: creationimage@optusnet.com.au (on http://www.creationimagedesign.com.au/contact.php)
+- YP: https://www.yellowpages.com.au/dandenong-vic/bpp/creation-image-design-580710413 | phone 0414 949 304 | years ? | hours: none on YP
+- search: signwriters:frankston-vic | swept 2026-12-29
+
+### Crown Upholstery — logan-qld
+- status: to check
+- dated score: 7 (no viewport (not mobile), no © year, no https, font/center/frames, jquery 1.5, gen: LMSOFT Web Creator Pro, Version:6.0.0.18)
+- site: http://www.crownupholstery.com.au
+- email: ron@crownupholstery.com.au (on http://www.crownupholstery.com.au/contact.htm)
+- YP: https://www.yellowpages.com.au/eatons-hill-qld/bpp/crown-upholstery-580286161?lid=1002195893245 | phone (07) 3743 3813 | years 42 | hours: none on YP
+- search: upholsterers:logan-qld | swept 2026-12-29
+
+### Southern Cross Signs — logan-qld
+- status: to check
+- dated score: 7 (no viewport (not mobile), no © year, no https, table layout, font/center/frames)
+- site: http://www.southerncrosssigns.com.au
+- email: info@southerncrosssigns.com.au (on http://www.southerncrosssigns.com.au)
+- YP: https://www.yellowpages.com.au/cleveland-qld/bpp/southern-cross-signs-580274736?lid=1002194812623 | phone 0400 543 804 | years 28 | hours: Mon - Fri 7:00 am - 6:00 pm
+- search: signwriters:logan-qld | swept 2026-12-29
+
+### Marco's Kitchens — Sumner, QLD 4074
+- status: to check
+- dated score: 4 (no © year, font/center/frames, jquery 1.8, weebly, few photos)
+- site: https://www.marcoskitchens.com.au/index.html
+- email: info@marcoskitchens.com.au (on https://www.marcoskitchens.com.au/about.html)
+- YP: https://www.yellowpages.com.au/sumner-qld/bpp/marcos-kitchens-580837160 | phone 0434 017 390 | years ? | hours: none on YP
+- search: cabinet-makers:ipswich-qld | swept 2026-12-29
+
+### Nouveau-Bisgrove Furnishing — Burwood, VIC 3125
+- status: to check
+- dated score: 4 (no viewport (not mobile), no © year, no https)
+- site: http://www.nouveaubisgrove.com.au
+- email: showroom@nouveaubisgrove.com.au (on http://www.nouveaubisgrove.com.au/contacts.htm)
+- YP: https://www.yellowpages.com.au/burwood-vic/bpp/nouveau-bisgrove-furnishing-580895421 | phone (03) 9882 5824 | years ? | hours: none on YP
+- search: upholsterers:frankston-vic | swept 2026-12-29
+
+### Letter Stickers — werribee-vic
+- status: to check
+- dated score: 3 (© 2012)
+- site: https://www.letterstickers.com.au/
+- email: enquiries@letterstickers.com.au (on https://www.letterstickers.com.au/contact-us)
+- YP: https://www.yellowpages.com.au/werribee-vic/bpp/letter-stickers-580788150 | phone 0434 199 669 | years ? | hours: none on YP
+- search: signwriters:werribee-vic | swept 2026-12-29
+
+### SignGroove — ipswich-qld
+- status: to check
+- dated score: 3 (© 2018, no https)
+- site: http://www.signgroove.com.au
+- email: info@signgroove.com.au (on http://www.signgroove.com.au)
+- YP: https://www.yellowpages.com.au/yamanto-qld/bpp/signgroove-580373049 | phone 0409 093 032 | years 22 | hours: Sat - Sun Closed
+- search: signwriters:ipswich-qld | swept 2026-12-29
+
+### Signsation — Arana Hills, QLD 4054
+- status: to check
+- dated score: 3 (© 2016)
+- site: https://signsation.com.au/
+- email: signsation@hotmail.com (on https://signsation.com.au/)
+- YP: https://www.yellowpages.com.au/arana-hills-qld/bpp/signsation-580686125 | phone (07) 3851 4206 | years ? | hours: none on YP
+- search: signwriters:ipswich-qld | swept 2026-12-29
+
+### Yeppoon Kitchens — Yeppoon, QLD 4703
+- status: to check
+- dated score: 3 (© 2015, gen: Yeppoon Template 4.3.1)
+- site: https://yeppoonkitchens.com/
+- email: admin@yeppoonkitchens.com (on https://yeppoonkitchens.com/contact/)
+- YP: https://www.yellowpages.com.au/yeppoon-qld/bpp/yeppoon-kitchens-581370592?lid=1002195016264 | phone (07) 4939 2419 | years 18 | hours: Mon - Fri 7:30 am - 4:00 pm; Sat 7:30 am - 11:00 am; Sun Closed
+- search: cabinet-makers:logan-qld | swept 2026-12-29
