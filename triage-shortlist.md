@@ -3474,3 +3474,19 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: info@fencedirect.com.au (on http://www.fencedirect.com.au)
 - YP: https://www.yellowpages.com.au/mandurah-wa/bpp/fence-direct-581088551 | phone 0431 280 242 | years ? | hours: none on YP
 - search: fencing-contractors:mandurah-wa | swept 2026-12-29
+
+### Peninsula Paint Supplies — Kippa-ring, QLD 4021
+- status: to check
+- dated score: 4 (© 2014, no https, gen: Joomla! - Open Source Content Management)
+- site: http://peninsulapaintsupplies.com.au
+- email: centralsales@peninsulapaintsupplies.com.au (on http://peninsulapaintsupplies.com.au)
+- YP: https://www.yellowpages.com.au/kippa-ring-qld/bpp/peninsula-paint-supplies-580276416 | phone (07) 3284 8466 | years 47 | hours: Mon - Fri 8:30 am - 4:30 pm; Sat - Sun Closed
+- search: panel-beaters:caboolture-qld | swept 2026-12-29
+
+### Dan's Mobile Mechanical — Ferny Hills, QLD 4055
+- status: to check
+- dated score: 3 (© 2014)
+- site: https://www.dansmobilemechanical.com.au/
+- email: service@dansmobilemechanical.com.au (on https://www.dansmobilemechanical.com.au/)
+- YP: https://www.yellowpages.com.au/ferny-hills-qld/bpp/dans-mobile-mechanical-580864135 | phone 0488 002 688 | years 12 | hours: Mon - Fri 7:00 am - 6:00 pm; Sat - Sun Closed
+- search: panel-beaters:caboolture-qld | swept 2026-12-29
