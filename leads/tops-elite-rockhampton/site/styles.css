@@ -52,7 +52,7 @@ p{margin:0 0 var(--s2)}
 .brand:hover{color:var(--white)}
 .brand-word{font-family:var(--f-display);font-weight:800;font-size:1.3rem;letter-spacing:.32em;line-height:1;padding-left:.1em}
 .brand .swoosh,.foot-brand .swoosh{height:4px;margin:.32rem 0 .3rem}
-.brand-tag{font-family:var(--f-display);font-weight:600;font-size:.56rem;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);line-height:1}
+.brand-tag{font-family:var(--f-display);font-weight:600;font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);line-height:1}
 .menu-btn{display:inline-flex;align-items:center;gap:.6rem;min-height:44px;padding:.5rem .9rem;background:none;border:1px solid rgba(255,255,255,.4);border-radius:var(--r);color:var(--white);font:600 .95rem var(--f-display);cursor:pointer}
 .bars,.bars::before,.bars::after{display:block;width:18px;height:2px;background:currentColor;position:relative;transition:transform .2s}
 .bars::before,.bars::after{content:"";position:absolute;left:0}
@@ -277,3 +277,6 @@ p{margin:0 0 var(--s2)}
 .callbar a:first-child{background:var(--gold);color:var(--ink)}
 .callbar a:last-child{background:var(--ink);color:var(--white)}
 @media (min-width:900px){.callbar{display:none}}
+.edge-chip{display:flex;align-items:center;gap:.5rem;margin:0 0 .6rem;font-family:var(--f-display);font-size:.78rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.edge-chip .edge-sm{margin:0;width:72px;height:36px}
+@media (max-width:599px){.eyebrow{letter-spacing:.12em;font-size:.78rem}.hero{padding-bottom:var(--s5)}.hero h1{max-width:none}}
