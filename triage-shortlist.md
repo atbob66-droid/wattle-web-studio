@@ -3676,7 +3676,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: panel-beaters:beenleigh-qld | swept 2026-12-30
 
 ### Right Choice Automotive — Tennyson, QLD 4105
-- status: to check
+- status: lead saved
 - dated score: 8 (no viewport (not mobile), © 2015, font/center/frames)
 - site: https://rightchoiceautomotive.com.au/index.html
 - email: mechanic@rightchoiceautomotive.com.au (on https://rightchoiceautomotive.com.au/index.html)
@@ -3684,7 +3684,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: motor-mechanics:woolloongabba-qld | swept 2026-12-30
 
 ### A Brake Mobile Service — Brisbane, QLD 4001
-- status: to check
+- status: rejected: site blocks automated access (Mod_Security), could not verify
 - dated score: 6 (no viewport (not mobile), no © year, table layout, font/center/frames, gen: MSHTML 11.00.9600.18838)
 - site: https://brakemobile.com.au
 - email: brakemobile@gmail.com (on https://brakemobile.com.au)
@@ -3692,7 +3692,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: motor-mechanics:woolloongabba-qld | swept 2026-12-30
 
 ### Nelson Exhaust (QLD) Pty Ltd — Rocklea, QLD 4106
-- status: to check
+- status: lead saved
 - dated score: 6 (no viewport (not mobile), no © year, table layout, font/center/frames)
 - site: https://www.nelsonexhaust.com.au/
 - email: enquiry@nelsonexhaust.com.au (on https://www.nelsonexhaust.com.au/contact.php)
