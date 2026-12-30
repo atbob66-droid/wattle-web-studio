@@ -15,8 +15,9 @@
 $299 + $29/month ($50 setup until 31 December): a sole trader who already lets an old Muse site sit untouched will value us keeping prices, specials and the order form up to date.
 
 ## Self-review (1–5 after fixes)
-- first impression 4, phone first screen 4, typography 5, photos 4, rhythm 4, distinctive 5, better than current 5
+- first impression 4, phone first screen 5, typography 5, photos 4, rhythm 4, distinctive 5, better than current 5
 - Lighthouse (phone, site/): performance 99, accessibility 100, best practices 100, SEO 100 (all 5 content pages)
+- Polish 2026-12-30: phone hero logo card made compact so the headline sits higher; eyebrow fits on one line at 390px; recent-work cards now even width on phones (capped at 330px, photo native size)
 - Fixed during review: stray letter fragment under the butterfly crop, duplicated quote buttons, oversized low-res photos (now capped near native size), empty space in the tradie card (hi-vis polo photos added), eyebrow contrast on sage/peach backgrounds, footer logo invisible on navy (now on a sage tile)
 
 ## Robert, please check
@@ -32,3 +33,4 @@ $299 + $29/month ($50 setup until 31 December): a sole trader who already lets a
 - Confirmation of the address and office hours
 
 preview: https://im-magic-print-clontarf--wattle-previews.netlify.app
+polished: 2026-12-30 (Lighthouse phone: perf 99 / a11y 100 / bp 100 / seo 100)
