@@ -3602,3 +3602,51 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: joe@wcgmr.com.au (on https://westcroydongmrepairs.com.au)
 - YP: https://www.yellowpages.com.au/croydon-park-sa/bpp/west-croydon-general-motor-repairs-580287865 | phone (08) 8346 4670 | years 56 | hours: Mon - Fri 7:30 am - 5:30 pm; Sat - Sun Closed
 - search: motor-mechanics:elizabeth-sa | swept 2026-12-30
+
+### Maroubra Auto Electrical Services — Botany, NSW 2019
+- status: to check
+- dated score: 7 (no viewport (not mobile), © 2018, no https, jquery 1.7)
+- site: http://www.maroubraautoelectrical.com.au
+- email: mar-ae@optusnet.com.au (on http://www.maroubraautoelectrical.com.au)
+- YP: https://www.yellowpages.com.au/botany-nsw/bpp/maroubra-auto-electrical-services-580658092 | phone (02) 9666 4471 | years ? | hours: Mon - Fri 8:00 am - 5:00 pm; Sat 8:00 am - 11:30 am
+- search: auto-electricians:cronulla-nsw | swept 2026-12-30
+
+### Liberty Mechanics — East Rockingham, WA 6168
+- status: to check
+- dated score: 6 (no viewport (not mobile), © 2012)
+- site: https://www.libertyautogas.com.au
+- email: webform@libertyautogas.com.au (on https://www.libertyautogas.com.au)
+- YP: https://www.yellowpages.com.au/east-rockingham-wa/bpp/liberty-mechanics-580287087?lid=1002194791486 | phone (08) 9527 1874 | years 42 | hours: none on YP
+- search: motor-mechanics:rockingham-wa | swept 2026-12-30
+
+### Albion Automotive Repairs NSW — Annandale, NSW 2038
+- status: to check
+- dated score: 5 (© 2016, generator: WordPress 4.4.33)
+- site: https://www.albionautomotive.com.au
+- email: info@albionautomotive.com.au (on https://www.albionautomotive.com.au)
+- YP: https://www.yellowpages.com.au/annandale-nsw/bpp/albion-automotive-repairs-nsw-579713280 | phone (02) 9557 2414 | years 28 | hours: Mon - Fri 8:00 am - 5:00 pm; Sat 8:00 am - 12:00 pm; Sun Closed
+- search: motor-mechanics:cronulla-nsw | swept 2026-12-30
+
+### Suby Fix Automotive Service & Repair — Clayton, VIC 3168
+- status: to check
+- dated score: 4 (© 2018, font/center/frames, gen: MYOB)
+- site: https://www.subabits.com.au
+- email: subabitsptyltd@gmail.com (on https://www.subabits.com.au)
+- YP: https://www.yellowpages.com.au/clayton-vic/bpp/suby-fix-automotive-service-repair-583726219 | phone (03) 9558 5722 | years ? | hours: Mon - Fri 8:30 am - 5:00 pm; Sat - Sun Closed
+- search: motor-mechanics:ringwood-vic | swept 2026-12-30
+
+### Huntingdale Auto Electrics — Oakleigh, VIC 3166
+- status: to check
+- dated score: 3 (no © year, no https, generator: WordPress 4.9.26)
+- site: http://www.huntingdaleautoelectrics.com.au
+- email: moordonald@outlook.com (on http://www.huntingdaleautoelectrics.com.au)
+- YP: https://www.yellowpages.com.au/oakleigh-vic/bpp/huntingdale-auto-electrics-580366385 | phone (03) 9563 3038 | years 37 | hours: Mon - Fri 8:30 am - 5:30 pm
+- search: auto-electricians:cheltenham-vic | swept 2026-12-30
+
+### Vintage Wiring Harness — Ringwood, VIC 3134
+- status: to check
+- dated score: 3 (no © year, table layout, font/center/frames)
+- site: https://www.vinwire.com.au/
+- email: contact@vinwire.com.au (on https://www.vinwire.com.au/)
+- YP: https://www.yellowpages.com.au/ringwood-vic/bpp/vintage-wiring-harness-580757714 | phone (03) 9870 0583 | years ? | hours: none on YP
+- search: auto-electricians:ringwood-vic | swept 2026-12-30

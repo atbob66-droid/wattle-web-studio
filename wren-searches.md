@@ -400,3 +400,4 @@ Format: `- YYYY-MM-DD | trade | town | STATE | candidates checked | leads saved`
 - 2026-12-30 | triage sweeps (custom 40 + 40 pairs) | various | all | 101+~140 sites | 0 leads saved, 12 shortlisted, 1 near-miss (McCallum Cheltenham)
 - 2026-12-30 | triage sweeps (auto 40 pairs: 0 new sites; custom 40 pairs: 124 sites) | various | all | 124 | 0 leads saved, 2 shortlisted (both rejected)
 - 2026-12-30 | triage sweeps (auto 40: 0 new sites; custom 40 metro pairs) | various | all | 253 | 0 leads saved yet, 4 shortlisted
+- 2026-12-30 | triage sweep (40 pairs) | motor-mechanics/auto-electricians/panel-beaters | metro | 219 sites checked | 0 leads saved yet (6 shortlisted)
