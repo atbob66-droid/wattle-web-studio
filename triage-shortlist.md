@@ -3652,7 +3652,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: auto-electricians:ringwood-vic | swept 2026-12-30
 
 ### Cobbler Caballero — Potts Point, NSW 2011
-- status: to check
+- status: rejected: dated site but no trading proof (ABN match unconfirmed, no hours/reviews)
 - dated score: 7 (no viewport (not mobile), © 2010, no https)
 - site: http://www.cobblercaballero.com.au
 - email: info@cobblercaballero.com.au (on http://www.cobblercaballero.com.au)
@@ -3660,7 +3660,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: shoe-repairs:manly-nsw | swept 2026-12-30
 
 ### Carlton Cabinets — Heidelberg West, VIC 3081
-- status: to check
+- status: rejected: dated site but no dated trading evidence (no ABN found, no hours)
 - dated score: 5 (no viewport (not mobile), © 2022, no https, table layout)
 - site: http://www.carltoncabinets.com.au
 - email: chuck@carltoncabinets.com.au (on http://www.carltoncabinets.com.au/contact.htm)
@@ -3668,7 +3668,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: cabinet-makers:reservoir-vic | swept 2026-12-30
 
 ### The One Stop Truck Doctor — Beenleigh, QLD 4207
-- status: to check
+- status: rejected: site unreachable from here, could not verify
 - dated score: 3 (no © year, table layout, flash)
 - site: https://onestoptruckdoctor.com.au/
 - email: workshop@truckdoctor.au (on https://onestoptruckdoctor.com.au/)
