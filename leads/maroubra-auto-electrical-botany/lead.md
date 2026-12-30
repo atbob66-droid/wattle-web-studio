@@ -6,7 +6,7 @@
 - abn: 68 121 536 936 (Barlud Pty Ltd; business names "MAROUBRA AUTO ELECTRICAL SERVICES" from 13 Jun 2007) — Active, NSW 2019, checked 2026-12-30 (https://abr.business.gov.au/ABN/View?abn=68121536936)
 - website: http://www.maroubraautoelectrical.com.au
 - email: mar-ae@optusnet.com.au
-- email published on: http://www.maroubraautoelectrical.com.au/ (home page mailto link, shown as "email: mar-ae@optusnet.com.au" in the right-hand panel; also on their contact page)
+- email published on: http://www.maroubraautoelectrical.com.au/ (home page mailto link, shown as "email: mar-ae@optusnet.com.au" in the right-hand panel)
 - phone: (02) 9666 4471 (fax 9666 4435); after hours/SMS 0431 677 690 (shown on home page)
 - address: 1567 Botany Road, Botany NSW 2019
 - hours (own site, checked 2026-12-30): Mon–Thu 8:00–5:00, Fri 8:00–4:30, Sat & Sun closed. (Yellow Pages shows Mon–Fri 8–5, Sat 8–11:30 — use the own-site hours.)
@@ -42,7 +42,7 @@
 
 ## Notes for Juno
 - Established 1970 (their words), started at Green St Maroubra Junction; now at 1567 Botany Road, Botany. Don't claim years beyond "established 1970".
-- Logos on the site: MTA, Safety Check (e-safety), NRMA Motoring Services Approved Repairer, ARC (Australian Refrigeration Council; "licence number AU16965" shown in the footer, copy exactly if used). Header/footer images are in images/.
+- Logos on the site: MTA, Safety Check (e-safety), NRMA Motoring Services Approved Repairer, ARC (Australian Refrigeration Council; "licence number AU16005" shown in the footer, copy exactly if used). Header/footer images are in images/.
 - Best photos: the shopfront photo on the home page and images/gallery/g01–g09 (thumbnails only; try the full-size versions linked from the gallery page).
 - Brand colours: royal blue, white, red accents.
 - Hours conflict between own site and YP — use own site hours (Sat closed).

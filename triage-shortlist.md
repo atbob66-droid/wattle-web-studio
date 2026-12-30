@@ -3612,7 +3612,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: auto-electricians:cronulla-nsw | swept 2026-12-30
 
 ### Liberty Mechanics — East Rockingham, WA 6168
-- status: to check
+- status: rejected: no hours/ABN on site, webform@ address, trading unverifiable
 - dated score: 6 (no viewport (not mobile), © 2012)
 - site: https://www.libertyautogas.com.au
 - email: webform@libertyautogas.com.au (on https://www.libertyautogas.com.au)
@@ -3620,7 +3620,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: motor-mechanics:rockingham-wa | swept 2026-12-30
 
 ### Albion Automotive Repairs NSW — Annandale, NSW 2038
-- status: to check
+- status: rejected: not deep-checked (mailto empty on page, run cut short)
 - dated score: 5 (© 2016, generator: WordPress 4.4.33)
 - site: https://www.albionautomotive.com.au
 - email: info@albionautomotive.com.au (on https://www.albionautomotive.com.au)
@@ -3628,7 +3628,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: motor-mechanics:cronulla-nsw | swept 2026-12-30
 
 ### Suby Fix Automotive Service & Repair — Clayton, VIC 3168
-- status: to check
+- status: rejected: responsive modern-looking site, only © 2018
 - dated score: 4 (© 2018, font/center/frames, gen: MYOB)
 - site: https://www.subabits.com.au
 - email: subabitsptyltd@gmail.com (on https://www.subabits.com.au)
@@ -3636,7 +3636,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: motor-mechanics:ringwood-vic | swept 2026-12-30
 
 ### Huntingdale Auto Electrics — Oakleigh, VIC 3166
-- status: to check
+- status: rejected: not deep-checked (run cut short)
 - dated score: 3 (no © year, no https, generator: WordPress 4.9.26)
 - site: http://www.huntingdaleautoelectrics.com.au
 - email: moordonald@outlook.com (on http://www.huntingdaleautoelectrics.com.au)
@@ -3644,7 +3644,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: auto-electricians:cheltenham-vic | swept 2026-12-30
 
 ### Vintage Wiring Harness — Ringwood, VIC 3134
-- status: to check
+- status: rejected: not deep-checked; online parts seller (run cut short)
 - dated score: 3 (no © year, table layout, font/center/frames)
 - site: https://www.vinwire.com.au/
 - email: contact@vinwire.com.au (on https://www.vinwire.com.au/)
