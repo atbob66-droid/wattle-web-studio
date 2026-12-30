@@ -3588,7 +3588,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: engineers:joondalup-wa | swept 2026-12-30
 
 ### Shire Automotive Mechanical — Kirrawee, NSW 2232
-- status: to check
+- status: lead saved
 - dated score: 4 (no viewport (not mobile), © 2022, table layout)
 - site: https://www.shireautomotivemechanical.com.au
 - email: info@shireautomotivemechanical.com.au (on https://www.shireautomotivemechanical.com.au)
@@ -3596,7 +3596,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: motor-mechanics:sutherland-nsw | swept 2026-12-30
 
 ### West Croydon General Motor Repairs — Croydon Park, SA 5008
-- status: to check
+- status: rejected: responsive Avada WordPress site, not enough dated problems
 - dated score: 3 (© 2016, gen: WordPress 7.2)
 - site: https://westcroydongmrepairs.com.au
 - email: joe@wcgmr.com.au (on https://westcroydongmrepairs.com.au)
