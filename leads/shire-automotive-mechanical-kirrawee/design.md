@@ -23,3 +23,5 @@ $50 setup (promo until 31 December) + $29/month: a busy two-business workshop wi
 - Licence number "MVRL 34809" comes from the "LIC. NO." line on their header banner image; MTA membership and the Safety Check station are from their own pages.
 - The racing page keeps their own content about Mark and Anthony Bool (spec tables tidied: "Hoozier" → Hoosier, "Kovelco" → Kobelco). Anthony's BA Falcon was "ready to fire up when the new Sydney Dragway opens", which is dated, so I didn't repeat that line.
 - Their old site's photos are low resolution; better photos of the workshop, engine builds and the team would lift it further.
+
+preview: https://shire-automotive-mechanical-kirrawee--wattle-previews.netlify.app
