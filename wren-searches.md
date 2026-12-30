@@ -402,3 +402,4 @@ Format: `- YYYY-MM-DD | trade | town | STATE | candidates checked | leads saved`
 - 2026-12-30 | triage sweeps (auto 40: 0 new sites; custom 40 metro pairs) | various | all | 253 | 0 leads saved yet, 4 shortlisted
 - 2026-12-30 | triage sweep (40 pairs) | motor-mechanics/auto-electricians/panel-beaters | metro | 219 sites checked | 0 leads saved yet (6 shortlisted)
 - 2026-12-30 | triage sweep (40 pairs, custom metro) | various | all | 110 sites checked | 0 leads saved
+- 2026-12-31 | triage sweep (38 custom metro pairs) | various | all | 46 sites checked | 0 leads saved yet

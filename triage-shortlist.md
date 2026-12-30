@@ -3674,3 +3674,27 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: workshop@truckdoctor.au (on https://onestoptruckdoctor.com.au/)
 - YP: https://www.yellowpages.com.au/beenleigh-qld/bpp/the-one-stop-truck-doctor-580472457 | phone (07) 3807 4747 | years 46 | hours: Mon - Thu 8:00 am - 4:30 pm; Fri 8:00 am - 2:00 pm
 - search: panel-beaters:beenleigh-qld | swept 2026-12-30
+
+### Right Choice Automotive — Tennyson, QLD 4105
+- status: to check
+- dated score: 8 (no viewport (not mobile), © 2015, font/center/frames)
+- site: https://rightchoiceautomotive.com.au/index.html
+- email: mechanic@rightchoiceautomotive.com.au (on https://rightchoiceautomotive.com.au/index.html)
+- YP: https://www.yellowpages.com.au/tennyson-qld/bpp/right-choice-automotive-580313799 | phone (07) 3892 5659 | years ? | hours: Mon - Fri 9:00 am - 5:00 pm; Sat - Sun Closed
+- search: motor-mechanics:woolloongabba-qld | swept 2026-12-30
+
+### A Brake Mobile Service — Brisbane, QLD 4001
+- status: to check
+- dated score: 6 (no viewport (not mobile), no © year, table layout, font/center/frames, gen: MSHTML 11.00.9600.18838)
+- site: https://brakemobile.com.au
+- email: brakemobile@gmail.com (on https://brakemobile.com.au)
+- YP: https://www.yellowpages.com.au/brisbane-qld/bpp/a-brake-mobile-service-579722980 | phone 0412 745 899 | years ? | hours: Mon - Tue 7:00 am - 6:00 pm; Wed 7:00 am - 7:00 pm; Thu 7:00 am - 5:00 pm; Fri 7:00 am - 6:00 pm; Sat - Sun Closed
+- search: motor-mechanics:woolloongabba-qld | swept 2026-12-30
+
+### Nelson Exhaust (QLD) Pty Ltd — Rocklea, QLD 4106
+- status: to check
+- dated score: 6 (no viewport (not mobile), no © year, table layout, font/center/frames)
+- site: https://www.nelsonexhaust.com.au/
+- email: enquiry@nelsonexhaust.com.au (on https://www.nelsonexhaust.com.au/contact.php)
+- YP: https://www.yellowpages.com.au/rocklea-qld/bpp/nelson-exhaust-qld-pty-ltd-579713734 | phone (07) 3274 2666 | years 41 | hours: Mon - Fri 8:00 am - 4:30 pm; Sat - Sun Closed
+- search: motor-mechanics:woolloongabba-qld | swept 2026-12-30
