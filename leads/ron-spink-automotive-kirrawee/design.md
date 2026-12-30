@@ -29,3 +29,5 @@ $299 + $29/month (promo $50 setup until 31 December): a busy family workshop tha
 - "Since 1970" comes from their about page (established 1970 by Ron Spink). No ABN is printed on their site, so none is shown.
 - Short one-line descriptions under each service on services.html are our plain wording of their bare list (e.g. "Blue slip inspections for unregistered vehicles") — no new facts, but worth a glance.
 - Their footer social icons (Facebook/Skype/YouTube) link nowhere, so no social links are included.
+
+preview: https://ron-spink-automotive-kirrawee--wattle-previews.netlify.app
