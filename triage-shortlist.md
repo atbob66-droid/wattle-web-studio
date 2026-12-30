@@ -3604,7 +3604,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: motor-mechanics:elizabeth-sa | swept 2026-12-30
 
 ### Maroubra Auto Electrical Services — Botany, NSW 2019
-- status: to check
+- status: lead saved
 - dated score: 7 (no viewport (not mobile), © 2018, no https, jquery 1.7)
 - site: http://www.maroubraautoelectrical.com.au
 - email: mar-ae@optusnet.com.au (on http://www.maroubraautoelectrical.com.au)
