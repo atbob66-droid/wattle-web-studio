@@ -3700,7 +3700,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: motor-mechanics:woolloongabba-qld | swept 2026-12-30
 
 ### Advanced Tuning & Service Centre — Berkeley Vale, NSW 2261
-- status: to check
+- status: lead saved
 - dated score: 8 (no viewport (not mobile), © 2012, font/center/frames, gen: webstarts.com - editor; Firefox/49 on Mac OS X 10.10; rv:49.0) Gecko/20100101 Firefox/49. at Tue Nov 08 2016 11:51:12 GMT+1100 (AEDT))
 - site: https://www.advancedtuning.com.au/
 - email: phil@advancedtuning.com.au (on https://www.advancedtuning.com.au/)
