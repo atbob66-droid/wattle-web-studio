@@ -3572,7 +3572,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: landscapers:mandurah-wa | swept 2026-12-30
 
 ### Ron Spink Automotive — Kirrawee, NSW 2232
-- status: to check
+- status: lead saved
 - dated score: 7 (no viewport (not mobile), © 2014, no https)
 - site: http://www.ronspinkauto.com.au
 - email: workshop@ronspinkauto.com.au (on http://www.ronspinkauto.com.au)
@@ -3580,7 +3580,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: motor-mechanics:sutherland-nsw | swept 2026-12-30
 
 ### Controltech Engineering — Highgate, WA 6003
-- status: to check
+- status: rejected: one-page 'under construction' site, too thin
 - dated score: 4 (no viewport (not mobile), no © year, no https)
 - site: http://www.controltech.com.au
 - email: controltech@controltech.com.au (on http://www.controltech.com.au)
