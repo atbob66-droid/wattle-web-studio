@@ -3698,3 +3698,11 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: enquiry@nelsonexhaust.com.au (on https://www.nelsonexhaust.com.au/contact.php)
 - YP: https://www.yellowpages.com.au/rocklea-qld/bpp/nelson-exhaust-qld-pty-ltd-579713734 | phone (07) 3274 2666 | years 41 | hours: Mon - Fri 8:00 am - 4:30 pm; Sat - Sun Closed
 - search: motor-mechanics:woolloongabba-qld | swept 2026-12-30
+
+### Advanced Tuning & Service Centre — Berkeley Vale, NSW 2261
+- status: to check
+- dated score: 8 (no viewport (not mobile), © 2012, font/center/frames, gen: webstarts.com - editor; Firefox/49 on Mac OS X 10.10; rv:49.0) Gecko/20100101 Firefox/49. at Tue Nov 08 2016 11:51:12 GMT+1100 (AEDT))
+- site: https://www.advancedtuning.com.au/
+- email: phil@advancedtuning.com.au (on https://www.advancedtuning.com.au/)
+- YP: https://www.yellowpages.com.au/berkeley-vale-nsw/bpp/advanced-tuning-service-centre-580275550 | phone (02) 4388 4099 | years ? | hours: Mon - Fri 8:00 am - 5:00 pm; Sat - Sun Closed
+- search: motor-mechanics:gosford-nsw | swept 2026-12-30
