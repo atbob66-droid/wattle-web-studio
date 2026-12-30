@@ -152,8 +152,9 @@ p{margin:0 0 var(--s2)}
 .ticks .i{color:var(--gold-d);margin-top:.3em;stroke-width:2.6}
 
 .mosaic{display:grid;gap:var(--s2);grid-template-columns:1fr 1fr}
-.mosaic .m-wide{grid-column:1/-1}
-@media (min-width:900px){.mosaic{grid-template-columns:repeat(3,1fr)}.mosaic .m-wide{grid-column:span 2;grid-row:span 2}.mosaic .m-wide img{height:100%;aspect-ratio:auto}}
+.mosaic .m-wide,.mosaic>.photo:last-child:nth-child(even){grid-column:1/-1}
+/* photos are 550px wide: on desktop keep an even 3x2 grid so none is enlarged past its real size */
+@media (min-width:900px){.mosaic{grid-template-columns:repeat(3,1fr)}.mosaic .m-wide,.mosaic>.photo:last-child:nth-child(even){grid-column:auto}}
 
 /* cta band */
 .cta-band{background:linear-gradient(100deg,#2f3135,var(--ink) 60%);color:#dcd8d0;padding:var(--s6) 0;border-top:3px solid var(--gold)}

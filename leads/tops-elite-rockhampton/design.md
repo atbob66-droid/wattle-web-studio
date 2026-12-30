@@ -16,6 +16,7 @@ $299 + $29/month (promo $50 setup until 31 December): an established trade showr
 
 ## Self-review (1–5 after fixes)
 - first impression 4, phone first screen 5, typography 5, photos 4 (their photos are all 550×296, so kept framed at moderate size, never full-bleed), rhythm 4, distinctive 4, better than current 5
+- Polish 2026-12-30: home "Recent work" photos now an even 3×2 grid on desktop (the wide tile had enlarged a 550px photo to ~780px) and the last photo spans the full width on phones (no orphan gap); photos 4→4, rhythm 4→5
 - Lighthouse (phone, site/): performance 98–99, accessibility 100, best practices 100, SEO 100
 
 ## Robert, please check
@@ -26,3 +27,4 @@ $299 + $29/month (promo $50 setup until 31 December): an established trade showr
 - The "Surface you're interested in" field on the form is new (replaces "How did you find us?").
 
 preview: https://tops-elite-rockhampton--wattle-previews.netlify.app
+polished: 2026-12-30 (Lighthouse phone: perf 98–99 / a11y 100 / bp 100 / seo 100)
