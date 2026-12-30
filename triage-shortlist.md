@@ -3570,3 +3570,35 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: shaun@addscapeslandscaping.com.au (on https://www.addscapeslandscaping.com.au/)
 - YP: https://www.yellowpages.com.au/falcon-wa/bpp/landscaping-mandurah-574394396 | phone 0404 011 836 | years 23 | hours: Mon - Sat 7:00 am - 5:00 pm
 - search: landscapers:mandurah-wa | swept 2026-12-30
+
+### Ron Spink Automotive — Kirrawee, NSW 2232
+- status: to check
+- dated score: 7 (no viewport (not mobile), © 2014, no https)
+- site: http://www.ronspinkauto.com.au
+- email: workshop@ronspinkauto.com.au (on http://www.ronspinkauto.com.au)
+- YP: https://www.yellowpages.com.au/kirrawee-nsw/bpp/ron-spink-automotive-580273020?lid=1002195893964 | phone (02) 7272 2910 | years 56 | hours: Mon - Fri 7:30 am - 5:00 pm; Sat - Sun Closed
+- search: motor-mechanics:sutherland-nsw | swept 2026-12-30
+
+### Controltech Engineering — Highgate, WA 6003
+- status: to check
+- dated score: 4 (no viewport (not mobile), no © year, no https)
+- site: http://www.controltech.com.au
+- email: controltech@controltech.com.au (on http://www.controltech.com.au)
+- YP: https://www.yellowpages.com.au/highgate-wa/bpp/controltech-engineering-580333667 | phone  | years ? | hours: none on YP
+- search: engineers:joondalup-wa | swept 2026-12-30
+
+### Shire Automotive Mechanical — Kirrawee, NSW 2232
+- status: to check
+- dated score: 4 (no viewport (not mobile), © 2022, table layout)
+- site: https://www.shireautomotivemechanical.com.au
+- email: info@shireautomotivemechanical.com.au (on https://www.shireautomotivemechanical.com.au)
+- YP: https://www.yellowpages.com.au/kirrawee-nsw/bpp/shire-automotive-mechanical-580271937?lid=1002195661580 | phone (02) 7989 0201 | years 28 | hours: Mon - Fri 8:00 am - 5:30 pm; Sat - Sun Closed
+- search: motor-mechanics:sutherland-nsw | swept 2026-12-30
+
+### West Croydon General Motor Repairs — Croydon Park, SA 5008
+- status: to check
+- dated score: 3 (© 2016, gen: WordPress 7.2)
+- site: https://westcroydongmrepairs.com.au
+- email: joe@wcgmr.com.au (on https://westcroydongmrepairs.com.au)
+- YP: https://www.yellowpages.com.au/croydon-park-sa/bpp/west-croydon-general-motor-repairs-580287865 | phone (08) 8346 4670 | years 56 | hours: Mon - Fri 7:30 am - 5:30 pm; Sat - Sun Closed
+- search: motor-mechanics:elizabeth-sa | swept 2026-12-30
