@@ -3554,3 +3554,19 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: enquiries@hitechautos.com.au (on https://hitechautos.com.au)
 - YP: https://www.yellowpages.com.au/welshpool-wa/bpp/hi-tech-auto-electrics-pty-ltd-580399878 | phone (08) 9361 0288 | years ? | hours: none on YP
 - search: auto-electricians:armadale-wa | swept 2026-12-29
+
+### Sharpe Bros. Civil Contractors Asphalt Specialists — West Gosford, NSW 2250
+- status: rejected: large 60+ year multi-site civil contractor group, not a small business
+- dated score: 6 (no viewport (not mobile), no © year, no https, flash)
+- site: http://www.sharpebros.com.au
+- email: office@sharpebros.com.au (on http://www.sharpebros.com.au)
+- YP: https://www.yellowpages.com.au/west-gosford-nsw/bpp/sharpe-bros-civil-contractors-asphalt-specialists-580672010 | phone (02) 4324 6555 | years 79 | hours: Mon - Fri 7:00 am - 5:00 pm
+- search: landscapers:newcastle-nsw | swept 2026-12-30
+
+### Landscaping Mandurah — mandurah-wa
+- status: rejected: responsive WordPress template, tidy design, site blocks curl so pages unverifiable; not clearly dated
+- dated score: 4 (© 2017, generator: WordPress 4.9.3)
+- site: https://www.addscapeslandscaping.com.au/
+- email: shaun@addscapeslandscaping.com.au (on https://www.addscapeslandscaping.com.au/)
+- YP: https://www.yellowpages.com.au/falcon-wa/bpp/landscaping-mandurah-574394396 | phone 0404 011 836 | years 23 | hours: Mon - Sat 7:00 am - 5:00 pm
+- search: landscapers:mandurah-wa | swept 2026-12-30
