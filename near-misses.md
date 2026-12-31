@@ -12,6 +12,26 @@ Approved section; `no` entries move to Rejected and are never suggested again.
 
 ## Waiting for Robert
 
+### Budget Mobile Auto Electrics — Cranbourne North, VIC
+- website: https://www.bmautoelec.com.au/
+- email: info@bmautoelec.com.au (published on https://www.bmautoelec.com.au/contactus.html; also enquiries@ and service@ same page)
+- trade: mobile auto electrician (Auto Remedies Pty Ltd T/A)
+- score if built: 4
+- fails only: still trading — Active ABN 17 679 227 448 (registered 18 Jul 2024, checked 2026-12-31) but no clock-time hours published anywhere (site only says "Monday to Friday"; no YP hours) and no dated reviews/posts found
+- passes: site has no viewport (not mobile), © 2012, dated ddsmoothmenu layout, Google+ link; rich content (many service pages, pricing $165/hr, FAQ)
+- found: 2026-12-31
+- decision: ?
+
+### Clancy's Signs & Graphics — Coombabah, QLD
+- website: http://www.clancyssigns.com
+- email: libby@clancyssigns.com (published on http://www.clancyssigns.com/contact.html)
+- trade: signwriter (race car and vehicle signage, Gold Coast)
+- score if built: 4
+- fails only: still trading — Active ABN 11 127 287 718 (business name Clancys Signs and Graphics, 4214 QLD, checked 2026-12-31) but no hours, dated reviews or posts found; site frozen at 2007
+- passes: Flash intro, © 2007, no viewport, no HTTPS, table layout and GIF-image menu; pages: about, services, products, gallery, clients, contact, request
+- found: 2026-12-31
+- decision: ?
+
 ### McCallum General Engineering — Cheltenham, VIC
 - website: https://www.mccallumgeneng.com.au
 - email: info@mccallumgeneng.com.au (published on https://www.mccallumgeneng.com.au/about-us.html and contact.html)
