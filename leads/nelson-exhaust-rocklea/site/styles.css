@@ -294,3 +294,17 @@ p { margin: 0 0 var(--s2); }
 @media (min-width: 900px) { .callbar { display: none; } }
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+
+/* fixes after first screenshots */
+.sec-head .tag, .tag { font-size: .86rem; color: var(--blue-ink); }
+.dark .tag, .on-dark .tag, .hero .tag, .page-hero .tag { color: #9fd3f2; }
+.tag b { white-space: nowrap; }
+.stats span { line-height: 1.4; display: block; margin-top: .25rem; }
+.split.center { align-items: center; }
+.cat-photo { margin: var(--s4) 0 0; max-width: 460px; }
+.cat-photo img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius); box-shadow: var(--shadow); }
+.cat-photo figcaption { font-size: .85rem; color: var(--steel-5); padding-top: .4rem; }
+@media (max-width: 899px) { .cat-photo { display: none; } }
+.row-img img.drawing { aspect-ratio: auto; object-fit: contain; max-width: 240px; margin-inline: auto; background: #fff; padding: 1rem; border: 1px solid var(--steel-2); }
+.photo-pair { max-width: 1040px; }
+@media (max-width: 899px) { .stats li:nth-child(2n) { border-right: 0; } .stats li:nth-child(n+3) { border-bottom: 0; } }
