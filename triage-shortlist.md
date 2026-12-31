@@ -3850,3 +3850,35 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: metalock@tpg.com.au (on https://metalockaustralia.com/contact.php)
 - YP: https://www.yellowpages.com.au/dandenong-south-vic/bpp/metalock-of-australia-pty-ltd-581694368 | phone (03) 9706 4100 | years 74 | hours: none on YP
 - search: welders:cranbourne-vic | swept 2026-12-31
+
+### Jiangsu Huajie Stainless Steel Products Co — Subiaco, WA 6008
+- status: to check
+- dated score: 7 (no viewport (not mobile), no © year, no https, table layout, font/center/frames)
+- site: http://www.jshjbxg.com/index.html
+- email: sales1@jshjbxg.com (on http://www.jshjbxg.com/index.html)
+- YP: https://www.yellowpages.com.au/subiaco-wa/bpp/jiangsu-huajie-stainless-steel-products-co-580807604 | phone (08) 9388 1193 | years ? | hours: none on YP
+- search: steel-fabricators:osborne-park-wa | swept 2026-12-31
+
+### Di Lena Metal Sales — Osborne Park, WA 6017
+- status: to check
+- dated score: 6 (no viewport (not mobile), no © year, no https, flash)
+- site: http://www.dilena.com.au
+- email: dilenam@bigpond.net.au (on http://www.dilena.com.au/contact.php)
+- YP: https://www.yellowpages.com.au/osborne-park-wa/bpp/di-lena-metal-sales-580917215 | phone (08) 9446 9444 | years ? | hours: none on YP
+- search: steel-fabricators:osborne-park-wa | swept 2026-12-31
+
+### Designed Building Systems — Fairfield, NSW 2165
+- status: to check
+- dated score: 4 (no viewport (not mobile), no © year, table layout)
+- site: https://www.designedbuildingsystems.com.au/
+- email: clinton@1dbs.com.au (on https://www.designedbuildingsystems.com.au/)
+- YP: https://www.yellowpages.com.au/fairfield-nsw/bpp/designed-building-systems-580526188 | phone (02) 9727 0566 | years 42 | hours: Mon - Fri 8:00 am - 5:00 pm
+- search: steel-fabricators:parramatta-nsw | swept 2026-12-31
+
+### PMR Australia — Clayfield, QLD 4011
+- status: to check
+- dated score: 4 (no viewport (not mobile), © 2025, no https, table layout)
+- site: http://www.pmraustralia.com.au
+- email: admin@pmraustralia.com.au (on http://www.pmraustralia.com.au)
+- YP: https://www.yellowpages.com.au/clayfield-qld/bpp/pmr-australia-580786765 | phone 1800 227 000 | years ? | hours: none on YP
+- search: steel-fabricators:woolloongabba-qld | swept 2026-12-31
