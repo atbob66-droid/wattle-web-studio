@@ -26,3 +26,5 @@ $299 + $29/month: an established workshop that will want hours, brands and photo
 - Their site names the trading company as "Blueclass Pty Ltd", but the ABN record shows Skyblue Ventures Pty Ltd. Neither name is on the new site, and no ABN is shown (they don't publish one).
 - Opening hours (Mon–Fri 8am–4pm) come from Yellow Pages, not their own site. Their site only says "24 hour, 7 days a week service".
 - Left out on purpose: their claim to be "the largest electric motor repair and sales company in South Australia", the dated solar products (235W panels) and the one-line News page.
+
+preview: https://royal-rewinds-kilburn--wattle-previews.netlify.app
