@@ -3884,7 +3884,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: steel-fabricators:woolloongabba-qld | swept 2026-12-31
 
 ### Solo Signs Pty Ltd — Essendon, VIC 3040
-- status: to check
+- status: rejected: no hours published and ABN match unconfirmed, so no 2 dated trading proofs
 - dated score: 3 (© 2018, no https)
 - site: http://www.solosigns.com.au
 - email: team@solosigns.com.au (on http://www.solosigns.com.au)
