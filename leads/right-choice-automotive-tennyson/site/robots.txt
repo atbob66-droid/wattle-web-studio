@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rightchoiceautomotive.com.au/sitemap.xml
