@@ -3724,7 +3724,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: welders:redcliffe-qld | swept 2026-12-31
 
 ### Royal Rewinds & Mechanical Engineering — Kilburn, SA 5084
-- status: to check
+- status: lead saved
 - dated score: 6 (no viewport (not mobile), no © year, table layout, font/center/frames)
 - site: https://www.royalrewinds.com.au
 - email: enquiries@royalrewinds.com.au (on https://www.royalrewinds.com.au)
