@@ -3852,7 +3852,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: welders:cranbourne-vic | swept 2026-12-31
 
 ### Jiangsu Huajie Stainless Steel Products Co — Subiaco, WA 6008
-- status: to check
+- status: rejected: overseas (Chinese) manufacturer
 - dated score: 7 (no viewport (not mobile), no © year, no https, table layout, font/center/frames)
 - site: http://www.jshjbxg.com/index.html
 - email: sales1@jshjbxg.com (on http://www.jshjbxg.com/index.html)
@@ -3860,7 +3860,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: steel-fabricators:osborne-park-wa | swept 2026-12-31
 
 ### Di Lena Metal Sales — Osborne Park, WA 6017
-- status: to check
+- status: rejected: no dated trading proof (ABN is a family trust, no hours published)
 - dated score: 6 (no viewport (not mobile), no © year, no https, flash)
 - site: http://www.dilena.com.au
 - email: dilenam@bigpond.net.au (on http://www.dilena.com.au/contact.php)
@@ -3868,7 +3868,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: steel-fabricators:osborne-park-wa | swept 2026-12-31
 
 ### Designed Building Systems — Fairfield, NSW 2165
-- status: to check
+- status: rejected: no verifiable ABN/dated trading proof; web agency maintained
 - dated score: 4 (no viewport (not mobile), no © year, table layout)
 - site: https://www.designedbuildingsystems.com.au/
 - email: clinton@1dbs.com.au (on https://www.designedbuildingsystems.com.au/)
@@ -3876,7 +3876,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: steel-fabricators:parramatta-nsw | swept 2026-12-31
 
 ### PMR Australia — Clayfield, QLD 4011
-- status: to check
+- status: rejected: national 1800 company, not a small local business
 - dated score: 4 (no viewport (not mobile), © 2025, no https, table layout)
 - site: http://www.pmraustralia.com.au
 - email: admin@pmraustralia.com.au (on http://www.pmraustralia.com.au)

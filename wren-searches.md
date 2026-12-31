@@ -247,10 +247,10 @@ Format: `- YYYY-MM-DD | trade | town | STATE | candidates checked | leads saved`
 - 2026-12-12 | triage sweep (40 pairs) | various | all | 111 sites checked | 0 leads saved
 - 2026-12-13 | triage sweep (40 pairs) | various | all | 152 sites checked | 0 leads saved
 - 2026-12-13 | triage sweep (40 pairs) | various | all | 93 sites checked | 0 leads saved
-- 2026-12-13 | triage sweep (40 pairs) | various | all | see triage-seen.csv | 0 leads saved yet
+- 2026-12-13 | triage sweep (40 pairs) | various | all | see triage-seen.csv | 0 leads saved
 - 2026-12-13 | triage sweep (40 pairs) | various | all | 68 sites checked | 0 leads saved
 - 2026-12-13 | triage sweep (40 pairs) | various | all | 34 sites checked | 0 leads saved
-- 2026-12-13 | triage sweep (40 pairs) | various | all | 45 sites checked | 0 leads saved yet
+- 2026-12-13 | triage sweep (40 pairs) | various | all | 45 sites checked | 0 leads saved
 - 2026-12-13 | triage sweep (40 pairs) | various | all | 19 sites checked | 0 leads saved
 - 2026-12-13 | triage sweep (40 pairs) | various | all | 74 sites checked | 0 leads saved
 - 2026-12-14 | triage sweep (40 pairs) | various | all | 76 sites checked | 0 leads saved
@@ -262,7 +262,7 @@ Format: `- YYYY-MM-DD | trade | town | STATE | candidates checked | leads saved`
 - 2026-12-14 | triage sweep (40 pairs) | various | all | 62 sites checked | 0 leads saved
 - 2026-12-14 | triage sweep (40 pairs) | various | all | 76 sites checked | 0 leads saved (3 shortlisted)
 - 2026-12-14 | triage sweep (40 pairs) | various | all | ~50 sites checked | 0 leads saved (1 shortlisted)
-- 2026-12-14 | triage sweep (40 pairs) | various | all | 49 sites checked | 0 leads saved yet
+- 2026-12-14 | triage sweep (40 pairs) | various | all | 49 sites checked | 0 leads saved
 - 2026-12-14 | triage sweep (40 pairs) | various | all | 73 sites checked | 0 leads saved
 - 2026-12-15 | triage sweep (40 pairs) | various | all | see triage-seen | 0 leads yet
 - 2026-12-15 | triage sweep (40 pairs) | various | all | see triage-seen | 0 leads saved
@@ -391,7 +391,7 @@ Format: `- YYYY-MM-DD | trade | town | STATE | candidates checked | leads saved`
 - 2026-12-29 | triage sweep (40 custom pairs) | various | all | 66 sites checked | 0 leads saved
 - 2026-12-29 | triage sweep (40 auto-picked, no YP listings) | various | all | 0 | 0
 - 2026-12-29 | triage sweep (40 auto-picked, no YP listings) | various | all | 1 | 0
-- 2026-12-29 | triage sweep (40 custom metro pairs) | various | all | 12 shortlisted | 0 leads saved yet
+- 2026-12-29 | triage sweep (40 custom metro pairs) | various | all | 12 shortlisted | 0 leads saved
 - 2026-12-29 | deep-checked 12 shortlist entries | 1 lead saved (Antic Cabinet Makers, Keysborough VIC), 2 near-misses
 - 2026-12-29 | triage sweep (40 pairs, auto no-website 6 listings; custom 40 outer-metro pairs) | various | all | 149 sites checked | 1 lead saved (Nouveau-Bisgrove Burwood), 10 shortlisted, 3 near-misses
 - 2026-12-29 | triage sweep (40 auto-picked, 9 new sites) | various | all | 9 | 0 leads saved
@@ -399,13 +399,13 @@ Format: `- YYYY-MM-DD | trade | town | STATE | candidates checked | leads saved`
 - 2026-12-30 | triage sweep (40 auto-picked, 3 new sites; custom 40 metro/regional pairs) | various | all | 175 | 0 leads saved, 1 shortlisted (rejected)
 - 2026-12-30 | triage sweeps (custom 40 + 40 pairs) | various | all | 101+~140 sites | 0 leads saved, 12 shortlisted, 1 near-miss (McCallum Cheltenham)
 - 2026-12-30 | triage sweeps (auto 40 pairs: 0 new sites; custom 40 pairs: 124 sites) | various | all | 124 | 0 leads saved, 2 shortlisted (both rejected)
-- 2026-12-30 | triage sweeps (auto 40: 0 new sites; custom 40 metro pairs) | various | all | 253 | 0 leads saved yet, 4 shortlisted
-- 2026-12-30 | triage sweep (40 pairs) | motor-mechanics/auto-electricians/panel-beaters | metro | 219 sites checked | 0 leads saved yet (6 shortlisted)
+- 2026-12-30 | triage sweeps (auto 40: 0 new sites; custom 40 metro pairs) | various | all | 253 | 0 leads saved, 4 shortlisted
+- 2026-12-30 | triage sweep (40 pairs) | motor-mechanics/auto-electricians/panel-beaters | metro | 219 sites checked | 0 leads saved (6 shortlisted)
 - 2026-12-30 | triage sweep (40 pairs, custom metro) | various | all | 110 sites checked | 0 leads saved
-- 2026-12-31 | triage sweep (38 custom metro pairs) | various | all | 46 sites checked | 0 leads saved yet
+- 2026-12-31 | triage sweep (38 custom metro pairs) | various | all | 46 sites checked | 0 leads saved
 - 2026-12-31 | triage sweep (37 custom metro pairs) | various | all | 37 sites checked | 1 shortlisted
 - 2026-12-31 | triage sweep (40 pairs) | various | all | 0 sites checked | 0 leads saved
 - 2026-12-31 | triage custom sweep (34 metro pairs) | various | all | see shortlist | 0 leads saved
 - 2026-12-31 | triage sweep (40 pairs, auto) | various | all | 0 sites checked | 0 leads saved
 - 2026-12-31 | triage custom sweep (32 metro pairs) | various | all | see shortlist | 0 leads saved
-- 2026-12-31 | triage sweep (40 pairs, custom metro) | various | all | 80 sites checked | 0 leads saved yet
+- 2026-12-31 | triage sweep (40 pairs, custom metro) | various | all | 80 sites checked | 0 leads saved
