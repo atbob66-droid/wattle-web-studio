@@ -3786,3 +3786,67 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: sales@vital-signs.com.au (on https://vital-signs.com.au/)
 - YP: https://www.yellowpages.com.au/redcliffe-qld/bpp/vital-signs-qld-580917323 | phone 1300 730 071 | years ? | hours: none on YP
 - search: signwriters:sandgate-qld | swept 2026-12-31
+
+### Clancys Signs — Coombabah, QLD 4216
+- status: to check
+- dated score: 12 (no viewport (not mobile), © 2007, no https, table layout, font/center/frames, flash)
+- site: http://www.clancyssigns.com
+- email: libby@clancyssigns.com (on http://www.clancyssigns.com)
+- YP: https://www.yellowpages.com.au/coombabah-qld/bpp/clancys-signs-580645438 | phone (07) 5574 5734 | years ? | hours: none on YP
+- search: signwriters:southport-qld | swept 2026-12-31
+
+### Andrew Bassett Fine Framing — Rozelle, NSW 2039
+- status: to check
+- dated score: 8 (no viewport (not mobile), © 2014, no https, table layout)
+- site: http://www.fineframing.com.au
+- email: andrewbassett@fineframing.com.au (on http://www.fineframing.com.au)
+- YP: https://www.yellowpages.com.au/rozelle-nsw/bpp/andrew-bassett-fine-framing-580413800 | phone (02) 9810 4767 | years 38 | hours: Mon - Fri 9:00 am - 5:00 pm; Sat 10:00 am - 2:00 pm; Sun Closed
+- search: picture-framers:hornsby-nsw | swept 2026-12-31
+
+### Wyong Tyre Battery & Mechanical — Wyong, NSW 2259
+- status: to check
+- dated score: 8 (no viewport (not mobile), no © year, table layout, font/center/frames, jquery 1.8, weebly)
+- site: https://wyongmechanic.com.au/index.html
+- email: info@wyongmechanic.com.au (on https://wyongmechanic.com.au/index.html)
+- YP: https://www.yellowpages.com.au/wyong-nsw/bpp/wyong-tyre-battery-mechanical-580285148?lid=1002195898203 | phone (02) 7272 4523 | years ? | hours: Mon - Fri 8:00 am - 5:00 pm; Sat - Sun Closed
+- search: motor-mechanics:wyong-nsw | swept 2026-12-31
+
+### Mobile Welders — Blacktown, NSW 2148
+- status: to check
+- dated score: 7 (no viewport (not mobile), no © year, no https, font/center/frames, jquery 1.4, gen: Created by BlueVoda Website builder http://www.bluevoda.com)
+- site: http://www.callahandy.com
+- email: kremna@gmail.com (on http://www.callahandy.com/contact-us-sydney-handyman.html)
+- YP: https://www.yellowpages.com.au/blacktown-nsw/bpp/mobile-welders-580398155 | phone 0412 700 698 | years ? | hours: none on YP
+- search: welders:blacktown-nsw | swept 2026-12-31
+
+### Budget Mobile Auto Electrics — cranbourne-vic
+- status: to check
+- dated score: 6 (no viewport (not mobile), © 2012)
+- site: https://www.bmautoelec.com.au/
+- email: enquiries@bmautoelec.com.au (on https://www.bmautoelec.com.au/)
+- YP: https://www.yellowpages.com.au/cranbourne-east-vic/bpp/budget-mobile-auto-electrics-580728596 | phone 0407 937 086 | years ? | hours: none on YP
+- search: auto-electricians:cranbourne-vic | swept 2026-12-31
+
+### Art @ Linx Gallery — werribee-vic
+- status: to check
+- dated score: 4 (no viewport (not mobile), © 2026, no https, jquery 1.5, few photos)
+- site: http://www.artatlinxgallery.com.au
+- email: michelina@artatlinxgallery.com.au (on http://www.artatlinxgallery.com.au/contact/)
+- YP: https://www.yellowpages.com.au/point-cook-vic/bpp/art-linx-gallery-580723745 | phone 0419 560 748 | years ? | hours: none on YP
+- search: picture-framers:werribee-vic | swept 2026-12-31
+
+### Cairns Instant Signs — logan-qld
+- status: to check
+- dated score: 4 (no viewport (not mobile), no © year, no https)
+- site: http://cairnsinstantsigns.com.au
+- email: helen@cairnsinstantsigns.com.au (on http://cairnsinstantsigns.com.au)
+- YP: https://www.yellowpages.com.au/mount-sheridan-qld/bpp/cairns-instant-signs-580288825?lid=1002195891814 | phone (07) 3743 2631 | years ? | hours: Mon - Fri 9:00 am - 4:30 pm; Sat - Sun Closed
+- search: engravers:logan-qld | swept 2026-12-31
+
+### Metalock Of Australia Pty Ltd — Dandenong South, VIC 3175
+- status: to check
+- dated score: 3 (no viewport (not mobile), © 2026, table layout)
+- site: https://metalockaustralia.com/
+- email: metalock@tpg.com.au (on https://metalockaustralia.com/contact.php)
+- YP: https://www.yellowpages.com.au/dandenong-south-vic/bpp/metalock-of-australia-pty-ltd-581694368 | phone (03) 9706 4100 | years 74 | hours: none on YP
+- search: welders:cranbourne-vic | swept 2026-12-31
