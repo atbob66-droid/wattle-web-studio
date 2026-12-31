@@ -8,6 +8,7 @@ DOMAIN = "https://rightchoiceautomotive.com.au/"
 PHONE = "(07) 3892 5659"
 TEL = "tel:+61738925659"
 EMAIL = "mechanic@rightchoiceautomotive.com.au"
+EMAILW = "mechanic@<wbr>rightchoiceautomotive.com.au"
 MAPS = "https://www.google.com/maps/search/?api=1&query=Right+Choice+Automotive+42+Walker+Street+Tennyson+QLD+4105"
 
 I = {
@@ -22,7 +23,7 @@ I = {
  "wheel": '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 8V3M8.5 14 4.5 17M15.5 14l4 3"/>',
  "steer": '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2"/><path d="M3.5 10h17M12 14v7"/>',
  "truck": '<path d="M2 6h11v10H2zM13 9h5l3 4v3h-8z"/><circle cx="6" cy="17.5" r="2"/><circle cx="17" cy="17.5" r="2"/>',
- "wrench": '<path d="M14.5 5.5a4 4 0 0 0 5 5L11 19a2.1 2.1 0 0 1-3-3l8.5-8.5a4 4 0 0 1-2-2z"/>',
+ "wrench": '<path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.9 7.9l-6.9 6.9a2.1 2.1 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.9-7.9z"/>',
  "drop": '<path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/>',
  "shield": '<path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/>',
  "users": '<circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0 1 12 0M16 5a3 3 0 0 1 0 6M21 20a5 5 0 0 0-4-5"/>',
@@ -67,7 +68,7 @@ def header(file):
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-head">
   <div class="wrap head-in">
-    <a class="logo" href="index.html"><img src="images/logo.png" alt="Right Choice Automotive, home" width="535" height="168"></a>
+    <a class="logo" href="index.html"><img src="images/logo.png" alt="Right Choice Automotive, home" width="535" height="168" fetchpriority="high"></a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav"><span class="bars" aria-hidden="true"></span>Menu</button>
     <nav id="site-nav" class="nav" aria-label="Main"><ul>{items}</ul></nav>
     <a class="btn btn-red head-call" href="{TEL}">{ic("phone")}<span>{PHONE}</span></a>
@@ -101,7 +102,7 @@ def footer():
     </div>
     <div>
       <h2 class="foot-h">Contact</h2>
-      <p><a href="{TEL}">{PHONE}</a><br><a href="mailto:{EMAIL}">{EMAIL}</a></p>
+      <p><a href="{TEL}">{PHONE}</a><br><a href="mailto:{EMAIL}">{EMAILW}</a></p>
       <p>Mon to Fri, 9am to 5pm</p>
     </div>
     <div>
@@ -232,7 +233,7 @@ index_body = f'''<section class="hero">
     <dl class="visit-card">
       <div><dt>{ic("pin")}Address</dt><dd>Unit 21 / 42 Walker Street<br>Tennyson QLD 4105</dd></div>
       <div><dt>{ic("phone")}Phone</dt><dd><a href="{TEL}">{PHONE}</a></dd></div>
-      <div><dt>{ic("mail")}Email</dt><dd><a href="mailto:{EMAIL}">{EMAIL}</a></dd></div>
+      <div><dt>{ic("mail")}Email</dt><dd><a href="mailto:{EMAIL}">{EMAILW}</a></dd></div>
       <div><dt>{ic("clock")}Hours</dt><dd>Monday to Friday, 9am to 5pm<br>Saturday and Sunday closed</dd></div>
     </dl>
   </div>
@@ -340,7 +341,7 @@ services_body = f'''<section class="page-hero">
     <div class="sec-head">
       {kicker(5, "Tyres")}
       <h2>A large range of tyres in stock.</h2>
-      <p>Fitted, balanced and aligned in the same visit. Fleet customers get wholesale tyre pricing.</p>
+      <p>We also do wheel alignments and balancing, and fleet customers get wholesale tyre pricing.</p>
     </div>
     <ul class="brands"><li>Bridgestone</li><li>Kumho</li><li>Nexen</li><li>Kenda</li><li>Nankang</li><li>Achilles</li><li>Federal</li><li>Hercules</li><li>Neuton</li></ul>
   </div>
@@ -394,13 +395,12 @@ servicing_body = f'''<section class="page-hero">
 <section class="section alt">
   <div class="wrap split split-even">
     <div>
-      {kicker(1, "Maintenance servicing")}
-      <h2>What our maintenance service includes.</h2>
-      {ticks(silver, "ticks ticks-2")}
+      {kicker(1, "Customer information")}
+      <h2>Extra work only ever goes ahead with your consent.</h2>
+      <p>Our inspection may show your vehicle needs extra work. We will give you a quotation for any additional work or parts that your vehicle needs, or that we suggest for safe and reliable motoring, and we only go ahead with your consent.</p>
     </div>
     <div class="panel-navy">
-      <h3>Customer information</h3>
-      <p>Our inspection may show your vehicle needs extra work. We will give you a quotation for any additional work or parts that your vehicle needs, or that we suggest for safe and reliable motoring, and we only go ahead with your consent.</p>
+      <h3>Good to know</h3>
       <p>Imported, commercial or diesel vehicles may cost more, and full synthetic oils incur a surcharge. We will let you know if this applies.</p>
     </div>
   </div>
@@ -425,7 +425,7 @@ fleet_body = f'''<section class="page-hero page-hero-navy">
   <div class="wrap">
     <p class="eyebrow">Fleet work &amp; servicing</p>
     <h1>Fleet accounts without the hassle.</h1>
-    <p class="lede">Cars, utes, vans and trucks, petrol and diesel, kept on the road by qualified technicians. Setting up an account is easy.</p>
+    <p class="lede">Cars and trucks, petrol and diesel, domestic, import and European, serviced by qualified technicians. Setting up an account is easy.</p>
     <div class="hero-btns"><a class="btn btn-yellow btn-lg" href="{TEL}">{ic("phone")}<span>Call {PHONE}</span></a><a class="btn btn-line btn-lg" href="mailto:{EMAIL}?subject=Fleet%20account">{ic("mail")}<span>Email about an account</span></a></div>
   </div>
 </section>
@@ -476,7 +476,7 @@ contact_body = f'''<section class="page-hero">
   <div class="wrap contact-in">
     <dl class="visit-card">
       <div><dt>{ic("phone")}Phone</dt><dd><a href="{TEL}">{PHONE}</a></dd></div>
-      <div><dt>{ic("mail")}Email</dt><dd><a href="mailto:{EMAIL}">{EMAIL}</a></dd></div>
+      <div><dt>{ic("mail")}Email</dt><dd><a href="mailto:{EMAIL}">{EMAILW}</a></dd></div>
       <div><dt>{ic("pin")}Workshop</dt><dd>Unit 21 / 42 Walker Street<br>Tennyson QLD 4105<br><a href="{MAPS}" rel="noopener">Get directions</a></dd></div>
       <div><dt>{ic("clock")}Hours</dt><dd><table class="hours"><tr><th scope="row">Mon to Fri</th><td>9am to 5pm</td></tr><tr><th scope="row">Sat &amp; Sun</th><td>Closed</td></tr></table></dd></div>
     </dl>

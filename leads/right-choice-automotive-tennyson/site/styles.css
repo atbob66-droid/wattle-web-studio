@@ -85,7 +85,7 @@ p{margin:0 0 var(--s2)}
 .check-panel::after{content:"";position:absolute;inset:auto 18px -10px 18px;height:10px;background:var(--navy);border-radius:0 0 var(--r) var(--r);opacity:.9}
 .check-card{background:#fff;border-radius:var(--r);padding:1.4rem 1.4rem 1.2rem;box-shadow:var(--shadow);border-top:6px solid var(--navy)}
 .check-top{display:flex;justify-content:space-between;align-items:center;gap:1rem;font-weight:600;font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;color:var(--slate);margin-bottom:.4rem}
-.stamp{font-family:var(--disp);font-style:italic;font-weight:700;letter-spacing:.02em;font-size:1rem;color:var(--red-d);border:2px solid var(--red);border-radius:6px;padding:.05rem .5rem;transform:rotate(-4deg);text-transform:uppercase}
+.stamp{font-family:var(--disp);font-style:italic;font-weight:700;letter-spacing:.02em;font-size:1rem;color:var(--red-d);border:2px solid var(--red);border-radius:6px;padding:.05rem .5rem;transform:rotate(-4deg);text-transform:uppercase;white-space:nowrap}
 .check-title{font-family:var(--disp);font-style:italic;font-weight:700;font-size:1.6rem;color:var(--navy-d);margin-bottom:.75rem;line-height:1.1}
 .check-list{list-style:none;margin:0 0 1rem;padding:0}
 .check-list li{display:flex;gap:.65rem;padding:.55rem 0;border-bottom:1px dashed var(--line)}
@@ -142,7 +142,7 @@ a.more-light:hover{color:#fff}
 .visit-card>div:last-child{border-bottom:0}
 .visit-card dt{display:flex;align-items:center;gap:.5rem;font-weight:600;font-size:.85rem;letter-spacing:.07em;text-transform:uppercase;color:var(--purple);margin-bottom:.25rem}
 .visit-card dt .i{color:var(--red)}
-.visit-card dd{margin:0;overflow-wrap:anywhere}
+.visit-card dd{margin:0;overflow-wrap:break-word}
 .hours{border-collapse:collapse}
 .hours th{text-align:left;font-weight:600;padding:.15rem 1.5rem .15rem 0}
 .hours td{padding:.15rem 0}
@@ -232,7 +232,7 @@ a.more-light:hover{color:#fff}
 .foot-in{display:grid;gap:var(--s4);grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
 .foot-name{font-family:var(--disp);font-style:italic;font-weight:700;font-size:1.5rem;color:#fff;line-height:1.1}
 .foot-h{font-family:var(--text);font-style:normal;font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;color:var(--yellow);margin-bottom:.6rem}
-.foot-in p{overflow-wrap:anywhere}
+.foot-in p{overflow-wrap:break-word}
 .foot-nav{list-style:none;margin:0;padding:0}
 .foot-nav li{padding:.15rem 0}
 .foot-nav a{display:inline-block;padding:.35rem 0;text-decoration:none}
