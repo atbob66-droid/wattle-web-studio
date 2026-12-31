@@ -3706,3 +3706,83 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: phil@advancedtuning.com.au (on https://www.advancedtuning.com.au/)
 - YP: https://www.yellowpages.com.au/berkeley-vale-nsw/bpp/advanced-tuning-service-centre-580275550 | phone (02) 4388 4099 | years ? | hours: Mon - Fri 8:00 am - 5:00 pm; Sat - Sun Closed
 - search: motor-mechanics:gosford-nsw | swept 2026-12-30
+
+### Athlon Plumbing & Gas Pty Ltd — Beckenham, WA 6107
+- status: to check
+- dated score: 6 (no viewport (not mobile), © 2026, no https, jquery 1.7, generator: WordPress 4.2.38)
+- site: http://athlonplumbing.com.au/
+- email: joe@athlonplumbing.com.au (on http://athlonplumbing.com.au/about-us/)
+- YP: https://www.yellowpages.com.au/beckenham-wa/bpp/athlon-plumbing-gas-pty-ltd-580745047 | phone (08) 9258 7160 | years ? | hours: none on YP
+- search: plumbers:welshpool-wa | swept 2026-12-31
+
+### Kassulke Welding Works — Lawnton, QLD 4501
+- status: to check
+- dated score: 6 (no viewport (not mobile), no © year, font/center/frames, jquery 1.12, few photos)
+- site: https://www.kassulkeweldingworks.com.au/
+- email: info@kweld.com.au (on https://www.kassulkeweldingworks.com.au/)
+- YP: https://www.yellowpages.com.au/lawnton-qld/bpp/kassulke-welding-works-580285995 | phone (07) 3205 1372 | years ? | hours: Mon - Thu 7:00 am - 4:00 pm; Fri 7:00 am - 1:00 pm; Sat - Sun Closed
+- search: welders:redcliffe-qld | swept 2026-12-31
+
+### Royal Rewinds & Mechanical Engineering — Kilburn, SA 5084
+- status: to check
+- dated score: 6 (no viewport (not mobile), no © year, table layout, font/center/frames)
+- site: https://www.royalrewinds.com.au
+- email: enquiries@royalrewinds.com.au (on https://www.royalrewinds.com.au)
+- YP: https://www.yellowpages.com.au/kilburn-sa/bpp/royal-rewinds-mechanical-engineering-579720007 | phone (08) 8341 0277 | years 36 | hours: Mon - Fri 8:00 am - 4:00 pm; Sat - Sun Closed
+- search: engineers:osborne-sa | swept 2026-12-31
+
+### Midland Truck and Bus Pty Ltd — Bridgewater, TAS 7030
+- status: to check
+- dated score: 5 (no viewport (not mobile), no © year, no https, table layout)
+- site: http://www.midlandtruckandbus.com.au
+- email: phildodge@midlandtruckandbus.com.au (on http://www.midlandtruckandbus.com.au)
+- YP: https://www.yellowpages.com.au/bridgewater-tas/bpp/midland-truck-and-bus-pty-ltd-580892713 | phone (03) 6263 4333 | years ? | hours: none on YP
+- search: engineers:kingston-tas | swept 2026-12-31
+
+### APW Electrical Pty — Rockingham, WA 6168
+- status: to check
+- dated score: 4 (© 2016, no https, gen: WordPress 7.1.5)
+- site: http://apwelectrical.com.au/
+- email: info@apwelectrical.com.au (on http://apwelectrical.com.au/)
+- YP: https://www.yellowpages.com.au/rockingham-wa/bpp/apw-electrical-pty-580133334 | phone 0421 482 284 | years 18 | hours: Mon - Fri 8:00 am - 4:00 pm; Sat - Sun Closed
+- search: electricians:welshpool-wa | swept 2026-12-31
+
+### Motorcycle Shed — Newtown, VIC 3220
+- status: to check
+- dated score: 4 (© 2016, no https, gen: Powered by LayerSlider 5.6.9 - Multi-Purpose, Responsive, Parallax, Mobile-Friendly Slider Plugin for WordPress.)
+- site: http://motorcycleshed.cc/
+- email: info@motorcycleshed.cc (on http://motorcycleshed.cc/)
+- YP: https://www.yellowpages.com.au/newtown-vic/bpp/motorcycle-shed-580281969 | phone (03) 5229 2663 | years ? | hours: Mon - Fri 8:30 am - 5:00 pm; Sat - Sun Closed
+- search: engineers:sunshine-vic | swept 2026-12-31
+
+### ASES — Minto, NSW 2566
+- status: to check
+- dated score: 3 (no viewport (not mobile), © 2026, no https, few photos)
+- site: http://www.ases.co
+- email: support@epicservices.com.au (on http://www.ases.co)
+- YP: https://www.yellowpages.com.au/minto-nsw/bpp/ases-580893739 | phone (02) 9933 4900 | years ? | hours: none on YP
+- search: engineers:campbelltown-nsw | swept 2026-12-31
+
+### Bob Jolly & Co — Wingfield, SA 5013
+- status: to check
+- dated score: 3 (© 2014, gen: Joomla! - Open Source Content Management)
+- site: https://www.bobjolly.com.au/
+- email: nigel@bobjolly.com.au (on https://www.bobjolly.com.au/)
+- YP: https://www.yellowpages.com.au/wingfield-sa/bpp/bob-jolly-co-579083232 | phone (08) 8268 3133 | years 47 | hours: Mon - Fri 7:30 am - 4:00 pm; Sat - Sun Open 24 Hours
+- search: engineers:osborne-sa | swept 2026-12-31
+
+### Cotek Electrical Services — Henderson, WA 6166
+- status: to check
+- dated score: 3 (no viewport (not mobile), © 2026, no https, gen: Joomla! - Open Source Content Management)
+- site: http://www.cotek.com.au
+- email: admin@cotek.com.au (on http://www.cotek.com.au)
+- YP: https://www.yellowpages.com.au/henderson-wa/bpp/cotek-electrical-services-580269546 | phone (08) 9437 1553 | years ? | hours: Mon - Fri 8:00 am - 5:00 pm; Sat - Sun Closed
+- search: electricians:welshpool-wa | swept 2026-12-31
+
+### Vital Signs QLD — Redcliffe, QLD 4020
+- status: to check
+- dated score: 3 (© 2014, gen: WordPress 5.8.20)
+- site: https://vital-signs.com.au/
+- email: sales@vital-signs.com.au (on https://vital-signs.com.au/)
+- YP: https://www.yellowpages.com.au/redcliffe-qld/bpp/vital-signs-qld-580917323 | phone 1300 730 071 | years ? | hours: none on YP
+- search: signwriters:sandgate-qld | swept 2026-12-31
