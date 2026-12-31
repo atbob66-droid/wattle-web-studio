@@ -3708,7 +3708,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: motor-mechanics:gosford-nsw | swept 2026-12-30
 
 ### Athlon Plumbing & Gas Pty Ltd — Beckenham, WA 6107
-- status: to check
+- status: rejected: no ABN match or published hours (no trading proof)
 - dated score: 6 (no viewport (not mobile), © 2026, no https, jquery 1.7, generator: WordPress 4.2.38)
 - site: http://athlonplumbing.com.au/
 - email: joe@athlonplumbing.com.au (on http://athlonplumbing.com.au/about-us/)
@@ -3716,7 +3716,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: plumbers:welshpool-wa | swept 2026-12-31
 
 ### Kassulke Welding Works — Lawnton, QLD 4501
-- status: to check
+- status: rejected: JS-built page with almost no text content
 - dated score: 6 (no viewport (not mobile), no © year, font/center/frames, jquery 1.12, few photos)
 - site: https://www.kassulkeweldingworks.com.au/
 - email: info@kweld.com.au (on https://www.kassulkeweldingworks.com.au/)
@@ -3732,7 +3732,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: engineers:osborne-sa | swept 2026-12-31
 
 ### Midland Truck and Bus Pty Ltd — Bridgewater, TAS 7030
-- status: to check
+- status: rejected: one-page site, too thin for a multi-page build
 - dated score: 5 (no viewport (not mobile), no © year, no https, table layout)
 - site: http://www.midlandtruckandbus.com.au
 - email: phildodge@midlandtruckandbus.com.au (on http://www.midlandtruckandbus.com.au)
@@ -3740,7 +3740,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: engineers:kingston-tas | swept 2026-12-31
 
 ### APW Electrical Pty — Rockingham, WA 6168
-- status: to check
+- status: rejected: site blocks automated access (Mod_Security)
 - dated score: 4 (© 2016, no https, gen: WordPress 7.1.5)
 - site: http://apwelectrical.com.au/
 - email: info@apwelectrical.com.au (on http://apwelectrical.com.au/)
@@ -3748,7 +3748,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: electricians:welshpool-wa | swept 2026-12-31
 
 ### Motorcycle Shed — Newtown, VIC 3220
-- status: to check
+- status: rejected: responsive, decent design
 - dated score: 4 (© 2016, no https, gen: Powered by LayerSlider 5.6.9 - Multi-Purpose, Responsive, Parallax, Mobile-Friendly Slider Plugin for WordPress.)
 - site: http://motorcycleshed.cc/
 - email: info@motorcycleshed.cc (on http://motorcycleshed.cc/)
@@ -3756,7 +3756,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: engineers:sunshine-vic | swept 2026-12-31
 
 ### ASES — Minto, NSW 2566
-- status: to check
+- status: rejected: email is on a different company domain; not deep-checked
 - dated score: 3 (no viewport (not mobile), © 2026, no https, few photos)
 - site: http://www.ases.co
 - email: support@epicservices.com.au (on http://www.ases.co)
@@ -3764,7 +3764,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: engineers:campbelltown-nsw | swept 2026-12-31
 
 ### Bob Jolly & Co — Wingfield, SA 5013
-- status: to check
+- status: rejected: responsive, reasonably current copy
 - dated score: 3 (© 2014, gen: Joomla! - Open Source Content Management)
 - site: https://www.bobjolly.com.au/
 - email: nigel@bobjolly.com.au (on https://www.bobjolly.com.au/)
@@ -3772,7 +3772,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: engineers:osborne-sa | swept 2026-12-31
 
 ### Cotek Electrical Services — Henderson, WA 6166
-- status: to check
+- status: rejected: responsive template, not dated enough
 - dated score: 3 (no viewport (not mobile), © 2026, no https, gen: Joomla! - Open Source Content Management)
 - site: http://www.cotek.com.au
 - email: admin@cotek.com.au (on http://www.cotek.com.au)
@@ -3780,7 +3780,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: electricians:welshpool-wa | swept 2026-12-31
 
 ### Vital Signs QLD — Redcliffe, QLD 4020
-- status: to check
+- status: rejected: responsive WordPress site, modern enough
 - dated score: 3 (© 2014, gen: WordPress 5.8.20)
 - site: https://vital-signs.com.au/
 - email: sales@vital-signs.com.au (on https://vital-signs.com.au/)
