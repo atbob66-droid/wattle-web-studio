@@ -1,0 +1,398 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Nelson Exhaust - Serving the Diesel Powered Industry - Aluminised mufflers and accessories including chrome stacks, heat shields, clamps, flex, tube, high performance residential silencers from brands including Caterpillar, Hitachi, Komatsu, Kobelco, Steiger, John Deere, and Case.</title>
+<META NAME="DESCRIPTION" CONTENT="Aluminised mufflers and accessories including chrome stacks, heat shields, clamps, flex, tube, high performance residential silencers from brands including Caterpillar, Hitachi, Komatsu, Kobelco, Steiger, John Deere, and Case.">
+<META NAME="KEYWORDS" CONTENT="Aluminised mufflers, chrome stacks, heat shields, clamps, flex, tube, high performance residential silencers, Caterpillar, Hitachi, Komatsu, Kobelco, Steiger, John Deere, Case, ">
+<META NAME="OWNER" CONTENT="Nelson Exhaust">
+<META NAME="AUTHOR" CONTENT="Design Easy Pty Ltd">
+<META HTTP-EQUIV="CHARSET" CONTENT="ISO-8859-1">
+<META HTTP-EQUIV="CONTENT-LANGUAGE" CONTENT="English">
+<META HTTP-EQUIV="VW96.OBJECT TYPE" CONTENT="Homepage">
+<META NAME="RATING" CONTENT="General">
+<META NAME="ROBOTS" CONTENT="index,follow">
+<META NAME="REVISIT-AFTER" CONTENT="2 weeks">
+<script type="text/JavaScript">
+<!--
+function MM_preloadImages() { //v3.0
+  var d=document; if(d.images){ if(!d.MM_p) d.MM_p=new Array();
+    var i,j=d.MM_p.length,a=MM_preloadImages.arguments; for(i=0; i<a.length; i++)
+    if (a[i].indexOf("#")!=0){ d.MM_p[j]=new Image; d.MM_p[j++].src=a[i];}}
+}
+
+function MM_swapImgRestore() { //v3.0
+  var i,x,a=document.MM_sr; for(i=0;a&&i<a.length&&(x=a[i])&&x.oSrc;i++) x.src=x.oSrc;
+}
+
+function MM_findObj(n, d) { //v4.01
+  var p,i,x;  if(!d) d=document; if((p=n.indexOf("?"))>0&&parent.frames.length) {
+    d=parent.frames[n.substring(p+1)].document; n=n.substring(0,p);}
+  if(!(x=d[n])&&d.all) x=d.all[n]; for (i=0;!x&&i<d.forms.length;i++) x=d.forms[i][n];
+  for(i=0;!x&&d.layers&&i<d.layers.length;i++) x=MM_findObj(n,d.layers[i].document);
+  if(!x && d.getElementById) x=d.getElementById(n); return x;
+}
+
+function MM_swapImage() { //v3.0
+  var i,j=0,x,a=MM_swapImage.arguments; document.MM_sr=new Array; for(i=0;i<(a.length-2);i+=3)
+   if ((x=MM_findObj(a[i]))!=null){document.MM_sr[j++]=x; if(!x.oSrc) x.oSrc=x.src; x.src=a[i+2];}
+}
+//-->
+</script>
+<script type="text/javascript">
+      
+/***********************************************
+* Ultimate Fade-In Slideshow (v1.51): © Dynamic Drive (http://www.dynamicdrive.com)
+* This notice MUST stay intact for legal use
+* Visit http://www.dynamicdrive.com/ for this script and 100s more.
+***********************************************/
+ 
+var fadeimages=new Array()
+//SET IMAGE PATHS. Extend or contract array as needed
+fadeimages[0]=["images/flash_01.jpg", "", ""]
+fadeimages[1]=["images/flash_02.jpg", "", ""]
+
+var fadebgcolor="white"
+
+////NO need to edit beyond here/////////////
+ 
+var fadearray=new Array() //array to cache fadeshow instances
+var fadeclear=new Array() //array to cache corresponding clearinterval pointers
+ 
+var dom=(document.getElementById) //modern dom browsers
+var iebrowser=document.all
+ 
+function fadeshow(theimages, fadewidth, fadeheight, borderwidth, delay, pause, displayorder){
+this.pausecheck=pause
+this.mouseovercheck=0
+this.delay=delay
+this.degree=10 //initial opacity degree (10%)
+this.curimageindex=0
+this.nextimageindex=1
+fadearray[fadearray.length]=this
+this.slideshowid=fadearray.length-1
+this.canvasbase="canvas"+this.slideshowid
+this.curcanvas=this.canvasbase+"_0"
+if (typeof displayorder!="undefined")
+theimages.sort(function() {return 0.5 - Math.random();}) //thanks to Mike (aka Mwinter) :)
+this.theimages=theimages
+this.imageborder=parseInt(borderwidth)
+this.postimages=new Array() //preload images
+for (p=0;p<theimages.length;p++){
+this.postimages[p]=new Image()
+this.postimages[p].src=theimages[p][0]
+}
+ 
+var fadewidth=fadewidth+this.imageborder*2
+var fadeheight=fadeheight+this.imageborder*2
+ 
+if (iebrowser&&dom||dom) //if IE5+ or modern browsers (ie: Firefox)
+document.write('<div id="master'+this.slideshowid+'" style="position:relative;width:'+fadewidth+'px;height:'+fadeheight+'px;overflow:hidden;"><div id="'+this.canvasbase+'_0" style="position:absolute;width:'+fadewidth+'px;height:'+fadeheight+'px;top:0;left:0;filter:progid:DXImageTransform.Microsoft.alpha(opacity=10);opacity:0.1;-moz-opacity:0.1;-khtml-opacity:0.1;background-color:'+fadebgcolor+'"></div><div id="'+this.canvasbase+'_1" style="position:absolute;width:'+fadewidth+'px;height:'+fadeheight+'px;top:0;left:0;filter:progid:DXImageTransform.Microsoft.alpha(opacity=10);opacity:0.1;-moz-opacity:0.1;-khtml-opacity:0.1;background-color:'+fadebgcolor+'"></div></div>')
+else
+document.write('<div><img name="defaultslide'+this.slideshowid+'" src="'+this.postimages[0].src+'"></div>')
+ 
+if (iebrowser&&dom||dom) //if IE5+ or modern browsers such as Firefox
+this.startit()
+else{
+this.curimageindex++
+setInterval("fadearray["+this.slideshowid+"].rotateimage()", this.delay)
+}
+}
+
+function fadepic(obj){
+if (obj.degree<100){
+obj.degree+=10
+if (obj.tempobj.filters&&obj.tempobj.filters[0]){
+if (typeof obj.tempobj.filters[0].opacity=="number") //if IE6+
+obj.tempobj.filters[0].opacity=obj.degree
+else //else if IE5.5-
+obj.tempobj.style.filter="alpha(opacity="+obj.degree+")"
+}
+else if (obj.tempobj.style.MozOpacity)
+obj.tempobj.style.MozOpacity=obj.degree/101
+else if (obj.tempobj.style.KhtmlOpacity)
+obj.tempobj.style.KhtmlOpacity=obj.degree/100
+else if (obj.tempobj.style.opacity&&!obj.tempobj.filters)
+obj.tempobj.style.opacity=obj.degree/101
+}
+else{
+clearInterval(fadeclear[obj.slideshowid])
+obj.nextcanvas=(obj.curcanvas==obj.canvasbase+"_0")? obj.canvasbase+"_0" : obj.canvasbase+"_1"
+obj.tempobj=iebrowser? iebrowser[obj.nextcanvas] : document.getElementById(obj.nextcanvas)
+obj.populateslide(obj.tempobj, obj.nextimageindex)
+obj.nextimageindex=(obj.nextimageindex<obj.postimages.length-1)? obj.nextimageindex+1 : 0
+setTimeout("fadearray["+obj.slideshowid+"].rotateimage()", obj.delay)
+}
+}
+ 
+fadeshow.prototype.populateslide=function(picobj, picindex){
+var slideHTML=""
+if (this.theimages[picindex][1]!="") //if associated link exists for image
+slideHTML='<a href="'+this.theimages[picindex][1]+'" target="'+this.theimages[picindex][2]+'">'
+slideHTML+='<img src="'+this.postimages[picindex].src+'" border="'+this.imageborder+'px">'
+if (this.theimages[picindex][1]!="") //if associated link exists for image
+slideHTML+='</a>'
+picobj.innerHTML=slideHTML
+}
+ 
+ 
+fadeshow.prototype.rotateimage=function(){
+if (this.pausecheck==1) //if pause onMouseover enabled, cache object
+var cacheobj=this
+if (this.mouseovercheck==1)
+setTimeout(function(){cacheobj.rotateimage()}, 100)
+else if (iebrowser&&dom||dom){
+this.resetit()
+var crossobj=this.tempobj=iebrowser? iebrowser[this.curcanvas] : document.getElementById(this.curcanvas)
+crossobj.style.zIndex++
+fadeclear[this.slideshowid]=setInterval("fadepic(fadearray["+this.slideshowid+"])",50)
+this.curcanvas=(this.curcanvas==this.canvasbase+"_0")? this.canvasbase+"_1" : this.canvasbase+"_0"
+}
+else{
+var ns4imgobj=document.images['defaultslide'+this.slideshowid]
+ns4imgobj.src=this.postimages[this.curimageindex].src
+}
+this.curimageindex=(this.curimageindex<this.postimages.length-1)? this.curimageindex+1 : 0
+}
+ 
+fadeshow.prototype.resetit=function(){
+this.degree=10
+var crossobj=iebrowser? iebrowser[this.curcanvas] : document.getElementById(this.curcanvas)
+if (crossobj.filters&&crossobj.filters[0]){
+if (typeof crossobj.filters[0].opacity=="number") //if IE6+
+crossobj.filters(0).opacity=this.degree
+else //else if IE5.5-
+crossobj.style.filter="alpha(opacity="+this.degree+")"
+}
+else if (crossobj.style.MozOpacity)
+crossobj.style.MozOpacity=this.degree/101
+else if (crossobj.style.KhtmlOpacity)
+crossobj.style.KhtmlOpacity=this.degree/100
+else if (crossobj.style.opacity&&!crossobj.filters)
+crossobj.style.opacity=this.degree/101
+}
+ 
+ 
+fadeshow.prototype.startit=function(){
+var crossobj=iebrowser? iebrowser[this.curcanvas] : document.getElementById(this.curcanvas)
+this.populateslide(crossobj, this.curimageindex)
+if (this.pausecheck==1){ //IF SLIDESHOW SHOULD PAUSE ONMOUSEOVER
+var cacheobj=this
+var crossobjcontainer=iebrowser? iebrowser["master"+this.slideshowid] : document.getElementById("master"+this.slideshowid)
+crossobjcontainer.onmouseover=function(){cacheobj.mouseovercheck=1}
+crossobjcontainer.onmouseout=function(){cacheobj.mouseovercheck=0}
+}
+this.rotateimage()
+}
+
+</script>
+<style type="text/css">
+body {
+	background-image: url(images/bg.jpg);
+	background-color: #003663;
+	background-repeat: repeat-x;
+	margin-left: 0px;
+	margin-top: 0px;
+	margin-right: 0px;
+	margin-bottom: 0px;
+}
+body,td,th {
+	font-family: Tahoma, Geneva, sans-serif;
+	color: #000;
+	font-size: 12px;
+}
+.nav {
+	background:url(images/nav_bg.jpg) top repeat-x;
+	color:#222;
+	cursor:pointer;
+	text-decoration:none;
+}
+.nav a {
+	color:#222;
+	text-decoration:none;
+}
+.footer {
+	color:#222;
+	text-decoration:none;
+}
+.footer a {
+	color:#222;
+	cursor:pointer;
+	text-decoration:none;
+}
+#Layer1 {
+	position:absolute;
+	left:222px;
+	top:230px;
+	width:100%;
+	height:120px;
+	z-index:101;
+	background: #d2d2d2;
+}
+
+td.popup {
+_behavior:url(iehoverfix.htc);
+}
+
+td.popup div.cont {
+position:relative;
+_z-index:1;
+width:100%;
+}
+td.popup div.popupmenu {
+display:none;
+	background: #d2d2d2;
+}
+
+td.popup:hover div.popupmenu {
+display:block;
+position:absolute;
+left:0px;
+z-index:10;
+width:100%;
+top:12px;
+
+}
+
+td.popup2 {
+_behavior:url(iehoverfix.htc);
+}
+
+td.popup2 div.cont2 {
+position:relative;
+_z-index:1;
+width:100%;
+}
+td.popup2 div.popupmenu2 {
+display:none;
+	background: #d2d2d2;
+  margin: -6px 6px 6px -6px;
+}
+
+td.popup2:hover div.popupmenu2 {
+display:block;
+position:absolute;
+left:198px;
+z-index:10;
+width:100%;
+top:0px;
+
+}
+.popupmenu a {
+	display: block;
+	width:90%;
+	float: left;
+	font-size: 12px;
+	padding: 5px;
+	font-weight:normal;
+	color: #333;
+	text-align: left;
+	text-decoration: none;
+	background: #d2d2d2;
+	border-bottom:1px solid #989898;
+	border-left:1px solid #989898;
+	border-right:1px solid #989898;
+	}
+.popupmenu a:hover {
+	color:#333;
+	background: #a9a9a9;
+	}
+.popupmenu2 a {
+	display: block;
+	width: 100%;
+	float: left;
+	font-size: 11px;
+	padding: 5px;
+	color: #ffffff;
+	text-align: left;
+	text-decoration: none;
+	background: #FFF;
+	}
+.popupmenu2 a:hover {
+	background: #FFF;
+	}
+</style>
+</head>
+
+<body>
+<table width="1040" border="0" align="center" cellpadding="0" cellspacing="0">
+  <tr>
+  <td width="4"><img src="images/header_left.jpg" width="4" height="121" /></td>
+    <td width="1032"><img src="images/header_01.jpg" width="1032" height="121" /></td>
+    <td width="4"><img src="images/header_right.jpg" width="4" height="121" /></td>
+  </tr>
+  </table>
+<table width="1040" border="0" align="center" cellpadding="0" cellspacing="0">
+  <tr>
+    <td><table width="1040" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td width="4"><img src="images/nav_left_left.jpg" width="4" height="40" /></td>
+        <td width="13"><img src="images/nav_left.jpg" width="13" height="40" /></td>
+        <td align="center" valign="middle" class="nav popup" onclick="document.location.href='index.php'"><a href="index.php">Home</a></td>
+        <td width="3"><img src="images/nav_div.jpg" width="3" height="40" /></td>
+        <td align="center" valign="middle" class="nav popup" onclick="document.location.href='products.php'"><a href="products.php">Products</a><div class="cont" style="z-index:101;"><div class="popupmenu" style="z-index:101;"><a href="products.php?pag_id=59">Adaptors</a><a href="products.php?pag_id=50">Aftermarket Mufflers</a><a href="products.php?pag_id=47">Air Compressor</a><a href="products.php?pag_id=67">Air Intake - Rubberware</a><a href="products.php?pag_id=84">Beaded Coupler</a><a href="products.php?pag_id=81">Bellows</a><a href="products.php?pag_id=55">Bends</a><a href="products.php?pag_id=80">Braided Flex Joints</a><a href="products.php?pag_id=72">Clamp Kits</a><a href="products.php?pag_id=56">Clamps</a><a href="products.php?pag_id=69">Cones</a><a href="products.php?pag_id=61">Connectors</a><a href="products.php?pag_id=57">Couplers</a><a href="products.php?pag_id=68">Donuts</a><a href="products.php?pag_id=37">Exhaust Gas Purifier</a><a href="products.php?pag_id=44">Exhaust Lagging</a><a href="products.php?pag_id=41">Flame Proof Tanker Kits</a><a href="products.php?pag_id=64">Flanges</a><a href="products.php?pag_id=58">Lip Flanges</a><a href="products.php?pag_id=65">Miscellaneous</a><a href="products.php?pag_id=62">Mounting Brackets</a><a href="products.php?pag_id=70">Mufflers</a><a href="products.php?pag_id=66">Pre Cleaners</a><a href="products.php?pag_id=88">Raincaps</a><a href="products.php?pag_id=49">Repairs</a><a href="products.php?pag_id=51">Residential Silencers</a><a href="products.php?pag_id=63">Spark Arrestors</a><a href="products.php?pag_id=46">Thermo Blankets</a><a href="products.php?pag_id=53">Truck Exhaust Products</a><a href="products.php?pag_id=79">Western Star</a><a href="products.php?pag_id=60">Y Junction</a></div></div></td>
+                <td width="3"><img src="images/nav_div.jpg" width="3" height="40" /></td>
+        <td align="center" valign="middle" class="nav popup" onclick="document.location.href='expertise.php'"><a href="expertise.php">Expertise</a></td>
+<td width="3"><img src="images/nav_div.jpg" width="3" height="40" /></td>
+        <td align="center" valign="middle" class="nav popup" onclick="document.location.href='exhaustalogue.php'"><a href="exhaustalogue.php">Exhaust-a-Logue</a><div class="cont" style="z-index:101;"><div class="popupmenu" style="z-index:101;"><a href="exhaustalogue.php?pag_id=54">Nelson Exhaust Catalogue</a><a href="exhaustalogue.php?pag_id=92">Neverblue Stacks</a><a href="exhaustalogue.php?pag_id=75">Silencers</a></div></div></td>
+        <td width="3"><img src="images/nav_div.jpg" width="3" height="40" /></td>
+        <td align="center" valign="middle" class="nav popup" onclick="document.location.href='specials.php'"><a href="specials.php">Specials</a></td>
+        <td width="3"><img src="images/nav_div.jpg" width="3" height="40" /></td>
+        <td align="center" valign="middle" class="nav popup" onclick="document.location.href='gallery.php?level=collection&id=34'"><a href="gallery.php?level=collection&id=34">Photo Gallery</a></td>
+        <td width="3"><img src="images/nav_div.jpg" width="3" height="40" /></td>
+        <td align="center" valign="middle" class="nav popup" onclick="document.location.href='contact.php'"><a href="contact.php">Contact us</a></td>
+        <td width="12"><img src="images/nav_right.jpg" width="12" height="40" /></td>
+        <td width="4"><img src="images/nav_right_right.jpg" width="4" height="40" /></td>
+      </tr>
+    </table></td>
+  </tr>
+  </table>
+  <table width="1032" border="0" align="center" cellpadding="0" cellspacing="0">
+  <tr>
+    <td></td>
+  </tr>
+
+
+
+
+
+
+
+
+
+
+
+  <tr>
+    <td><img src="buttons1.php?str=Residential Silencers" width="1032" height="41" /></td>
+  </tr>
+  <tr>
+    <td style="background:url(images/body_bg.jpg) top repeat-y;" height="300" valign="top" align="left"><div style="padding-left:15px; padding-right:15px;"><p>&nbsp;</p>
+
+<p align="left"><img alt="webcritsilen_400" src="/images/cms/webcritsilen_400.jpg" style="width: 280px; height: 194px; margin: 10px; float: left;" title="webcritsilen_400" />&nbsp; &nbsp;<font size="5"><strong>* INDUSTRIAL</strong></font><font size="5"><strong>&nbsp;</strong></font></p>
+
+<p align="left"><font size="5"><strong>&nbsp; * RESIDENTIAL</strong></font></p>
+
+<p align="left"><font size="5"><strong>&nbsp; * CRITICAL RESIDENTIAL</strong></font></p>
+
+<p>&nbsp;</p>
+
+<p>&nbsp;</p>
+
+<p><strong><font size="5">For Gensets, Pumpsets &amp; Marine Applications</font></strong></p>
+
+<p align="center"><strong><font size="5">where noise restraints are critical.</font></strong></p>
+
+<p>&nbsp;</p>
+
+<p>&nbsp;</p>
+
+<p align="center"><img alt="web_crit_sil_400" src="/images/cms/web_crit_sil_400.jpg" style="border-width: 2px; border-style: solid; margin: 10px 5px; width: 234px; height: 332px;" title="web_crit_sil_400" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <img align="top" alt="web_croppipe_bellows" src="/images/cms/web_croppipe_bellows.jpg" style="WIDTH: 263px; HEIGHT: 272px" title="web_croppipe_bellows" />&nbsp;&nbsp;&nbsp; <img align="top" alt="manufacturing_apr09_001crop_400" src="/images/cms/manufacturing_apr09_001crop_400.jpg" style="width: 285px; height: 356px; border-width: 2px; border-style: solid; margin: 5px;" title="manufacturing_apr09_001crop_400" /></p>
+</div></td>
+  </tr>
+
+  <tr>
+    <td style="background:url(images/footer_01.jpg) top no-repeat; width:1032px; height:35px;" align="center" valign="middle" class="footer"><a href="index.php">Home</a> | <a href="products.php">Products</a> | <a href="exhaustalogue.php">Exhaust-a-Logue</a> | <a href="expertise.php">Expertise</a> | <a href="specials.php">Specials</a> | <a href="gallery.php?level=collection&id=34">Photo Gallery</a> | <a href="contact.php">Contact us</a> | <a href="disclaimers.php">Disclaimers</a></td>
+  </tr>
+</table><br />
+</body>
+</html>
