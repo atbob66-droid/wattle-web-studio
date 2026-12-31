@@ -3796,7 +3796,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: signwriters:southport-qld | swept 2026-12-31
 
 ### Andrew Bassett Fine Framing — Rozelle, NSW 2039
-- status: to check
+- status: lead saved
 - dated score: 8 (no viewport (not mobile), © 2014, no https, table layout)
 - site: http://www.fineframing.com.au
 - email: andrewbassett@fineframing.com.au (on http://www.fineframing.com.au)
