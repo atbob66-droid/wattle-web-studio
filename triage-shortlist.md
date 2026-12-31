@@ -3890,3 +3890,11 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: team@solosigns.com.au (on http://www.solosigns.com.au)
 - YP: https://www.yellowpages.com.au/essendon-vic/bpp/solo-signs-pty-ltd-580684091 | phone 0418 386 777 | years 46 | hours: none on YP
 - search: signwriters:broadmeadows-vic | swept 2026-12-31
+
+### Vital Signs Pty Ltd — Brunswick East, VIC 3057
+- status: rejected: duplicate of earlier rejection (responsive WordPress, modern enough)
+- dated score: 3 (© 2015, gen: WordPress 6.0.19)
+- site: https://vitalsigns.com.au/
+- email: grant@vitalsigns.com.au (on https://vitalsigns.com.au/)
+- YP: https://www.yellowpages.com.au/brunswick-east-vic/bpp/vital-signs-pty-ltd-580888284 | phone (03) 9380 5400 | years ? | hours: Mon - Fri 8:00 am - 5:00 pm
+- search: signwriters:northcote-vic | swept 2026-12-31
