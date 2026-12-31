@@ -3882,3 +3882,11 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: admin@pmraustralia.com.au (on http://www.pmraustralia.com.au)
 - YP: https://www.yellowpages.com.au/clayfield-qld/bpp/pmr-australia-580786765 | phone 1800 227 000 | years ? | hours: none on YP
 - search: steel-fabricators:woolloongabba-qld | swept 2026-12-31
+
+### Solo Signs Pty Ltd — Essendon, VIC 3040
+- status: to check
+- dated score: 3 (© 2018, no https)
+- site: http://www.solosigns.com.au
+- email: team@solosigns.com.au (on http://www.solosigns.com.au)
+- YP: https://www.yellowpages.com.au/essendon-vic/bpp/solo-signs-pty-ltd-580684091 | phone 0418 386 777 | years 46 | hours: none on YP
+- search: signwriters:broadmeadows-vic | swept 2026-12-31
