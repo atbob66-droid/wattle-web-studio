@@ -3898,3 +3898,11 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: grant@vitalsigns.com.au (on https://vitalsigns.com.au/)
 - YP: https://www.yellowpages.com.au/brunswick-east-vic/bpp/vital-signs-pty-ltd-580888284 | phone (03) 9380 5400 | years ? | hours: Mon - Fri 8:00 am - 5:00 pm
 - search: signwriters:northcote-vic | swept 2026-12-31
+
+### Designer Chair Covers Pty Ltd — Gregory Hills, NSW 2557
+- status: to check
+- dated score: 3 (© 2017, jquery 1.11)
+- site: https://www.designerchaircovers.com.au/
+- email: sales@designerchaircovers.com.au (on https://www.designerchaircovers.com.au/)
+- YP: https://www.yellowpages.com.au/gregory-hills-nsw/bpp/designer-chair-covers-pty-ltd-580271842 | phone (02) 9729 3644 | years 27 | hours: Mon - Fri 9:00 am - 4:00 pm; Sat - Sun Closed
+- search: picture-framing:newtown-nsw | swept 2027-01-01
