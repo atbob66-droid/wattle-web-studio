@@ -1,8 +1,8 @@
-**Today's safe sending number (2026-12-31): 2 new emails (halved after bounces) — week 3 of warm-up; 17 pitch + 20 follow-up drafts waiting, 0 sent since 12-16. Promo $50 setup ENDS TODAY 31 Dec (Sydney); from 1 Jan agents revert to $299 wording.**
+**Today's safe sending number (2027-01-01): 2 new emails (halved after bounces) — week 3 of warm-up; 19 pitch + 20 follow-up drafts waiting, 0 sent since 12-16. Promo ended 31 Dec: drafts use $299 + $29/month wording.**
 # TODO — things only Robert can do
 Tick a box (`[x]`) when done; agents read this file. Newest items at the top.
 
-- [ ] Near misses to review: 39 (open near-misses.md on GitHub, branch main, and set decision: build or no) (draft made)
+- [ ] Near misses to review: 51 (open near-misses.md on GitHub, branch main, and set decision: build or no) (draft made)
 
 - [ ] Top Dogs of Somerville pitch: sent OK to andrea@somervilletopdogs.com.au but their domain forwards to a dead address (clareoc@bigpond.com bounce). Andrea may never have seen it. Nothing to do unless you want to phone them. No re-send. (draft made)
 **Sites per day:** (filled in after the first few days of runs)
