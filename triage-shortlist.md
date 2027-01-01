@@ -3908,7 +3908,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: picture-framing:newtown-nsw | swept 2027-01-01
 
 ### Walsh Auto Electrics — midland-wa
-- status: to check
+- status: lead saved
 - dated score: 6 (no viewport (not mobile), no © year, no https, font/center/frames)
 - site: http://www.walshautoelectrics.com.au
 - email: info@walshautoelectrics.com.au (on http://www.walshautoelectrics.com.au)
