@@ -26,3 +26,5 @@ $299 + $29/month: a busy workshop with a 20-year-old site is unlikely to want to
 
 ## Ask them for
 - Logo file; photos of the factory floor, racks, tanks and finished jobs (larger than 375px); current sample swatches photographed.
+
+preview: https://anodizers-mortdale--wattle-previews.netlify.app
