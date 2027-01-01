@@ -1,0 +1,30 @@
+- status: drafted
+- to: info@walshautoelectrics.com.au
+- drafted: 2027-01-01
+- draft id: r-5463009576022862586
+- subject: We built Walsh Auto Electrics a new website (free to look at)
+- sent: (filled in when Robert sends it)
+- follow-up: (date drafted / sent)
+
+Hi there,
+
+I came across Walsh Auto Electrics' website and built you a complete new one, using your own details and photos. You can have a look here:
+https://walsh-auto-electrics-bellevue--wattle-previews.netlify.app
+
+It's a private preview, not your official site, and it's hidden from Google.
+
+A few things it does better:
+- It works properly on phones (your current site has no mobile layout), with a big Call button and a sticky Call bar.
+- Your number and 24/7 breakdown service are the first thing people see.
+- Your email is shown plainly, plus a simple enquiry form, and auto air conditioning gets its own page.
+
+It's ready to go live on your own web address. It's yours for $499 one-off, or $299 upfront plus $29 a month and we'll host it and make small updates for you.
+
+No obligation at all, and I'm happy to make changes first. Just reply with any questions.
+
+If you'd rather not hear from us, just reply 'no thanks' and we won't contact you again.
+
+Robert
+Wattle Web Studio
+Friendly, affordable new websites for Australian small businesses
+wattlewebstudio.com

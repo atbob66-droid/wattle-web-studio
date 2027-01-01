@@ -1,4 +1,4 @@
-**Today's safe sending number (2027-01-01): 2 new emails (halved after bounces) — week 3 of warm-up; 19 pitch + 20 follow-up drafts waiting, 0 sent since 12-16. Promo ended 31 Dec: drafts use $299 + $29/month wording.**
+**Today's safe sending number (2027-01-01): 2 new emails (halved after bounces) — week 3 of warm-up; 20 pitch + 20 follow-up drafts waiting, 0 sent since 12-16. Promo ended 31 Dec: drafts use $299 + $29/month wording.**
 # TODO — things only Robert can do
 Tick a box (`[x]`) when done; agents read this file. Newest items at the top.
 
