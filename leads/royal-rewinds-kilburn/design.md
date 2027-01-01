@@ -16,6 +16,7 @@ $299 + $29/month: an established workshop that will want hours, brands and photo
 
 ## Self-review (1–5 after fixes)
 - first impression 4, phone first screen 5, typography 5, photos 4, rhythm 4, distinctive 4, better than current 5
+- Polish 2027-01-01: on tablet/desktop the home service cards showed 300px photos stretched to ~400px (soft); they are now horizontal cards in 2 columns with a sharp 190px photo, even row heights. Photos now 4.
 - Fix made: on phones the service cards were stretching 300px photos to full width (soft), so they now use a side-thumbnail layout.
 - Lighthouse (phone, site/): performance 99–100, accessibility 100, best practices 100, SEO 100
 
@@ -28,3 +29,4 @@ $299 + $29/month: an established workshop that will want hours, brands and photo
 - Left out on purpose: their claim to be "the largest electric motor repair and sales company in South Australia", the dated solar products (235W panels) and the one-line News page.
 
 preview: https://royal-rewinds-kilburn--wattle-previews.netlify.app
+polished: 2027-01-01 (Lighthouse phone: perf 98–100 / a11y 100 / bp 100 / seo 100)
