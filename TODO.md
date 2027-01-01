@@ -21,3 +21,4 @@ Tick a box (`[x]`) when done; agents read this file. Newest items at the top.
 - [x] Gmail attached to the Ola routine, signed in as robert@wattlewebstudio.com (2026-12-04).
 - [x] Repository attached to all three routines (2026-12-04).
 - [x] Domain email records: SPF, DKIM, DMARC all in place (2026-12-04).
+- [ ] URGENT: Google Workspace payment for wattlewebstudio.com declined 2027-01-01 (card ending 4327): update billing in Google Admin (draft made)
