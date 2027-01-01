@@ -18,6 +18,7 @@ $299 + $29/month (promo: $50 setup until 31 December): an established workshop t
 - first impression 4, phone first screen 5, typography 5, photos 4, rhythm 5, distinctive 5, better than current 5
 - Lighthouse (phone, site/): performance 97–99, accessibility 100, best practices 100, SEO 100 (all 5 main pages)
 - Fixed after the first look: dovetail strips above dark sections were invisible; the phone call bar wrapped onto two lines; a weak workshop photo crop; oversized eyebrows on inner page heads; contrast on the oxblood CTA and the dark steps section; dropped one font weight (225 KB → 128 KB).
+- Polish 2027-01-01: on phones the four "What we make" cards are now compact side-by-side rows (photo left, text right) instead of four tall stacked photos, so their small photos are no longer blown up and the home page is ~1,900px shorter; footer year updated to 2027.
 
 ## Robert, please check
 - Their photos are small (640px gallery, 1000×427 slides), so they're shown framed rather than full-width; new higher-resolution photos would lift the site.
@@ -32,3 +33,4 @@ $299 + $29/month (promo: $50 setup until 31 December): an established workshop t
 - Any laundry or dressing-room photos (they mention both, but there are none in the gallery)
 
 preview: https://antic-cabinet-makers-keysborough--wattle-previews.netlify.app
+polished: 2027-01-01 (Lighthouse phone: perf 97–99 / a11y 100 / bp 100 / seo 100)

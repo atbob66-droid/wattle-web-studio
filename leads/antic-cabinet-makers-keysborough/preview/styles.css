@@ -145,7 +145,7 @@ p{margin:0 0 var(--s2)}
 .more{margin-top:auto;display:inline-flex;align-items:center;gap:.35rem;color:var(--ox);font-weight:600;font-size:.97rem}
 .card:hover .more{text-decoration:underline}
 @media (max-width:1040px){.cards{grid-template-columns:repeat(2,1fr)}}
-@media (max-width:540px){.cards{grid-template-columns:1fr}}
+@media (max-width:540px){.cards{grid-template-columns:1fr;gap:var(--s2)}.card{flex-direction:row;align-items:stretch}.card img{width:38%;flex:0 0 38%;aspect-ratio:auto;height:auto;min-height:100%}.card-body{padding:.9rem 1rem 1rem}.card p{font-size:.95rem;margin-bottom:.5rem}}
 
 /* framed photo */
 .frame{margin:0;position:relative}
