@@ -419,3 +419,5 @@ Format: `- YYYY-MM-DD | trade | town | STATE | candidates checked | leads saved`
 - 2027-01-01 | triage sweep (20 metro pairs, custom) | upholsterers/signwriters/framers/cabinet-makers/mechanics/auto-electricians | WA/QLD/SA | 5 sites checked | 1 lead saved
 - 2027-01-01 | triage sweep (40 pairs) | various | metro | 41 sites checked | 0 leads saved
 - 2027-01-01 | triage sweep (40 pairs) | various | metro | 24 sites checked | 0 leads saved
+- 2027-01-02 | triage sweep (40 pairs) | various | regional auto | 8 listings, 0 sites | 0 leads saved
+- 2027-01-02 | triage sweep (40 custom metro pairs) | various | metro | 9 shortlisted | see log

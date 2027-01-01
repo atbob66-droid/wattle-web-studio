@@ -3930,3 +3930,75 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: info@versatilespecialists.com (on http://www.versatilespecialists.com)
 - YP: https://www.yellowpages.com.au/logan-reserve-qld/bpp/versa-tile-specialists-581303248 | phone 0410 548 226 | years 9 | hours: Mon - Sat 7:00 am - 5:00 pm; Sun Closed
 - search: engravers:browns-plains-qld | swept 2027-01-01
+
+### Joondalup Mowers & Machinery — Joondalup, WA 6027
+- status: to check
+- dated score: 6 (no viewport (not mobile), © 2019, no https)
+- site: http://www.joondalupmowers.com.au
+- email: oondalupmm@iinet.net.au (on http://www.joondalupmowers.com.au)
+- YP: https://www.yellowpages.com.au/joondalup-wa/bpp/joondalup-mowers-machinery-580619580 | phone (08) 9300 3360 | years ? | hours: none on YP
+- search: lawn-mower-repairs:canning-vale-wa | swept 2027-01-01
+
+### Steelwise Pty Ltd — Seddon, VIC 3011
+- status: to check
+- dated score: 6 (no viewport (not mobile), no © year, table layout, font/center/frames, few photos)
+- site: https://www.steelwise.com.au/
+- email: pcharlwood@steelwise.com.au (on https://www.steelwise.com.au/)
+- YP: https://www.yellowpages.com.au/seddon-vic/bpp/steelwise-pty-ltd-580430228 | phone 0416 180 137 | years 37 | hours: Sat 10:30 am - 2:30 pm; Sun Closed
+- search: welders:sunshine-vic | swept 2027-01-01
+
+### Anodizers & Electroplaters Pty Ltd — Mortdale, NSW 2223
+- status: to check
+- dated score: 5 (no viewport (not mobile), no © year, no https, table layout)
+- site: http://www.anodizers.com
+- email: admin@anodizers.com (on http://www.anodizers.com/contact.htm)
+- YP: https://www.yellowpages.com.au/mortdale-nsw/bpp/anodizers-electroplaters-pty-ltd-580542964 | phone (02) 9533 2333 | years 69 | hours: Mon - Thu 7:00 am - 4:00 pm; Fri - Sun Closed
+- search: electroplaters:gosford-nsw | swept 2027-01-01
+
+### Shutters and Blinds Solutions — Beaconsfield, NSW 2015
+- status: to check
+- dated score: 5 (© 2018, no https, generator: WordPress 4.4.33)
+- site: http://shuttersandblindssolutions.com.au/
+- email: sales@shuttersandblindssolutions.com.au (on http://shuttersandblindssolutions.com.au/)
+- YP: https://www.yellowpages.com.au/beaconsfield-nsw/bpp/shutters-and-blinds-solutions-580730615 | phone 0412 970 190 | years 17 | hours: Mon - Fri 9:00 am - 4:30 pm; Sat 9:30 am - 3:00 pm
+- search: curtains:blacktown-nsw | swept 2027-01-01
+
+### Trash & Treasure Australia Pty. Ltd. — Dandenong South, VIC 3175
+- status: to check
+- dated score: 5 (© 2015, font/center/frames)
+- site: https://www.trashandtreasure.com.au/
+- email: info@trashandtreasure.com.au (on https://www.trashandtreasure.com.au/contact-us.php)
+- YP: https://www.yellowpages.com.au/dandenong-south-vic/bpp/trash-treasure-australia-pty-ltd-580543791 | phone (03) 9791 2992 | years 60 | hours: none on YP
+- search: bakeries:dandenong-vic | swept 2027-01-01
+
+### Everton Engineering Pty Ltd — Brendale, QLD 4500
+- status: to check
+- dated score: 4 (© 2021, no https, font/center/frames)
+- site: http://www.evertonengineering.com.au
+- email: admin@evertonengineering.com.au (on http://www.evertonengineering.com.au)
+- YP: https://www.yellowpages.com.au/brendale-qld/bpp/everton-engineering-pty-ltd-580451351 | phone (07) 3889 6544 | years ? | hours: Mon - Fri 7:00 am - 5:00 pm
+- search: engineers:caboolture-qld | swept 2027-01-01
+
+### www.BuddhaShop.com.au — Albury, NSW 2640
+- status: to check
+- dated score: 4 (no © year, table layout, font/center/frames, jquery 1.11, gen: ShopFactory V12 www.shopfactory.com)
+- site: https://www.buddhashop.com.au/
+- email: gaz.buddhashopaus@gmail.com (on https://www.buddhashop.com.au/contents/en-us/contactus.html)
+- YP: https://www.yellowpages.com.au/albury-nsw/bpp/www-buddhashop-com-au-580802552 | phone 0427 271 114 | years ? | hours: none on YP
+- search: curtains:albury-nsw | swept 2027-01-01
+
+### Budget Screens, Blinds & Awnings — Jimboomba, QLD 4280
+- status: to check
+- dated score: 3 (© 2014)
+- site: https://www.budgetblinds.com.au
+- email: sales@budgetblinds.com.au (on https://www.budgetblinds.com.au/contact-us/)
+- YP: https://www.yellowpages.com.au/jimboomba-qld/bpp/budget-screens-blinds-awnings-580289547 | phone (07) 5543 1490 | years 20 | hours: Mon - Fri 7:30 am - 3:30 pm; Sat - Sun Closed
+- search: curtains:springwood-qld | swept 2027-01-01
+
+### Truyard Australia — Osborne Park, WA 6017
+- status: to check
+- dated score: 3 (© 2015, gen: WordPress 7.2)
+- site: https://truyard.com.au/
+- email: sales@truyard.com.au (on https://truyard.com.au/)
+- YP: https://www.yellowpages.com.au/osborne-park-wa/bpp/truyard-australia-582220187 | phone (08) 9451 3679 | years ? | hours: none on YP
+- search: lawn-mower-repairs:canning-vale-wa | swept 2027-01-01
