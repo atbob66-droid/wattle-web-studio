@@ -3914,3 +3914,11 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: info@walshautoelectrics.com.au (on http://www.walshautoelectrics.com.au)
 - YP: https://www.yellowpages.com.au/bellevue-wa/bpp/walsh-auto-electrics-580414708 | phone 0439 989 766 | years 20 | hours: Mon - Fri 8:00 am - 4:00 pm; Sun Closed
 - search: auto-electricians:midland-wa | swept 2027-01-01
+
+### Mr. Locksmiths — Narwee, NSW 2209
+- status: to check
+- dated score: 7 (no viewport (not mobile), © 2013, no https)
+- site: http://www.mrlocksmiths.com.au
+- email: mrlocksmith@optusnet.com.au (on http://www.mrlocksmiths.com.au)
+- YP: https://www.yellowpages.com.au/narwee-nsw/bpp/mr-locksmiths-580692775 | phone 0411 542 773 | years ? | hours: none on YP
+- search: locksmiths:revesby-nsw | swept 2027-01-01
