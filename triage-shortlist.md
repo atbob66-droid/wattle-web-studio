@@ -3948,7 +3948,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: welders:sunshine-vic | swept 2027-01-01
 
 ### Anodizers & Electroplaters Pty Ltd — Mortdale, NSW 2223
-- status: to check
+- status: lead saved
 - dated score: 5 (no viewport (not mobile), no © year, no https, table layout)
 - site: http://www.anodizers.com
 - email: admin@anodizers.com (on http://www.anodizers.com/contact.htm)
