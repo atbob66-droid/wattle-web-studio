@@ -3940,7 +3940,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: lawn-mower-repairs:canning-vale-wa | swept 2027-01-01
 
 ### Steelwise Pty Ltd — Seddon, VIC 3011
-- status: to check
+- status: rejected: one-page site, not enough content for a multi-page build
 - dated score: 6 (no viewport (not mobile), no © year, table layout, font/center/frames, few photos)
 - site: https://www.steelwise.com.au/
 - email: pcharlwood@steelwise.com.au (on https://www.steelwise.com.au/)
@@ -3956,7 +3956,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: electroplaters:gosford-nsw | swept 2027-01-01
 
 ### Shutters and Blinds Solutions — Beaconsfield, NSW 2015
-- status: to check
+- status: rejected: no confirmable ABN, no hours on site, one trading proof
 - dated score: 5 (© 2018, no https, generator: WordPress 4.4.33)
 - site: http://shuttersandblindssolutions.com.au/
 - email: sales@shuttersandblindssolutions.com.au (on http://shuttersandblindssolutions.com.au/)
@@ -3964,7 +3964,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: curtains:blacktown-nsw | swept 2027-01-01
 
 ### Trash & Treasure Australia Pty. Ltd. — Dandenong South, VIC 3175
-- status: to check
+- status: rejected: market operator, multi-site, not a fit
 - dated score: 5 (© 2015, font/center/frames)
 - site: https://www.trashandtreasure.com.au/
 - email: info@trashandtreasure.com.au (on https://www.trashandtreasure.com.au/contact-us.php)
@@ -3972,7 +3972,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: bakeries:dandenong-vic | swept 2027-01-01
 
 ### Everton Engineering Pty Ltd — Brendale, QLD 4500
-- status: to check
+- status: rejected: site blocks automated access
 - dated score: 4 (© 2021, no https, font/center/frames)
 - site: http://www.evertonengineering.com.au
 - email: admin@evertonengineering.com.au (on http://www.evertonengineering.com.au)
@@ -3980,7 +3980,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: engineers:caboolture-qld | swept 2027-01-01
 
 ### www.BuddhaShop.com.au — Albury, NSW 2640
-- status: to check
+- status: rejected: online shop, not a fit
 - dated score: 4 (no © year, table layout, font/center/frames, jquery 1.11, gen: ShopFactory V12 www.shopfactory.com)
 - site: https://www.buddhashop.com.au/
 - email: gaz.buddhashopaus@gmail.com (on https://www.buddhashop.com.au/contents/en-us/contactus.html)
@@ -3988,7 +3988,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: curtains:albury-nsw | swept 2027-01-01
 
 ### Budget Screens, Blinds & Awnings — Jimboomba, QLD 4280
-- status: to check
+- status: rejected: responsive theme, possible franchise brand
 - dated score: 3 (© 2014)
 - site: https://www.budgetblinds.com.au
 - email: sales@budgetblinds.com.au (on https://www.budgetblinds.com.au/contact-us/)
@@ -3996,7 +3996,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: curtains:springwood-qld | swept 2027-01-01
 
 ### Truyard Australia — Osborne Park, WA 6017
-- status: to check
+- status: rejected: looks modern, reseller
 - dated score: 3 (© 2015, gen: WordPress 7.2)
 - site: https://truyard.com.au/
 - email: sales@truyard.com.au (on https://truyard.com.au/)
