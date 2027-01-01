@@ -3916,9 +3916,17 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: auto-electricians:midland-wa | swept 2027-01-01
 
 ### Mr. Locksmiths — Narwee, NSW 2209
-- status: to check
+- status: rejected: no dated trading proof (no hours published, ABN match ambiguous, copyright 2013)
 - dated score: 7 (no viewport (not mobile), © 2013, no https)
 - site: http://www.mrlocksmiths.com.au
 - email: mrlocksmith@optusnet.com.au (on http://www.mrlocksmiths.com.au)
 - YP: https://www.yellowpages.com.au/narwee-nsw/bpp/mr-locksmiths-580692775 | phone 0411 542 773 | years ? | hours: none on YP
 - search: locksmiths:revesby-nsw | swept 2027-01-01
+
+### Versa-Tile Specialists — Logan Reserve, QLD 4133
+- status: to check
+- dated score: 3 (© 2019, no https)
+- site: http://www.versatilespecialists.com
+- email: info@versatilespecialists.com (on http://www.versatilespecialists.com)
+- YP: https://www.yellowpages.com.au/logan-reserve-qld/bpp/versa-tile-specialists-581303248 | phone 0410 548 226 | years 9 | hours: Mon - Sat 7:00 am - 5:00 pm; Sun Closed
+- search: engravers:browns-plains-qld | swept 2027-01-01
