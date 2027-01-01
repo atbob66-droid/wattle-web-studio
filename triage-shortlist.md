@@ -3924,7 +3924,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: locksmiths:revesby-nsw | swept 2027-01-01
 
 ### Versa-Tile Specialists — Logan Reserve, QLD 4133
-- status: to check
+- status: rejected: site rebuilt recently (responsive, April 2026 build), single-page, not dated
 - dated score: 3 (© 2019, no https)
 - site: http://www.versatilespecialists.com
 - email: info@versatilespecialists.com (on http://www.versatilespecialists.com)
