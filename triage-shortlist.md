@@ -4004,7 +4004,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: lawn-mower-repairs:canning-vale-wa | swept 2027-01-01
 
 ### GSD Engineers Pty Ltd — Nerang, QLD 4211
-- status: to check
+- status: rejected: site blocks automated access (mod_security), cannot verify
 - dated score: 7 (no viewport (not mobile), © 2013, no https, few photos)
 - site: http://www.gsdengineers.com.au/index.html
 - email: info@gsdengineers.com.au (on http://www.gsdengineers.com.au/index.html)
@@ -4012,7 +4012,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: engineers:capalaba-qld | swept 2027-01-01
 
 ### West-Side Automatics — osborne-park-wa
-- status: to check
+- status: rejected: ABN 43 727 591 731 (VD & KOT Sajich, WA 6020) not confirmable as West-Side; only one dated trading proof
 - dated score: 6 (no viewport (not mobile), no © year, no https, flash)
 - site: http://www.westsideautomatics.com.au
 - email: westside999@bigpond.com (on http://www.westsideautomatics.com.au)
@@ -4020,7 +4020,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: motor-mechanics:osborne-park-wa | swept 2027-01-01
 
 ### Endless Belt Wollongong — Wollongong, NSW 2500
-- status: to check
+- status: rejected: part of multi-branch Endless Belt group; site blocks automated access
 - dated score: 4 (no viewport (not mobile), no © year, no https, gen: WordPress 5.1.19)
 - site: http://endlessbelt.com.au/
 - email: info@endlessbelt.com.au (on http://endlessbelt.com.au/)
