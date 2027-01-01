@@ -3932,7 +3932,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: engravers:browns-plains-qld | swept 2027-01-01
 
 ### Joondalup Mowers & Machinery — Joondalup, WA 6027
-- status: to check
+- status: lead saved
 - dated score: 6 (no viewport (not mobile), © 2019, no https)
 - site: http://www.joondalupmowers.com.au
 - email: oondalupmm@iinet.net.au (on http://www.joondalupmowers.com.au)
