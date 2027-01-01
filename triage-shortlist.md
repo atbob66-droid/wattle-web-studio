@@ -4002,3 +4002,27 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: sales@truyard.com.au (on https://truyard.com.au/)
 - YP: https://www.yellowpages.com.au/osborne-park-wa/bpp/truyard-australia-582220187 | phone (08) 9451 3679 | years ? | hours: none on YP
 - search: lawn-mower-repairs:canning-vale-wa | swept 2027-01-01
+
+### GSD Engineers Pty Ltd — Nerang, QLD 4211
+- status: to check
+- dated score: 7 (no viewport (not mobile), © 2013, no https, few photos)
+- site: http://www.gsdengineers.com.au/index.html
+- email: info@gsdengineers.com.au (on http://www.gsdengineers.com.au/index.html)
+- YP: https://www.yellowpages.com.au/nerang-qld/bpp/gsd-engineers-pty-ltd-579083879 | phone 0497 839 711 | years 14 | hours: Mon - Fri 8:00 am - 5:00 pm; Sat 9:00 am - 3:00 pm; Sun Closed
+- search: engineers:capalaba-qld | swept 2027-01-01
+
+### West-Side Automatics — osborne-park-wa
+- status: to check
+- dated score: 6 (no viewport (not mobile), no © year, no https, flash)
+- site: http://www.westsideautomatics.com.au
+- email: westside999@bigpond.com (on http://www.westsideautomatics.com.au)
+- YP: https://www.yellowpages.com.au/osborne-park-wa/bpp/west-side-automatics-580488657 | phone 0418 907 577 | years 48 | hours: Mon - Fri 8:00 am - 5:00 pm
+- search: motor-mechanics:osborne-park-wa | swept 2027-01-01
+
+### Endless Belt Wollongong — Wollongong, NSW 2500
+- status: to check
+- dated score: 4 (no viewport (not mobile), no © year, no https, gen: WordPress 5.1.19)
+- site: http://endlessbelt.com.au/
+- email: info@endlessbelt.com.au (on http://endlessbelt.com.au/)
+- YP: https://www.yellowpages.com.au/wollongong-nsw/bpp/endless-belt-wollongong-580886273 | phone (02) 4225 7200 | years 45 | hours: Mon - Fri 7:00 am - 3:30 pm; Sat - Sun Closed
+- search: engineers:wollongong-nsw | swept 2027-01-01
