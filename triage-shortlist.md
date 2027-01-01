@@ -3906,3 +3906,11 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: sales@designerchaircovers.com.au (on https://www.designerchaircovers.com.au/)
 - YP: https://www.yellowpages.com.au/gregory-hills-nsw/bpp/designer-chair-covers-pty-ltd-580271842 | phone (02) 9729 3644 | years 27 | hours: Mon - Fri 9:00 am - 4:00 pm; Sat - Sun Closed
 - search: picture-framing:newtown-nsw | swept 2027-01-01
+
+### Walsh Auto Electrics — midland-wa
+- status: to check
+- dated score: 6 (no viewport (not mobile), no © year, no https, font/center/frames)
+- site: http://www.walshautoelectrics.com.au
+- email: info@walshautoelectrics.com.au (on http://www.walshautoelectrics.com.au)
+- YP: https://www.yellowpages.com.au/bellevue-wa/bpp/walsh-auto-electrics-580414708 | phone 0439 989 766 | years 20 | hours: Mon - Fri 8:00 am - 4:00 pm; Sun Closed
+- search: auto-electricians:midland-wa | swept 2027-01-01
