@@ -3900,7 +3900,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: signwriters:northcote-vic | swept 2026-12-31
 
 ### Designer Chair Covers Pty Ltd — Gregory Hills, NSW 2557
-- status: to check
+- status: rejected: ABN not confirmable (35 ambiguous ABR matches, none on site), only one trading proof (YP hours); large warehouse business
 - dated score: 3 (© 2017, jquery 1.11)
 - site: https://www.designerchaircovers.com.au/
 - email: sales@designerchaircovers.com.au (on https://www.designerchaircovers.com.au/)
