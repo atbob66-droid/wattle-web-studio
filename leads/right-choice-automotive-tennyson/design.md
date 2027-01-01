@@ -12,7 +12,7 @@
 - Their real logo, cleaned off its yellow box, and their own words throughout (tidied, nothing invented).
 
 ## Suggested offer
-$299 + $29/month (currently $50 setup until 31 December): a busy family workshop that won't want to manage hosting, and hours/packages will need small updates.
+$299 + $29/month: a busy family workshop that won't want to manage hosting, and hours/packages will need small updates.
 
 ## Self-review (1–5 after fixes)
 - first impression 4, phone first screen 5, typography 5, photos 4 (no usable photos of their own; designed typographically with the real logo, no stock), rhythm 4, distinctive 5, better than current 5
@@ -27,4 +27,5 @@ $299 + $29/month (currently $50 setup until 31 December): a busy family workshop
 - Their RWC page says both "on-site" certificates and "our fully qualified mechanics will come to you" (page title "Same Day Mobile RWC"); both kept. Worth confirming mobile RWCs are still offered.
 - Packages have no prices on their site, so none are shown.
 
+polished: 2027-01-01 (Lighthouse phone: perf 99–100 / a11y 100 / bp 100 / seo 100) — phone service cards as compact icon rows (home page ~1,150px shorter), footer © 2027
 preview: https://right-choice-automotive-tennyson--wattle-previews.netlify.app
