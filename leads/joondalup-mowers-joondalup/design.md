@@ -19,6 +19,7 @@ $299 + $29/month: a small family shop with no web person; they'd want hours, bra
 - Photos stay at 3: their site only has three tiny photos (showroom 440×252, shopfronts 250×250), so they're used framed at moderate size and the design leans on type, colour and the stripe detail. New photos would lift it most.
 - Fixes after first screenshots: removed the ABN from the footer (it's from the ABR, not published on their site); removed two lines on the Services page that went beyond their own wording; tightened "More about us" spacing.
 - Lighthouse (phone, site/): performance 98–99, accessibility 100, best practices 100, SEO 100
+- Polish 2027-01-02: phone service list as compact icon rows, shorter hero bottom; About photos now a consistent square pair side by side on phones (shopfront no longer a lone small thumbnail), shown at native size on desktop so nothing is upscaled.
 
 ## Ask them for
 - 6–10 current photos: the Royce Court shopfront, the showroom, the workshop, Mat at work, restored machines (they had a "Scott Bonnar Restoration Pics" page that no longer works)
@@ -33,3 +34,4 @@ $299 + $29/month: a small family shop with no web person; they'd want hours, bra
 - Canonical domain set to https://www.joondalupmowers.com.au (their site is http only today).
 
 preview: https://joondalup-mowers-joondalup--wattle-previews.netlify.app
+polished: 2027-01-02 (Lighthouse phone: perf 98 / a11y 100 / bp 100 / seo 100)

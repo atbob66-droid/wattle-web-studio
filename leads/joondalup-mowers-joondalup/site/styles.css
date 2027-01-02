@@ -214,3 +214,23 @@ input:focus,select:focus,textarea:focus{border-color:var(--ink);outline:3px soli
 
 .center{text-align:center}
 .mt{margin-top:var(--s4)}
+
+/* polish 2027-01-02: tighter phone layout, consistent photo pair */
+.photo-pair img{aspect-ratio:1/1;object-fit:cover}
+@media (min-width:900px){.photo-pair figure:first-child img{aspect-ratio:440/252}.photo-pair figure:last-child{max-width:266px}}
+@media (max-width:899px){
+  .photo-pair{grid-template-columns:1fr 1fr;gap:var(--s2)}
+  .photo-pair figure{padding:6px}
+  .photo-pair img{max-width:250px;width:100%}
+}
+@media (max-width:599px){
+  .hero{padding-bottom:var(--s5)}
+  .hero-actions{display:grid;grid-template-columns:1fr;gap:.6rem}
+  .hero-actions .btn{width:100%}
+  .rows .row{grid-template-columns:40px 1fr;gap:.2rem .9rem;padding:var(--s3) 0}
+  .rows .row .ico{width:40px;height:40px;border-radius:10px}
+  .rows .row .ico svg{width:20px;height:20px}
+  .rows .row h3{font-size:1.15rem;margin-bottom:.25rem}
+  .rows .row p{font-size:1rem;line-height:1.55}
+  .section-head{margin-bottom:var(--s4)}
+}
