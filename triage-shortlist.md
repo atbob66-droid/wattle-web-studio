@@ -4108,7 +4108,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: tilers:nundah-qld | swept 2027-01-02
 
 ### MC Pro Plastering — Rhodes, NSW 2138
-- status: to check
+- status: rejected: no dated trading proof (ABN postcode 2075 vs Rhodes 2138, no hours, no site ABN)
 - dated score: 5 (© 2015, font/center/frames, gen: WordPress 7.2)
 - site: https://www.mcproplastering.com.au/
 - email: info@mcproplastering.com.au (on https://www.mcproplastering.com.au/)
@@ -4124,7 +4124,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: dry-cleaners:frankston-vic | swept 2027-01-02
 
 ### Ausway Pacific Pty Ltd — Springvale, VIC 3171
-- status: to check
+- status: rejected: large online retailer (crazysales), not a small local trader
 - dated score: 3 (© 2007)
 - site: https://www.crazysales.com.au/
 - email: info@crazysales.com.au (on https://www.crazysales.com.au/)
@@ -4132,7 +4132,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: tailors:footscray-vic | swept 2027-01-02
 
 ### J.V.S. Strappings — Reservoir, VIC 3073
-- status: to check
+- status: lead saved
 - dated score: 3 (no viewport (not mobile), © 2027, jquery 1.8)
 - site: https://www.jvs.com.au
 - email: info@jvs.com.au (on https://www.jvs.com.au/contactus.php)
@@ -4156,7 +4156,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: hairdressers:liverpool-nsw | swept 2027-01-02
 
 ### Thomas Cook Boot & Clothing Company — Brisbane Airport, QLD 4008
-- status: to check
+- status: rejected: national brand/chain
 - dated score: 3 (© 2007)
 - site: https://thomascook.com.au/
 - email: enquiries@thomascook.com.au (on https://thomascook.com.au/)
