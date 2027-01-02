@@ -4082,3 +4082,91 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: info@hillierconstructions.com.au (on http://www.hillierconstructions.com.au)
 - YP: https://www.yellowpages.com.au/brighton-vic/bpp/hillier-constructions-580569754 | phone 0414 543 203 | years ? | hours: none on YP
 - search: framers:brighton-vic | swept 2027-01-02
+
+### Traditional Steel Pickets — Airport West, VIC 3042
+- status: to check
+- dated score: 9 (no viewport (not mobile), © 2009, no https, flash, few photos)
+- site: http://www.traditionalsteelpickets.com.au
+- email: steelpick@optusnet.com.au (on http://www.traditionalsteelpickets.com.au/contactus.html)
+- YP: https://www.yellowpages.com.au/airport-west-vic/bpp/traditional-steel-pickets-580736809 | phone (03) 9330 3776 | years ? | hours: none on YP
+- search: fencing-contractors:footscray-vic | swept 2027-01-02
+
+### PERTH BALLOONS — perth-wa
+- status: to check
+- dated score: 6 (© 2018, no https, table layout, font/center/frames)
+- site: http://www.perthballoons.net.au
+- email: info@perthballoons.net.au (on http://www.perthballoons.net.au/g/1210114/contact-us.html)
+- YP: https://www.yellowpages.com.au/perth-wa/bpp/perth-balloons-580814263 | phone (08) 9227 0520 | years ? | hours: none on YP
+- search: florists:perth-wa | swept 2027-01-02
+
+### QLD Master Tilers — nundah-qld
+- status: to check
+- dated score: 6 (no viewport (not mobile), © 2010)
+- site: https://www.qldmastertilers.com.au/
+- email: sales@qldmastertilers.com.au (on https://www.qldmastertilers.com.au/contact)
+- YP: https://www.yellowpages.com.au/nundah-qld/bpp/qld-master-tilers-580642996 | phone 0416 361 233 | years ? | hours: Mon - Sat 6:00 am - 5:00 pm; Sun Closed
+- search: tilers:nundah-qld | swept 2027-01-02
+
+### MC Pro Plastering — Rhodes, NSW 2138
+- status: to check
+- dated score: 5 (© 2015, font/center/frames, gen: WordPress 7.2)
+- site: https://www.mcproplastering.com.au/
+- email: info@mcproplastering.com.au (on https://www.mcproplastering.com.au/)
+- YP: https://www.yellowpages.com.au/rhodes-nsw/bpp/mc-pro-plastering-580873899 | phone 0478 817 717 | years ? | hours: Sun Closed
+- search: plasterers:blacktown-nsw | swept 2027-01-02
+
+### Bridal Cleaning Of Bentleigh — Bentleigh, VIC 3204
+- status: to check
+- dated score: 4 (no viewport (not mobile), no © year, jquery 1.8)
+- site: https://www.bentleighdrycleaners.com.au/
+- email: enquiry@bentleighdrycleaners.com.au (on https://www.bentleighdrycleaners.com.au/)
+- YP: https://www.yellowpages.com.au/bentleigh-vic/bpp/bridal-cleaning-of-bentleigh-580420322 | phone (03) 9557 1834 | years ? | hours: Mon - Fri 7:30 am - 6:00 pm; Sat 8:00 am - 1:30 pm
+- search: dry-cleaners:frankston-vic | swept 2027-01-02
+
+### Ausway Pacific Pty Ltd — Springvale, VIC 3171
+- status: to check
+- dated score: 3 (© 2007)
+- site: https://www.crazysales.com.au/
+- email: info@crazysales.com.au (on https://www.crazysales.com.au/)
+- YP: https://www.yellowpages.com.au/springvale-vic/bpp/ausway-pacific-pty-ltd-580910045 | phone (03) 8683 6923 | years ? | hours: none on YP
+- search: tailors:footscray-vic | swept 2027-01-02
+
+### J.V.S. Strappings — Reservoir, VIC 3073
+- status: to check
+- dated score: 3 (no viewport (not mobile), © 2027, jquery 1.8)
+- site: https://www.jvs.com.au
+- email: info@jvs.com.au (on https://www.jvs.com.au/contactus.php)
+- YP: https://www.yellowpages.com.au/reservoir-vic/bpp/j-v-s-strappings-576142950 | phone (03) 9460 8222 | years ? | hours: Mon - Thu 7:30 am - 4:00 pm; Fri 7:30 am - 12:30 pm; Sat - Sun Closed
+- search: tailors:footscray-vic | swept 2027-01-02
+
+### Shine Beauty — Brisbane City, QLD 4000
+- status: to check
+- dated score: 3 (no viewport (not mobile), © 2027, table layout)
+- site: https://www.shinebeauty.com/
+- email: office@shinebeauty.com (on https://www.shinebeauty.com/about_us/contact/)
+- YP: https://www.yellowpages.com.au/brisbane-city-qld/bpp/shine-beauty-580632425 | phone (07) 3003 1334 | years 28 | hours: Mon - Thu 9:00 am - 5:30 pm; Fri 9:00 am - 9:00 pm; Sat 9:00 am - 5:00 pm; Sun 10:00 am - 5:00 pm
+- search: hairdressers:brisbane-qld | swept 2027-01-02
+
+### Skin Sensations — Allambie Heights, NSW 2100
+- status: to check
+- dated score: 3 (no viewport (not mobile), no © year, few photos)
+- site: https://www.skinsensation.com.au/
+- email: info@skinsensation.com.au (on https://www.skinsensation.com.au/)
+- YP: https://www.yellowpages.com.au/allambie-heights-nsw/bpp/skin-sensations-580273741 | phone (02) 9975 3598 | years ? | hours: Mon 9:00 am - 5:00 pm; Tue 9:00 am - 6:30 pm; Wed - Thu 9:00 am - 5:00 pm; Fri 9:00 am - 12:00 pm; Sat 9:00 am - 2:00 pm; Sun Closed
+- search: hairdressers:liverpool-nsw | swept 2027-01-02
+
+### Thomas Cook Boot & Clothing Company — Brisbane Airport, QLD 4008
+- status: to check
+- dated score: 3 (© 2007)
+- site: https://thomascook.com.au/
+- email: enquiries@thomascook.com.au (on https://thomascook.com.au/)
+- YP: https://www.yellowpages.com.au/brisbane-airport-qld/bpp/thomas-cook-boot-clothing-company-581020757 | phone (07) 3115 2795 | years ? | hours: none on YP
+- search: tailors:toowong-qld | swept 2027-01-02
+
+### Tonsure Hair Design — Hendra, QLD 4011
+- status: to check
+- dated score: 3 (© 2018, table layout, gen: Powered by WPBakery Page Builder - drag and drop page builder for WordPress.)
+- site: https://tonsurehairdesign.com.au
+- email: info@tonsurehairdesign.com.au (on https://tonsurehairdesign.com.au)
+- YP: https://www.yellowpages.com.au/hendra-qld/bpp/tonsure-hair-design-579718097 | phone (07) 3216 4334 | years 39 | hours: Mon Closed; Tue 8:30 am - 5:00 pm; Wed 8:30 am - 8:30 pm; Thu - Fri 8:30 am - 5:00 pm; Sat 8:30 am - 3:00 pm; Sun Closed
+- search: hairdressers:brisbane-qld | swept 2027-01-02
