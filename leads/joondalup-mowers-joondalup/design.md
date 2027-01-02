@@ -31,3 +31,5 @@ $299 + $29/month: a small family shop with no web person; they'd want hours, bra
 - Brands list comes from their About page (Echo, Shindaiwa, MEY, Masport, Rover, Victa, Kawasaki "and more"); the home page's old logo strip also had Stiga, Briggs & Stratton etc. but looks out of date.
 - Trading evidence is weaker than usual (site last touched ~2019; Active ABN + hours on their own site).
 - Canonical domain set to https://www.joondalupmowers.com.au (their site is http only today).
+
+preview: https://joondalup-mowers-joondalup--wattle-previews.netlify.app
