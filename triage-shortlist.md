@@ -4026,3 +4026,59 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - email: info@endlessbelt.com.au (on http://endlessbelt.com.au/)
 - YP: https://www.yellowpages.com.au/wollongong-nsw/bpp/endless-belt-wollongong-580886273 | phone (02) 4225 7200 | years 45 | hours: Mon - Fri 7:00 am - 3:30 pm; Sat - Sun Closed
 - search: engineers:wollongong-nsw | swept 2027-01-01
+
+### Termitedoc Pest Control — Cardiff, NSW 2285
+- status: to check
+- dated score: 7 (no viewport (not mobile), no © year, no https, table layout, font/center/frames)
+- site: http://www.termitedoc.com.au
+- email: admin@termitedoc.com.au (on http://www.termitedoc.com.au)
+- YP: https://www.yellowpages.com.au/cardiff-nsw/bpp/termitedoc-pest-control-580170934 | phone 0439 111 133 | years 19 | hours: none on YP
+- search: pest-control:brookvale-nsw | swept 2027-01-02
+
+### Kooka's Heating & Air Conditioning — Berwick, VIC 3806
+- status: to check
+- dated score: 6 (© 2013, jquery 1.7, generator: WordPress 3.6)
+- site: https://www.kookasheatandcool.com.au/
+- email: kookatpl@bigpond.com (on https://www.kookasheatandcool.com.au/)
+- YP: https://www.yellowpages.com.au/berwick-vic/bpp/kookas-heating-air-conditioning-574403342 | phone 0422 136 634 | years 25 | hours: Mon - Fri 8:00 am - 5:00 pm; Sat - Sun Closed
+- search: air-conditioning-contractors:altona-vic | swept 2027-01-02
+
+### I 2 Homes Pty Ltd — Caulfield North, VIC 3161
+- status: to check
+- dated score: 5 (© 2018, no https, generator: WordPress 4.9.18)
+- site: http://i2homes.com.au/
+- email: info@i2homes.com.au (on http://i2homes.com.au/)
+- YP: https://www.yellowpages.com.au/caulfield-north-vic/bpp/i-2-homes-pty-ltd-580828896 | phone (03) 9523 0655 | years ? | hours: none on YP
+- search: framers:brighton-vic | swept 2027-01-02
+
+### Precision Air Conditioning & Electrical — Charmhaven, NSW 2263
+- status: to check
+- dated score: 5 (© 2017, no https, generator: WordPress 4.8.2)
+- site: http://www.precisionairconditioning.com.au
+- email: enquiries@precisionairconditioning.com.au (on http://www.precisionairconditioning.com.au)
+- YP: https://www.yellowpages.com.au/charmhaven-nsw/bpp/precision-air-conditioning-electrical-578306369 | phone (02) 4394 0644 | years 20 | hours: Mon - Fri 8:30 am - 4:30 pm; Sat - Sun Closed
+- search: air-conditioning-contractors:alexandria-nsw | swept 2027-01-02
+
+### SPRUCE LANDSCAPES — Concord West, NSW 2138
+- status: to check
+- dated score: 4 (© 2027, no https, flash, generator: WordPress 3.5)
+- site: http://www.sprucelandscapes.com.au/
+- email: paul@sprucelandscapes.com.au (on http://www.sprucelandscapes.com.au/)
+- YP: https://www.yellowpages.com.au/concord-west-nsw/bpp/spruce-landscapes-580815981 | phone 0422 574 029 | years ? | hours: none on YP
+- search: landscape-gardeners:ryde-nsw | swept 2027-01-02
+
+### Gaia Gardens Pty Ltd — West Pymble, NSW 2073
+- status: to check
+- dated score: 3 (© 2017, no https, gen: WordPress 6.4.15)
+- site: http://gaiagardens.com.au/
+- email: info@gaiagardens.com.au (on http://gaiagardens.com.au/)
+- YP: https://www.yellowpages.com.au/west-pymble-nsw/bpp/gaia-gardens-pty-ltd-580270150 | phone (02) 9499 9203 | years 37 | hours: none on YP
+- search: landscape-gardeners:ryde-nsw | swept 2027-01-02
+
+### Hillier Constructions — Brighton, VIC 3186
+- status: to check
+- dated score: 3 (© 2018, no https, gen: WordPress 5.7.12)
+- site: http://www.hillierconstructions.com.au
+- email: info@hillierconstructions.com.au (on http://www.hillierconstructions.com.au)
+- YP: https://www.yellowpages.com.au/brighton-vic/bpp/hillier-constructions-580569754 | phone 0414 543 203 | years ? | hours: none on YP
+- search: framers:brighton-vic | swept 2027-01-02
