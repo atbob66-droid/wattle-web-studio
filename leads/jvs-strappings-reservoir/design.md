@@ -32,3 +32,5 @@ $299 + $29/month: a long-running family manufacturer with no web person; they'd 
 - The links page (28 industry names like Jayco, Barmah Hats, Rae-line) doesn't say they are customers, so it isn't used as a client list.
 - "Over 30 years' experience" in roll slitting is quoted from their (older) flyer as written.
 - Canonical domain set to https://www.jvs.com.au (their site is http only today).
+
+preview: https://jvs-strappings-reservoir--wattle-previews.netlify.app
