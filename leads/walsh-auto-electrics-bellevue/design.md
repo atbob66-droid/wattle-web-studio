@@ -28,4 +28,5 @@ $299 + $29/month: a busy mobile trade with a 24/7 line will want hours, photos a
 - Cabin-filter tip: their article says "every 15,00 kilometers (or every 6 months)"; corrected to 15,000 km.
 - Canonical domain set to https://www.walshautoelectrics.com.au (their site is http only today).
 
+polished: 2027-01-02 (Lighthouse phone: perf 96–99 / a11y 100 / bp 100 / seo 100) — phones: service list as compact rows, job photos as a swipeable 4:3 strip instead of three blurry full-width photos (home ~2,100px shorter), tighter facts panel
 preview: https://walsh-auto-electrics-bellevue--wattle-previews.netlify.app

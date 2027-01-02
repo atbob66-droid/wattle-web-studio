@@ -247,3 +247,20 @@ form .btn{border:0;cursor:pointer}
 .center{text-align:center}
 .mt{margin-top:var(--s4)}
 .notfound{padding:var(--s7) 0;min-height:50vh}
+
+/* polish 2027-01-02: compact phone service rows + swipeable job photos */
+@media (max-width:640px){
+  .svc-list a{grid-template-columns:2rem 1fr 1.1rem;gap:.75rem;padding:.8rem .1rem;align-items:start}
+  .svc-num{font-size:.95rem;padding-top:.15rem}
+  .svc-list strong{font-size:1.15rem}
+  .svc-list span.d{font-size:.93rem;line-height:1.45;margin-top:.15rem}
+  .svc-list svg{width:1.1rem;height:1.1rem;margin-top:.15rem}
+}
+@media (max-width:699px){
+  .strip{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:.75rem;margin-inline:calc(-1 * var(--gutter,1.25rem));padding:0 var(--gutter,1.25rem) .5rem;scroll-padding-inline:var(--gutter,1.25rem);scrollbar-width:thin}
+  .strip figure{flex:0 0 78%;scroll-snap-align:start}
+  .strip img{aspect-ratio:4/3;object-fit:cover;width:100%;height:auto}
+  .strip figcaption{font-size:.9rem}
+}
+.strip:focus-visible{outline:3px solid var(--orange);outline-offset:4px}
+.facts span{display:block;line-height:1.45}
