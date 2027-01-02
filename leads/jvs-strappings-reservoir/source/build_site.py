@@ -96,7 +96,7 @@ def foot():
     </div>
   </div>
   <div class="wrap foot-base">
-    <p>© 2027 J.V.S. Strappings · ABN 64 713 075 340 · Postal: P.O. Box 2025, Preston VIC 3072</p>
+    <p>© 2027 J.V.S. Strappings · Postal: P.O. Box 2025, Preston VIC 3072</p>
   </div>
 </footer>
 <div class="callbar">
@@ -141,7 +141,7 @@ jsonld = {
     "description": "Family-owned Australian manufacturer of leather and synthetic strapping, lacings, bindings, pipings and belts, with contract roll slitting, in Reservoir, Victoria.",
     "url": DOMAIN + "/", "telephone": "+61 478 365 570", "email": EMAIL,
     "image": DOMAIN + "/images/og-jvs-strappings.jpg", "logo": DOMAIN + "/images/jvs-strappings-logo.jpg",
-    "foundingDate": "1967", "taxID": "64 713 075 340",
+    "foundingDate": "1967",
     "address": {"@type": "PostalAddress", "streetAddress": "16 Brex Court", "addressLocality": "Reservoir",
                 "addressRegion": "VIC", "postalCode": "3073", "addressCountry": "AU"},
     "openingHoursSpecification": [
@@ -156,7 +156,7 @@ home += f'''
 <section class="hero">
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <p class="eyebrow eyebrow-light">Family-owned · Australian made · Est. 1967</p>
+      <p class="eyebrow eyebrow-light">Family-owned · Australian made</p>
       <h1>Strapping, bindings and belts, made in our Reservoir&nbsp;factory.</h1>
       <p class="lead">Leather and synthetic components for footwear, belts, hats, handbags and automotive and marine trimming, plus contract roll slitting. You deal directly with the owners.</p>
       <div class="hero-actions">
@@ -278,7 +278,7 @@ pages["index.html"] = home
 def row(img, w, h, alt, title, text):
     return f'''<article class="prod">
   {pic(img, w, h, alt)}
-  <div><h4>{title}</h4><p>{text}</p></div>
+  <div><h3>{title}</h3><p>{text}</p></div>
 </article>'''
 
 prod = head("products.html", "Products: Strapping, Belts, Embossing, Bindings &amp; Pipings | J.V.S. Strappings",
@@ -362,7 +362,7 @@ prod += f'''
       <li>{pic("emboss-e11-scroll.jpg", 469, 498, "E11 Scroll roller emboss on tan leather")}<span>E11 Scroll</span></li>
       <li>{pic("emboss-e12-aztec.jpg", 469, 498, "E12 Aztec roller emboss on tan leather")}<span>E12 Aztec</span></li>
       <li>{pic("emboss-e15-basketweave.jpg", 469, 498, "E15 Basketweave roller emboss on tan leather")}<span>E15 Basketweave</span></li>
-      <li class="swatch-more"><a href="contact.html"><strong>More patterns</strong><span>Ask us for the full range, including the 11mm Flat Roller</span></a></li>
+      <li class="swatch-more"><a href="contact.html"><strong>More patterns</strong><span>Ask us for the full range</span></a></li>
     </ul>
   </div>
 </section>
@@ -412,7 +412,7 @@ prod += f'''
       {row("shape-cutting.jpg", 469, 355, "Flower shapes press cut from patterned fabric", "Shape cutting", "Press cutting of shaped pieces. Give us a pattern and we’ll have a knife made to suit your design, then cut your material.")}
       <article class="prod prod-noimg">
         <div class="prod-icon" aria-hidden="true">{ic('<path d="M4 7h16M4 12h16M4 17h16"/>', 34)}</div>
-        <div><h4>Splitting service</h4><p>Leather too thick for the job? We’ll thin it down for you, whether it’s for covering buckles or buttons or trimming a classic car restoration.</p></div>
+        <div><h3>Splitting service</h3><p>Leather too thick for the job? We’ll thin it down for you, whether it’s for covering buckles or buttons or trimming a classic car restoration.</p></div>
       </article>
     </div>
   </div>
