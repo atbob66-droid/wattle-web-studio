@@ -405,6 +405,15 @@ Approved section; `no` entries move to Rejected and are never suggested again.
 - found: 2026-12-29
 - decision: ?
 
+### QLD Master Tilers — Nundah, QLD
+- website: https://www.qldmastertilers.com.au/
+- email: sales@qldmastertilers.com.au (published on https://www.qldmastertilers.com.au/contact.html)
+- trade: tilers   score if built: 4
+- fails only: enough content — site has only home/about/design/gallery/contact pages with a few sentences each and no list of services
+- passes: very dated site (no viewport, © 2010, Flash-era slideshow script, old table styling); Active ABN 95 473 550 660 (QLD MASTER TILERS PTY LTD, 4012 QLD, ABR checked 2027-01-02); YP hours Mon-Sat 6:00 am-5:00 pm (checked 2027-01-02)
+- found: 2027-01-02
+- decision: ?
+
 ## Approved (turned into leads)
 
 ## Rejected

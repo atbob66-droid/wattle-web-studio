@@ -4084,7 +4084,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: framers:brighton-vic | swept 2027-01-02
 
 ### Traditional Steel Pickets — Airport West, VIC 3042
-- status: to check
+- status: rejected: only one trading proof (Active ABN/ACN match); no hours or dated evidence anywhere
 - dated score: 9 (no viewport (not mobile), © 2009, no https, flash, few photos)
 - site: http://www.traditionalsteelpickets.com.au
 - email: steelpick@optusnet.com.au (on http://www.traditionalsteelpickets.com.au/contactus.html)
@@ -4092,7 +4092,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: fencing-contractors:footscray-vic | swept 2027-01-02
 
 ### PERTH BALLOONS — perth-wa
-- status: to check
+- status: rejected: ecommerce (Shop033) site, recent blog; not a cleanup candidate
 - dated score: 6 (© 2018, no https, table layout, font/center/frames)
 - site: http://www.perthballoons.net.au
 - email: info@perthballoons.net.au (on http://www.perthballoons.net.au/g/1210114/contact-us.html)
@@ -4100,7 +4100,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: florists:perth-wa | swept 2027-01-02
 
 ### QLD Master Tilers — nundah-qld
-- status: to check
+- status: near-miss: thin content (4 short pages, no service list)
 - dated score: 6 (no viewport (not mobile), © 2010)
 - site: https://www.qldmastertilers.com.au/
 - email: sales@qldmastertilers.com.au (on https://www.qldmastertilers.com.au/contact)
@@ -4116,7 +4116,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: plasterers:blacktown-nsw | swept 2027-01-02
 
 ### Bridal Cleaning Of Bentleigh — Bentleigh, VIC 3204
-- status: to check
+- status: rejected: one-page site, ABN postcode 3075 mismatch (Bentleigh is 3204)
 - dated score: 4 (no viewport (not mobile), no © year, jquery 1.8)
 - site: https://www.bentleighdrycleaners.com.au/
 - email: enquiry@bentleighdrycleaners.com.au (on https://www.bentleighdrycleaners.com.au/)
@@ -4164,7 +4164,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: tailors:toowong-qld | swept 2027-01-02
 
 ### Tonsure Hair Design — Hendra, QLD 4011
-- status: to check
+- status: rejected: modern WordPress site with 2025 content
 - dated score: 3 (© 2018, table layout, gen: Powered by WPBakery Page Builder - drag and drop page builder for WordPress.)
 - site: https://tonsurehairdesign.com.au
 - email: info@tonsurehairdesign.com.au (on https://tonsurehairdesign.com.au)
