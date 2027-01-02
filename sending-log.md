@@ -29,3 +29,4 @@ Warm-up for robert@wattlewebstudio.com. Counts come from the Gmail Sent folder
 | 2026-12-15 | 0 | 2 | 0 | Robert sent follow-ups to Ray Tobin Signs and Burgess Signs at 02:38 UTC (seen in Sent folder) |
 | 2026-12-16 | 3 | 5 | 0 | 07:03 UTC Robert sent pitches to McMahon Builders, Super Cobbler, Dasec and follow-ups to RJM Communications, Finglinna, Schier, Oceanside, Gold Medal Meats (seen in Sent folder) |
 | 2026-12-16 (later) | 0 | 6 | 0 | 10:54-10:55 UTC Robert sent follow-ups to ACS Interiors, Karamfiles, Jamie Roach, J Anderson, Andrew Gallagher, Playsafe (seen in Sent folder); day total 3 pitches + 11 follow-ups |
+- 2027-01-02 domain check: passed (SPF, DKIM, DMARC)

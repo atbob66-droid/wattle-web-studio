@@ -1,4 +1,4 @@
-**Today's safe sending number (2027-01-02): 2 new emails (halved after bounces) — week 3 of warm-up; 21 pitch + 20 follow-up drafts waiting, 0 sent since 12-16. URGENT: Google Workspace payment declined.**
+**Today's safe sending number (2027-01-02): 2 new emails (halved after bounces) — week 3 of warm-up; 22 pitch + 20 follow-up drafts waiting, 0 sent since 12-16. URGENT: Google Workspace payment declined.**
 # TODO — things only Robert can do
 Tick a box (`[x]`) when done; agents read this file. Newest items at the top.
 
