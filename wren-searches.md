@@ -425,3 +425,4 @@ Format: `- YYYY-MM-DD | trade | town | STATE | candidates checked | leads saved`
 - 2027-01-02 | triage sweep (40 custom metro pairs) | engineers/trophies/screen-printers etc | metro | 94 sites checked | 0 saved yet (3 shortlisted)
 - 2027-01-02 | triage sweep (40 custom metro pairs) | various | all | see shortlist | 0 saved yet
 - 2027-01-02 | triage sweep (40 custom metro pairs; auto picker returned 0 listings) | various | metro | see shortlist | 0 saved yet
+- 2027-01-02 | shortlist deep-check only (no new sweep; 6 waiting entries) | various | all | 0 | 1 lead saved

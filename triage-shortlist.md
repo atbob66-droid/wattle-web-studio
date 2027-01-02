@@ -4140,7 +4140,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: tailors:footscray-vic | swept 2027-01-02
 
 ### Shine Beauty — Brisbane City, QLD 4000
-- status: to check
+- status: rejected: has separate mobile site, e-commerce/Gemology brand, no dated trading proof
 - dated score: 3 (no viewport (not mobile), © 2027, table layout)
 - site: https://www.shinebeauty.com/
 - email: office@shinebeauty.com (on https://www.shinebeauty.com/about_us/contact/)
@@ -4148,7 +4148,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: hairdressers:brisbane-qld | swept 2027-01-02
 
 ### Skin Sensations — Allambie Heights, NSW 2100
-- status: to check
+- status: rejected: skin/laser treatments (health-adjacent, skip list) and site notes temporary closure
 - dated score: 3 (no viewport (not mobile), no © year, few photos)
 - site: https://www.skinsensation.com.au/
 - email: info@skinsensation.com.au (on https://www.skinsensation.com.au/)
