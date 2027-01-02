@@ -4028,7 +4028,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: engineers:wollongong-nsw | swept 2027-01-01
 
 ### Termitedoc Pest Control — Cardiff, NSW 2285
-- status: to check
+- status: rejected: only one dated trading proof (Active ABN); no hours/reviews within 6 months
 - dated score: 7 (no viewport (not mobile), no © year, no https, table layout, font/center/frames)
 - site: http://www.termitedoc.com.au
 - email: admin@termitedoc.com.au (on http://www.termitedoc.com.au)
@@ -4036,7 +4036,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: pest-control:brookvale-nsw | swept 2027-01-02
 
 ### Kooka's Heating & Air Conditioning — Berwick, VIC 3806
-- status: to check
+- status: rejected: ABN unconfirmable (Berwick vs Malvern-area ABNs); site mostly thin
 - dated score: 6 (© 2013, jquery 1.7, generator: WordPress 3.6)
 - site: https://www.kookasheatandcool.com.au/
 - email: kookatpl@bigpond.com (on https://www.kookasheatandcool.com.au/)
@@ -4044,7 +4044,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: air-conditioning-contractors:altona-vic | swept 2027-01-02
 
 ### I 2 Homes Pty Ltd — Caulfield North, VIC 3161
-- status: to check
+- status: rejected: builder, not checked in depth; no trading proof found
 - dated score: 5 (© 2018, no https, generator: WordPress 4.9.18)
 - site: http://i2homes.com.au/
 - email: info@i2homes.com.au (on http://i2homes.com.au/)
@@ -4052,7 +4052,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: framers:brighton-vic | swept 2027-01-02
 
 ### Precision Air Conditioning & Electrical — Charmhaven, NSW 2263
-- status: to check
+- status: rejected: site modern and responsive, only (c) 2017 and no https redirect
 - dated score: 5 (© 2017, no https, generator: WordPress 4.8.2)
 - site: http://www.precisionairconditioning.com.au
 - email: enquiries@precisionairconditioning.com.au (on http://www.precisionairconditioning.com.au)
@@ -4060,7 +4060,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: air-conditioning-contractors:alexandria-nsw | swept 2027-01-02
 
 ### SPRUCE LANDSCAPES — Concord West, NSW 2138
-- status: to check
+- status: rejected: no ABN/hours/dated trading proof found
 - dated score: 4 (© 2027, no https, flash, generator: WordPress 3.5)
 - site: http://www.sprucelandscapes.com.au/
 - email: paul@sprucelandscapes.com.au (on http://www.sprucelandscapes.com.au/)
@@ -4068,7 +4068,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: landscape-gardeners:ryde-nsw | swept 2027-01-02
 
 ### Gaia Gardens Pty Ltd — West Pymble, NSW 2073
-- status: to check
+- status: rejected: no ABN/hours/dated trading proof found
 - dated score: 3 (© 2017, no https, gen: WordPress 6.4.15)
 - site: http://gaiagardens.com.au/
 - email: info@gaiagardens.com.au (on http://gaiagardens.com.au/)
@@ -4076,7 +4076,7 @@ Written by scripts/triage.py. Wren deep-checks each entry (studio.md §8) and ch
 - search: landscape-gardeners:ryde-nsw | swept 2027-01-02
 
 ### Hillier Constructions — Brighton, VIC 3186
-- status: to check
+- status: rejected: builder, no trading proof found
 - dated score: 3 (© 2018, no https, gen: WordPress 5.7.12)
 - site: http://www.hillierconstructions.com.au
 - email: info@hillierconstructions.com.au (on http://www.hillierconstructions.com.au)
